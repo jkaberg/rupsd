@@ -39,7 +39,7 @@ tokio-rustls = { version = "0.26", default-features = false, features = ["ring",
 zbus = { version = "6.6.0", default-features = false, features = ["tokio"] }
 serde = { version = "1.0.230", features = ["derive", "rc"] }
 serde_json = "1"
-sha2 = "0.10"
+sha2 = "0.11"
 futures-core = "0.3"
 serde_path_to_error = "0.1.20"
 serde-saphyr = "3.0.0"
