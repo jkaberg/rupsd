@@ -52,13 +52,61 @@ pub struct MqttSettings {
     pub commands: Vec<String>,
 }
 
+/// The profile db of a config, built when asked for and dropped when no
+/// one holds it any more. Parsed it is about half a MiB, and only
+/// identifying a device, a reload and `explain` read it: a daemon that
+/// keeps it for its whole run pays that for nothing.
+#[derive(Debug)]
+pub struct Profiles {
+    /// The `profiles.d` sources the load kept (bad ones skipped).
+    extra: Vec<(String, String)>,
+    cache: std::sync::Mutex<std::sync::Weak<ProfileDb>>,
+}
+
+impl Profiles {
+    fn new(extra: Vec<(String, String)>, built: &Arc<ProfileDb>) -> Profiles {
+        Profiles {
+            extra,
+            cache: std::sync::Mutex::new(Arc::downgrade(built)),
+        }
+    }
+
+    /// The db: the one in use if any, else built again from the same
+    /// sources (the same db: they loaded cleanly before).
+    pub fn get(&self) -> Arc<ProfileDb> {
+        let mut cache = self
+            .cache
+            .lock()
+            .unwrap_or_else(std::sync::PoisonError::into_inner);
+        if let Some(db) = cache.upgrade() {
+            return db;
+        }
+        let db = Arc::new(build_db(&self.extra));
+        *cache = Arc::downgrade(&db);
+        db
+    }
+}
+
+fn build_db(extra: &[(String, String)]) -> ProfileDb {
+    let mut sources: Vec<(Origin, &str, &str)> = EMBEDDED
+        .iter()
+        .map(|(n, t)| (Origin::Embedded, *n, *t))
+        .collect();
+    sources.extend(
+        extra
+            .iter()
+            .map(|(n, t)| (Origin::ProfilesD, n.as_str(), t.as_str())),
+    );
+    ProfileDb::new(&[driver_spec()], &sources)
+}
+
 /// Everything read from the config directory.
 #[derive(Debug)]
 pub struct Config {
     pub user: UserConfig,
     pub registry: KeyRegistry,
     pub host: EffectiveSettings,
-    pub db: ProfileDb,
+    pub db: Profiles,
     pub node: String,
     /// `devices.<name>.match`, flattened.
     pub matches: BTreeMap<String, BTreeMap<String, String>>,
@@ -467,6 +515,14 @@ impl Picked {
 /// `profiles.d`, each bad `profiles.d` source skipped and logged; with a
 /// digest of the `profiles.d` texts. `rupsd dump` uses the same one.
 pub fn profile_db(profiles_dir: &Path) -> Result<(ProfileDb, u64), StartupError> {
+    profile_db_kept(profiles_dir).map(|(db, digest, _)| (db, digest))
+}
+
+/// `profiles.d` sources: file label and text.
+type Sources = Vec<(String, String)>;
+
+/// [`profile_db`], with the `profiles.d` sources it kept.
+fn profile_db_kept(profiles_dir: &Path) -> Result<(ProfileDb, u64, Sources), StartupError> {
     let profiles = read_profiles(profiles_dir);
     let profiles_digest = {
         use std::hash::{Hash, Hasher};
@@ -474,20 +530,15 @@ pub fn profile_db(profiles_dir: &Path) -> Result<(ProfileDb, u64), StartupError>
         profiles.hash(&mut h);
         h.finish()
     };
-    let build = |skip: &BTreeSet<usize>| {
-        let mut sources: Vec<(Origin, &str, &str)> = EMBEDDED
+    let kept = |skip: &BTreeSet<usize>| -> Vec<(String, String)> {
+        profiles
             .iter()
-            .map(|(n, t)| (Origin::Embedded, *n, *t))
-            .collect();
-        sources.extend(
-            profiles
-                .iter()
-                .enumerate()
-                .filter(|(i, _)| !skip.contains(i))
-                .map(|(_, (n, t))| (Origin::ProfilesD, n.as_str(), t.as_str())),
-        );
-        ProfileDb::new(&[driver_spec()], &sources)
+            .enumerate()
+            .filter(|(i, _)| !skip.contains(i))
+            .map(|(_, p)| p.clone())
+            .collect()
     };
+    let build = |skip: &BTreeSet<usize>| build_db(&kept(skip));
     let embedded_errors = |db: &ProfileDb| {
         db.errors()
             .iter()
@@ -541,7 +592,7 @@ pub fn profile_db(profiles_dir: &Path) -> Result<(ProfileDb, u64), StartupError>
         tracing::warn!(source = %w.source, "profile: {}", w.message);
     }
 
-    Ok((db, profiles_digest))
+    Ok((db, profiles_digest, kept(&skip)))
 }
 
 /// What a standalone `rupsd dump` picks the profile from, the way the
@@ -588,7 +639,10 @@ pub fn load(
         raw,
     } = picked;
 
-    let (db, profiles_digest) = profile_db(&paths.profiles_dir)?;
+    let (db, profiles_digest, kept) = profile_db_kept(&paths.profiles_dir)?;
+    // Held only until the end of the load: later users build it again.
+    let built = Arc::new(db);
+    let db = Profiles::new(kept, &built);
 
     let node = node_id(&host, kind, hostname)?;
     let hid = HidSettings {

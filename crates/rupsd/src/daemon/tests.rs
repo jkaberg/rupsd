@@ -860,9 +860,13 @@ fn a_shadow_of_an_embedded_profile_with_a_missing_parent_is_skipped() {
     let shadow = format!("{HEAD}id: phoenixtec-ppc-hid\nabstract: true\nextends: nope\n");
     let cfg = load_with_profiles("shadow", &[("shadow.yaml", &shadow)]);
     assert!(
-        cfg.db.errors().iter().all(|i| i.source.contains("shadow")),
+        cfg.db
+            .get()
+            .errors()
+            .iter()
+            .all(|i| i.source.contains("shadow")),
         "{:?}",
-        cfg.db.errors()
+        cfg.db.get().errors()
     );
 }
 
@@ -872,7 +876,11 @@ fn a_profiles_d_cycle_and_a_missing_parent_are_skipped() {
     let b = format!("{HEAD}id: cyc-b\nextends: cyc-a\n");
     let c = format!("{HEAD}id: orphan\nextends: nope\n");
     let cfg = load_with_profiles("cycle", &[("a.yaml", &a), ("b.yaml", &b), ("c.yaml", &c)]);
-    assert!(cfg.db.errors().is_empty(), "{:?}", cfg.db.errors());
+    assert!(
+        cfg.db.get().errors().is_empty(),
+        "{:?}",
+        cfg.db.get().errors()
+    );
 }
 
 #[test]
@@ -889,8 +897,13 @@ fn profiles_d_reads_flat_files_and_one_level_of_brand_folders() {
             ("acme/notes.txt", "not a profile"),
         ],
     );
-    assert!(cfg.db.errors().is_empty(), "{:?}", cfg.db.errors());
-    let ids: Vec<&str> = cfg.db.profiles().map(|p| p.id.as_str()).collect();
+    assert!(
+        cfg.db.get().errors().is_empty(),
+        "{:?}",
+        cfg.db.get().errors()
+    );
+    let db = cfg.db.get();
+    let ids: Vec<&str> = db.profiles().map(|p| p.id.as_str()).collect();
     assert!(ids.contains(&"user-flat"), "{ids:?}");
     assert!(ids.contains(&"user-brand"), "{ids:?}");
     assert!(!ids.contains(&"user-too-deep"), "{ids:?}");
@@ -907,11 +920,15 @@ fn a_bad_profile_in_a_brand_folder_is_skipped() {
         ],
     );
     assert!(
-        cfg.db.errors().iter().all(|i| i.source.contains("broken")),
+        cfg.db
+            .get()
+            .errors()
+            .iter()
+            .all(|i| i.source.contains("broken")),
         "{:?}",
-        cfg.db.errors()
+        cfg.db.get().errors()
     );
-    assert!(cfg.db.profiles().any(|p| p.id == "user-good"));
+    assert!(cfg.db.get().profiles().any(|p| p.id == "user-good"));
 }
 
 #[test]
@@ -931,7 +948,7 @@ fn a_yml_profile_is_not_loaded_and_is_logged() {
         "brandyml",
         &[("user-yml.yml", &p), ("acme/user-yml2.yml", &p)],
     );
-    assert!(!cfg.db.profiles().any(|p| p.id == "user-yml"));
+    assert!(!cfg.db.get().profiles().any(|p| p.id == "user-yml"));
     let log = sink.text();
     for f in ["user-yml.yml", "acme/user-yml2.yml"] {
         assert!(
@@ -1457,7 +1474,8 @@ fn source_settings_read_the_profile_layer_like_explain_does() {
         "status:\n  ignore_device_lb: true\n  lb_debounce: 7s\nsettings:\n  policy.charge_low: 55\n  policy.runtime_low: 600s\n",
     );
     let cfg = load_with_profiles("srcset", &[("shadow.yaml", &text)]);
-    let chain = cfg.db.chain("ppc-offline-ups").unwrap();
+    let db = cfg.db.get();
+    let chain = db.chain("ppc-offline-ups").unwrap();
     let eff = |chain: &[_]| {
         resolve_device(
             &cfg.registry,
@@ -1854,7 +1872,8 @@ fn worker_view_of(charge_at: u64, runtime_at: u64) -> WorkerView {
 /// The pipeline of the PowerWalker profile chain.
 fn powerwalker_pipeline() -> rupsd_model::variables::Pipeline {
     let cfg = load_with_profiles("pwpipe", &[]);
-    let chain = cfg.db.chain("powerwalker-vi-1200-shl").unwrap();
+    let db = cfg.db.get();
+    let chain = db.chain("powerwalker-vi-1200-shl").unwrap();
     let layers: Vec<_> = chain
         .iter()
         .map(|p| rupsd_model::variables::Layer::from_profile(p))

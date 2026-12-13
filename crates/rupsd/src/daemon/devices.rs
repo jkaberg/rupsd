@@ -533,6 +533,9 @@ impl<B: UsbBus + Clone> State<'_, B> {
     /// user-layer worker timing; its profile is applied when it identifies.
     fn on_reconfigured(&mut self) {
         let new = self.sup.cfg();
+        // Holds each profile db built below for the whole pass, so devices
+        // of one config share a build.
+        let mut dbs = Vec::new();
         for (key, run) in &mut self.running {
             let Some(id) = &run.ident else {
                 let hint = self
@@ -542,8 +545,10 @@ impl<B: UsbBus + Clone> State<'_, B> {
                 run.settings.send_replace(worker_settings(&new, &hint));
                 continue;
             };
+            let db = id.cfg.db.get();
+            dbs.push(db.clone());
             let chain = match &id.profile {
-                Some(p) => id.cfg.db.chain(p).unwrap_or_default(),
+                Some(p) => db.chain(p).unwrap_or_default(),
                 None => Vec::new(),
             };
             let eff = resolve_or_user_layer(&new, &id.name, &chain, id.profile.as_deref());
@@ -629,8 +634,9 @@ impl<B: UsbBus + Clone> State<'_, B> {
         let cfg = &cfg;
         let entry = cfg.user.devices.get(&*name).cloned().unwrap_or_default();
         let at = self.sup.events.at();
+        let db = cfg.db.get();
         let sel = select(
-            &cfg.db,
+            &db,
             &HidMatcher::new(id.hid.clone()),
             entry.profile.as_deref(),
         );
@@ -646,7 +652,7 @@ impl<B: UsbBus + Clone> State<'_, B> {
         let profile_id = sel.profile.map(|p| p.id.clone());
         let how = sel.how;
         let chain = match &profile_id {
-            Some(p) => cfg.db.chain(p).unwrap_or_default(),
+            Some(p) => db.chain(p).unwrap_or_default(),
             None => Vec::new(),
         };
         // The driver's own data of each layer (descriptor patches and
@@ -684,7 +690,7 @@ impl<B: UsbBus + Clone> State<'_, B> {
         // The worker takes the profile's command mappings before any
         // command, then the control socket and the outputs may send some.
         if let Some(p) = &profile_id
-            && let Ok(m) = cfg.db.effective_commands(p)
+            && let Ok(m) = db.effective_commands(p)
         {
             let _ = run.commands.try_send(worker::CommandMsg::Mappings(m));
         }
