@@ -818,7 +818,10 @@ impl Runtime {
         st
     }
 
-    /// `last_ok` moves at most every 10 s, anything else at once.
+    /// `last_ok` moves at most every 10 s on battery and every 60 s on
+    /// line, anything else at once. On line it only feeds
+    /// `blind_on_line_after` (10 min at least), so a minute is plenty, and
+    /// the state file is not rewritten six times a minute for nothing.
     fn publish_persisted(&mut self) {
         let now = self.now();
         let next = self.persisted();
@@ -831,9 +834,18 @@ impl Runtime {
         };
         let first = self.last_persist_at.is_none();
         let changed = strip(&next) != strip(&self.last_persist);
+        let every = if next
+            .sources
+            .iter()
+            .any(|s| s.last_power == Power::OnBattery || s.on_battery_since.is_some())
+        {
+            Duration::from_secs(10)
+        } else {
+            Duration::from_secs(60)
+        };
         let due = self
             .last_persist_at
-            .is_none_or(|t| now.saturating_duration_since(t) >= Duration::from_secs(10));
+            .is_none_or(|t| now.saturating_duration_since(t) >= every);
         if first || changed || (due && next != self.last_persist) {
             self.last_persist = next.clone();
             self.last_persist_at = Some(now);
