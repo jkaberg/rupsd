@@ -111,14 +111,17 @@ pub(crate) fn embedded_db() -> ProfileDb {
 
 /// Whether some embedded profile claims this VID:PID.
 pub fn known_ups(vid: u16, pid: u16) -> bool {
-    let db = embedded_db();
+    // Discovery asks for every device on every scan: parse the embedded
+    // profiles once and keep only their `hid` match blocks.
+    static BLOCKS: std::sync::LazyLock<Vec<serde_json::Value>> = std::sync::LazyLock::new(|| {
+        embedded_db()
+            .profiles()
+            .filter(|p| !p.is_abstract)
+            .filter_map(|p| p.match_blocks.get("hid").cloned())
+            .collect()
+    });
     let m = HidMatcher::new(HidIdentity::new(vid, pid, None, BTreeMap::new(), &[]));
-    db.profiles().any(|p| {
-        !p.is_abstract
-            && p.match_blocks
-                .get("hid")
-                .is_some_and(|b| m.pre_match_applies(b))
-    })
+    BLOCKS.iter().any(|b| m.pre_match_applies(b))
 }
 
 pub(crate) type Captured = BTreeMap<(ReportKind, u8), Result<Vec<u8>, TransportError>>;
