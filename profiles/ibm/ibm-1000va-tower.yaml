@@ -1,0 +1,18 @@
+# IBM 1000VA/750W Tower UPS on 04b3:0001: the Eaton/MGE HID layout
+# (PowerSummary, charger, vendor page, reports 0xfe and 0xff as the
+# vendor bulk channel) under IBM's vendor id. 04b3 is a general vendor
+# id, so the match also needs the unit's own manufacturer and product
+# strings. Everything else comes from eaton-hid.
+schema: 1
+profile_version: 1
+id: ibm-1000va-tower
+extends: eaton-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x04b3
+      pid: [0x0001]
+    strings:
+      manufacturer: IBM
+      product: IBM 1000VA/750W Tower UPS

@@ -1,0 +1,246 @@
+
+   0.000000	debug level is '6'
+   0.000732	upsdrv_initups...
+   0.252814	Checking device (174C/3074) (002/002)
+   0.380304	- VendorID: 174c
+   0.380321	- ProductID: 3074
+   0.380323	- Manufacturer: unknown
+   0.380324	- Product: unknown
+   0.380325	- Serial Number: unknown
+   0.380326	- Bus: 002
+   0.380327	- Device release number: 0200
+   0.380328	Trying to match device
+   0.380332	Device does not match - skipping
+   0.380339	Checking device (1D6B/0003) (002/001)
+   0.380352	- VendorID: 1d6b
+   0.380354	- ProductID: 0003
+   0.380355	- Manufacturer: unknown
+   0.380356	- Product: unknown
+   0.380357	- Serial Number: unknown
+   0.380358	- Bus: 002
+   0.380359	- Device release number: 0504
+   0.380360	Trying to match device
+   0.380361	Device does not match - skipping
+   0.380364	Checking device (26CE/01A2) (001/004)
+   0.380369	- VendorID: 26ce
+   0.380371	- ProductID: 01a2
+   0.380372	- Manufacturer: unknown
+   0.380373	- Product: unknown
+   0.380374	- Serial Number: unknown
+   0.380375	- Bus: 001
+   0.380376	- Device release number: 0000
+   0.380377	Trying to match device
+   0.380378	Device does not match - skipping
+   0.380380	Checking device (051D/0002) (001/003)
+   0.389355	- VendorID: 051d
+   0.389364	- ProductID: 0002
+   0.389365	- Manufacturer: American Power Conversion
+   0.389366	- Product: Smart-UPS 1000 FW:600.3.I USB FW:1.5
+   0.389367	- Serial Number: REDACTEDXXXX
+   0.389368	- Bus: 001
+   0.389369	- Device release number: 0006
+   0.389370	Trying to match device
+   0.389390	Device matches
+   0.389393	failed to claim USB device: could not claim interface 0: Device or resource busy
+   0.389415	detached kernel driver from USB device...
+   0.389421	nut_usb_set_altinterface: skipped usb_set_altinterface(udev, 0)
+   0.390300	HID descriptor, method 1: (9 bytes) => 09 21 10 01 21 01 22 f3 f1
+   0.390306	HID descriptor length (method 1) 61939
+   0.390309	i=0, extra[i]=09, extra[i+1]=21
+   0.390312	HID descriptor, method 2: (9 bytes) => 09 21 10 01 21 01 22 10 04
+   0.390313	HID descriptor length (method 2) 1040
+   0.390315	Warning: two different HID descriptors retrieved (Reportlen = 61939 vs. 1040)
+   0.390317	HID descriptor length 1040
+   0.466932	Report Descriptor size = 1040
+   0.466953	Report Descriptor: (1040 bytes) => 05 84 09 04 a1 01 09 24 a1 02 85 01 09
+   0.466955	 fe 79 01 75 08 95 01 15 00 26 ff 00 b1 22 85 02 09 ff 79 02 b1 22 85 03 09
+   0.466958	 fd 79 03 b1 22 05 85 85 04 09 8f 79 03 b1 22 85 05 09 89 79 04 b1 22 85 06
+   0.466960	 09 8b b1 22 09 2c b1 22 85 0e 09 83 25 64 b1 22 09 67 b1 22 85 0c 09 66 81
+   0.466963	 22 09 66 b1 a2 85 10 09 8d b1 22 09 8e b1 22 85 0f 09 8c b1 22 85 11 09 29
+   0.466965	 b1 a2 85 09 09 85 75 10 27 ff ff 00 00 b1 a2 85 0d 09 68 27 ff ff 00 00 66
+   0.466967	 01 10 55 00 81 a2 09 68 b1 a2 05 84 85 12 09 57 16 ff ff 26 ff 7f b1 a2 85
+   0.466970	 13 09 55 75 18 17 ff ff ff ff 27 18 c5 13 00 b1 a2 05 85 85 08 09 2a 27 64
+   0.466972	 05 00 00 16 78 00 81 22 09 2a b1 a2 05 84 85 0a 09 40 75 10 15 00 27 ff ff
+   0.466974	 00 00 67 21 d1 f0 00 55 05 b1 22 85 0b 09 30 b1 a2 85 14 09 5a 75 08 15 01
+   0.466977	 25 03 65 00 55 00 81 22 09 5a b1 a2 09 02 a1 02 85 07 05 85 09 44 75 01 15
+   0.466979	 00 25 01 81 a2 09 44 b1 a2 09 45 81 a2 09 45 b1 a2 09 d0 81 a2 09 d0 b1 a2
+   0.466982	 09 d1 81 a2 09 d1 b1 a2 09 42 81 a2 09 42 b1 a2 05 84 09 68 81 a2 09 68 b1
+   0.466984	 a2 09 69 81 a2 09 69 b1 a2 05 85 09 43 81 a2 09 43 b1 a2 05 84 09 73 81 a2
+   0.466986	 09 73 b1 a2 05 85 09 4b 81 a2 09 4b b1 a2 05 84 09 65 81 a2 09 65 b1 a2 05
+   0.466989	 85 09 db 81 a2 09 db b1 a2 06 86 ff 09 80 81 a2 09 80 b1 a2 95 03 81 01 b1
+   0.466991	 01 c0 c0 05 84 09 12 a1 00 85 16 09 58 75 08 95 01 25 06 81 a2 09 58 b1 a2
+   0.466993	 06 86 ff 85 17 09 19 25 5a 81 22 09 19 b1 a2 85 1b 09 1a 25 03 81 22 09 1a
+   0.466996	 b1 a2 85 1c 09 1b 26 ff 00 81 a2 09 1b b1 a2 05 85 85 15 09 85 75 10 27 ff
+   0.466998	 ff 00 00 81 22 09 85 b1 a2 85 18 09 66 55 0f b1 a2 85 1a 09 2a 27 64 05 00
+   0.467000	 00 16 78 00 66 01 10 55 00 81 22 09 2a b1 a2 85 19 27 ff ff 00 00 15 00 09
+   0.467003	 68 b1 a2 05 84 85 1e 09 36 67 01 00 01 00 55 0f b1 a2 85 1f 09 40 67 21 d1
+   0.467015	 f0 00 55 05 b1 22 85 1d 09 30 b1 a2 c0 09 1a a1 00 85 20 09 30 55 06 b1 a2
+   0.467017	 06 86 ff 85 21 09 52 75 08 25 0a 65 00 55 00 81 22 09 52 b1 a2 85 22 09 61
+   0.467020	 25 02 81 a2 09 61 b1 a2 c0 05 84 09 1c a1 00 85 2c 09 35 75 10 27 ff ff 00
+   0.467022	 00 55 0f b1 a2 85 2a 09 32 66 01 f0 55 0e b1 a2 85 2b 09 30 67 21 d1 f0 00
+   0.467025	 55 06 b1 a2 85 2d 09 40 16 dc 00 26 f0 00 55 07 81 22 09 40 b1 a2 85 23 09
+   0.467027	 54 16 fd 00 26 09 01 81 22 09 54 b1 a2 85 24 09 53 16 c4 00 26 d0 00 81 22
+   0.467029	 09 53 b1 a2 06 86 ff 85 25 09 7e 15 00 27 a4 01 00 00 66 01 10 55 00 81 22
+   0.467032	 09 7e b1 a2 85 26 09 76 27 76 02 00 00 81 22 09 76 b1 a2 05 84 85 27 09 57
+   0.467034	 16 ff ff 26 ff 7f b1 a2 85 28 09 56 b1 a2 85 29 09 55 75 18 17 ff ff ff ff
+   0.467036	 27 18 c5 13 00 b1 a2 c0 85 2e 09 fe 79 05 75 08 15 00 26 ff 00 65 00 b1 22
+   0.467039	 85 2f 09 ff 79 02 b1 22 85 30 09 fd 79 03 b1 22 85 31 09 01 79 06 b1 a2 06
+   0.467041	 86 ff 85 34 09 42 79 07 b1 22 06 86 ff 85 37 09 79 79 08 b1 22 85 32 09 72
+   0.467043	 25 01 b1 22 05 85 85 35 09 85 75 10 27 ff ff 00 00 b1 22 06 86 ff 85 3e 09
+   0.467046	 27 75 20 15 00 27 ff ff ff 7f b1 a2 85 3f 09 28 b1 a2 05 84 85 36 09 5a 75
+   0.467048	 08 15 01 25 03 81 22 09 5a b1 a2 09 02 a1 02 85 33 05 85 09 44 75 01 15 00
+   0.467050	 25 01 81 a2 09 44 b1 a2 09 45 81 a2 09 45 b1 a2 09 d0 81 a2 09 d0 b1 a2 09
+   0.467053	 d1 81 a2 09 d1 b1 a2 09 42 81 a2 09 42 b1 a2 05 84 09 68 81 a2 09 68 b1 a2
+   0.467055	 09 69 81 a2 09 69 b1 a2 05 85 09 43 81 a2 09 43 b1 a2 05 84 09 73 81 a2 09
+   0.467057	 73 b1 a2 05 85 09 4b 81 a2 09 4b b1 a2 05 84 09 65 81 a2 09 65 b1 a2 05 85
+   0.467060	 09 db 81 a2 09 db b1 a2 06 86 ff 09 80 81 a2 09 80 b1 a2 95 03 81 01 b1 01
+   0.467061	 c0 c0
+   0.467104	Using subdriver: APC HID 0.96
+   0.467106	128 HID objects found
+   0.467107	Entering libusb_get_report
+   0.467672	Report[get]: (2 bytes) => 01 01
+   0.467677	PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.467678	Unit = 00000000, UnitExp = 0
+   0.467680	Exponent = 0
+   0.467682	hid_lookup_path: 00840004 -> UPS
+   0.467683	hid_lookup_path: 00840024 -> PowerSummary
+   0.467685	hid_lookup_path: 008400fe -> iProduct
+   0.467687	Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   0.467688	Entering libusb_get_report
+   0.468274	Report[get]: (2 bytes) => 02 02
+   0.468281	PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.468283	Unit = 00000000, UnitExp = 0
+   0.468284	Exponent = 0
+   0.468286	hid_lookup_path: 00840004 -> UPS
+   0.468287	hid_lookup_path: 00840024 -> PowerSummary
+   0.468288	hid_lookup_path: 008400ff -> iSerialNumber
+   0.468290	Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 2
+   0.468291	Entering libusb_get_report
+   0.468887	Report[get]: (2 bytes) => 03 03
+   0.468891	PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.468893	Unit = 00000000, UnitExp = 0
+   0.468894	Exponent = 0
+   0.468895	hid_lookup_path: 00840004 -> UPS
+   0.468897	hid_lookup_path: 00840024 -> PowerSummary
+   0.468898	hid_lookup_path: 008400fd -> iManufacturer
+   0.468900	Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 3
+   0.468901	Entering libusb_get_report
+   0.469414	Report[get]: (2 bytes) => 04 03
+   0.469419	PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.469421	Unit = 00000000, UnitExp = 0
+   0.469422	Exponent = 0
+   0.469423	hid_lookup_path: 00840004 -> UPS
+   0.469425	hid_lookup_path: 00840024 -> PowerSummary
+   0.469426	hid_lookup_path: 0085008f -> iOEMInformation
+   0.469428	Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 3
+   0.469429	Entering libusb_get_report
+   0.470051	Report[get]: (2 bytes) => 05 04
+   0.470056	PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.470057	Unit = 00000000, UnitExp = 0
+--skip--
+   1.530192	Exponent = 0
+   1.530193	Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x28, Offset: 0, Size: 16, Value: -1
+   1.530195	send_to_all: SETINFO ups.timer.start "-1"
+   1.530196	hid_lookup_usage: UPS -> 00840004
+   1.530198	hid_lookup_usage: Output -> 0084001c
+   1.530200	hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   1.530201	string_to_path: depth = 3
+   1.530202	hid_lookup_usage: UPS -> 00840004
+   1.530204	hid_lookup_usage: Output -> 0084001c
+   1.530205	hid_lookup_usage: DelayBeforeReboot -> 00840055
+   1.530206	string_to_path: depth = 3
+   1.530208	hid_lookup_usage: UPS -> 00840004
+   1.530209	hid_lookup_usage: APCGeneralCollection -> ff860005
+   1.530211	hid_lookup_usage: APCDelayBeforeStartup -> ff86007e
+   1.530212	string_to_path: depth = 3
+   1.530213	hid_lookup_usage: UPS -> 00840004
+   1.530214	hid_lookup_usage: APCGeneralCollection -> ff860005
+   1.530216	hid_lookup_usage: APCDelayBeforeShutdown -> ff86007d
+   1.530217	string_to_path: depth = 3
+   1.530218	hid_lookup_usage: UPS -> 00840004
+   1.530219	hid_lookup_usage: APCGeneralCollection -> ff860005
+   1.530221	hid_lookup_usage: APCDelayBeforeStartup -> ff86007e
+   1.530222	string_to_path: depth = 3
+   1.530223	hid_lookup_usage: UPS -> 00840004
+   1.530225	hid_lookup_usage: APCGeneralCollection -> ff860005
+   1.530227	hid_lookup_usage: APCDelayBeforeShutdown -> ff86007d
+   1.530228	string_to_path: depth = 3
+   1.530229	hid_lookup_usage: UPS -> 00840004
+   1.530231	hid_lookup_usage: APCGeneralCollection -> ff860005
+   1.530232	hid_lookup_usage: APCDelayBeforeReboot -> ff86007c
+   1.530233	string_to_path: depth = 3
+   1.530235	hid_lookup_usage: UPS -> 00840004
+   1.530236	hid_lookup_usage: Battery -> 00840012
+   1.530238	hid_lookup_usage: Test -> 00840058
+   1.530239	string_to_path: depth = 3
+   1.530241	Report[buf]: (2 bytes) => 16 06
+   1.530242	PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   1.530243	Unit = 00000000, UnitExp = 0
+   1.530244	Exponent = 0
+   1.530246	Path: UPS.Battery.Test, Type: Feature, ReportID: 0x16, Offset: 0, Size: 8, Value: 6
+   1.530247	hu_find_infoval: found No test initiated (value: 6)
+   1.530249	send_to_all: SETINFO ups.test.result "No test initiated"
+   1.530250	hid_lookup_usage: UPS -> 00840004
+   1.530252	hid_lookup_usage: PowerSummary -> 00840024
+   1.530253	hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   1.530255	string_to_path: depth = 3
+   1.530256	Report[buf]: (2 bytes) => 14 02
+   1.530257	PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   1.530259	Unit = 00000000, UnitExp = 0
+   1.530260	Exponent = 0
+   1.530261	Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   1.530262	hu_find_infoval: found enabled (value: 2)
+   1.530264	send_to_all: SETINFO ups.beeper.status "enabled"
+   1.530265	hid_lookup_usage: UPS -> 00840004
+   1.530268	hid_lookup_usage: ManufacturerDate -> 00850085
+   1.530269	string_to_path: depth = 2
+   1.530271	Report[buf]: (3 bytes) => 35 8e 31
+   1.530273	PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   1.530274	Unit = 00000000, UnitExp = 0
+   1.530275	Exponent = 0
+   1.530276	Path: UPS.ManufacturerDate, Type: Feature, ReportID: 0x35, Offset: 0, Size: 16, Value: 12686
+   1.530278	send_to_all: SETINFO ups.mfr.date "2004/12/14"
+   1.530280	hid_lookup_usage: UPS -> 00840004
+   1.530281	hid_lookup_usage: PowerSummary -> 00840024
+   1.530283	hid_lookup_usage: ManufacturerDate -> 00850085
+   1.530285	string_to_path: depth = 3
+   1.530286	hid_lookup_usage: UPS -> 00840004
+   1.530287	hid_lookup_usage: PowerConverter -> 00840016
+   1.530289	hid_lookup_usage: ConfigActivePower -> 00840044
+   1.530290	string_to_path: depth = 3
+   1.530292	hid_lookup_usage: UPS -> 00840004
+   1.530293	hid_lookup_usage: Output -> 0084001c
+   1.530295	hid_lookup_usage: ConfigActivePower -> 00840044
+   1.530296	string_to_path: depth = 3
+   1.530298	hid_lookup_usage: UPS -> 00840004
+   1.530299	hid_lookup_usage: PowerSummary -> 00840024
+   1.530300	hid_lookup_usage: PresentStatus -> 00840002
+   1.530303	hid_lookup_usage: ACPresent -> 008500d0
+   1.530304	string_to_path: depth = 4
+   1.530306	Report[buf]: (3 bytes) => 07 0c 00
+   1.530307	PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.530308	Unit = 00000000, UnitExp = 0
+--skip--
+   1.639027	Exponent = 0
+   1.639029	Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   1.639030	hu_find_infoval: found !lowbatt (value: 0)
+   1.639031	process_boolean_info: !lowbatt
+   3.575744	upsdrv_updateinfo...
+   3.575805	libusb_get_interrupt: error submitting URB: Device or resource busy
+   3.575808	Got disconnected by another driver: Device or resource busy
+   5.577754	upsdrv_updateinfo...
+   5.577778	Got to reconnect!
+
+   5.577780	==================================================
+   5.577781	= device has been disconnected, try to reconnect =
+   5.577782	==================================================
+   5.824706	Checking device (174C/3074) (002/002)
+   5.952378	- VendorID: 174c
+   5.952396	- ProductID: 3074
+   5.952397	- Manufacturer: unknown
+   5.952398	- Product: unknown
+   5.952399	- Serial Number: unknown
+   5.952401	- Bus: 002
+   5.952402	- Device release number: 0200
+
+......

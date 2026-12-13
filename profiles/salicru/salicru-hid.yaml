@@ -1,0 +1,56 @@
+# Salicru SPS HOME (2e66:0300) and SPS ADV T (2e66:0302). The load, the
+# real-power rating, the test result and the boost and overload bits sit
+# under UPS.Output, where generic-pdc does not look. The battery, input,
+# output voltage and status read on the generic paths.
+# Every list keeps generic-pdc's paths after the Salicru one, so a layout
+# without UPS.Output loses nothing.
+schema: 1
+profile_version: 1
+id: salicru-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x2e66
+      pid: [0x0300, 0x0302]
+variables:
+  # The USB manufacturer string is "1" on these units; 2e66 is Salicru's
+  # own vendor id.
+  ups.mfr:
+    value: Salicru
+  ups.load:
+    from:
+      - UPS.Output.PercentLoad
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+  # Whole watts: 490 on an 850 VA HOME, 595 and 1400 on the 850 and
+  # 2000 VA ADV T.
+  ups.realpower.nominal:
+    from:
+      - UPS.Output.ConfigActivePower
+      - UPS.PowerConverter.ConfigActivePower
+      - "UPS.Flow.[4].ConfigActivePower"
+    valid:
+      min: 0
+      max: 100000
+    refresh: once
+  # Output.Test uses the HID Test codes, as Battery.Test does: generic-pdc's
+  # enum applies (only `from` is replaced).
+  ups.test.result:
+    from:
+      - UPS.Output.Test
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+# on_line, on_battery, low_battery and shutdown_imminent stay generic-pdc's
+# (PresentStatus under PowerSummary). These two follow the UPS.Output bits;
+# neither triggers a shutdown.
+status:
+  overload:
+    from:
+      - UPS.Output.Overload
+      - UPS.PowerSummary.PresentStatus.Overload
+      - UPS.PresentStatus.Overload
+  boost:
+    from:
+      - UPS.Output.Boost
+      - "UPS.PowerConverter.Input.[1].PresentStatus.Boost"

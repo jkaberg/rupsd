@@ -1,0 +1,14 @@
+# Salicru SPS 1000 HOME+: a Cyber Energy board on 0483:a430 with a 12 V
+# battery. Its product string is the rating alone.
+schema: 1
+profile_version: 1
+id: salicru-sps-1000-home-plus
+extends: cyber-energy-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x0483
+      pid: [0xa430]
+    strings:
+      product: "1000"

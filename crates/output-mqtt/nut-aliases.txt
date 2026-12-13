@@ -1,0 +1,62 @@
+# NUT alias table: rupsd canonical key | entity-id suffix of the Home Assistant NUT integration.
+# Source: homeassistant/components/nut strings.json and sensor.py (core dev branch), fetched 2026-12-09,
+# checked on a live install. Suffix = slug of the English entity name. Keys not listed have no NUT
+# counterpart and keep the rupsd stem. ups.status is left out on purpose: rupsd's enum is neither
+# NUT's `status_data` (raw tokens) nor its `status` (display text); ups.power has no NUT name.
+battery.charge | battery_charge
+battery.charge.low | low_battery_setpoint
+battery.charge.restart | minimum_battery_to_start
+battery.charge.warning | warning_battery_setpoint
+battery.charger.status | charging_status
+battery.date | battery_date
+battery.mfr.date | battery_manuf_date
+battery.runtime | battery_runtime
+battery.runtime.low | low_battery_runtime
+battery.temperature | battery_temperature
+battery.type | battery_chemistry
+battery.voltage | battery_voltage
+battery.voltage.nominal | nominal_battery_voltage
+input.current | input_current
+input.frequency | input_frequency
+input.frequency.nominal | input_nominal_frequency
+input.sensitivity | input_power_sensitivity
+input.transfer.high | high_voltage_transfer
+input.transfer.low | low_voltage_transfer
+input.transfer.reason | voltage_transfer_reason
+input.voltage | input_voltage
+input.voltage.nominal | nominal_input_voltage
+output.current | output_current
+output.current.nominal | nominal_output_current
+output.frequency | output_frequency
+output.frequency.nominal | nominal_output_frequency
+output.power | output_apparent_power
+output.power.nominal | nominal_output_power
+output.realpower | output_real_power
+output.realpower.nominal | nominal_output_real_power
+output.voltage | output_voltage
+output.voltage.nominal | nominal_output_voltage
+ups.alarm | alarms
+ups.beeper.status | beeper_status
+ups.delay.reboot | ups_reboot_delay
+ups.delay.shutdown | ups_shutdown_delay
+ups.delay.start | load_restart_delay
+ups.efficiency | efficiency
+ups.id | system_identifier
+ups.load | load
+ups.load.high | overload_setting
+ups.power.nominal | nominal_power
+ups.realpower | real_power
+ups.realpower.nominal | nominal_real_power
+ups.shutdown | shutdown_ability
+ups.start.auto | start_on_ac
+ups.start.battery | start_on_battery
+ups.start.reboot | reboot_on_battery
+ups.temperature | ups_temperature
+ups.test.date | self_test_date
+ups.test.interval | self_test_interval
+ups.test.result | self_test_result
+ups.timer.reboot | load_reboot_timer
+ups.timer.shutdown | load_shutdown_timer
+ups.timer.start | load_start_timer
+ups.type | ups_type
+ups.watchdog.status | watchdog_status

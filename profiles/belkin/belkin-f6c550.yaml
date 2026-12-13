@@ -1,0 +1,35 @@
+# Belkin F6C550-AVR (050d:0551), an offline 550 VA unit with a 12 V
+# battery. Its layout has no battery voltage on the vendor page; the
+# pack voltage sits in UPS.PowerSummary.Voltage, sent in tenths of a
+# volt with no exponent to say so: 136 is 13.6 V, where generic-pdc
+# shows 136 V. Its nominal, PowerSummary.ConfigVoltage, is whole volts
+# (12) like the vendor one. Everything else comes from belkin-hid.
+schema: 1
+profile_version: 1
+id: belkin-f6c550
+extends: belkin-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x050d
+      pid: [0x0551]
+variables:
+  # The bound is on the tenths: 0..200 is 0..20 V, room for a 12 V pack
+  # on float charge. A read outside it is no value.
+  battery.voltage:
+    from:
+      - path: UPS.0086:0010.0086:0030
+        transform:
+          - scale: 0.1
+      - path: UPS.PowerSummary.Voltage
+        transform:
+          - scale: 0.1
+    valid:
+      min: 0
+      max: 200
+  battery.voltage.nominal:
+    from:
+      - UPS.0086:0026.0086:0044
+      - UPS.PowerSummary.ConfigVoltage
+      - UPS.Battery.ConfigVoltage

@@ -1,0 +1,98 @@
+rupsd-dump v1
+driver hid
+# imported from a NUT usbhid-ups debug log, see SOURCE.md
+usb 10af:0000
+bcdDevice 0x0000
+strings {"manufacturer":"Vertiv Co.","product":"Liebert GXT4"}
+DESC 505 bytes
+05 84 09 04 a1 01 09 24 a1 02 85 01 09 00 95 04 75 08 b1 03 85 02 09 ff 09 fd 95 02 75 04 15 00 25 0f b1 03 05 85 09 8f 09 89 95 02 75 04 b1 03 09 83 75 08 95 01 15 00 26 fa 00 b1 03 85 03 09 2a 75 18 95 01 b1 02 09 2c 75 02 95 01 15 00 25 03 b1 03 09 8b 75 01 95 01 15 00 25 01 b1 03 09 00 15 01 25 1f 75 05 95 01 b1 03 85 13 95 01 75 08 15 00 25 64 09 29 b1 03 75 08 09 66 85 06 95 01 b1 83 09 66 81 83 85 0c 09 44 09 45 09 d0 09 42 09 d1 25 01 15 00 75 01 95 05 b1 83 09 00 95 01 75 03 b1 83 09 44 09 45 09 d0 09 42 09 d1 25 01 15 00 95 05 75 01 81 83 09 00 95 01 75 03 81 83 85 04 09 67 09 8c 09 8d 09 8e 75 08 95 04 b1 02 85 05 05 84 09 30 09 40 95 02 75 10 b1 03 85 08 09 58 95 01 75 08 b1 03 85 09 09 00 95 04 75 08 b1 03 85 32 09 00 95 04 75 08 b1 03 85 33 09 00 95 04 75 08 b1 03 85 07 09 fe 75 08 95 01 b1 03 85 3c 09 00 95 04 75 08 b1 03 85 3d 09 00 95 04 75 08 b1 03 85 3e 09 00 95 04 75 08 b1 03 85 3f 09 00 95 04 75 08 b1 03 85 40 09 00 95 04 75 08 b1 03 85 41 09 00 95 04 75 08 b1 03 85 42 09 00 95 04 75 08 b1 03 85 43 09 00 95 04 75 08 b1 03 85 44 09 00 95 04 75 08 b1 03 85 50 09 00 95 04 75 08 b1 03 85 51 09 00 95 04 75 08 b1 03 85 52 09 00 95 04 75 08 b1 03 85 53 09 00 95 04 75 08 b1 03 85 54 09 00 95 04 75 08 b1 03 85 55 09 00 95 04 75 08 b1 03 85 56 09 00 95 04 75 08 b1 03 85 57 09 00 95 04 75 08 b1 03 85 58 09 00 95 04 75 08 b1 03 85 59 09 00 95 04 75 08 b1 03 85 5a 09 00 95 04 75 08 b1 03 85 5b 09 00 95 04 75 08 b1 03 85 5c 09 00 95 04 75 08 b1 03 85 5d 09 00 95 04 75 08 b1 03 c0 c0
+FEAT 01: 01 07 0a aa d2
+FEAT 02: 02 13 61 64
+FEAT 03: 03 ff ff ff 06
+FEAT 04: 04 64 14 01 01
+FEAT 05: 05 36 00 30 00
+FEAT 06: 06 64
+FEAT 07: 07 02
+FEAT 08: 08 06
+FEAT 09: 09 cc 50 06 00
+FEAT 0c: 0c 15
+FEAT 13: 13 14
+FEAT 32: 32 03 17 00 01
+FEAT 33: 33 07
+FEAT 3c: 3c 00 00 00 00
+FEAT 3d: 3d 00 00 00 00
+FEAT 3e: 3e 01 2c 00 04
+FEAT 3f: 3f 14 14 00 b4
+FEAT 40: 40 00 00 00 00
+FEAT 41: 41 00 00 00 00
+FEAT 42: 42 01 2c 00 04
+FEAT 43: 43 21 00 00 b4
+FEAT 44: 44 77 00 00 00
+FEAT 50: 50 78 0c 3c 3c
+FEAT 51: 51 79 00 01 00
+FEAT 53: 53 78 3c dc 05
+FEAT 54: 54 78 00 00 00
+FEAT 56: 56 00 00 00 00
+FEAT 57: 57 3c 64 6b 00
+FEAT 58: 58 0b 00 00 00
+FEAT 5a: 5a 66 66 a6 3f
+FEAT 5b: 5b 66 66 a6 3f
+FEAT 5c: 5c 00 00 00 00
+FEAT 5d: 5d 00 00 00 00
+INPUT 00: 00 00 00 00 00
+NUT Feature 01 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 02 0 4 3 UPS.PowerSummary.iSerialNumber
+NUT Feature 02 4 4 1 UPS.PowerSummary.iManufacturer
+NUT Feature 02 8 4 1 UPS.PowerSummary.iOEMInformation
+NUT Feature 02 12 4 6 UPS.PowerSummary.iDeviceChemistry
+NUT Feature 02 16 8 100 UPS.PowerSummary.DesignCapacity
+NUT Feature 03 0 24 250 UPS.PowerSummary.RemainingTimeLimit
+NUT Feature 03 24 2 2 UPS.PowerSummary.CapacityMode
+NUT Feature 03 26 1 1 UPS.PowerSummary.Rechargeable
+NUT Feature 03 27 5 1 UPS.PowerSummary.Undefined
+NUT Feature 04 0 8 0 UPS.PowerSummary.FullChargeCapacity
+NUT Feature 04 8 8 0 UPS.PowerSummary.WarningCapacityLimit
+NUT Feature 04 16 8 1 UPS.PowerSummary.CapacityGranularity1
+NUT Feature 04 24 8 1 UPS.PowerSummary.CapacityGranularity2
+NUT Feature 05 0 16 0 UPS.PowerSummary.Voltage
+NUT Feature 05 16 16 0 UPS.PowerSummary.ConfigVoltage
+NUT Input 06 0 8 100 UPS.PowerSummary.RemainingCapacity
+NUT Feature 06 0 8 100 UPS.PowerSummary.RemainingCapacity
+NUT Feature 07 0 8 0 UPS.PowerSummary.iProduct
+NUT Feature 08 0 8 0 UPS.PowerSummary.Test
+NUT Feature 09 0 8 0 UPS.PowerSummary.Undefined
+NUT Input 0c 0 1 1 UPS.PowerSummary.Charging
+NUT Input 0c 1 1 0 UPS.PowerSummary.Discharging
+NUT Input 0c 2 1 1 UPS.PowerSummary.ACPresent
+NUT Input 0c 3 1 0 UPS.PowerSummary.BelowRemainingCapacityLimit
+NUT Input 0c 4 1 1 UPS.PowerSummary.BatteryPresent
+NUT Input 0c 5 3 0 UPS.PowerSummary.Undefined
+NUT Feature 0c 0 1 1 UPS.PowerSummary.Charging
+NUT Feature 0c 1 1 0 UPS.PowerSummary.Discharging
+NUT Feature 0c 2 1 1 UPS.PowerSummary.ACPresent
+NUT Feature 0c 3 1 0 UPS.PowerSummary.BelowRemainingCapacityLimit
+NUT Feature 0c 4 1 1 UPS.PowerSummary.BatteryPresent
+NUT Feature 0c 5 3 0 UPS.PowerSummary.Undefined
+NUT Feature 13 0 8 20 UPS.PowerSummary.RemainingCapacityLimit
+NUT Feature 32 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 33 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 3c 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 3d 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 3e 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 3f 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 40 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 41 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 42 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 43 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 44 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 50 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 51 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 53 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 54 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 56 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 57 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 58 0 8 1 UPS.PowerSummary.Undefined
+NUT Feature 5a 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 5b 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 5c 0 8 0 UPS.PowerSummary.Undefined
+NUT Feature 5d 0 8 0 UPS.PowerSummary.Undefined

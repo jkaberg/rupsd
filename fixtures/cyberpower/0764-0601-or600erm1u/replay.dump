@@ -1,0 +1,132 @@
+rupsd-dump v1
+driver hid
+# imported from a NUT usbhid-ups debug log, see SOURCE.md
+usb 0764:0601
+bcdDevice 0x0200
+strings {"manufacturer":"CPS","product":"OR600ERM1U"}
+DESC 752 bytes
+05 84 09 04 a1 01 09 24 a1 00 85 01 09 fe 75 08 95 01 15 00 26 ff 00 b1 23 85 02 09 ff b1 23 85 1b 06 01 ff 09 d0 b1 22 85 03 05 85 09 89 b1 23 85 04 09 8f b1 23 85 05 09 8b b1 23 85 06 09 2c b1 23 85 07 75 08 95 06 25 64 09 83 09 8d 09 8e 09 8c 09 29 09 67 b1 23 85 08 75 08 95 01 65 00 09 66 81 23 09 66 b1 a3 09 68 75 10 27 ff ff 00 00 66 01 10 81 23 09 68 b1 a3 09 2a 26 e0 01 81 23 09 2a b1 a2 85 09 75 10 26 e0 01 05 84 09 40 67 21 d1 f0 00 55 06 b1 23 85 0a 09 30 b1 a3 09 02 a1 02 65 00 55 00 85 0b 75 01 95 06 25 01 05 85 09 d0 09 44 09 45 09 42 09 46 09 43 81 23 09 d0 09 44 09 45 09 42 09 46 09 43 b1 a3 75 02 95 01 81 01 b1 01 c0 85 0c 05 84 09 5a 75 08 15 01 25 03 b1 a2 09 5a 81 22 85 0d 09 fd 15 00 26 ff 00 b1 23 c0 05 84 09 1a a1 00 85 0e 05 84 09 40 75 08 67 21 d1 f0 00 55 07 b1 23 85 0f 75 10 09 30 b1 a3 c0 09 1c a1 00 85 10 09 53 16 bd 00 26 cf 00 b1 a2 09 53 81 23 09 54 16 fd 00 26 0f 01 b1 a2 09 54 81 23 85 12 09 30 b1 a3 75 08 15 00 26 ff 00 65 00 55 00 85 13 09 35 b1 a3 85 14 09 58 25 06 b1 a2 09 58 81 22 85 15 09 57 75 10 15 ff 26 ff 7f 35 c4 47 c4 ff 1d 00 66 01 10 b1 a2 85 16 09 56 b1 a2 85 17 09 6e 75 01 15 00 25 01 35 00 45 00 65 00 b1 a3 09 65 b1 a3 75 06 b1 01 85 18 95 02 75 10 09 44 26 d0 07 66 21 d1 55 07 09 43 b1 a3 85 19 95 01 09 34 26 d0 07 b1 a3 09 34 81 23 85 1d 09 33 26 d0 07 b1 a3 09 33 81 23 85 1a 06 01 ff 65 00 55 00 75 08 15 00 25 02 09 43 b1 a2 09 43 81 23 85 22 95 01 75 08 25 01 09 46 b1 a2 75 10 15 ff 26 ff 7f 09 47 b1 a2 09 48 b1 a2 15 00 c0 85 1c 09 ba a1 02 75 10 27 ff ff 00 00 09 bb b1 22 75 08 26 ff 00 09 bc b1 22 75 10 27 ff ff 00 00 09 bd b2 a2 01 c0 06 01 ff 09 1d a1 00 09 19 a1 02 85 25 09 20 65 00 55 00 15 00 25 01 95 01 75 01 b1 82 75 07 b1 03 85 2c 09 21 75 01 b1 83 09 21 81 03 75 07 b1 83 81 03 c0 09 1a a1 02 85 26 09 01 75 01 b1 82 75 07 b1 83 85 27 09 02 25 03 75 08 b1 03 c0 09 1b a1 02 85 28 09 16 65 00 55 00 15 00 25 3e 75 08 95 01 b1 83 09 16 81 03 09 18 26 ff 00 95 3e b2 83 01 09 18 82 03 01 85 29 09 15 15 01 25 3e 95 01 b1 02 09 15 91 02 09 17 15 00 26 ff 00 95 3e b2 02 01 09 17 92 02 01 85 2d 75 01 95 03 25 01 09 10 09 1e 09 1f b1 83 09 10 09 1e 09 1f 81 03 75 05 95 01 b1 83 81 03 85 2a 09 13 75 01 b1 82 75 07 b1 83 85 2b 09 14 75 01 b1 82 75 07 b1 83 c0 c0 c0
+FEAT 01: 01 01
+FEAT 02: 02 02
+FEAT 03: 03 04
+FEAT 04: 04 03
+FEAT 05: 05 01
+FEAT 06: 06 02
+FEAT 07: 07 64 05 0a 14 0a 64
+FEAT 08: 08 64 b3 10 2c 01
+FEAT 09: 09 78 00
+FEAT 0a: 0a 87 00
+FEAT 0b: 0b 11
+FEAT 0c: 0c 02
+FEAT 0d: 0d 03
+FEAT 0e: 0e e6
+FEAT 0f: 0f e3 00
+FEAT 10: 10 c3 00 01 01
+FEAT 12: 12 e3 00
+FEAT 13: 13 14
+FEAT 14: 14 06
+FEAT 15: 15 ff ff
+FEAT 16: 16 ff ff
+FEAT 17: 17 00
+FEAT 18: 18 68 01 58 02
+FEAT 19: 19 43 00
+FEAT 1a: 1a 01
+FEAT 1b: 1b 05
+FEAT 1c: 1c 00 00 00 00 00
+FEAT 1d: 1d 7a 00
+FEAT 22: 22 00 ff ff ff ff
+FEAT 25: 25 00
+FEAT 26: 26 00
+FEAT 27: 27 01
+FEAT 28: 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+FEAT 29: 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+FEAT 2a: 2a 00
+FEAT 2b: 2b 00
+FEAT 2c: 2c 00
+FEAT 2d: 2d 00
+INPUT 08: 08 64 b3 10 2c 01
+INPUT 0b: 0b 11
+INPUT 1d: 1d 7a 00
+NUT Feature 01 0 8 1 UPS.PowerSummary.iProduct
+NUT Feature 02 0 8 2 UPS.PowerSummary.iSerialNumber
+NUT Feature 03 0 8 4 UPS.PowerSummary.iDeviceChemistry
+NUT Feature 04 0 8 3 UPS.PowerSummary.iOEMInformation
+NUT Feature 05 0 8 1 UPS.PowerSummary.Rechargeable
+NUT Feature 06 0 8 2 UPS.PowerSummary.CapacityMode
+NUT Feature 07 0 8 100 UPS.PowerSummary.DesignCapacity
+NUT Feature 07 8 8 5 UPS.PowerSummary.CapacityGranularity1
+NUT Feature 07 16 8 10 UPS.PowerSummary.CapacityGranularity2
+NUT Feature 07 24 8 20 UPS.PowerSummary.WarningCapacityLimit
+NUT Feature 07 32 8 10 UPS.PowerSummary.RemainingCapacityLimit
+NUT Feature 07 40 8 100 UPS.PowerSummary.FullChargeCapacity
+NUT Input 08 0 8 100 UPS.PowerSummary.RemainingCapacity
+NUT Input 08 8 16 4275 UPS.PowerSummary.RunTimeToEmpty
+NUT Input 08 24 16 300 UPS.PowerSummary.RemainingTimeLimit
+NUT Feature 08 0 8 100 UPS.PowerSummary.RemainingCapacity
+NUT Feature 08 8 16 4275 UPS.PowerSummary.RunTimeToEmpty
+NUT Feature 08 24 16 300 UPS.PowerSummary.RemainingTimeLimit
+NUT Feature 09 0 16 12 UPS.PowerSummary.ConfigVoltage
+NUT Feature 0a 0 16 13.5 UPS.PowerSummary.Voltage
+NUT Input 0b 0 1 1 UPS.PowerSummary.PresentStatus.ACPresent
+NUT Input 0b 1 1 0 UPS.PowerSummary.PresentStatus.Charging
+NUT Input 0b 2 1 0 UPS.PowerSummary.PresentStatus.Discharging
+NUT Input 0b 3 1 0 UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+NUT Input 0b 4 1 1 UPS.PowerSummary.PresentStatus.FullyCharged
+NUT Input 0b 5 1 0 UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired
+NUT Feature 0b 0 1 1 UPS.PowerSummary.PresentStatus.ACPresent
+NUT Feature 0b 1 1 0 UPS.PowerSummary.PresentStatus.Charging
+NUT Feature 0b 2 1 0 UPS.PowerSummary.PresentStatus.Discharging
+NUT Feature 0b 3 1 0 UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+NUT Feature 0b 4 1 1 UPS.PowerSummary.PresentStatus.FullyCharged
+NUT Feature 0b 5 1 0 UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired
+NUT Input 0c 0 8 2 UPS.PowerSummary.AudibleAlarmControl
+NUT Feature 0c 0 8 2 UPS.PowerSummary.AudibleAlarmControl
+NUT Feature 0d 0 8 3 UPS.PowerSummary.iManufacturer
+NUT Feature 0e 0 8 230 UPS.Input.ConfigVoltage
+NUT Feature 0f 0 16 227 UPS.Input.Voltage
+NUT Input 10 0 16 195 UPS.Output.LowVoltageTransfer
+NUT Input 10 16 16 257 UPS.Output.HighVoltageTransfer
+NUT Feature 10 0 16 195 UPS.Output.LowVoltageTransfer
+NUT Feature 10 16 16 257 UPS.Output.HighVoltageTransfer
+NUT Feature 12 0 16 253 UPS.Output.Voltage
+NUT Feature 13 0 8 20 UPS.Output.PercentLoad
+NUT Input 14 0 8 6 UPS.Output.Test
+NUT Feature 14 0 8 6 UPS.Output.Test
+NUT Feature 15 0 16 -60 UPS.Output.DelayBeforeShutdown
+NUT Feature 16 0 16 -60 UPS.Output.DelayBeforeStartup
+NUT Feature 17 0 1 0 UPS.Output.Boost
+NUT Feature 17 1 1 0 UPS.Output.Overload
+NUT Feature 18 0 16 360 UPS.Output.ConfigActivePower
+NUT Feature 18 16 16 600 UPS.Output.ConfigApparentPower
+NUT Input 19 0 16 67 UPS.Output.ActivePower
+NUT Feature 19 0 16 67 UPS.Output.ActivePower
+NUT Input 1a 0 8 1 UPS.Output.ff010043
+NUT Feature 1a 0 8 1 UPS.Output.ff010043
+NUT Feature 1b 0 8 5 UPS.PowerSummary.ff0100d0
+NUT Feature 1c 0 16 0 UPS.ff0100ba.ff0100bb
+NUT Feature 1c 16 8 0 UPS.ff0100ba.ff0100bc
+NUT Feature 1c 24 16 0 UPS.ff0100ba.ff0100bd
+NUT Input 1d 0 16 122 UPS.Output.ApparentPower
+NUT Feature 1d 0 16 122 UPS.Output.ApparentPower
+NUT Feature 22 0 8 0 UPS.Output.ff010046
+NUT Feature 22 8 16 -1 UPS.Output.ff010047
+NUT Feature 22 24 16 -1 UPS.Output.ff010048
+NUT Feature 25 0 1 0 UPS.ff01001d.ff010019.ff010020
+NUT Feature 26 0 1 0 UPS.ff01001d.ff01001a.ff010001
+NUT Feature 27 0 8 1 UPS.ff01001d.ff01001a.ff010002
+NUT Input 28 0 8 0 UPS.ff01001d.ff01001b.ff010016
+NUT Input 28 8 8 0 UPS.ff01001d.ff01001b.ff010018
+NUT Feature 28 0 8 0 UPS.ff01001d.ff01001b.ff010016
+NUT Feature 28 8 8 0 UPS.ff01001d.ff01001b.ff010018
+NUT Feature 29 0 8 1 UPS.ff01001d.ff01001b.ff010015
+NUT Feature 29 8 8 0 UPS.ff01001d.ff01001b.ff010017
+NUT Feature 2a 0 1 0 UPS.ff01001d.ff01001b.ff010013
+NUT Feature 2b 0 1 0 UPS.ff01001d.ff01001b.ff010014
+NUT Input 2c 0 1 0 UPS.ff01001d.ff010019.ff010021
+NUT Feature 2c 0 1 0 UPS.ff01001d.ff010019.ff010021
+NUT Input 2d 0 1 0 UPS.ff01001d.ff01001b.ff010010
+NUT Input 2d 1 1 0 UPS.ff01001d.ff01001b.ff01001e
+NUT Input 2d 2 1 0 UPS.ff01001d.ff01001b.ff01001f
+NUT Feature 2d 0 1 0 UPS.ff01001d.ff01001b.ff010010
+NUT Feature 2d 1 1 0 UPS.ff01001d.ff01001b.ff01001e
+NUT Feature 2d 2 1 0 UPS.ff01001d.ff01001b.ff01001f

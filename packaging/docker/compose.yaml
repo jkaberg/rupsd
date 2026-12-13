@@ -1,0 +1,41 @@
+# Config and profiles live in /etc/rupsd on the host (runtime: auto detects
+# the container). Host keys can be set as RUPSD_* variables instead (see
+# docs/settings.md, "Environment variables"); a variable wins over the file.
+# `node` is required in a container: `node:` in rupsd.yaml or RUPSD_NODE.
+# The host needs the udev rule (packaging/udev) and, for the usbhid quirk,
+# the modprobe file: a container cannot install them.
+# The container runs as the host's rupsd user. Put its IDs in a .env file
+# next to this one (compose refuses to start without them):
+#   echo "RUPSD_UID=$(id -u rupsd)" > .env
+#   echo "RUPSD_GID=$(getent group rupsd | cut -d: -f3)" >> .env
+services:
+  rupsd:
+    image: ghcr.io/jkaberg/rupsd:latest
+    restart: always
+    # A PID 1 that reaps: hooks run commands, and what one leaves behind
+    # must not stay a zombie.
+    init: true
+    # environment:
+    #   RUPSD_NODE: rack1
+      # RUPSD_OUTPUTS__MQTT__HOST: 192.168.1.10
+      # RUPSD_OUTPUTS__MQTT__USERNAME: rupsd
+      # RUPSD_OUTPUTS__MQTT__PASSWORD_FILE: /etc/rupsd/mqtt.pass
+    user: "${RUPSD_UID:?see .env above}:${RUPSD_GID:?see .env above}"
+    device_cgroup_rules:
+      - "c 189:* rwm"
+    volumes:
+      - /dev/bus/usb:/dev/bus/usb
+      - /etc/rupsd:/etc/rupsd:ro
+      # Owned by the host's rupsd user (packaging/systemd/tmpfiles.d).
+      - /var/lib/rupsd:/var/lib/rupsd
+      - /run/udev:/run/udev:ro
+      # logind through the host's system bus (works on the test host). polkit
+      # sees the host's rupsd user, so its rule applies.
+      # - /run/dbus/system_bus_socket:/run/dbus/system_bus_socket
+    # The NUT-protocol output (outputs.nut) listens on 3493. Publish it only
+    # with outputs.nut.listen set to an address inside the container (not
+    # loopback) and an allow list:
+    # ports:
+    #   - "3493:3493"
+    tmpfs:
+      - /run/rupsd:uid=${RUPSD_UID},gid=${RUPSD_GID},mode=0750

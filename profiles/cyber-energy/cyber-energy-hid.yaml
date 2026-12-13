@@ -1,0 +1,47 @@
+# Cyber Energy units on 0483:a430, sold under several names (Innova,
+# Ippon, Salicru SPS HOME+). They speak the CyberPower field set: load,
+# real-power rating, test result and the boost and overload bits
+# under UPS.Output, the transfer points under UPS.Input, battery voltage
+# in plain volts. 0483 is a shared chip vendor id: each model profile
+# matches 0483:a430 with its own product string.
+schema: 1
+profile_version: 1
+id: cyber-energy-hid
+abstract: true
+extends: cyberpower-hid
+driver: hid
+# The CyberPower range fixes are tied to the 0764 firmware's reports;
+# these units read their voltages and ratings without them, so none
+# applies here.
+hid:
+  descriptor_patches:
+    - path: UPS.Output.Voltage
+      report: 0x12
+      remove: true
+    - path: UPS.Output.ConfigActivePower
+      report: 0x18
+      remove: true
+    - path: UPS.Input.LowVoltageTransfer
+      report: 0x10
+      remove: true
+    - path: UPS.Input.HighVoltageTransfer
+      report: 0x10
+      remove: true
+    - path: UPS.PowerSummary.ConfigVoltage
+      report: 0x09
+      remove: true
+    - path: UPS.PowerSummary.Voltage
+      report: 0x0a
+      remove: true
+    - path: UPS.Input.ConfigVoltage
+      report: 0x0e
+      remove: true
+    - path: UPS.Input.Voltage
+      report: 0x0f
+      remove: true
+variables:
+  # The input nominal reads 0 on these units: below 100 V is no value.
+  input.voltage.nominal:
+    valid:
+      min: 100
+      max: 480

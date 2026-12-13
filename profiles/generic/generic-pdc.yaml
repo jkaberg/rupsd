@@ -1,0 +1,246 @@
+# The HID driver's generic profile: the standard Power Device Class mapping.
+# Each `from:` lists usage paths in order of preference; the first one the
+# device has wins.
+schema: 1
+profile_version: 1
+id: generic-pdc
+driver: hid
+variables:
+  # Design capacity in ampere-seconds: 3600 per Ah. Bounds 1..1000 Ah.
+  battery.capacity:
+    from:
+      - UPS.BatterySystem.Battery.DesignCapacity
+    valid:
+      min: 3600
+      max: 3600000
+    transform:
+      - scale: 0.0002777777777777778
+    refresh: once
+  battery.charge:
+    from:
+      - UPS.PowerSummary.RemainingCapacity
+      - UPS.Battery.RemainingCapacity
+  battery.charge.low:
+    from:
+      - UPS.PowerSummary.RemainingCapacityLimit
+  battery.charge.warning:
+    from:
+      - UPS.PowerSummary.WarningCapacityLimit
+  battery.runtime:
+    from:
+      - UPS.PowerSummary.RunTimeToEmpty
+      - UPS.Battery.RunTimeToEmpty
+  battery.runtime.low:
+    from:
+      - UPS.PowerSummary.RemainingTimeLimit
+      - UPS.Battery.RemainingTimeLimit
+  battery.voltage:
+    from:
+      - UPS.PowerSummary.Voltage
+      - UPS.Battery.Voltage
+  # Nominal values do not change: read once, not every poll.
+  battery.voltage.nominal:
+    from:
+      - UPS.PowerSummary.ConfigVoltage
+      - UPS.Battery.ConfigVoltage
+    refresh: once
+  # `[n]`: a vendor-defined collection, named by its type byte
+  # (`a1 84` gives `[4]`). Currents in amperes,
+  # bounded 0..100 A.
+  input.current:
+    from:
+      - "UPS.PowerConverter.Input.[1].Current"
+    valid:
+      min: 0
+      max: 100
+  input.frequency:
+    from:
+      - UPS.Input.Frequency
+      - "UPS.PowerConverter.Input.[1].Frequency"
+  input.frequency.nominal:
+    from:
+      - UPS.Input.ConfigFrequency
+      - "UPS.Flow.[1].ConfigFrequency"
+    refresh: once
+  input.transfer.high:
+    from:
+      - UPS.Input.HighVoltageTransfer
+  input.transfer.low:
+    from:
+      - UPS.Input.LowVoltageTransfer
+  input.voltage:
+    from:
+      - UPS.Input.Voltage
+      - "UPS.PowerConverter.Input.[1].Voltage"
+  input.voltage.nominal:
+    from:
+      - UPS.Input.ConfigVoltage
+      - "UPS.Flow.[1].ConfigVoltage"
+    refresh: once
+  output.current:
+    from:
+      - UPS.PowerConverter.Output.Current
+    valid:
+      min: 0
+      max: 100
+  output.frequency:
+    from:
+      - UPS.Output.Frequency
+      - UPS.PowerConverter.Output.Frequency
+  output.frequency.nominal:
+    from:
+      - UPS.Output.ConfigFrequency
+      - "UPS.Flow.[4].ConfigFrequency"
+    refresh: once
+  output.voltage:
+    from:
+      - UPS.Output.Voltage
+      - UPS.PowerConverter.Output.Voltage
+  output.voltage.nominal:
+    from:
+      - UPS.Output.ConfigVoltage
+      - "UPS.Flow.[4].ConfigVoltage"
+    refresh: once
+  ups.beeper.status:
+    from:
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    transform:
+      - enum:
+          1: disabled
+          2: enabled
+          3: muted
+  ups.load:
+    from:
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+  # Apparent power in VA; a read above 100000 VA is no value.
+  ups.power:
+    from:
+      - UPS.Output.ApparentPower
+      - UPS.PowerConverter.Output.ApparentPower
+    valid:
+      min: 0
+      max: 100000
+  ups.power.nominal:
+    from:
+      - "UPS.Flow.[4].ConfigApparentPower"
+    refresh: once
+  ups.realpower:
+    from:
+      - UPS.PowerConverter.Output.ActivePower
+  ups.realpower.nominal:
+    from:
+      - UPS.PowerConverter.ConfigActivePower
+      - "UPS.Flow.[4].ConfigActivePower"
+    refresh: once
+  # Temperature arrives in kelvin. Bounds 0..60 degrees Celsius.
+  ups.temperature:
+    from:
+      - UPS.PowerSummary.Temperature
+    valid:
+      min: 273.15
+      max: 333.15
+    transform:
+      - offset: -273.15
+  ups.test.result:
+    from:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    transform:
+      - enum:
+          1: passed
+          2: warning
+          3: failed
+          4: aborted
+          5: in_progress
+          6: not_run
+          7: scheduled
+  # -1 means no timer running: no value rather than -1 seconds.
+  ups.timer.shutdown:
+    from:
+      - path: UPS.PowerSummary.DelayBeforeShutdown
+        invalid:
+          raw: [-1]
+  ups.timer.start:
+    from:
+      - path: UPS.PowerSummary.DelayBeforeStartup
+        invalid:
+          raw: [-1]
+commands:
+  # AudibleAlarmControl: 1 disabled, 2 enabled, 3 muted.
+  beeper.enable:
+    write:
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 2
+  beeper.disable:
+    write:
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 1
+  # Mute silences a sounding alarm; with none the device stays enabled (2),
+  # seen on the PowerWalker.
+  beeper.mute:
+    write:
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 3
+    readback: [3, 2]
+  # Battery.Test: 1 quick test, 3 abort.
+  test.battery.start.quick:
+    write:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    value: 1
+  test.battery.stop:
+    write:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    value: 3
+# Status flags.
+status:
+  on_line:
+    from:
+      - UPS.PowerSummary.PresentStatus.ACPresent
+      - UPS.PresentStatus.ACPresent
+  on_battery:
+    from:
+      - path: UPS.PowerSummary.PresentStatus.ACPresent
+        transform: [invert]
+      - path: UPS.PresentStatus.ACPresent
+        transform: [invert]
+  charging:
+    from:
+      - UPS.PowerSummary.PresentStatus.Charging
+      - UPS.PresentStatus.Charging
+  discharging:
+    from:
+      - UPS.PowerSummary.PresentStatus.Discharging
+      - UPS.PresentStatus.Discharging
+  low_battery:
+    from:
+      - UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+      - UPS.PresentStatus.BelowRemainingCapacityLimit
+  replace_battery:
+    from:
+      - UPS.PowerSummary.PresentStatus.NeedReplacement
+      - UPS.PresentStatus.NeedReplacement
+  overload:
+    from:
+      - UPS.PowerSummary.PresentStatus.Overload
+      - UPS.PresentStatus.Overload
+  shutdown_imminent:
+    from:
+      - UPS.PowerSummary.PresentStatus.ShutdownImminent
+      - UPS.PresentStatus.ShutdownImminent
+  internal_failure:
+    from:
+      - UPS.PowerSummary.PresentStatus.InternalFailure
+      - UPS.PresentStatus.InternalFailure
+  boost:
+    from:
+      - "UPS.PowerConverter.Input.[1].PresentStatus.Boost"
+  buck:
+    from:
+      - "UPS.PowerConverter.Input.[1].PresentStatus.Buck"

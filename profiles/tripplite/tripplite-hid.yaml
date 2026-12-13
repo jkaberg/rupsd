@@ -1,0 +1,206 @@
+# Tripp Lite HID units on 09ae and the same firmware lineage sold under
+# other names. The layout keeps the input, battery and outlet values
+# under their own collections (UPS.PowerSummary.Input,
+# UPS.BatterySystem.Battery, UPS.OutletSystem, a single UPS.Flow), where
+# generic-pdc does not look.
+# Every list keeps generic-pdc's paths first, so a layout that reads
+# today keeps its values, except that the bounds added on output.voltage
+# and output.frequency turn a read off by a wrong unit exponent (6000 Hz)
+# into no value. Mapping only: no commands, no status flag changed.
+schema: 1
+profile_version: 1
+id: tripplite-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x09ae
+      # Standard-protocol PIDs. Left out: 0001 (an older protocol without
+      # the HID power-device status), 3016 and 3024 (reported to declare unit
+      # exponent 1 on volts like 3028, with no bytes to patch them against)
+      # and 3028, which has its own profile.
+      pid:
+        - 0x1003
+        - 0x1004
+        - 0x1005
+        - 0x1006
+        - 0x1007
+        - 0x1008
+        - 0x1009
+        - 0x100a
+        - 0x100b
+        - 0x100c
+        - 0x100d
+        - 0x100e
+        - 0x100f
+        - 0x1010
+        - 0x1330
+        - 0x2005
+        - 0x2006
+        - 0x2007
+        - 0x2008
+        - 0x2009
+        - 0x200a
+        - 0x200b
+        - 0x200c
+        - 0x200d
+        - 0x200e
+        - 0x200f
+        - 0x2010
+        - 0x2011
+        - 0x2012
+        - 0x2013
+        - 0x2014
+        - 0x3008
+        - 0x3009
+        - 0x300a
+        - 0x300b
+        - 0x300c
+        - 0x300d
+        - 0x300e
+        - 0x300f
+        - 0x3010
+        - 0x3011
+        - 0x3012
+        - 0x3013
+        - 0x3014
+        - 0x3015
+        - 0x3017
+        - 0x3018
+        - 0x3019
+        - 0x301a
+        - 0x301b
+        - 0x301c
+        - 0x301d
+        - 0x301e
+        - 0x301f
+        - 0x3020
+        - 0x3021
+        - 0x3022
+        - 0x3023
+        - 0x3025
+        - 0x3026
+        - 0x3027
+        - 0x4001
+        - 0x4002
+        - 0x4003
+        - 0x4004
+        - 0x4005
+        - 0x4006
+        - 0x4007
+        - 0x4008
+# Bounds are inclusive and on the scaled value; a read outside them is no
+# value. 480 V leaves room for 380 and 415 V mains.
+variables:
+  input.voltage:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.Voltage
+      - "UPS.PowerConverter.Input.[1].Voltage"
+      - UPS.PowerSummary.Input.Voltage
+      - UPS.PowerConverter.Input.Voltage
+  input.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.ConfigVoltage
+      - "UPS.Flow.[1].ConfigVoltage"
+      - UPS.PowerSummary.Input.ConfigVoltage
+    refresh: once
+  # 0 Hz reads when the input is lost.
+  input.frequency:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Input.Frequency
+      - "UPS.PowerConverter.Input.[1].Frequency"
+      - UPS.PowerConverter.Input.Frequency
+  input.transfer.low:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.LowVoltageTransfer
+      - UPS.PowerConverter.Output.LowVoltageTransfer
+  input.transfer.high:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.HighVoltageTransfer
+      - UPS.PowerConverter.Output.HighVoltageTransfer
+  output.voltage:
+    valid:
+      min: 0
+      max: 480
+  # The one UPS.Flow collection holds the output nameplate.
+  output.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Output.ConfigVoltage
+      - "UPS.Flow.[4].ConfigVoltage"
+      - UPS.Flow.ConfigVoltage
+    refresh: once
+  output.frequency:
+    valid:
+      min: 0
+      max: 100
+  output.frequency.nominal:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Output.ConfigFrequency
+      - "UPS.Flow.[4].ConfigFrequency"
+      - UPS.Flow.ConfigFrequency
+    refresh: once
+  # Rack units carry long battery strings.
+  battery.voltage:
+    valid:
+      min: 0
+      max: 600
+    from:
+      - UPS.PowerSummary.Voltage
+      - UPS.Battery.Voltage
+      - UPS.BatterySystem.Battery.Voltage
+  battery.voltage.nominal:
+    valid:
+      min: 0
+      max: 600
+    from:
+      - UPS.PowerSummary.ConfigVoltage
+      - UPS.Battery.ConfigVoltage
+      - UPS.BatterySystem.Battery.ConfigVoltage
+    refresh: once
+  # Declared in kelvin; 0..60 °C after the offset.
+  battery.temperature:
+    valid:
+      min: 273.15
+      max: 333.15
+    from:
+      - UPS.BatterySystem.Temperature
+    transform:
+      - offset: -273.15
+  ups.load:
+    valid:
+      min: 0
+      max: 200
+    from:
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+      - UPS.OutletSystem.Outlet.PercentLoad
+  # Apparent power, VA.
+  ups.power.nominal:
+    valid:
+      min: 0
+      max: 100000
+    from:
+      - "UPS.Flow.[4].ConfigApparentPower"
+      - UPS.Flow.ConfigApparentPower
+    refresh: once

@@ -1,0 +1,1722 @@
+   0.000004	[D5] send_to_all: SETINFO driver.state "init.starting"
+Network UPS Tools 2.8.4 release - Generic HID driver 0.67
+USB communication driver (libusb 1.0) 0.50
+   0.000064	[D1] upsdrv_makevartable...
+   0.000084	[D5] send_to_all: SETINFO driver.version.usb "libusb-1.0.30 (API: 0x0100010C)"
+   0.000087	[D1] Using USB implementation: libusb-1.0.30 (API: 0x0100010C)
+   0.000120	[D5] do_upsconf_args: confupsname=cyberpower, var=driver, val=usbhid-ups
+   0.000122	[D5] do_upsconf_args: call main_arg()
+   0.000124	[D3] main_arg: var='driver' val='usbhid-ups'
+   0.000126	[D5] do_upsconf_args: not a main_arg()
+   0.000128	[D5] do_upsconf_args: this is a 'driver' setting, may we proceed?
+   0.000130	[D5] do_upsconf_args: 'driver' setting already applied with this value
+   0.000132	[D5] do_upsconf_args: confupsname=cyberpower, var=port, val=auto
+   0.000133	[D5] do_upsconf_args: call main_arg()
+   0.000134	[D3] main_arg: var='port' val='auto'
+   0.000137	[D5] send_to_all: SETINFO driver.parameter.port "auto"
+   0.000139	[D5] do_upsconf_args: confupsname=cyberpower, var=vendorid, val=0764
+   0.000141	[D5] do_upsconf_args: call main_arg()
+   0.000142	[D3] main_arg: var='vendorid' val='0764'
+   0.000143	[D5] do_upsconf_args: not a main_arg()
+   0.000144	[D5] do_upsconf_args: process as value
+   0.000148	[D5] send_to_all: SETINFO driver.parameter.vendorid "0764"
+   0.000151	[D5] do_upsconf_args: confupsname=cyberpower, var=productid, val=0501
+   0.000152	[D5] do_upsconf_args: call main_arg()
+   0.000153	[D3] main_arg: var='productid' val='0501'
+   0.000154	[D5] do_upsconf_args: not a main_arg()
+   0.000155	[D5] do_upsconf_args: process as value
+   0.000158	[D5] send_to_all: SETINFO driver.parameter.productid "0501"
+   0.000161	[D5] do_upsconf_args: confupsname=cyberpower, var=pollonly, val=(null)
+   0.000162	[D5] do_upsconf_args: call main_arg()
+   0.000163	[D3] main_arg: var='pollonly' val='<null>'
+   0.000164	[D5] do_upsconf_args: not a main_arg()
+   0.000165	[D5] do_upsconf_args: process as flag
+   0.000168	[D5] send_to_all: SETINFO driver.flag.pollonly "enabled"
+   0.000171	[D5] do_upsconf_args: confupsname=cyberpower, var=pollinterval, val=15
+   0.000173	[D5] do_upsconf_args: call main_arg()
+   0.000174	[D3] main_arg: var='pollinterval' val='15'
+   0.000176	[D1] testval_reloadable: setting 'pollinterval' exists and differs: new value '15' vs. '2'
+   0.000204	[D5] do_upsconf_args: confupsname=cyberpower, var=maxretry, val=3
+   0.000207	[D5] do_upsconf_args: call main_arg()
+   0.000208	[D3] main_arg: var='maxretry' val='3'
+   0.000291	[D3] main_arg: var='pollonly' val='<null>'
+   0.000295	[D3] main_arg: var='pollinterval' val='15'
+   0.000297	[D1] Network UPS Tools version 2.8.4 release, 64-bit build for x86_64, built with x86_64-linux-gnu-gcc (Ubuntu 15.3.0-1ubuntu1) 15.3.0 and configured with flags: --build=x86_64-linux-gnu --prefix=/usr --includedir=${prefix}/include --mandir=${prefix}/share/man --infodir=${prefix}/share/info --sysconfdir=/etc --localstatedir=/var --disable-option-checking --disable-silent-rules --libdir=${prefix}/lib/x86_64-linux-gnu --runstatedir=/run --disable-maintainer-mode --disable-dependency-tracking --prefix=/usr --sysconfdir=/etc/nut --includedir=/usr/include --mandir=/usr/share/man --libdir=${prefix}/lib/x86_64-linux-gnu --libexecdir=/usr/libexec --with-ssl --with-nss --with-cgi --with-dev --enable-static --with-statepath=/run/nut --with-altpidpath=/run/nut --with-drvpath=/usr/libexec/nut --with-cgipath=/usr/lib/cgi-bin/nut --with-htmlpath=/usr/share/nut/www --with-pidpath=/run/nut --datadir=/usr/share/nut --with-pkgconfig-dir=/usr/lib/x86_64-linux-gnu/pkgconfig --with-user=nut --with-group=nut --with-udev-dir=/usr/lib/udev --with-systemdsystemunitdir=/usr/lib/systemd/system --with-systemdshutdowndir=/usr/lib/systemd/system-shutdown --with-systemdtmpfilesdir=/usr/lib/tmpfiles.d --with-python=python3 --with-python3=/usr/bin/python3 --with-libsystemd --with-doc=man,html-single,html-chunked,pdf
+   0.000307	[D1] debug level is '5'
+   0.000310	[D5] send_to_all: SETINFO driver.debug "5"
+   0.000313	[D5] send_to_all: SETFLAGS driver.debug RW NUMBER
+   0.000431	[D1] No need to become_user(nut): already UID=113 GID=118
+   0.000442	[D1] Signalling UPS [cyberpower]: driver.exit (quietly, no fuss if no driver is running or responding)
+   0.000455	Can't open /run/nut/usbhid-ups-cyberpower: No such file or directory
+   0.000459	[D1] Request for other driver to exit returned code -1
+   0.000461	[D1] Socket dialog with the other driver instance (may be absent) failed: No such file or directory
+   0.000464	[D5] send_to_all: SETINFO device.type "ups"
+   0.000466	[D5] send_to_all: SETINFO driver.state "init.device"
+   0.000468	[D1] upsdrv_initups (non-SHUT)...
+   0.000470	[D2] Initializing an USB-connected UPS with library libusb-1.0.30 (API: 0x0100010C) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.50')
+   0.007981	[D2] Checking device 1 of 7 (152D/A580)
+   0.008001	[D1] Failed to open device (152D/A580), skipping: Access denied (insufficient permissions)
+   0.008004	[D2] Checking device 2 of 7 (1D6B/0003)
+   0.008010	[D1] Failed to open device (1D6B/0003), skipping: Access denied (insufficient permissions)
+   0.008012	[D2] Checking device 3 of 7 (0573/1573)
+   0.008018	[D1] Failed to open device (0573/1573), skipping: Access denied (insufficient permissions)
+   0.008020	[D2] Checking device 4 of 7 (1A86/55D4)
+   0.008024	[D1] Failed to open device (1A86/55D4), skipping: Access denied (insufficient permissions)
+   0.008026	[D2] Checking device 5 of 7 (0764/0501)
+   0.010970	[D2] - VendorID: 0764
+   0.010979	[D2] - ProductID: 0501
+   0.010981	[D2] - Manufacturer: CPS
+   0.010982	[D2] - Product: VP1600ELCD
+   0.010984	[D2] - Serial Number: unknown
+   0.010985	[D2] - Bus: 001
+   0.010987	[D2] - Bus Port: 002
+   0.010988	[D2] - Device: 008
+   0.010990	[D2] - Device release number: 0001
+   0.010991	[D2] Trying to match device
+   0.010995	[D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.011000	[D3] match_function_regex: matching a device...
+   0.011036	[D2] Device matches
+   0.011040	[D2] Reading configuration descriptor 1 of 1
+   0.011047	[D3] libusb_kernel_driver_active() returned 0: Success
+   0.011077	[D2] Claimed interface 0 successfully
+   0.011087	[D3] nut_libusb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+   0.011825	[D2] Retrieved HID descriptor (expected 9, got 9)
+   0.011836	[D3] HID descriptor, method 1: (9 bytes) => 09 21 10 01 21 01 22 30 02
+   0.011838	[D3] HID descriptor length (method 1) 560
+   0.011840	[D4] i=0, extra[i]=09, extra[i+1]=21
+   0.011843	[D3] HID descriptor, method 2: (9 bytes) => 09 21 10 01 21 01 22 30 02
+   0.011846	[D3] HID descriptor length (method 2) 560
+   0.011847	[D2] HID descriptor length 560
+   0.040730	[D2] Report Descriptor size = 560
+   0.040768	[D3] Report Descriptor: (560 bytes) => 05 84 09 04 a1 01 09 24 a1 00 85 1d 09 fe
+   0.040780	[D3]  75 08 95 01 15 00 26 ff 00 b1 22 85 03 09 fd b1 22 05 85 09 8f b1 22 85 04
+   0.040789	[D3]  09 89 b1 22 85 1e 95 02 06 01 ff 09 d0 09 d1 b1 22 85 3d 75 01 95 01 25 02
+   0.040797	[D3]  09 ac b1 22 75 07 b1 03 85 29 75 08 26 ff 00 09 9e b1 22 09 9e 81 23 85 06
+   0.040806	[D3]  95 02 25 03 05 85 09 8b 09 2c b1 22 85 07 95 06 25 64 09 83 09 8d 09 8e 09
+   0.040814	[D3]  8c 09 29 09 67 b1 22 85 20 95 01 09 66 b1 a2 09 66 81 23 75 10 27 ff ff 00
+   0.040823	[D3]  00 67 21 d1 f0 00 55 06 05 84 09 30 b1 a2 09 30 81 23 85 21 66 01 10 55 00
+   0.040831	[D3]  05 85 09 68 b1 a2 09 68 81 23 85 82 26 58 02 09 2a 81 23 09 2a b1 a2 85 3f
+   0.040844	[D3]  27 ff ff 00 00 67 21 d1 f0 00 55 06 05 84 09 40 b1 22 09 02 a1 02 85 22 75
+   0.040853	[D3]  01 95 06 25 01 65 00 55 00 05 85 09 d0 09 44 09 45 09 46 09 43 09 42 b1 a2
+   0.040861	[D3]  09 d0 09 44 09 45 09 46 09 43 09 42 81 23 95 01 75 02 b1 01 81 23 c0 85 80
+   0.040869	[D3]  75 08 15 01 25 03 05 84 09 5a b1 a2 09 5a 81 23 c0 05 84 09 1a a1 00 85 23
+   0.040878	[D3]  75 10 15 00 26 5e 01 67 21 d1 f0 00 55 07 05 84 09 30 b1 a2 09 30 81 23 85
+   0.040886	[D3]  83 09 53 16 a7 00 26 af 00 b1 22 85 84 09 54 16 1f 01 26 27 01 b1 22 85 88
+   0.040894	[D3]  16 dc 00 26 f0 00 09 40 b1 a2 09 40 81 23 c0 09 1c a1 00 85 23 15 00 26 2c
+   0.040903	[D3]  01 09 30 b1 a2 09 30 81 23 85 25 75 08 26 ff 00 65 00 55 00 09 35 b1 a2 09
+   0.040911	[D3]  35 81 23 85 28 75 01 25 01 95 03 65 00 55 00 09 65 09 6e 09 6f b1 a2 09 65
+   0.040919	[D3]  09 6e 09 6f 81 23 75 05 95 01 b1 01 81 23 85 3e 75 10 27 ff ff 00 00 66 21
+   0.040927	[D3]  d1 55 07 09 44 b1 a2 85 85 75 08 25 06 65 00 55 00 09 58 b1 a2 09 58 81 23
+   0.040936	[D3]  85 86 75 10 15 ff 26 ff 7f 35 c4 47 c4 ff 1d 00 66 01 10 55 00 09 57 b1 a2
+   0.040944	[D3]  09 57 81 23 85 87 09 56 b1 a2 09 56 81 23 c0 06 01 ff 09 e1 a1 01 85 89 75
+   0.040953	[D3]  08 95 07 15 00 26 ff 00 35 00 46 ff 00 65 00 55 00 09 e0 b2 a2 01 85 1b 95
+   0.040960	[D3]  01 25 0a 45 0a 09 e3 b1 a2 85 1c 25 01 45 01 09 e2 b1 a2 c0 c0
+   0.041201	Using subdriver: CyberPower HID 0.84
+   0.041213	[D3] Attempting Report Descriptor fix for UPS: Vendor: 0764, Product: 0501
+   0.041219	[D3] SKIPPED Report Descriptor fix for UPS: Vendor: 0764, Product: 0501 (problematic conditions not matched)
+   0.041223	[D1] 66 HID objects found
+   0.041227	[D4] Entering libusb_get_report
+   0.041683	nut_libusb_get_report: Success
+   0.041710	[D1] Can't retrieve Report 1d: Success
+   0.041717	[D5] hid_lookup_path: 00840004 -> UPS
+   0.041723	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.041727	[D5] hid_lookup_path: 008400fe -> iProduct
+   0.041732	[D1] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x1d, Offset: 0, Size: 8
+   0.041736	[D4] Entering libusb_get_report
+   0.042632	[D3] Report[get]: (3 bytes) => 03 03 07
+   0.042667	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.042673	[D5] Unit = 00000000, UnitExp = 0
+   0.042677	[D5] Exponent = 0
+   0.042684	[D5] hid_lookup_path: 00840004 -> UPS
+   0.042688	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.042692	[D5] hid_lookup_path: 008400fd -> iManufacturer
+   0.042698	[D1] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 3
+   0.042704	[D3] Report[buf]: (3 bytes) => 03 03 07
+   0.042708	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.042712	[D5] Unit = 00000000, UnitExp = 0
+   0.042715	[D5] Exponent = 0
+   0.042718	[D5] hid_lookup_path: 00840004 -> UPS
+   0.042722	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.042726	[D5] hid_lookup_path: 0085008f -> iOEMInformation
+   0.042731	[D1] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x03, Offset: 8, Size: 8, Value: 7
+   0.042734	[D4] Entering libusb_get_report
+   0.043352	[D3] Report[get]: (2 bytes) => 04 04
+   0.043368	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.043374	[D5] Unit = 00000000, UnitExp = 0
+   0.043377	[D5] Exponent = 0
+   0.043381	[D5] hid_lookup_path: 00840004 -> UPS
+   0.043386	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.043390	[D5] hid_lookup_path: 00850089 -> iDeviceChemistry
+   0.043395	[D1] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 4
+   0.043399	[D4] Entering libusb_get_report
+   0.044539	[D3] Report[get]: (3 bytes) => 1e 05 06
+   0.044577	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.044584	[D5] Unit = 00000000, UnitExp = 0
+   0.044588	[D5] Exponent = 0
+   0.044595	[D5] hid_lookup_path: 00840004 -> UPS
+   0.044600	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.044609	[D5] hid_lookup_path: ff0100d0 -> CPSFirmwareVersion
+   0.044616	[D1] Path: UPS.PowerSummary.CPSFirmwareVersion, Type: Feature, ReportID: 0x1e, Offset: 0, Size: 8, Value: 5
+   0.044622	[D3] Report[buf]: (3 bytes) => 1e 05 06
+   0.044626	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.044630	[D5] Unit = 00000000, UnitExp = 0
+   0.044633	[D5] Exponent = 0
+   0.044636	[D5] hid_lookup_path: 00840004 -> UPS
+   0.044640	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.044645	[D5] hid_lookup_path: ff0100d1 -> not found in lookup table
+   0.044650	[D1] Path: UPS.PowerSummary.ff0100d1, Type: Feature, ReportID: 0x1e, Offset: 8, Size: 8, Value: 6
+   0.044654	[D4] Entering libusb_get_report
+   0.106704	[D3] Report[get]: (2 bytes) => 3d 01
+   0.106735	[D5] PhyMax = 0, PhyMin = 0, LogMax = 2, LogMin = 0
+   0.106742	[D5] Unit = 00000000, UnitExp = 0
+   0.106745	[D5] Exponent = 0
+   0.106752	[D5] hid_lookup_path: 00840004 -> UPS
+   0.106757	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.106761	[D5] hid_lookup_path: ff0100ac -> not found in lookup table
+   0.106768	[D1] Path: UPS.PowerSummary.ff0100ac, Type: Feature, ReportID: 0x3d, Offset: 0, Size: 1, Value: 1
+   0.106772	[D4] Entering libusb_get_report
+   0.168643	[D3] Report[get]: (2 bytes) => 29 00
+   0.168676	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.168682	[D5] Unit = 00000000, UnitExp = 0
+   0.168685	[D5] Exponent = 0
+   0.168692	[D5] hid_lookup_path: 00840004 -> UPS
+   0.168696	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.168700	[D5] hid_lookup_path: ff01009e -> not found in lookup table
+   0.168707	[D1] Path: UPS.PowerSummary.ff01009e, Type: Feature, ReportID: 0x29, Offset: 0, Size: 8, Value: 0
+   0.168713	[D3] Report[buf]: (2 bytes) => 29 00
+   0.168717	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.168720	[D5] Unit = 00000000, UnitExp = 0
+   0.168723	[D5] Exponent = 0
+   0.168727	[D5] hid_lookup_path: 00840004 -> UPS
+   0.168730	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.168734	[D5] hid_lookup_path: ff01009e -> not found in lookup table
+   0.168739	[D1] Path: UPS.PowerSummary.ff01009e, Type: Input, ReportID: 0x29, Offset: 0, Size: 8, Value: 0
+   0.168743	[D4] Entering libusb_get_report
+   0.169458	[D3] Report[get]: (3 bytes) => 06 01 02
+   0.169474	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 0
+   0.169479	[D5] Unit = 00000000, UnitExp = 0
+   0.169482	[D5] Exponent = 0
+   0.169530	[D5] hid_lookup_path: 00840004 -> UPS
+   0.169536	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.169541	[D5] hid_lookup_path: 0085008b -> Rechargeable
+   0.169547	[D1] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 1
+   0.169553	[D3] Report[buf]: (3 bytes) => 06 01 02
+   0.169557	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 0
+   0.169560	[D5] Unit = 00000000, UnitExp = 0
+   0.169563	[D5] Exponent = 0
+   0.169567	[D5] hid_lookup_path: 00840004 -> UPS
+   0.169570	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.169574	[D5] hid_lookup_path: 0085002c -> CapacityMode
+   0.169579	[D1] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x06, Offset: 8, Size: 8, Value: 2
+   0.169582	[D4] Entering libusb_get_report
+   0.170648	[D3] Report[get]: (7 bytes) => 07 64 05 0a 14 0a 64
+   0.170679	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.170685	[D5] Unit = 00000000, UnitExp = 0
+   0.170689	[D5] Exponent = 0
+   0.170695	[D5] hid_lookup_path: 00840004 -> UPS
+   0.170699	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.170704	[D5] hid_lookup_path: 00850083 -> DesignCapacity
+   0.170713	[D1] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   0.170721	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   0.170725	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.170728	[D5] Unit = 00000000, UnitExp = 0
+   0.170731	[D5] Exponent = 0
+   0.170734	[D5] hid_lookup_path: 00840004 -> UPS
+   0.170738	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.170742	[D5] hid_lookup_path: 0085008d -> CapacityGranularity1
+   0.170751	[D1] Path: UPS.PowerSummary.CapacityGranularity1, Type: Feature, ReportID: 0x07, Offset: 8, Size: 8, Value: 5
+   0.170757	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   0.170761	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.170764	[D5] Unit = 00000000, UnitExp = 0
+   0.170767	[D5] Exponent = 0
+   0.170770	[D5] hid_lookup_path: 00840004 -> UPS
+   0.170773	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.170777	[D5] hid_lookup_path: 0085008e -> CapacityGranularity2
+   0.170782	[D1] Path: UPS.PowerSummary.CapacityGranularity2, Type: Feature, ReportID: 0x07, Offset: 16, Size: 8, Value: 10
+   0.170787	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   0.170790	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.170793	[D5] Unit = 00000000, UnitExp = 0
+   0.170796	[D5] Exponent = 0
+   0.170799	[D5] hid_lookup_path: 00840004 -> UPS
+   0.170803	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.170806	[D5] hid_lookup_path: 0085008c -> WarningCapacityLimit
+   0.170811	[D1] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+   0.170816	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   0.170819	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.170822	[D5] Unit = 00000000, UnitExp = 0
+   0.170825	[D5] Exponent = 0
+   0.170828	[D5] hid_lookup_path: 00840004 -> UPS
+   0.170831	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.170835	[D5] hid_lookup_path: 00850029 -> RemainingCapacityLimit
+   0.170839	[D1] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+   0.170844	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   0.170850	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.170853	[D5] Unit = 00000000, UnitExp = 0
+   0.170856	[D5] Exponent = 0
+   0.170859	[D5] hid_lookup_path: 00840004 -> UPS
+   0.170863	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.170866	[D5] hid_lookup_path: 00850067 -> FullChargeCapacity
+   0.170871	[D1] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+   0.170874	[D4] Entering libusb_get_report
+   0.241910	[D3] Report[get]: (4 bytes) => 20 64 0a 01
+   0.241942	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.241949	[D5] Unit = 00000000, UnitExp = 0
+   0.241952	[D5] Exponent = 0
+   0.241959	[D5] hid_lookup_path: 00840004 -> UPS
+   0.241963	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.241968	[D5] hid_lookup_path: 00850066 -> RemainingCapacity
+   0.241977	[D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x20, Offset: 0, Size: 8, Value: 100
+   0.241984	[D3] Report[buf]: (4 bytes) => 20 64 0a 01
+   0.241988	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   0.241991	[D5] Unit = 00000000, UnitExp = 0
+   0.241994	[D5] Exponent = 0
+   0.241997	[D5] hid_lookup_path: 00840004 -> UPS
+   0.242001	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.242004	[D5] hid_lookup_path: 00850066 -> RemainingCapacity
+   0.242012	[D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x20, Offset: 0, Size: 8, Value: 100
+   0.242017	[D3] Report[buf]: (4 bytes) => 20 64 0a 01
+   0.242021	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   0.242024	[D5] Unit = 00f0d121, UnitExp = 6
+   0.242027	[D5] Exponent = -1
+   0.242030	[D5] hid_lookup_path: 00840004 -> UPS
+   0.242034	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.242037	[D5] hid_lookup_path: 00840030 -> Voltage
+   0.242044	[D1] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x20, Offset: 8, Size: 16, Value: 26.6
+   0.242048	[D3] Report[buf]: (4 bytes) => 20 64 0a 01
+   0.242052	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   0.242055	[D5] Unit = 00f0d121, UnitExp = 6
+   0.242058	[D5] Exponent = -1
+   0.242061	[D5] hid_lookup_path: 00840004 -> UPS
+   0.242064	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.242067	[D5] hid_lookup_path: 00840030 -> Voltage
+   0.242072	[D1] Path: UPS.PowerSummary.Voltage, Type: Input, ReportID: 0x20, Offset: 8, Size: 16, Value: 26.6
+   0.242076	[D4] Entering libusb_get_report
+   0.308372	[D3] Report[get]: (3 bytes) => 21 ce 6d
+   0.308404	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   0.308411	[D5] Unit = 00001001, UnitExp = 0
+   0.308415	[D5] Exponent = 0
+   0.308421	[D5] hid_lookup_path: 00840004 -> UPS
+   0.308426	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.308430	[D5] hid_lookup_path: 00850068 -> RunTimeToEmpty
+   0.308440	[D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x21, Offset: 0, Size: 16, Value: 28110
+   0.308446	[D3] Report[buf]: (3 bytes) => 21 ce 6d
+   0.308450	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   0.308454	[D5] Unit = 00001001, UnitExp = 0
+   0.308457	[D5] Exponent = 0
+   0.308460	[D5] hid_lookup_path: 00840004 -> UPS
+   0.308463	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.308467	[D5] hid_lookup_path: 00850068 -> RunTimeToEmpty
+   0.308473	[D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x21, Offset: 0, Size: 16, Value: 28110
+   0.308481	[D4] Entering libusb_get_report
+   0.375118	[D3] Report[get]: (3 bytes) => 82 2c 01
+   0.375151	[D5] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+   0.375157	[D5] Unit = 00001001, UnitExp = 0
+   0.375161	[D5] Exponent = 0
+   0.375167	[D5] hid_lookup_path: 00840004 -> UPS
+   0.375172	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.375176	[D5] hid_lookup_path: 0085002a -> RemainingTimeLimit
+   0.375186	[D1] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Input, ReportID: 0x82, Offset: 0, Size: 16, Value: 300
+   0.375193	[D3] Report[buf]: (3 bytes) => 82 2c 01
+   0.375197	[D5] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+   0.375200	[D5] Unit = 00001001, UnitExp = 0
+   0.375203	[D5] Exponent = 0
+   0.375207	[D5] hid_lookup_path: 00840004 -> UPS
+   0.375210	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.375214	[D5] hid_lookup_path: 0085002a -> RemainingTimeLimit
+   0.375219	[D1] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x82, Offset: 0, Size: 16, Value: 300
+   0.375223	[D4] Entering libusb_get_report
+   0.441662	[D3] Report[get]: (3 bytes) => 3f f0 00
+   0.441693	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   0.441699	[D5] Unit = 00f0d121, UnitExp = 6
+   0.441703	[D5] Exponent = -1
+   0.441709	[D5] hid_lookup_path: 00840004 -> UPS
+   0.441714	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.441718	[D5] hid_lookup_path: 00840040 -> ConfigVoltage
+   0.441727	[D1] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x3f, Offset: 0, Size: 16, Value: 24
+   0.441732	[D4] Entering libusb_get_report
+   0.503574	[D3] Report[get]: (2 bytes) => 22 09
+   0.503605	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503612	[D5] Unit = 00000000, UnitExp = 0
+   0.503616	[D5] Exponent = 0
+   0.503622	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503627	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503631	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503635	[D5] hid_lookup_path: 008500d0 -> ACPresent
+   0.503641	[D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 1
+   0.503647	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503651	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503654	[D5] Unit = 00000000, UnitExp = 0
+   0.503657	[D5] Exponent = 0
+   0.503660	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503664	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503667	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503670	[D5] hid_lookup_path: 00850044 -> Charging
+   0.503675	[D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+   0.503679	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503682	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503685	[D5] Unit = 00000000, UnitExp = 0
+   0.503692	[D5] Exponent = 0
+   0.503696	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503699	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503702	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503706	[D5] hid_lookup_path: 00850045 -> Discharging
+   0.503710	[D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+   0.503713	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503717	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503720	[D5] Unit = 00000000, UnitExp = 0
+   0.503722	[D5] Exponent = 0
+   0.503725	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503729	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503732	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503735	[D5] hid_lookup_path: 00850046 -> FullyCharged
+   0.503739	[D1] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x22, Offset: 3, Size: 1, Value: 1
+   0.503743	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503746	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503749	[D5] Unit = 00000000, UnitExp = 0
+   0.503752	[D5] Exponent = 0
+   0.503755	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503758	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503761	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503764	[D5] hid_lookup_path: 00850043 -> RemainingTimeLimitExpired
+   0.503769	[D1] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x22, Offset: 4, Size: 1, Value: 0
+   0.503775	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503778	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503781	[D5] Unit = 00000000, UnitExp = 0
+   0.503783	[D5] Exponent = 0
+   0.503786	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503790	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503793	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503796	[D5] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+   0.503801	[D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 0
+   0.503807	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503810	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503813	[D5] Unit = 00000000, UnitExp = 0
+   0.503815	[D5] Exponent = 0
+   0.503819	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503822	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503825	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503828	[D5] hid_lookup_path: 008500d0 -> ACPresent
+   0.503833	[D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x22, Offset: 0, Size: 1, Value: 1
+   0.503836	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503840	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503843	[D5] Unit = 00000000, UnitExp = 0
+   0.503845	[D5] Exponent = 0
+   0.503848	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503852	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503855	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503858	[D5] hid_lookup_path: 00850044 -> Charging
+   0.503862	[D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+   0.503866	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503869	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503872	[D5] Unit = 00000000, UnitExp = 0
+   0.503875	[D5] Exponent = 0
+   0.503878	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503881	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503884	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503888	[D5] hid_lookup_path: 00850045 -> Discharging
+   0.503892	[D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+   0.503895	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503898	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503901	[D5] Unit = 00000000, UnitExp = 0
+   0.503904	[D5] Exponent = 0
+   0.503907	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503910	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503913	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503917	[D5] hid_lookup_path: 00850046 -> FullyCharged
+   0.503921	[D1] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Input, ReportID: 0x22, Offset: 3, Size: 1, Value: 1
+   0.503925	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503928	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503931	[D5] Unit = 00000000, UnitExp = 0
+   0.503933	[D5] Exponent = 0
+   0.503936	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503940	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503943	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503946	[D5] hid_lookup_path: 00850043 -> RemainingTimeLimitExpired
+   0.503950	[D1] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x22, Offset: 4, Size: 1, Value: 0
+   0.503956	[D3] Report[buf]: (2 bytes) => 22 09
+   0.503960	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.503963	[D5] Unit = 00000000, UnitExp = 0
+   0.503966	[D5] Exponent = 0
+   0.503969	[D5] hid_lookup_path: 00840004 -> UPS
+   0.503972	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.503975	[D5] hid_lookup_path: 00840002 -> PresentStatus
+   0.503978	[D5] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+   0.503982	[D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x22, Offset: 5, Size: 1, Value: 0
+   0.503987	[D4] Entering libusb_get_report
+   0.565883	[D3] Report[get]: (2 bytes) => 80 01
+   0.565914	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   0.565920	[D5] Unit = 00000000, UnitExp = 0
+   0.565924	[D5] Exponent = 0
+   0.565930	[D5] hid_lookup_path: 00840004 -> UPS
+   0.565934	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.565938	[D5] hid_lookup_path: 0084005a -> AudibleAlarmControl
+   0.565944	[D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   0.565950	[D3] Report[buf]: (2 bytes) => 80 01
+   0.565954	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   0.565957	[D5] Unit = 00000000, UnitExp = 0
+   0.565960	[D5] Exponent = 0
+   0.565964	[D5] hid_lookup_path: 00840004 -> UPS
+   0.565967	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   0.565971	[D5] hid_lookup_path: 0084005a -> AudibleAlarmControl
+   0.565976	[D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Input, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   0.565980	[D4] Entering libusb_get_report
+   0.641782	[D3] Report[get]: (5 bytes) => 23 ea 00 ea 00
+   0.641814	[D5] PhyMax = 0, PhyMin = 0, LogMax = 350, LogMin = 0
+   0.641820	[D5] Unit = 00f0d121, UnitExp = 7
+   0.641824	[D5] Exponent = 0
+   0.641830	[D5] hid_lookup_path: 00840004 -> UPS
+   0.641835	[D5] hid_lookup_path: 0084001a -> Input
+   0.641839	[D5] hid_lookup_path: 00840030 -> Voltage
+   0.641848	[D1] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x23, Offset: 0, Size: 16, Value: 234
+   0.641855	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+   0.641859	[D5] PhyMax = 0, PhyMin = 0, LogMax = 350, LogMin = 0
+   0.641863	[D5] Unit = 00f0d121, UnitExp = 7
+   0.641866	[D5] Exponent = 0
+   0.641869	[D5] hid_lookup_path: 00840004 -> UPS
+   0.641872	[D5] hid_lookup_path: 0084001a -> Input
+   0.641876	[D5] hid_lookup_path: 00840030 -> Voltage
+   0.641881	[D1] Path: UPS.Input.Voltage, Type: Input, ReportID: 0x23, Offset: 0, Size: 16, Value: 234
+   0.641885	[D4] Entering libusb_get_report
+   0.708351	[D3] Report[get]: (3 bytes) => 83 a7 00
+   0.708383	[D5] PhyMax = 0, PhyMin = 0, LogMax = 175, LogMin = 167
+   0.708390	[D5] Unit = 00f0d121, UnitExp = 7
+   0.708394	[D5] Exponent = 0
+   0.708400	[D5] hid_lookup_path: 00840004 -> UPS
+   0.708405	[D5] hid_lookup_path: 0084001a -> Input
+   0.708409	[D5] hid_lookup_path: 00840053 -> LowVoltageTransfer
+   0.708419	[D1] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x83, Offset: 0, Size: 16, Value: 167
+   0.708423	[D4] Entering libusb_get_report
+   0.775316	[D3] Report[get]: (3 bytes) => 84 27 01
+   0.775348	[D5] PhyMax = 0, PhyMin = 0, LogMax = 295, LogMin = 287
+   0.775354	[D5] Unit = 00f0d121, UnitExp = 7
+   0.775358	[D5] Exponent = 0
+   0.775365	[D5] hid_lookup_path: 00840004 -> UPS
+   0.775369	[D5] hid_lookup_path: 0084001a -> Input
+   0.775373	[D5] hid_lookup_path: 00840054 -> HighVoltageTransfer
+   0.775383	[D1] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x84, Offset: 0, Size: 16, Value: 295
+   0.775388	[D4] Entering libusb_get_report
+   0.841725	[D3] Report[get]: (3 bytes) => 88 e6 00
+   0.841756	[D5] PhyMax = 0, PhyMin = 0, LogMax = 240, LogMin = 220
+   0.841762	[D5] Unit = 00f0d121, UnitExp = 7
+   0.841765	[D5] Exponent = 0
+   0.841772	[D5] hid_lookup_path: 00840004 -> UPS
+   0.841777	[D5] hid_lookup_path: 0084001a -> Input
+   0.841781	[D5] hid_lookup_path: 00840040 -> ConfigVoltage
+   0.841790	[D1] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x88, Offset: 0, Size: 16, Value: 230
+   0.841797	[D3] Report[buf]: (3 bytes) => 88 e6 00
+   0.841801	[D5] PhyMax = 0, PhyMin = 0, LogMax = 240, LogMin = 220
+   0.841804	[D5] Unit = 00f0d121, UnitExp = 7
+   0.841807	[D5] Exponent = 0
+   0.841811	[D5] hid_lookup_path: 00840004 -> UPS
+   0.841814	[D5] hid_lookup_path: 0084001a -> Input
+   0.841817	[D5] hid_lookup_path: 00840040 -> ConfigVoltage
+   0.841823	[D1] Path: UPS.Input.ConfigVoltage, Type: Input, ReportID: 0x88, Offset: 0, Size: 16, Value: 230
+   0.841828	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+   0.841832	[D5] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+   0.841835	[D5] Unit = 00f0d121, UnitExp = 7
+   0.841838	[D5] Exponent = 0
+   0.841841	[D5] hid_lookup_path: 00840004 -> UPS
+   0.841844	[D5] hid_lookup_path: 0084001c -> Output
+   0.841848	[D5] hid_lookup_path: 00840030 -> Voltage
+   0.841853	[D1] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x23, Offset: 16, Size: 16, Value: 234
+   0.841860	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+   0.841864	[D5] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+   0.841867	[D5] Unit = 00f0d121, UnitExp = 7
+   0.841870	[D5] Exponent = 0
+   0.841873	[D5] hid_lookup_path: 00840004 -> UPS
+   0.841876	[D5] hid_lookup_path: 0084001c -> Output
+   0.841880	[D5] hid_lookup_path: 00840030 -> Voltage
+   0.841884	[D1] Path: UPS.Output.Voltage, Type: Input, ReportID: 0x23, Offset: 16, Size: 16, Value: 234
+   0.841887	[D4] Entering libusb_get_report
+   0.903313	[D3] Report[get]: (2 bytes) => 25 00
+   0.903345	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.903351	[D5] Unit = 00000000, UnitExp = 0
+   0.903355	[D5] Exponent = 0
+   0.903362	[D5] hid_lookup_path: 00840004 -> UPS
+   0.903366	[D5] hid_lookup_path: 0084001c -> Output
+   0.903370	[D5] hid_lookup_path: 00840035 -> PercentLoad
+   0.903376	[D1] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x25, Offset: 0, Size: 8, Value: 0
+   0.903382	[D3] Report[buf]: (2 bytes) => 25 00
+   0.903386	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   0.903390	[D5] Unit = 00000000, UnitExp = 0
+   0.903393	[D5] Exponent = 0
+   0.903396	[D5] hid_lookup_path: 00840004 -> UPS
+   0.903399	[D5] hid_lookup_path: 0084001c -> Output
+   0.903403	[D5] hid_lookup_path: 00840035 -> PercentLoad
+   0.903407	[D1] Path: UPS.Output.PercentLoad, Type: Input, ReportID: 0x25, Offset: 0, Size: 8, Value: 0
+   0.903410	[D4] Entering libusb_get_report
+   0.965262	[D3] Report[get]: (2 bytes) => 28 00
+   0.965291	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.965297	[D5] Unit = 00000000, UnitExp = 0
+   0.965301	[D5] Exponent = 0
+   0.965307	[D5] hid_lookup_path: 00840004 -> UPS
+   0.965312	[D5] hid_lookup_path: 0084001c -> Output
+   0.965316	[D5] hid_lookup_path: 00840065 -> Overload
+   0.965322	[D1] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x28, Offset: 0, Size: 1, Value: 0
+   0.965328	[D3] Report[buf]: (2 bytes) => 28 00
+   0.965332	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.965335	[D5] Unit = 00000000, UnitExp = 0
+   0.965338	[D5] Exponent = 0
+   0.965342	[D5] hid_lookup_path: 00840004 -> UPS
+   0.965345	[D5] hid_lookup_path: 0084001c -> Output
+   0.965349	[D5] hid_lookup_path: 0084006e -> Boost
+   0.965353	[D1] Path: UPS.Output.Boost, Type: Feature, ReportID: 0x28, Offset: 1, Size: 1, Value: 0
+   0.965358	[D3] Report[buf]: (2 bytes) => 28 00
+   0.965361	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.965364	[D5] Unit = 00000000, UnitExp = 0
+   0.965371	[D5] Exponent = 0
+   0.965375	[D5] hid_lookup_path: 00840004 -> UPS
+   0.965378	[D5] hid_lookup_path: 0084001c -> Output
+   0.965382	[D5] hid_lookup_path: 0084006f -> Buck
+   0.965386	[D1] Path: UPS.Output.Buck, Type: Feature, ReportID: 0x28, Offset: 2, Size: 1, Value: 0
+   0.965389	[D3] Report[buf]: (2 bytes) => 28 00
+   0.965393	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.965396	[D5] Unit = 00000000, UnitExp = 0
+   0.965398	[D5] Exponent = 0
+   0.965401	[D5] hid_lookup_path: 00840004 -> UPS
+   0.965405	[D5] hid_lookup_path: 0084001c -> Output
+   0.965408	[D5] hid_lookup_path: 00840065 -> Overload
+   0.965412	[D1] Path: UPS.Output.Overload, Type: Input, ReportID: 0x28, Offset: 0, Size: 1, Value: 0
+   0.965416	[D3] Report[buf]: (2 bytes) => 28 00
+   0.965419	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.965422	[D5] Unit = 00000000, UnitExp = 0
+   0.965425	[D5] Exponent = 0
+   0.965428	[D5] hid_lookup_path: 00840004 -> UPS
+   0.965431	[D5] hid_lookup_path: 0084001c -> Output
+   0.965435	[D5] hid_lookup_path: 0084006e -> Boost
+   0.965439	[D1] Path: UPS.Output.Boost, Type: Input, ReportID: 0x28, Offset: 1, Size: 1, Value: 0
+   0.965442	[D3] Report[buf]: (2 bytes) => 28 00
+   0.965446	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   0.965449	[D5] Unit = 00000000, UnitExp = 0
+   0.965451	[D5] Exponent = 0
+   0.965454	[D5] hid_lookup_path: 00840004 -> UPS
+   0.965458	[D5] hid_lookup_path: 0084001c -> Output
+   0.965461	[D5] hid_lookup_path: 0084006f -> Buck
+   0.965465	[D1] Path: UPS.Output.Buck, Type: Input, ReportID: 0x28, Offset: 2, Size: 1, Value: 0
+   0.965469	[D4] Entering libusb_get_report
+   1.041629	[D3] Report[get]: (3 bytes) => 3e c0 03
+   1.041661	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   1.041667	[D5] Unit = 0000d121, UnitExp = 7
+   1.041671	[D5] Exponent = 0
+   1.041677	[D5] hid_lookup_path: 00840004 -> UPS
+   1.041682	[D5] hid_lookup_path: 0084001c -> Output
+   1.041685	[D5] hid_lookup_path: 00840044 -> ConfigActivePower
+   1.041695	[D1] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x3e, Offset: 0, Size: 16, Value: 960
+   1.041700	[D4] Entering libusb_get_report
+   1.103888	[D3] Report[get]: (2 bytes) => 85 06
+   1.103920	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   1.103927	[D5] Unit = 00000000, UnitExp = 0
+   1.103930	[D5] Exponent = 0
+   1.103937	[D5] hid_lookup_path: 00840004 -> UPS
+   1.103941	[D5] hid_lookup_path: 0084001c -> Output
+   1.103945	[D5] hid_lookup_path: 00840058 -> Test
+   1.103951	[D1] Path: UPS.Output.Test, Type: Feature, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+   1.103957	[D3] Report[buf]: (2 bytes) => 85 06
+   1.103961	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   1.103964	[D5] Unit = 00000000, UnitExp = 0
+   1.103967	[D5] Exponent = 0
+   1.103971	[D5] hid_lookup_path: 00840004 -> UPS
+   1.103974	[D5] hid_lookup_path: 0084001c -> Output
+   1.103978	[D5] hid_lookup_path: 00840058 -> Test
+   1.103982	[D1] Path: UPS.Output.Test, Type: Input, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+   1.103986	[D4] Entering libusb_get_report
+   1.170900	[D3] Report[get]: (3 bytes) => 86 ff ff
+   1.170932	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.170939	[D5] Unit = 00001001, UnitExp = 0
+   1.170943	[D5] Exponent = 0
+   1.170949	[D5] hid_lookup_path: 00840004 -> UPS
+   1.170953	[D5] hid_lookup_path: 0084001c -> Output
+   1.170957	[D5] hid_lookup_path: 00840057 -> DelayBeforeShutdown
+   1.170966	[D1] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+   1.170973	[D3] Report[buf]: (3 bytes) => 86 ff ff
+   1.170977	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.170980	[D5] Unit = 00001001, UnitExp = 0
+   1.170983	[D5] Exponent = 0
+   1.170987	[D5] hid_lookup_path: 00840004 -> UPS
+   1.170990	[D5] hid_lookup_path: 0084001c -> Output
+   1.170994	[D5] hid_lookup_path: 00840057 -> DelayBeforeShutdown
+   1.170999	[D1] Path: UPS.Output.DelayBeforeShutdown, Type: Input, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+   1.171002	[D4] Entering libusb_get_report
+   1.237904	[D3] Report[get]: (3 bytes) => 87 ff ff
+   1.237936	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.237943	[D5] Unit = 00001001, UnitExp = 0
+   1.237947	[D5] Exponent = 0
+   1.237954	[D5] hid_lookup_path: 00840004 -> UPS
+   1.237958	[D5] hid_lookup_path: 0084001c -> Output
+   1.237962	[D5] hid_lookup_path: 00840056 -> DelayBeforeStartup
+   1.237971	[D1] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+   1.237977	[D3] Report[buf]: (3 bytes) => 87 ff ff
+   1.237981	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.237984	[D5] Unit = 00001001, UnitExp = 0
+   1.237988	[D5] Exponent = 0
+   1.237991	[D5] hid_lookup_path: 00840004 -> UPS
+   1.237994	[D5] hid_lookup_path: 0084001c -> Output
+   1.237997	[D5] hid_lookup_path: 00840056 -> DelayBeforeStartup
+   1.238002	[D1] Path: UPS.Output.DelayBeforeStartup, Type: Input, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+   1.238006	[D4] Entering libusb_get_report
+   1.327808	[D3] Report[get]: (8 bytes) => 89 28 2e 39 31 3e 38 2f
+   1.327841	[D5] PhyMax = 255, PhyMin = 0, LogMax = 255, LogMin = 0
+   1.327847	[D5] Unit = 00000000, UnitExp = 0
+   1.327851	[D5] Exponent = 0
+   1.327858	[D5] hid_lookup_path: 00840004 -> UPS
+   1.327863	[D5] hid_lookup_path: ff0100e1 -> not found in lookup table
+   1.327867	[D5] hid_lookup_path: ff0100e0 -> not found in lookup table
+   1.327876	[D1] Path: UPS.ff0100e1.ff0100e0, Type: Feature, ReportID: 0x89, Offset: 0, Size: 8, Value: 40
+   1.327880	[D4] Entering libusb_get_report
+   1.328701	[D3] Report[get]: (2 bytes) => 1b 02
+   1.328733	[D5] PhyMax = 10, PhyMin = 0, LogMax = 10, LogMin = 0
+   1.328739	[D5] Unit = 00000000, UnitExp = 0
+   1.328742	[D5] Exponent = 0
+   1.328749	[D5] hid_lookup_path: 00840004 -> UPS
+   1.328754	[D5] hid_lookup_path: ff0100e1 -> not found in lookup table
+   1.328758	[D5] hid_lookup_path: ff0100e3 -> not found in lookup table
+   1.328764	[D1] Path: UPS.ff0100e1.ff0100e3, Type: Feature, ReportID: 0x1b, Offset: 0, Size: 8, Value: 2
+   1.328769	[D4] Entering libusb_get_report
+   1.329477	[D3] Report[get]: (2 bytes) => 1c 00
+   1.329529	[D5] PhyMax = 1, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.329535	[D5] Unit = 00000000, UnitExp = 0
+   1.329538	[D5] Exponent = 0
+   1.329543	[D5] hid_lookup_path: 00840004 -> UPS
+   1.329547	[D5] hid_lookup_path: ff0100e1 -> not found in lookup table
+   1.329552	[D5] hid_lookup_path: ff0100e2 -> not found in lookup table
+   1.329558	[D1] Path: UPS.ff0100e1.ff0100e2, Type: Feature, ReportID: 0x1c, Offset: 0, Size: 8, Value: 0
+   1.329576	[D5] send_to_all: SETINFO ups.mfr "CPS"
+   1.329584	[D5] send_to_all: SETINFO ups.model "VP1600ELCD"
+   1.329591	[D5] send_to_all: SETINFO ups.vendorid "0764"
+   1.329596	[D5] send_to_all: SETINFO ups.productid "0501"
+   1.329601	[D2] Report descriptor retrieved (Reportlen = 560)
+   1.329604	[D2] Found HID device
+   1.329609	[D3] Using default, detected or customized USB HID numbers: usb_config_index=0 usb_hid_rep_index=0 usb_hid_desc_index=0 usb_hid_ep_in=1 usb_hid_ep_out=1
+   1.329618	[D1] Detected a UPS: CPS/VP1600ELCD
+   1.329635	[D5] hid_lookup_usage: UPS -> 00840004
+   1.329641	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.329652	[D5] hid_lookup_usage: iDeviceChemistry -> 00850089
+   1.329656	[D4] string_to_path: depth = 3
+   1.329666	[D3] Report[buf]: (2 bytes) => 04 04
+   1.329670	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   1.329674	[D5] Unit = 00000000, UnitExp = 0
+   1.329677	[D5] Exponent = 0
+   1.329682	[D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 4
+   1.331651	[D5] send_to_all: SETINFO battery.type "PbAcid"
+   1.331689	[D5] hid_lookup_usage: UPS -> 00840004
+   1.331696	[D5] hid_lookup_usage: Battery -> 00840012
+   1.331706	[D5] hid_lookup_usage: ManufacturerDate -> 00850085
+   1.331710	[D4] string_to_path: depth = 3
+   1.331718	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Battery.ManufacturerDate'
+   1.331723	[D5] hid_lookup_usage: UPS -> 00840004
+   1.331728	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.331736	[D5] hid_lookup_usage: iOEMInformation -> 0085008f
+   1.331739	[D4] string_to_path: depth = 3
+   1.331748	[D3] Report[buf]: (3 bytes) => 03 03 07
+   1.331753	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   1.331758	[D5] Unit = 00000000, UnitExp = 0
+   1.331761	[D5] Exponent = 0
+   1.331767	[D2] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x03, Offset: 8, Size: 8, Value: 7
+   1.333233	[D5] send_to_all: SETINFO battery.mfr.date "CPS"
+   1.333253	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333261	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333270	[D5] hid_lookup_usage: WarningCapacityLimit -> 0085008c
+   1.333273	[D4] string_to_path: depth = 3
+   1.333282	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   1.333287	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   1.333291	[D5] Unit = 00000000, UnitExp = 0
+   1.333294	[D5] Exponent = 0
+   1.333302	[D2] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+   1.333315	[D5] send_to_all: SETINFO battery.charge.warning "20"
+   1.333322	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333327	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333333	[D5] hid_lookup_usage: RemainingCapacityLimit -> 00850029
+   1.333336	[D4] string_to_path: depth = 3
+   1.333344	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   1.333348	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   1.333351	[D5] Unit = 00000000, UnitExp = 0
+   1.333354	[D5] Exponent = 0
+   1.333359	[D2] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+   1.333368	[D5] send_to_all: SETINFO battery.charge.low "10"
+   1.333373	[D5] send_to_all: SETFLAGS battery.charge.low RW STRING
+   1.333378	[D5] send_to_all: SETAUX battery.charge.low 10
+   1.333383	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333388	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333395	[D5] hid_lookup_usage: RemainingCapacity -> 00850066
+   1.333398	[D4] string_to_path: depth = 3
+   1.333405	[D3] Report[buf]: (4 bytes) => 20 64 0a 01
+   1.333409	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   1.333412	[D5] Unit = 00000000, UnitExp = 0
+   1.333415	[D5] Exponent = 0
+   1.333420	[D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x20, Offset: 0, Size: 8, Value: 100
+   1.333428	[D5] send_to_all: SETINFO battery.charge "100"
+   1.333434	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333439	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333445	[D5] hid_lookup_usage: RunTimeToEmpty -> 00850068
+   1.333448	[D4] string_to_path: depth = 3
+   1.333454	[D3] Report[buf]: (3 bytes) => 21 ce 6d
+   1.333458	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   1.333462	[D5] Unit = 00001001, UnitExp = 0
+   1.333465	[D5] Exponent = 0
+   1.333470	[D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x21, Offset: 0, Size: 16, Value: 28110
+   1.333479	[D5] send_to_all: SETINFO battery.runtime "28110"
+   1.333509	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333517	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333524	[D5] hid_lookup_usage: RemainingTimeLimit -> 0085002a
+   1.333527	[D4] string_to_path: depth = 3
+   1.333533	[D3] Report[buf]: (3 bytes) => 82 2c 01
+   1.333537	[D5] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+   1.333540	[D5] Unit = 00001001, UnitExp = 0
+   1.333543	[D5] Exponent = 0
+   1.333548	[D2] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x82, Offset: 0, Size: 16, Value: 300
+   1.333557	[D5] send_to_all: SETINFO battery.runtime.low "300"
+   1.333563	[D5] send_to_all: SETFLAGS battery.runtime.low RW STRING
+   1.333568	[D5] send_to_all: SETAUX battery.runtime.low 10
+   1.333573	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333577	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333582	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   1.333585	[D4] string_to_path: depth = 3
+   1.333591	[D3] Report[buf]: (3 bytes) => 3f f0 00
+   1.333595	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   1.333598	[D5] Unit = 00f0d121, UnitExp = 6
+   1.333601	[D5] Exponent = -1
+   1.333606	[D2] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x3f, Offset: 0, Size: 16, Value: 24
+   1.333614	[D5] send_to_all: SETINFO battery.voltage.nominal "24"
+   1.333619	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333625	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333629	[D5] hid_lookup_usage: Voltage -> 00840030
+   1.333632	[D4] string_to_path: depth = 3
+   1.333637	[D3] Report[buf]: (4 bytes) => 20 64 0a 01
+   1.333641	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   1.333644	[D5] Unit = 00f0d121, UnitExp = 6
+   1.333647	[D5] Exponent = -1
+   1.333653	[D2] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x20, Offset: 8, Size: 16, Value: 26.6
+   1.333662	[D5] cps_battvolt_fun: battery_scale = 1.000
+   1.333672	[D5] send_to_all: SETINFO battery.voltage "26.6"
+   1.333678	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333683	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333689	[D5] hid_lookup_usage: FullChargeCapacity -> 00850067
+   1.333692	[D4] string_to_path: depth = 3
+   1.333700	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   1.333703	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   1.333707	[D5] Unit = 00000000, UnitExp = 0
+   1.333710	[D5] Exponent = 0
+   1.333714	[D2] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+   1.333722	[D5] send_to_all: SETINFO battery.status "100%"
+   1.333728	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333733	[D5] hid_lookup_usage: Output -> 0084001c
+   1.333737	[D5] hid_lookup_usage: PercentLoad -> 00840035
+   1.333740	[D4] string_to_path: depth = 3
+   1.333747	[D3] Report[buf]: (2 bytes) => 25 00
+   1.333750	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   1.333754	[D5] Unit = 00000000, UnitExp = 0
+   1.333756	[D5] Exponent = 0
+   1.333761	[D2] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x25, Offset: 0, Size: 8, Value: 0
+   1.333770	[D5] send_to_all: SETINFO ups.load "0"
+   1.333775	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333780	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.333784	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   1.333788	[D4] string_to_path: depth = 3
+   1.333794	[D3] Report[buf]: (2 bytes) => 80 01
+   1.333797	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   1.333801	[D5] Unit = 00000000, UnitExp = 0
+   1.333804	[D5] Exponent = 0
+   1.333808	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   1.333812	[D5] hu_find_infoval: found disabled (value: 1)
+   1.333818	[D5] send_to_all: SETINFO ups.beeper.status "disabled"
+   1.333824	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333828	[D5] hid_lookup_usage: Output -> 0084001c
+   1.333833	[D5] hid_lookup_usage: Test -> 00840058
+   1.333836	[D4] string_to_path: depth = 3
+   1.333843	[D3] Report[buf]: (2 bytes) => 85 06
+   1.333848	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   1.333851	[D5] Unit = 00000000, UnitExp = 0
+   1.333854	[D5] Exponent = 0
+   1.333858	[D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+   1.333862	[D5] hu_find_infoval: found No test initiated (value: 6)
+   1.333868	[D5] send_to_all: SETINFO ups.test.result "No test initiated"
+   1.333874	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333878	[D5] hid_lookup_usage: Output -> 0084001c
+   1.333882	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   1.333886	[D4] string_to_path: depth = 3
+   1.333891	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ApparentPower'
+   1.333895	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333899	[D5] hid_lookup_usage: Output -> 0084001c
+   1.333903	[D5] hid_lookup_usage: ConfigApparentPower -> 00840043
+   1.333906	[D4] string_to_path: depth = 3
+   1.333911	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ConfigApparentPower'
+   1.333914	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333918	[D5] hid_lookup_usage: Output -> 0084001c
+   1.333922	[D5] hid_lookup_usage: ActivePower -> 00840034
+   1.333925	[D4] string_to_path: depth = 3
+   1.333930	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ActivePower'
+   1.333934	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333938	[D5] hid_lookup_usage: Output -> 0084001c
+   1.333942	[D5] hid_lookup_usage: ConfigActivePower -> 00840044
+   1.333945	[D4] string_to_path: depth = 3
+   1.333951	[D3] Report[buf]: (3 bytes) => 3e c0 03
+   1.333955	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   1.333958	[D5] Unit = 0000d121, UnitExp = 7
+   1.333961	[D5] Exponent = 0
+   1.333966	[D2] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x3e, Offset: 0, Size: 16, Value: 960
+   1.333974	[D5] send_to_all: SETINFO ups.realpower.nominal "960"
+   1.333980	[D5] hid_lookup_usage: UPS -> 00840004
+   1.333984	[D5] hid_lookup_usage: Output -> 0084001c
+   1.333989	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   1.333992	[D4] string_to_path: depth = 3
+   1.334000	[D5] send_to_all: SETINFO ups.delay.start "120"
+   1.334005	[D5] send_to_all: SETFLAGS ups.delay.start RW STRING
+   1.334010	[D5] send_to_all: SETAUX ups.delay.start 10
+   1.334014	[D5] hid_lookup_usage: UPS -> 00840004
+   1.334019	[D5] hid_lookup_usage: Output -> 0084001c
+   1.334024	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   1.334027	[D4] string_to_path: depth = 3
+   1.334034	[D5] send_to_all: SETINFO ups.delay.shutdown "60"
+   1.334039	[D5] send_to_all: SETFLAGS ups.delay.shutdown RW STRING
+   1.334044	[D5] send_to_all: SETAUX ups.delay.shutdown 10
+   1.334048	[D5] hid_lookup_usage: UPS -> 00840004
+   1.334052	[D5] hid_lookup_usage: Output -> 0084001c
+   1.334057	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   1.334060	[D4] string_to_path: depth = 3
+   1.334066	[D3] Report[buf]: (3 bytes) => 87 ff ff
+   1.334071	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.334074	[D5] Unit = 00001001, UnitExp = 0
+   1.334077	[D5] Exponent = 0
+   1.334082	[D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+   1.334088	[D5] send_to_all: SETINFO ups.timer.start "-60"
+   1.334094	[D5] hid_lookup_usage: UPS -> 00840004
+   1.334098	[D5] hid_lookup_usage: Output -> 0084001c
+   1.334103	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   1.334106	[D4] string_to_path: depth = 3
+   1.334111	[D3] Report[buf]: (3 bytes) => 86 ff ff
+   1.334115	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.334119	[D5] Unit = 00001001, UnitExp = 0
+   1.334122	[D5] Exponent = 0
+   1.334126	[D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+   1.334134	[D5] send_to_all: SETINFO ups.timer.shutdown "-60"
+   1.334139	[D5] hid_lookup_usage: UPS -> 00840004
+   1.334144	[D5] hid_lookup_usage: Output -> 0084001c
+   1.334148	[D5] hid_lookup_usage: DelayBeforeReboot -> 00840055
+   1.334151	[D4] string_to_path: depth = 3
+   1.334155	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeReboot'
+   1.334159	[D5] hid_lookup_usage: UPS -> 00840004
+   1.334163	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.334168	[D5] hid_lookup_usage: CPSFirmwareVersion -> ff0100d0
+   1.334170	[D4] string_to_path: depth = 3
+   1.334176	[D3] Report[buf]: (3 bytes) => 1e 05 06
+   1.334180	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   1.334183	[D5] Unit = 00000000, UnitExp = 0
+   1.334186	[D5] Exponent = 0
+   1.334189	[D2] Path: UPS.PowerSummary.CPSFirmwareVersion, Type: Feature, ReportID: 0x1e, Offset: 0, Size: 8, Value: 5
+   1.336302	[D5] send_to_all: SETINFO ups.firmware "BF01912D7"
+   1.336322	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336329	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.336334	[D5] hid_lookup_usage: Temperature -> 00840036
+   1.336338	[D4] string_to_path: depth = 3
+   1.336344	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Temperature'
+   1.336349	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336353	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.336356	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   1.336365	[D5] hid_lookup_usage: ACPresent -> 008500d0
+   1.336368	[D4] string_to_path: depth = 4
+   1.336376	[D3] Report[buf]: (2 bytes) => 22 09
+   1.336382	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336387	[D5] Unit = 00000000, UnitExp = 0
+   1.336390	[D5] Exponent = 0
+   1.336396	[D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 1
+   1.336400	[D5] hu_find_infoval: found online (value: 1)
+   1.336403	[D5] process_boolean_info: online
+   1.336408	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336412	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.336415	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   1.336422	[D5] hid_lookup_usage: Charging -> 00850044
+   1.336425	[D4] string_to_path: depth = 4
+   1.336431	[D3] Report[buf]: (2 bytes) => 22 09
+   1.336434	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336437	[D5] Unit = 00000000, UnitExp = 0
+   1.336440	[D5] Exponent = 0
+   1.336445	[D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+   1.336449	[D5] hu_find_infoval: found !chrg (value: 0)
+   1.336452	[D5] process_boolean_info: !chrg
+   1.336456	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336463	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.336466	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   1.336472	[D5] hid_lookup_usage: Discharging -> 00850045
+   1.336475	[D4] string_to_path: depth = 4
+   1.336480	[D3] Report[buf]: (2 bytes) => 22 09
+   1.336484	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336511	[D5] Unit = 00000000, UnitExp = 0
+   1.336515	[D5] Exponent = 0
+   1.336520	[D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+   1.336523	[D5] hu_find_infoval: found !dischrg (value: 0)
+   1.336526	[D5] process_boolean_info: !dischrg
+   1.336531	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336535	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.336538	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   1.336544	[D5] hid_lookup_usage: BelowRemainingCapacityLimit -> 00850042
+   1.336548	[D4] string_to_path: depth = 4
+   1.336553	[D3] Report[buf]: (2 bytes) => 22 09
+   1.336557	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336560	[D5] Unit = 00000000, UnitExp = 0
+   1.336563	[D5] Exponent = 0
+   1.336567	[D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 0
+   1.336573	[D5] hu_find_infoval: found !lowbatt (value: 0)
+   1.336576	[D5] process_boolean_info: !lowbatt
+   1.336580	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336584	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.336587	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   1.336594	[D5] hid_lookup_usage: FullyCharged -> 00850046
+   1.336597	[D4] string_to_path: depth = 4
+   1.336603	[D3] Report[buf]: (2 bytes) => 22 09
+   1.336606	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336609	[D5] Unit = 00000000, UnitExp = 0
+   1.336612	[D5] Exponent = 0
+   1.336616	[D2] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x22, Offset: 3, Size: 1, Value: 1
+   1.336619	[D5] hu_find_infoval: found fullycharged (value: 1)
+   1.336622	[D5] process_boolean_info: fullycharged
+   1.336627	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336631	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.336634	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   1.336641	[D5] hid_lookup_usage: RemainingTimeLimitExpired -> 00850043
+   1.336644	[D4] string_to_path: depth = 4
+   1.336649	[D3] Report[buf]: (2 bytes) => 22 09
+   1.336652	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336655	[D5] Unit = 00000000, UnitExp = 0
+   1.336658	[D5] Exponent = 0
+   1.336662	[D2] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x22, Offset: 4, Size: 1, Value: 0
+   1.336667	[D5] hu_find_infoval: found !timelimitexp (value: 0)
+   1.336670	[D5] process_boolean_info: !timelimitexp
+   1.336674	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336678	[D5] hid_lookup_usage: Output -> 0084001c
+   1.336683	[D5] hid_lookup_usage: Boost -> 0084006e
+   1.336686	[D4] string_to_path: depth = 3
+   1.336692	[D3] Report[buf]: (2 bytes) => 28 00
+   1.336696	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336699	[D5] Unit = 00000000, UnitExp = 0
+   1.336702	[D5] Exponent = 0
+   1.336706	[D2] Path: UPS.Output.Boost, Type: Feature, ReportID: 0x28, Offset: 1, Size: 1, Value: 0
+   1.336709	[D5] hu_find_infoval: found !boost (value: 0)
+   1.336712	[D5] process_boolean_info: !boost
+   1.336716	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336720	[D5] hid_lookup_usage: Output -> 0084001c
+   1.336725	[D5] hid_lookup_usage: Overload -> 00840065
+   1.336729	[D4] string_to_path: depth = 3
+   1.336734	[D3] Report[buf]: (2 bytes) => 28 00
+   1.336738	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.336741	[D5] Unit = 00000000, UnitExp = 0
+   1.336744	[D5] Exponent = 0
+   1.336748	[D2] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x28, Offset: 0, Size: 1, Value: 0
+   1.336751	[D5] hu_find_infoval: found !overload (value: 0)
+   1.336754	[D5] process_boolean_info: !overload
+   1.336758	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336762	[D5] hid_lookup_usage: Input -> 0084001a
+   1.336766	[D5] hid_lookup_usage: Frequency -> 00840032
+   1.336768	[D4] string_to_path: depth = 3
+   1.336773	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.Frequency'
+   1.336777	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336781	[D5] hid_lookup_usage: Input -> 0084001a
+   1.336785	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   1.336788	[D4] string_to_path: depth = 3
+   1.336794	[D3] Report[buf]: (3 bytes) => 88 e6 00
+   1.336798	[D5] PhyMax = 0, PhyMin = 0, LogMax = 240, LogMin = 220
+   1.336802	[D5] Unit = 00f0d121, UnitExp = 7
+   1.336804	[D5] Exponent = 0
+   1.336811	[D2] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x88, Offset: 0, Size: 16, Value: 230
+   1.336824	[D5] send_to_all: SETINFO input.voltage.nominal "230"
+   1.336830	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336835	[D5] hid_lookup_usage: Input -> 0084001a
+   1.336839	[D5] hid_lookup_usage: Voltage -> 00840030
+   1.336842	[D4] string_to_path: depth = 3
+   1.336848	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+   1.336852	[D5] PhyMax = 0, PhyMin = 0, LogMax = 350, LogMin = 0
+   1.336856	[D5] Unit = 00f0d121, UnitExp = 7
+   1.336859	[D5] Exponent = 0
+   1.336863	[D2] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x23, Offset: 0, Size: 16, Value: 234
+   1.336871	[D5] send_to_all: SETINFO input.voltage "234.0"
+   1.336877	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336881	[D5] hid_lookup_usage: Input -> 0084001a
+   1.336886	[D5] hid_lookup_usage: LowVoltageTransfer -> 00840053
+   1.336889	[D4] string_to_path: depth = 3
+   1.336895	[D3] Report[buf]: (3 bytes) => 83 a7 00
+   1.336899	[D5] PhyMax = 0, PhyMin = 0, LogMax = 175, LogMin = 167
+   1.336902	[D5] Unit = 00f0d121, UnitExp = 7
+   1.336905	[D5] Exponent = 0
+   1.336909	[D2] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x83, Offset: 0, Size: 16, Value: 167
+   1.336917	[D5] send_to_all: SETINFO input.transfer.low "167"
+   1.336923	[D5] send_to_all: SETFLAGS input.transfer.low RW STRING
+   1.336931	[D5] send_to_all: SETAUX input.transfer.low 10
+   1.336935	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336939	[D5] hid_lookup_usage: Input -> 0084001a
+   1.336944	[D5] hid_lookup_usage: HighVoltageTransfer -> 00840054
+   1.336947	[D4] string_to_path: depth = 3
+   1.336952	[D3] Report[buf]: (3 bytes) => 84 27 01
+   1.336956	[D5] PhyMax = 0, PhyMin = 0, LogMax = 295, LogMin = 287
+   1.336960	[D5] Unit = 00f0d121, UnitExp = 7
+   1.336962	[D5] Exponent = 0
+   1.336967	[D2] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x84, Offset: 0, Size: 16, Value: 295
+   1.336974	[D5] send_to_all: SETINFO input.transfer.high "295"
+   1.336979	[D5] send_to_all: SETFLAGS input.transfer.high RW STRING
+   1.336984	[D5] send_to_all: SETAUX input.transfer.high 10
+   1.336988	[D5] hid_lookup_usage: UPS -> 00840004
+   1.336992	[D5] hid_lookup_usage: Output -> 0084001c
+   1.336996	[D5] hid_lookup_usage: LowVoltageTransfer -> 00840053
+   1.336999	[D4] string_to_path: depth = 3
+   1.337003	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.LowVoltageTransfer'
+   1.337007	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337012	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337016	[D5] hid_lookup_usage: HighVoltageTransfer -> 00840054
+   1.337019	[D4] string_to_path: depth = 3
+   1.337023	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.HighVoltageTransfer'
+   1.337027	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337031	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337034	[D5] hid_lookup_usage: CPSInputSensitivity -> ff010043
+   1.337037	[D4] string_to_path: depth = 3
+   1.337041	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.CPSInputSensitivity'
+   1.337045	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337049	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337053	[D5] hid_lookup_usage: Frequency -> 00840032
+   1.337056	[D4] string_to_path: depth = 3
+   1.337060	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Frequency'
+   1.337063	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337067	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337071	[D5] hid_lookup_usage: Voltage -> 00840030
+   1.337074	[D4] string_to_path: depth = 3
+   1.337080	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+   1.337084	[D5] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+   1.337087	[D5] Unit = 00f0d121, UnitExp = 7
+   1.337090	[D5] Exponent = 0
+   1.337095	[D2] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x23, Offset: 16, Size: 16, Value: 234
+   1.337102	[D5] send_to_all: SETINFO output.voltage "234.0"
+   1.337108	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337112	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337116	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   1.337120	[D4] string_to_path: depth = 3
+   1.337124	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ConfigVoltage'
+   1.337128	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337131	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337136	[D5] hid_lookup_usage: Test -> 00840058
+   1.337139	[D4] string_to_path: depth = 3
+   1.337145	[D3] Report[buf]: (2 bytes) => 85 06
+   1.337149	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   1.337152	[D5] Unit = 00000000, UnitExp = 0
+   1.337155	[D5] Exponent = 0
+   1.337159	[D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+   1.337163	[D3] Adding command 'test.battery.start.quick' using Path 'UPS.Output.Test'
+   1.337167	[D5] send_to_all: ADDCMD test.battery.start.quick
+   1.337171	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337175	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337180	[D5] hid_lookup_usage: Test -> 00840058
+   1.337183	[D4] string_to_path: depth = 3
+   1.337188	[D3] Report[buf]: (2 bytes) => 85 06
+   1.337192	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   1.337195	[D5] Unit = 00000000, UnitExp = 0
+   1.337197	[D5] Exponent = 0
+   1.337201	[D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+   1.337204	[D3] Adding command 'test.battery.start.deep' using Path 'UPS.Output.Test'
+   1.337209	[D5] send_to_all: ADDCMD test.battery.start.deep
+   1.337213	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337217	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337221	[D5] hid_lookup_usage: Test -> 00840058
+   1.337224	[D4] string_to_path: depth = 3
+   1.337229	[D3] Report[buf]: (2 bytes) => 85 06
+   1.337233	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   1.337236	[D5] Unit = 00000000, UnitExp = 0
+   1.337238	[D5] Exponent = 0
+   1.337242	[D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+   1.337245	[D3] Adding command 'test.battery.stop' using Path 'UPS.Output.Test'
+   1.337249	[D5] send_to_all: ADDCMD test.battery.stop
+   1.337254	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337258	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337262	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   1.337265	[D4] string_to_path: depth = 3
+   1.337271	[D3] Report[buf]: (3 bytes) => 86 ff ff
+   1.337276	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.337280	[D5] Unit = 00001001, UnitExp = 0
+   1.337283	[D5] Exponent = 0
+   1.337287	[D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+   1.337290	[D3] Adding command 'load.off.delay' using Path 'UPS.Output.DelayBeforeShutdown'
+   1.337295	[D5] send_to_all: ADDCMD load.off.delay
+   1.337299	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337304	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337308	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   1.337311	[D4] string_to_path: depth = 3
+   1.337317	[D3] Report[buf]: (3 bytes) => 87 ff ff
+   1.337321	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.337324	[D5] Unit = 00001001, UnitExp = 0
+   1.337327	[D5] Exponent = 0
+   1.337331	[D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+   1.337334	[D3] Adding command 'load.on.delay' using Path 'UPS.Output.DelayBeforeStartup'
+   1.337339	[D5] send_to_all: ADDCMD load.on.delay
+   1.337343	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337347	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337352	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   1.337355	[D4] string_to_path: depth = 3
+   1.337361	[D3] Report[buf]: (3 bytes) => 86 ff ff
+   1.337364	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.337368	[D5] Unit = 00001001, UnitExp = 0
+   1.337371	[D5] Exponent = 0
+   1.337375	[D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+   1.337378	[D3] Adding command 'shutdown.stop' using Path 'UPS.Output.DelayBeforeShutdown'
+   1.337383	[D5] send_to_all: ADDCMD shutdown.stop
+   1.337387	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337391	[D5] hid_lookup_usage: Output -> 0084001c
+   1.337396	[D5] hid_lookup_usage: DelayBeforeReboot -> 00840055
+   1.337399	[D4] string_to_path: depth = 3
+   1.337403	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeReboot'
+   1.337407	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337411	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.337416	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   1.337419	[D4] string_to_path: depth = 3
+   1.337424	[D3] Report[buf]: (2 bytes) => 80 01
+   1.337428	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   1.337431	[D5] Unit = 00000000, UnitExp = 0
+   1.337434	[D5] Exponent = 0
+   1.337438	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   1.337441	[D3] Adding command 'beeper.on' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   1.337445	[D5] send_to_all: ADDCMD beeper.on
+   1.337449	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337454	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.337458	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   1.337461	[D4] string_to_path: depth = 3
+   1.337466	[D3] Report[buf]: (2 bytes) => 80 01
+   1.337470	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   1.337473	[D5] Unit = 00000000, UnitExp = 0
+   1.337476	[D5] Exponent = 0
+   1.337480	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   1.337483	[D3] Adding command 'beeper.off' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   1.337498	[D5] send_to_all: ADDCMD beeper.off
+   1.337504	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337509	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.337514	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   1.337517	[D4] string_to_path: depth = 3
+   1.337522	[D3] Report[buf]: (2 bytes) => 80 01
+   1.337525	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   1.337529	[D5] Unit = 00000000, UnitExp = 0
+   1.337532	[D5] Exponent = 0
+   1.337536	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   1.337539	[D3] Adding command 'beeper.enable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   1.337543	[D5] send_to_all: ADDCMD beeper.enable
+   1.337547	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337551	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.337556	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   1.337559	[D4] string_to_path: depth = 3
+   1.337564	[D3] Report[buf]: (2 bytes) => 80 01
+   1.337567	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   1.337571	[D5] Unit = 00000000, UnitExp = 0
+   1.337573	[D5] Exponent = 0
+   1.337577	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   1.337580	[D3] Adding command 'beeper.disable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   1.337584	[D5] send_to_all: ADDCMD beeper.disable
+   1.337589	[D5] hid_lookup_usage: UPS -> 00840004
+   1.337593	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   1.337597	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   1.337600	[D4] string_to_path: depth = 3
+   1.337605	[D3] Report[buf]: (2 bytes) => 80 01
+   1.337609	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   1.337612	[D5] Unit = 00000000, UnitExp = 0
+   1.337615	[D5] Exponent = 0
+   1.337619	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+   1.337622	[D3] Adding command 'beeper.mute' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   1.337627	[D5] send_to_all: ADDCMD beeper.mute
+   1.337646	[D5] send_to_all: ADDCMD load.off
+   1.337654	[D5] send_to_all: ADDCMD load.on
+   1.337663	[D5] send_to_all: ADDCMD shutdown.return
+   1.337667	[D5] send_to_all: ADDCMD shutdown.stayoff
+   1.337674	[D5] send_to_all: SETINFO driver.state "init.quiet"
+   1.337681	[D5] send_to_all: SETINFO driver.version "2.8.4"
+   1.337687	[D5] send_to_all: SETINFO driver.version.internal "0.67"
+   1.337694	[D5] send_to_all: SETINFO driver.name "usbhid-ups"
+   1.337699	[D5] send_to_all: SETINFO driver.state "init.info"
+   1.337702	[D1] upsdrv_initinfo...
+   1.337708	[D5] send_to_all: SETINFO driver.version.data "CyberPower HID 0.84"
+   1.337713	Defaulting 'pollfreq' to 12 for CPS devices
+   1.337719	[D5] send_to_all: SETINFO driver.parameter.pollfreq "12"
+   1.337726	[D5] send_to_all: SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+   1.337731	[D5] send_to_all: ADDCMD shutdown.default
+   1.337737	[D5] send_to_all: SETINFO driver.state "init.updateinfo"
+   1.337740	[D1] upsdrv_updateinfo...
+   1.337743	[D1] Not using interrupt pipe...
+   1.337748	[D1] Quick update...
+   1.337752	[D3] Report[buf]: (3 bytes) => 87 ff ff
+   1.337756	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.337759	[D5] Unit = 00001001, UnitExp = 0
+   1.337762	[D5] Exponent = 0
+   1.337767	[D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+   1.337776	[D3] Report[buf]: (3 bytes) => 86 ff ff
+   1.337780	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.337783	[D5] Unit = 00001001, UnitExp = 0
+   1.337786	[D5] Exponent = 0
+   1.337790	[D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+   1.337798	[D3] Report[buf]: (2 bytes) => 22 09
+   1.337802	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.337805	[D5] Unit = 00000000, UnitExp = 0
+   1.337808	[D5] Exponent = 0
+   1.337811	[D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 1
+   1.337815	[D5] hu_find_infoval: found online (value: 1)
+   1.337818	[D5] process_boolean_info: online
+   1.337822	[D3] Report[buf]: (2 bytes) => 22 09
+   1.337826	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.337829	[D5] Unit = 00000000, UnitExp = 0
+   1.337832	[D5] Exponent = 0
+   1.337836	[D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+   1.337839	[D5] hu_find_infoval: found !chrg (value: 0)
+   1.337842	[D5] process_boolean_info: !chrg
+   1.337846	[D3] Report[buf]: (2 bytes) => 22 09
+   1.337849	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.337852	[D5] Unit = 00000000, UnitExp = 0
+   1.337855	[D5] Exponent = 0
+   1.337859	[D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+   1.337862	[D5] hu_find_infoval: found !dischrg (value: 0)
+   1.337865	[D5] process_boolean_info: !dischrg
+   1.337868	[D3] Report[buf]: (2 bytes) => 22 09
+   1.337871	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.337874	[D5] Unit = 00000000, UnitExp = 0
+   1.337877	[D5] Exponent = 0
+   1.337881	[D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 0
+   1.337886	[D5] hu_find_infoval: found !lowbatt (value: 0)
+   1.337888	[D5] process_boolean_info: !lowbatt
+   1.337900	[D5] send_to_all: SETINFO ups.status "OL"
+   1.337905	[D5] send_to_all: DATAOK
+   1.337910	[D5] send_to_all: SETINFO driver.state "init.quiet"
+   1.338066	Listening on socket /run/nut/usbhid-ups-cyberpower
+   1.338075	[D2] dstate_init: sock /run/nut/usbhid-ups-cyberpower open on fd 9
+   1.338082	[D5] send_to_all: SETINFO driver.parameter.pollinterval "15"
+   1.338089	[D5] send_to_all: SETINFO driver.parameter.synchronous "auto"
+   1.338096	[D5] send_to_all: SETINFO device.mfr "CPS"
+   1.338102	[D5] send_to_all: SETINFO device.model "VP1600ELCD"
+   1.338107	Running as foreground process, not saving a PID file
+   1.338114	[D5] send_to_all: SETINFO driver.flag.allow_killpower "0"
+   1.338119	[D5] send_to_all: SETFLAGS driver.flag.allow_killpower RW NUMBER
+   1.338124	[D5] send_to_all: ADDCMD driver.killpower
+   1.338129	[D5] send_to_all: ADDCMD driver.reload
+   1.338133	[D5] send_to_all: ADDCMD driver.reload-or-exit
+   1.338138	[D5] send_to_all: ADDCMD driver.reload-or-error
+   1.338142	[D5] send_to_all: SETINFO driver.state "quiet"
+   1.338146	[D1] Driver initialization completed, beginning regular infinite loop
+   1.338151	upsnotify: notify about state NOTIFY_STATE_READY_WITH_PID with libsystemd: was requested, but not running as a service unit now, will not spam more about it
+   1.338157	[D1] On systems without service units, consider `export NUT_QUIET_INIT_UPSNOTIFY=true`
+   1.338160	upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+   1.338166	upsnotify: logged the systemd watchdog situation once, will not spam more about it
+   1.338171	[D5] send_to_all: SETINFO driver.state "updateinfo"
+   1.338174	[D1] upsdrv_updateinfo...
+   1.338177	[D1] Not using interrupt pipe...
+   1.338180	[D1] Quick update...
+   1.338185	[D3] Report[buf]: (3 bytes) => 87 ff ff
+   1.338189	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.338192	[D5] Unit = 00001001, UnitExp = 0
+   1.338195	[D5] Exponent = 0
+   1.338200	[D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+   1.338208	[D3] Report[buf]: (3 bytes) => 86 ff ff
+   1.338213	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   1.338217	[D5] Unit = 00001001, UnitExp = 0
+   1.338220	[D5] Exponent = 0
+   1.338224	[D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+   1.338230	[D3] Report[buf]: (2 bytes) => 22 09
+   1.338234	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.338237	[D5] Unit = 00000000, UnitExp = 0
+   1.338240	[D5] Exponent = 0
+   1.338244	[D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 1
+   1.338247	[D5] hu_find_infoval: found online (value: 1)
+   1.338251	[D5] process_boolean_info: online
+   1.338255	[D3] Report[buf]: (2 bytes) => 22 09
+   1.338258	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.338261	[D5] Unit = 00000000, UnitExp = 0
+   1.338264	[D5] Exponent = 0
+   1.338267	[D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+   1.338270	[D5] hu_find_infoval: found !chrg (value: 0)
+   1.338274	[D5] process_boolean_info: !chrg
+   1.338277	[D3] Report[buf]: (2 bytes) => 22 09
+   1.338281	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.338284	[D5] Unit = 00000000, UnitExp = 0
+   1.338286	[D5] Exponent = 0
+   1.338290	[D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+   1.338293	[D5] hu_find_infoval: found !dischrg (value: 0)
+   1.338296	[D5] process_boolean_info: !dischrg
+   1.338300	[D3] Report[buf]: (2 bytes) => 22 09
+   1.338303	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   1.338306	[D5] Unit = 00000000, UnitExp = 0
+   1.338309	[D5] Exponent = 0
+   1.338313	[D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 0
+   1.338317	[D5] hu_find_infoval: found !lowbatt (value: 0)
+   1.338320	[D5] process_boolean_info: !lowbatt
+   1.338329	[D5] send_to_all: SETINFO driver.state "quiet"
+  16.345878	[D5] send_to_all: SETINFO driver.state "updateinfo"
+  16.345914	[D1] upsdrv_updateinfo...
+  16.345920	[D1] Not using interrupt pipe...
+  16.345925	[D1] Full update...
+  16.345931	[D4] Entering libusb_get_report
+  16.346735	[D3] Report[get]: (2 bytes) => 04 04
+  16.346755	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  16.346762	[D5] Unit = 00000000, UnitExp = 0
+  16.346767	[D5] Exponent = 0
+  16.346774	[D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 4
+  16.348936	[D4] Entering libusb_get_report
+  16.349730	[D3] Report[get]: (3 bytes) => 03 03 07
+  16.349748	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  16.349755	[D5] Unit = 00000000, UnitExp = 0
+  16.349759	[D5] Exponent = 0
+  16.349766	[D2] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x03, Offset: 8, Size: 8, Value: 7
+  16.351848	[D4] Entering libusb_get_report
+  16.352690	[D3] Report[get]: (7 bytes) => 07 64 05 0a 14 0a 64
+  16.352708	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  16.352715	[D5] Unit = 00000000, UnitExp = 0
+  16.352719	[D5] Exponent = 0
+  16.352726	[D2] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+  16.352739	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+  16.352744	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  16.352748	[D5] Unit = 00000000, UnitExp = 0
+  16.352751	[D5] Exponent = 0
+  16.352756	[D2] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+  16.352764	[D4] Entering libusb_get_report
+  16.423767	[D3] Report[get]: (4 bytes) => 20 64 0a 01
+  16.423800	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  16.423807	[D5] Unit = 00000000, UnitExp = 0
+  16.423811	[D5] Exponent = 0
+  16.423820	[D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x20, Offset: 0, Size: 8, Value: 100
+  16.423836	[D4] Entering libusb_get_report
+  16.489882	[D3] Report[get]: (3 bytes) => 21 ce 6d
+  16.489916	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  16.489923	[D5] Unit = 00001001, UnitExp = 0
+  16.489927	[D5] Exponent = 0
+  16.489937	[D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x21, Offset: 0, Size: 16, Value: 28110
+  16.489954	[D4] Entering libusb_get_report
+  16.556718	[D3] Report[get]: (3 bytes) => 82 2c 01
+  16.556752	[D5] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+  16.556759	[D5] Unit = 00001001, UnitExp = 0
+  16.556763	[D5] Exponent = 0
+  16.556771	[D2] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x82, Offset: 0, Size: 16, Value: 300
+  16.556789	[D4] Entering libusb_get_report
+  16.623408	[D3] Report[get]: (3 bytes) => 3f f0 00
+  16.623442	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  16.623449	[D5] Unit = 00f0d121, UnitExp = 6
+  16.623453	[D5] Exponent = -1
+  16.623461	[D2] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x3f, Offset: 0, Size: 16, Value: 24
+  16.623479	[D3] Report[buf]: (4 bytes) => 20 64 0a 01
+  16.623483	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  16.623522	[D5] Unit = 00f0d121, UnitExp = 6
+  16.623527	[D5] Exponent = -1
+  16.623533	[D2] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x20, Offset: 8, Size: 16, Value: 26.6
+  16.623540	[D5] cps_battvolt_fun: battery_scale = 1.000
+  16.623554	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+  16.623559	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  16.623563	[D5] Unit = 00000000, UnitExp = 0
+  16.623566	[D5] Exponent = 0
+  16.623572	[D2] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+  16.623583	[D4] Entering libusb_get_report
+  16.684887	[D3] Report[get]: (2 bytes) => 25 00
+  16.684923	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  16.684930	[D5] Unit = 00000000, UnitExp = 0
+  16.684934	[D5] Exponent = 0
+  16.684942	[D2] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x25, Offset: 0, Size: 8, Value: 0
+  16.684959	[D4] Entering libusb_get_report
+  16.746677	[D3] Report[get]: (2 bytes) => 80 01
+  16.746709	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+  16.746716	[D5] Unit = 00000000, UnitExp = 0
+  16.746720	[D5] Exponent = 0
+  16.746728	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+  16.746734	[D5] hu_find_infoval: found disabled (value: 1)
+  16.746748	[D4] Entering libusb_get_report
+  16.808763	[D3] Report[get]: (2 bytes) => 85 06
+  16.808796	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+  16.808803	[D5] Unit = 00000000, UnitExp = 0
+  16.808807	[D5] Exponent = 0
+  16.808815	[D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+  16.808821	[D5] hu_find_infoval: found No test initiated (value: 6)
+  16.808835	[D4] Entering libusb_get_report
+  16.884536	[D3] Report[get]: (3 bytes) => 3e c0 03
+  16.884566	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  16.884573	[D5] Unit = 0000d121, UnitExp = 7
+  16.884577	[D5] Exponent = 0
+  16.884586	[D2] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x3e, Offset: 0, Size: 16, Value: 960
+  16.884605	[D4] Entering libusb_get_report
+  16.951177	[D3] Report[get]: (3 bytes) => 87 ff ff
+  16.951210	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+  16.951218	[D5] Unit = 00001001, UnitExp = 0
+  16.951223	[D5] Exponent = 0
+  16.951230	[D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+  16.951247	[D4] Entering libusb_get_report
+  17.017832	[D3] Report[get]: (3 bytes) => 86 ff ff
+  17.017867	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+  17.017874	[D5] Unit = 00001001, UnitExp = 0
+  17.017878	[D5] Exponent = 0
+  17.017886	[D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+  17.017903	[D4] Entering libusb_get_report
+  17.018641	[D3] Report[get]: (3 bytes) => 1e 05 06
+  17.018663	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  17.018669	[D5] Unit = 00000000, UnitExp = 0
+  17.018673	[D5] Exponent = 0
+  17.018680	[D2] Path: UPS.PowerSummary.CPSFirmwareVersion, Type: Feature, ReportID: 0x1e, Offset: 0, Size: 8, Value: 5
+  17.021234	[D4] Entering libusb_get_report
+  17.083039	[D3] Report[get]: (2 bytes) => 22 09
+  17.083072	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.083080	[D5] Unit = 00000000, UnitExp = 0
+  17.083084	[D5] Exponent = 0
+  17.083092	[D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 1
+  17.083098	[D5] hu_find_infoval: found online (value: 1)
+  17.083102	[D5] process_boolean_info: online
+  17.083109	[D3] Report[buf]: (2 bytes) => 22 09
+  17.083114	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.083117	[D5] Unit = 00000000, UnitExp = 0
+  17.083120	[D5] Exponent = 0
+  17.083126	[D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+  17.083130	[D5] hu_find_infoval: found !chrg (value: 0)
+  17.083133	[D5] process_boolean_info: !chrg
+  17.083137	[D3] Report[buf]: (2 bytes) => 22 09
+  17.083141	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.083148	[D5] Unit = 00000000, UnitExp = 0
+  17.083151	[D5] Exponent = 0
+  17.083155	[D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+  17.083159	[D5] hu_find_infoval: found !dischrg (value: 0)
+  17.083162	[D5] process_boolean_info: !dischrg
+  17.083167	[D3] Report[buf]: (2 bytes) => 22 09
+  17.083170	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.083174	[D5] Unit = 00000000, UnitExp = 0
+  17.083177	[D5] Exponent = 0
+  17.083181	[D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 0
+  17.083187	[D5] hu_find_infoval: found !lowbatt (value: 0)
+  17.083190	[D5] process_boolean_info: !lowbatt
+  17.083195	[D3] Report[buf]: (2 bytes) => 22 09
+  17.083198	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.083202	[D5] Unit = 00000000, UnitExp = 0
+  17.083205	[D5] Exponent = 0
+  17.083209	[D2] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x22, Offset: 3, Size: 1, Value: 1
+  17.083213	[D5] hu_find_infoval: found fullycharged (value: 1)
+  17.083216	[D5] process_boolean_info: fullycharged
+  17.083221	[D3] Report[buf]: (2 bytes) => 22 09
+  17.083224	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.083228	[D5] Unit = 00000000, UnitExp = 0
+  17.083231	[D5] Exponent = 0
+  17.083235	[D2] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x22, Offset: 4, Size: 1, Value: 0
+  17.083241	[D5] hu_find_infoval: found !timelimitexp (value: 0)
+  17.083244	[D5] process_boolean_info: !timelimitexp
+  17.083248	[D4] Entering libusb_get_report
+  17.144903	[D3] Report[get]: (2 bytes) => 28 00
+  17.144936	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.144943	[D5] Unit = 00000000, UnitExp = 0
+  17.144946	[D5] Exponent = 0
+  17.144955	[D2] Path: UPS.Output.Boost, Type: Feature, ReportID: 0x28, Offset: 1, Size: 1, Value: 0
+  17.144961	[D5] hu_find_infoval: found !boost (value: 0)
+  17.144965	[D5] process_boolean_info: !boost
+  17.144972	[D3] Report[buf]: (2 bytes) => 28 00
+  17.144977	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  17.144980	[D5] Unit = 00000000, UnitExp = 0
+  17.144983	[D5] Exponent = 0
+  17.144988	[D2] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x28, Offset: 0, Size: 1, Value: 0
+  17.144992	[D5] hu_find_infoval: found !overload (value: 0)
+  17.144995	[D5] process_boolean_info: !overload
+  17.145000	[D4] Entering libusb_get_report
+  18.172309	[D3] Report[get]: (3 bytes) => 88 e6 00
+  18.172344	[D5] PhyMax = 0, PhyMin = 0, LogMax = 240, LogMin = 220
+  18.172351	[D5] Unit = 00f0d121, UnitExp = 7
+  18.172355	[D5] Exponent = 0
+  18.172364	[D2] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x88, Offset: 0, Size: 16, Value: 230
+  18.172380	[D4] Entering libusb_get_report
+  18.247604	[D3] Report[get]: (5 bytes) => 23 ea 00 ea 00
+  18.247633	[D5] PhyMax = 0, PhyMin = 0, LogMax = 350, LogMin = 0
+  18.247640	[D5] Unit = 00f0d121, UnitExp = 7
+  18.247644	[D5] Exponent = 0
+  18.247652	[D2] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x23, Offset: 0, Size: 16, Value: 234
+  18.247668	[D4] Entering libusb_get_report
+  18.314329	[D3] Report[get]: (3 bytes) => 83 a7 00
+  18.314361	[D5] PhyMax = 0, PhyMin = 0, LogMax = 175, LogMin = 167
+  18.314369	[D5] Unit = 00f0d121, UnitExp = 7
+  18.314373	[D5] Exponent = 0
+  18.314381	[D2] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x83, Offset: 0, Size: 16, Value: 167
+  18.314399	[D4] Entering libusb_get_report
+  18.380897	[D3] Report[get]: (3 bytes) => 84 27 01
+  18.380931	[D5] PhyMax = 0, PhyMin = 0, LogMax = 295, LogMin = 287
+  18.380938	[D5] Unit = 00f0d121, UnitExp = 7
+  18.380942	[D5] Exponent = 0
+  18.380951	[D2] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x84, Offset: 0, Size: 16, Value: 295
+  18.380972	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+  18.380976	[D5] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+  18.380980	[D5] Unit = 00f0d121, UnitExp = 7
+  18.380983	[D5] Exponent = 0
+  18.380989	[D2] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x23, Offset: 16, Size: 16, Value: 234
+  18.381014	[D5] send_to_all: SETINFO driver.state "quiet"
+  31.349708	[D5] send_to_all: SETINFO driver.state "updateinfo"
+  31.349745	[D1] upsdrv_updateinfo...
+  31.349751	[D1] Not using interrupt pipe...
+  31.349758	[D1] Full update...
+  31.349764	[D4] Entering libusb_get_report
+  32.169378	[D3] Report[get]: (2 bytes) => 04 04
+  32.169412	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  32.169419	[D5] Unit = 00000000, UnitExp = 0
+  32.169423	[D5] Exponent = 0
+  32.169431	[D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 4
+  32.171268	[D4] Entering libusb_get_report
+  32.171957	[D3] Report[get]: (3 bytes) => 03 03 07
+  32.171974	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  32.171981	[D5] Unit = 00000000, UnitExp = 0
+  32.171985	[D5] Exponent = 0
+  32.171993	[D2] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x03, Offset: 8, Size: 8, Value: 7
+  32.173724	[D4] Entering libusb_get_report
+  32.174868	[D3] Report[get]: (7 bytes) => 07 64 05 0a 14 0a 64
+  32.174905	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  32.174912	[D5] Unit = 00000000, UnitExp = 0
+  32.174916	[D5] Exponent = 0
+  32.174924	[D2] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+  32.174943	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+  32.174948	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  32.174952	[D5] Unit = 00000000, UnitExp = 0
+  32.174955	[D5] Exponent = 0
+  32.174960	[D2] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+  32.174968	[D4] Entering libusb_get_report
+  32.245546	[D3] Report[get]: (4 bytes) => 20 64 0a 01
+  32.245581	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  32.245588	[D5] Unit = 00000000, UnitExp = 0
+  32.245593	[D5] Exponent = 0
+  32.245602	[D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x20, Offset: 0, Size: 8, Value: 100
+  32.245619	[D4] Entering libusb_get_report
+  32.312214	[D3] Report[get]: (3 bytes) => 21 ce 6d
+  32.312248	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  32.312255	[D5] Unit = 00001001, UnitExp = 0
+  32.312260	[D5] Exponent = 0
+  32.312269	[D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x21, Offset: 0, Size: 16, Value: 28110
+  32.312285	[D4] Entering libusb_get_report
+  32.378857	[D3] Report[get]: (3 bytes) => 82 2c 01
+  32.378891	[D5] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+  32.378898	[D5] Unit = 00001001, UnitExp = 0
+  32.378902	[D5] Exponent = 0
+  32.378911	[D2] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x82, Offset: 0, Size: 16, Value: 300
+  32.378928	[D4] Entering libusb_get_report
+  32.445722	[D3] Report[get]: (3 bytes) => 3f f0 00
+  32.445754	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  32.445761	[D5] Unit = 00f0d121, UnitExp = 6
+  32.445766	[D5] Exponent = -1
+  32.445774	[D2] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x3f, Offset: 0, Size: 16, Value: 24
+  32.445792	[D3] Report[buf]: (4 bytes) => 20 64 0a 01
+  32.445796	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  32.445800	[D5] Unit = 00f0d121, UnitExp = 6
+  32.445803	[D5] Exponent = -1
+  32.445810	[D2] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x20, Offset: 8, Size: 16, Value: 26.6
+  32.445816	[D5] cps_battvolt_fun: battery_scale = 1.000
+  32.445827	[D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+  32.445832	[D5] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+  32.445836	[D5] Unit = 00000000, UnitExp = 0
+  32.445840	[D5] Exponent = 0
+  32.445846	[D2] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+  32.445856	[D4] Entering libusb_get_report
+  32.507442	[D3] Report[get]: (2 bytes) => 25 00
+  32.507472	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  32.507479	[D5] Unit = 00000000, UnitExp = 0
+  32.507483	[D5] Exponent = 0
+  32.507524	[D2] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x25, Offset: 0, Size: 8, Value: 0
+  32.507540	[D4] Entering libusb_get_report
+  32.569587	[D3] Report[get]: (2 bytes) => 80 01
+  32.569620	[D5] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+  32.569627	[D5] Unit = 00000000, UnitExp = 0
+  32.569631	[D5] Exponent = 0
+  32.569639	[D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 1
+  32.569645	[D5] hu_find_infoval: found disabled (value: 1)
+  32.569658	[D4] Entering libusb_get_report
+  32.631521	[D3] Report[get]: (2 bytes) => 85 06
+  32.631554	[D5] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+  32.631562	[D5] Unit = 00000000, UnitExp = 0
+  32.631566	[D5] Exponent = 0
+  32.631574	[D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x85, Offset: 0, Size: 8, Value: 6
+  32.631580	[D5] hu_find_infoval: found No test initiated (value: 6)
+  32.631598	[D4] Entering libusb_get_report
+  32.707236	[D3] Report[get]: (3 bytes) => 3e c0 03
+  32.707266	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  32.707272	[D5] Unit = 0000d121, UnitExp = 7
+  32.707276	[D5] Exponent = 0
+  32.707283	[D2] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x3e, Offset: 0, Size: 16, Value: 960
+  32.707299	[D4] Entering libusb_get_report
+  32.774289	[D3] Report[get]: (3 bytes) => 87 ff ff
+  32.774322	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+  32.774330	[D5] Unit = 00001001, UnitExp = 0
+  32.774335	[D5] Exponent = 0
+  32.774343	[D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x87, Offset: 0, Size: 16, Value: -60
+  32.774359	[D4] Entering libusb_get_report
+  32.841295	[D3] Report[get]: (3 bytes) => 86 ff ff
+  32.841332	[D5] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+  32.841340	[D5] Unit = 00001001, UnitExp = 0
+  32.841345	[D5] Exponent = 0
+  32.841353	[D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x86, Offset: 0, Size: 16, Value: -60
+  32.841372	[D4] Entering libusb_get_report
+  32.842339	[D3] Report[get]: (3 bytes) => 1e 05 06
+  32.842375	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+  32.842383	[D5] Unit = 00000000, UnitExp = 0
+  32.842387	[D5] Exponent = 0
+  32.842395	[D2] Path: UPS.PowerSummary.CPSFirmwareVersion, Type: Feature, ReportID: 0x1e, Offset: 0, Size: 8, Value: 5
+  32.844462	[D4] Entering libusb_get_report
+  32.906617	[D3] Report[get]: (2 bytes) => 22 09
+  32.906650	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.906658	[D5] Unit = 00000000, UnitExp = 0
+  32.906662	[D5] Exponent = 0
+  32.906670	[D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 1
+  32.906675	[D5] hu_find_infoval: found online (value: 1)
+  32.906679	[D5] process_boolean_info: online
+  32.906686	[D3] Report[buf]: (2 bytes) => 22 09
+  32.906690	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.906694	[D5] Unit = 00000000, UnitExp = 0
+  32.906697	[D5] Exponent = 0
+  32.906702	[D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+  32.906706	[D5] hu_find_infoval: found !chrg (value: 0)
+  32.906709	[D5] process_boolean_info: !chrg
+  32.906714	[D3] Report[buf]: (2 bytes) => 22 09
+  32.906717	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.906721	[D5] Unit = 00000000, UnitExp = 0
+  32.906728	[D5] Exponent = 0
+  32.906732	[D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+  32.906736	[D5] hu_find_infoval: found !dischrg (value: 0)
+  32.906739	[D5] process_boolean_info: !dischrg
+  32.906743	[D3] Report[buf]: (2 bytes) => 22 09
+  32.906747	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.906750	[D5] Unit = 00000000, UnitExp = 0
+  32.906753	[D5] Exponent = 0
+  32.906757	[D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 0
+  32.906763	[D5] hu_find_infoval: found !lowbatt (value: 0)
+  32.906767	[D5] process_boolean_info: !lowbatt
+  32.906771	[D3] Report[buf]: (2 bytes) => 22 09
+  32.906774	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.906777	[D5] Unit = 00000000, UnitExp = 0
+  32.906780	[D5] Exponent = 0
+  32.906784	[D2] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x22, Offset: 3, Size: 1, Value: 1
+  32.906788	[D5] hu_find_infoval: found fullycharged (value: 1)
+  32.906791	[D5] process_boolean_info: fullycharged
+  32.906796	[D3] Report[buf]: (2 bytes) => 22 09
+  32.906800	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.906803	[D5] Unit = 00000000, UnitExp = 0
+  32.906806	[D5] Exponent = 0
+  32.906810	[D2] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x22, Offset: 4, Size: 1, Value: 0
+  32.906815	[D5] hu_find_infoval: found !timelimitexp (value: 0)
+  32.906818	[D5] process_boolean_info: !timelimitexp
+  32.906822	[D4] Entering libusb_get_report
+  32.968914	[D3] Report[get]: (2 bytes) => 28 00
+  32.968947	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.968954	[D5] Unit = 00000000, UnitExp = 0
+  32.968958	[D5] Exponent = 0
+  32.968966	[D2] Path: UPS.Output.Boost, Type: Feature, ReportID: 0x28, Offset: 1, Size: 1, Value: 0
+  32.968972	[D5] hu_find_infoval: found !boost (value: 0)
+  32.968976	[D5] process_boolean_info: !boost
+  32.968983	[D3] Report[buf]: (2 bytes) => 28 00
+  32.968987	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  32.968991	[D5] Unit = 00000000, UnitExp = 0
+  32.968994	[D5] Exponent = 0
+  32.968999	[D2] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x28, Offset: 0, Size: 1, Value: 0
+  32.969003	[D5] hu_find_infoval: found !overload (value: 0)
+  32.969006	[D5] process_boolean_info: !overload
+  32.969010	[D4] Entering libusb_get_report
+  33.035922	[D3] Report[get]: (3 bytes) => 88 e6 00
+  33.035956	[D5] PhyMax = 0, PhyMin = 0, LogMax = 240, LogMin = 220
+  33.035963	[D5] Unit = 00f0d121, UnitExp = 7
+  33.035967	[D5] Exponent = 0
+  33.035976	[D2] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x88, Offset: 0, Size: 16, Value: 230
+  33.035994	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+  33.035999	[D5] PhyMax = 0, PhyMin = 0, LogMax = 350, LogMin = 0
+  33.036003	[D5] Unit = 00f0d121, UnitExp = 7
+  33.036006	[D5] Exponent = 0
+  33.036012	[D2] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x23, Offset: 0, Size: 16, Value: 234
+  33.036020	[D3] Report[buf]: (3 bytes) => 83 a7 00
+  33.036025	[D5] PhyMax = 0, PhyMin = 0, LogMax = 175, LogMin = 167
+  33.036028	[D5] Unit = 00f0d121, UnitExp = 7
+  33.036035	[D5] Exponent = 0
+  33.036040	[D2] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x83, Offset: 0, Size: 16, Value: 167
+  33.036048	[D3] Report[buf]: (3 bytes) => 84 27 01
+  33.036052	[D5] PhyMax = 0, PhyMin = 0, LogMax = 295, LogMin = 287
+  33.036056	[D5] Unit = 00f0d121, UnitExp = 7
+  33.036059	[D5] Exponent = 0
+  33.036063	[D2] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x84, Offset: 0, Size: 16, Value: 295
+  33.036072	[D3] Report[buf]: (5 bytes) => 23 ea 00 ea 00
+  33.036076	[D5] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+  33.036080	[D5] Unit = 00f0d121, UnitExp = 7
+  33.036083	[D5] Exponent = 0
+  33.036087	[D2] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x23, Offset: 16, Size: 16, Value: 234
+  33.036110	[D5] send_to_all: SETINFO driver.state "quiet"

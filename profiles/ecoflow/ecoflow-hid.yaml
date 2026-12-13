@@ -1,0 +1,55 @@
+# EcoFlow portable power stations in UPS mode (River 3 Plus, Delta 3
+# Plus) on 3746:ffff, matched with the manufacturer string. One flat
+# PowerSummary with the standard usages; charge, the charge limits, AC
+# present and charging read as generic-pdc reads them.
+# - RunTimeToEmpty counts minutes but declares seconds. It is the time to
+#   an empty pack, not to the discharge limit set on the station, and
+#   reads tens of hours on mains (the station's own draw).
+# - The low-battery bit is not usable: it stays clear when the station
+#   reaches its discharge limit and switches the output off, and on some
+#   firmware it sets and clears every minute.
+#   Low battery comes from the charge and runtime thresholds instead.
+# - NeedReplacement sets when the station reaches its discharge limit,
+#   whatever the battery's health.
+# - Voltage reads the same whole number of volts at every charge.
+# - RemainingTimeLimit is a fixed figure per model, not a setting.
+# - Flow.[4].ConfigActivePower holds the pack's energy in Wh, not watts.
+# - The beeper control takes no writes and reads enabled whatever the
+#   station's setting is; some models have no beeper.
+schema: 1
+profile_version: 1
+id: ecoflow-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x3746
+      pid: [0xffff]
+    strings:
+      manufacturer: EcoFlow
+variables:
+  battery.runtime:
+    from:
+      - UPS.PowerSummary.RunTimeToEmpty
+    transform:
+      - scale: 60
+  battery.runtime.low:
+    remove: true
+  battery.voltage:
+    remove: true
+  ups.realpower.nominal:
+    remove: true
+  ups.beeper.status:
+    remove: true
+commands:
+  beeper.enable:
+    remove: true
+  beeper.disable:
+    remove: true
+  beeper.mute:
+    remove: true
+status:
+  low_battery:
+    remove: true
+  replace_battery:
+    remove: true

@@ -1,0 +1,38 @@
+rupsd-dump v1
+driver hid
+# imported from a NUT usbhid-ups debug log, see SOURCE.md
+usb 075d:0300
+bcdDevice 0x0001
+strings {"manufacturer":"-BMS-","product":"Smart-Battery"}
+DESC 270 bytes
+05 84 09 04 a1 01 09 24 a1 00 05 84 85 01 09 25 09 1f 75 04 95 02 15 00 25 0f b1 03 09 fd 79 01 75 08 95 01 15 00 26 ff 00 b1 03 09 fe 79 02 b1 23 09 ff 79 02 b1 23 05 85 09 89 b1 22 05 85 09 d1 09 8b 25 01 75 01 95 02 b1 a2 95 06 b1 83 05 85 09 2c 75 08 25 ff 95 01 b1 83 09 83 25 64 b1 82 09 67 b1 82 09 66 b1 83 09 68 75 20 55 00 15 00 27 ff ff ff 75 66 01 10 95 01 b1 83 05 84 09 40 67 21 d1 f0 00 55 05 75 10 95 01 27 ff ff 00 00 b1 83 09 30 95 01 b1 83 05 84 09 02 a1 02 05 85 09 d0 09 44 09 45 09 42 09 61 09 d1 09 69 65 00 55 00 25 01 75 01 95 07 b1 83 95 01 b1 a3 c0 05 84 09 57 85 09 75 20 15 ff 27 ff ff ff 7f 66 01 10 b1 82 09 56 85 0a b1 82 85 02 75 08 95 01 81 83 05 85 09 66 15 00 25 64 75 08 95 01 81 a3 09 68 66 01 10 55 00 75 20 95 01 15 00 27 ff ff ff 7f 81 83 85 06 75 08 95 20 81 83 c0 c0
+FEAT 01: 01 21 01 02 03 04 03 02 64 64 64 00 00 00 00 00 00 dd 00 31
+FEAT 09: 09 01 00 00 00
+FEAT 0a: 0a 01 01 00 00
+INPUT 02: 02 28 64 00 00 00 00
+NUT Feature 01 0 4 1 UPS.PowerSummary.PowerSummaryID
+NUT Feature 01 4 4 2 UPS.PowerSummary.FlowID
+NUT Feature 01 8 8 1 UPS.PowerSummary.iManufacturer
+NUT Feature 01 16 8 2 UPS.PowerSummary.iProduct
+NUT Feature 01 24 8 3 UPS.PowerSummary.iSerialNumber
+NUT Feature 01 32 8 4 UPS.PowerSummary.iDeviceChemistry
+NUT Feature 01 40 1 1 UPS.PowerSummary.BatteryPresent
+NUT Feature 01 41 1 1 UPS.PowerSummary.Rechargeable
+NUT Feature 01 48 8 2 UPS.PowerSummary.CapacityMode
+NUT Feature 01 56 8 100 UPS.PowerSummary.DesignCapacity
+NUT Feature 01 64 8 100 UPS.PowerSummary.FullChargeCapacity
+NUT Feature 01 72 8 100 UPS.PowerSummary.RemainingCapacity
+NUT Feature 01 80 32 0 UPS.PowerSummary.RunTimeToEmpty
+NUT Feature 01 112 16 0 UPS.PowerSummary.ConfigVoltage
+NUT Feature 01 128 16 2.21 UPS.PowerSummary.Voltage
+NUT Feature 01 144 1 1 UPS.PowerSummary.PresentStatus.ACPresent
+NUT Feature 01 145 1 0 UPS.PowerSummary.PresentStatus.Charging
+NUT Feature 01 146 1 0 UPS.PowerSummary.PresentStatus.Discharging
+NUT Feature 01 147 1 0 UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+NUT Feature 01 148 1 1 UPS.PowerSummary.PresentStatus.AtRateTimeToEmpty
+NUT Feature 01 149 1 1 UPS.PowerSummary.PresentStatus.BatteryPresent
+NUT Feature 01 150 1 0 UPS.PowerSummary.PresentStatus.AverageTimeToEmpty
+NUT Input 02 8 8 100 UPS.PowerSummary.RemainingCapacity
+NUT Input 02 16 32 0 UPS.PowerSummary.RunTimeToEmpty
+NUT Feature 09 0 32 1 UPS.PowerSummary.DelayBeforeShutdown
+NUT Feature 0a 0 32 257 UPS.PowerSummary.DelayBeforeStartup

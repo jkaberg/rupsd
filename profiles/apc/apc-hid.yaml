@@ -1,0 +1,59 @@
+# APC classic HID units on 051d:0002 (Back-UPS ES, XS, RS, BX, older
+# Smart-UPS). The family has no single layout: some keep load, power and
+# the transfer points under UPS.Output. Every list keeps generic-pdc's
+# paths first, so no layout loses a value it reads on generic-pdc.
+# Mapping only: no commands, no vendor usages.
+schema: 1
+profile_version: 1
+id: apc-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x051d
+      pid: [0x0002]
+# The XS 1400U (230 V) declares 75..140 for the input voltage and sends
+# 226 and 230. Widened to 0..600 V, above any mains a unit sees, so a
+# garbage reading still drops; the 8-bit nominal to its full 0..255. No
+# layout here gives these fields a physical range of their own. Layouts
+# without these fields at these reports are left as they are.
+hid:
+  descriptor_patches:
+    - path: UPS.Input.Voltage
+      report: 0x31
+      set:
+        logical_min: 0
+        logical_max: 600
+    - path: UPS.Input.ConfigVoltage
+      report: 0x30
+      set:
+        logical_min: 0
+        logical_max: 255
+# The 0..600 patch still admits 481..600; no mains a unit sees reaches
+# them. Inclusive bound on the scaled value: a read outside is no value.
+variables:
+  input.voltage:
+    valid:
+      min: 0
+      max: 480
+  # The ES 650Y and Smart-UPS 1000 layouts keep these under Output.
+  ups.load:
+    from:
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+      - UPS.Output.PercentLoad
+  ups.realpower.nominal:
+    from:
+      - UPS.PowerConverter.ConfigActivePower
+      - "UPS.Flow.[4].ConfigActivePower"
+      - UPS.Output.ConfigActivePower
+    refresh: once
+  input.transfer.low:
+    from:
+      - UPS.Input.LowVoltageTransfer
+      - UPS.Output.LowVoltageTransfer
+  input.transfer.high:
+    from:
+      - UPS.Input.HighVoltageTransfer
+      - UPS.Output.HighVoltageTransfer
+# Status flags stay generic-pdc's.

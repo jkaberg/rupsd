@@ -1,0 +1,194 @@
+# Delta RT and Amplon R single-phase units, 1 to 3 kVA (05dd:041b).
+# The layout uses standard usages in places generic-pdc does not look:
+# input under UPS.PowerSummary.Input and an unindexed
+# UPS.PowerConverter.Input, the transfer points under
+# UPS.PowerConverter.Output, the battery under UPS.BatterySystem, load,
+# real power and the delay timers under UPS.OutletSystem.Outlet, the
+# nameplate in a single UPS.Flow, and the boost, buck, overload and
+# fault bits under UPS.PowerConverter.PresentStatus. The values are sent
+# in their declared units; nothing is patched.
+# Every list keeps generic-pdc's paths first, so a value or flag it reads
+# today stays as it is. AC present, charging, discharging, low battery
+# and shutdown imminent sit in UPS.PowerSummary.PresentStatus, where
+# generic-pdc reads them.
+schema: 1
+profile_version: 1
+id: delta-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x05dd
+      pid: [0x041b]
+# Bounds are inclusive; a read outside them is no value. 480 V leaves
+# room for 380 and 415 V mains.
+variables:
+  input.voltage:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.Voltage
+      - "UPS.PowerConverter.Input.[1].Voltage"
+      - UPS.PowerSummary.Input.Voltage
+      - UPS.PowerConverter.Input.Voltage
+  input.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.ConfigVoltage
+      - "UPS.Flow.[1].ConfigVoltage"
+      - UPS.PowerSummary.Input.ConfigVoltage
+    refresh: once
+  # 0 Hz reads while the unit runs on battery.
+  input.frequency:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Input.Frequency
+      - "UPS.PowerConverter.Input.[1].Frequency"
+      - UPS.PowerConverter.Input.Frequency
+  input.transfer.low:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.LowVoltageTransfer
+      - UPS.PowerConverter.Output.LowVoltageTransfer
+  input.transfer.high:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.HighVoltageTransfer
+      - UPS.PowerConverter.Output.HighVoltageTransfer
+  # The one UPS.Flow collection holds the output nameplate.
+  output.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Output.ConfigVoltage
+      - "UPS.Flow.[4].ConfigVoltage"
+      - UPS.Flow.ConfigVoltage
+    refresh: once
+  output.frequency.nominal:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Output.ConfigFrequency
+      - "UPS.Flow.[4].ConfigFrequency"
+      - UPS.Flow.ConfigFrequency
+    refresh: once
+  # 48 or 72 V strings; a 72 V string floats near 82 V.
+  battery.voltage:
+    valid:
+      min: 0
+      max: 600
+    from:
+      - UPS.PowerSummary.Voltage
+      - UPS.Battery.Voltage
+      - UPS.BatterySystem.Battery.Voltage
+  battery.voltage.nominal:
+    valid:
+      min: 0
+      max: 600
+    from:
+      - UPS.PowerSummary.ConfigVoltage
+      - UPS.Battery.ConfigVoltage
+      - UPS.BatterySystem.Battery.ConfigVoltage
+    refresh: once
+  # Declared in kelvin; 0..60 °C after the offset.
+  battery.temperature:
+    valid:
+      min: 273.15
+      max: 333.15
+    from:
+      - UPS.BatterySystem.Temperature
+    transform:
+      - offset: -273.15
+  ups.load:
+    valid:
+      min: 0
+      max: 200
+    from:
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+      - UPS.OutletSystem.Outlet.PercentLoad
+  # Watts.
+  ups.realpower:
+    valid:
+      min: 0
+      max: 100000
+    from:
+      - UPS.PowerConverter.Output.ActivePower
+      - UPS.OutletSystem.Outlet.ActivePower
+  # Apparent power, VA.
+  ups.power.nominal:
+    valid:
+      min: 0
+      max: 100000
+    from:
+      - "UPS.Flow.[4].ConfigApparentPower"
+      - UPS.Flow.ConfigApparentPower
+    refresh: once
+  # The test control sits straight under UPS.BatterySystem, with the
+  # standard result codes.
+  ups.test.result:
+    from:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+      - UPS.BatterySystem.Test
+  # -1 means no timer running: no value rather than -1 seconds.
+  ups.timer.shutdown:
+    from:
+      - path: UPS.PowerSummary.DelayBeforeShutdown
+        invalid:
+          raw: [-1]
+      - path: UPS.OutletSystem.Outlet.DelayBeforeShutdown
+        invalid:
+          raw: [-1]
+  ups.timer.start:
+    from:
+      - path: UPS.PowerSummary.DelayBeforeStartup
+        invalid:
+          raw: [-1]
+      - path: UPS.OutletSystem.Outlet.DelayBeforeStartup
+        invalid:
+          raw: [-1]
+commands:
+  # Test: 1 quick test, 3 abort.
+  test.battery.start.quick:
+    write:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+      - UPS.BatterySystem.Test
+    value: 1
+  test.battery.stop:
+    write:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+      - UPS.BatterySystem.Test
+    value: 3
+status:
+  boost:
+    from:
+      - "UPS.PowerConverter.Input.[1].PresentStatus.Boost"
+      - UPS.PowerConverter.PresentStatus.Boost
+  buck:
+    from:
+      - "UPS.PowerConverter.Input.[1].PresentStatus.Buck"
+      - UPS.PowerConverter.PresentStatus.Buck
+  overload:
+    from:
+      - UPS.PowerSummary.PresentStatus.Overload
+      - UPS.PresentStatus.Overload
+      - UPS.PowerConverter.PresentStatus.Overload
+  internal_failure:
+    from:
+      - UPS.PowerSummary.PresentStatus.InternalFailure
+      - UPS.PresentStatus.InternalFailure
+      - UPS.PowerConverter.PresentStatus.InternalFailure

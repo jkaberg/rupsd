@@ -1,0 +1,89 @@
+name: Bug report
+description: Something in rupsd does not work as it should.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Wrong or missing values from your UPS? Use the **Device support** template instead, with a `rupsd dump`.
+
+        Before filing, please check [Troubleshooting](https://github.com/jkaberg/rupsd/blob/main/docs/TROUBLESHOOTING.md).
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Also tell us what you expected to happen.
+      placeholder: Tell us what you see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Configure ...
+        2. Unplug mains ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: input
+    id: rupsd-version
+    attributes:
+      label: rupsd version
+      description: Output of `rupsd --version`.
+      placeholder: rupsd 0.1.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: How rupsd runs
+      options:
+        - systemd
+        - Docker
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: ups
+    attributes:
+      label: UPS model and USB ID
+      description: The model and the `lsusb` line of the UPS.
+      placeholder: "PowerWalker VI 1200 SHL, 06da:ffff"
+    validations:
+      required: true
+
+  - type: textarea
+    id: config
+    attributes:
+      label: rupsd.yaml
+      description: Your config, with passwords, hosts and URLs removed.
+      render: yaml
+
+  - type: textarea
+    id: status
+    attributes:
+      label: rupsd status
+      description: Output of `rupsd status`.
+      render: shell
+
+  - type: textarea
+    id: relevant-log-output
+    attributes:
+      label: Relevant log output
+      description: |
+        Please paste **debug** logs from around the problem. Redact serial numbers and host names.
+        To turn on debug logging, see [Enable debug logging](https://github.com/jkaberg/rupsd/blob/main/docs/TROUBLESHOOTING.md#enable-debug-logging).
+
+        ⚠️ Issues without logs are closed automatically.
+      placeholder: |
+        Dec 13 12:00:00 host rupsd[1234]: ...
+      render: shell
+    validations:
+      required: true

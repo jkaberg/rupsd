@@ -1,0 +1,70 @@
+# 06da:ffff units with the 495-byte descriptor, strings PPC / Offline UPS
+# and bcdDevice 0x0003. Several models from more than one brand send the
+# same bytes, so nothing here names a model or its rating; a model
+# profile that extends this one is chosen by a pin.
+schema: 1
+profile_version: 1
+id: ppc-offline-ups
+extends: phoenixtec-ppc-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x06da
+      pid: [0xffff]
+    bcd_device: 0x0003
+    # SHA-256 of the raw report descriptor.
+    descriptor_sha256: "2199a4b38981297669691b6f0ce1b662bbfb72bdbd0173329520d144b46db733"
+    strings:
+      manufacturer: "PPC"
+      product: "Offline UPS"
+identity:
+  serial_is_garbage: true
+variables:
+  # UPS.Flow.[4].ConfigApparentPower reads a small number (2, 5) that is
+  # not the rating in VA; a model profile sets the nameplate value.
+  ups.power.nominal:
+    remove: true
+  # Seconds, common defaults; rupsd keeps the value on the host, nothing is
+  # written. Whether the device honours them is unverified.
+  ups.delay.shutdown:
+    host_only: true
+    fallback: 20
+  ups.delay.start:
+    host_only: true
+    fallback: 30
+  # Sealed lead-acid; the descriptor names its chemistry only as string
+  # index 5, which rupsd does not read.
+  battery.type:
+    value: lead_acid
+commands:
+  # AudibleAlarmControl: 1 disabled, 2 enabled, 3 muted.
+  beeper.enable:
+    write:
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 2
+  beeper.disable:
+    write:
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 1
+  # Mute silences a sounding alarm; with none the device stays enabled (2).
+  beeper.mute:
+    write:
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 3
+    readback: [3, 2]
+  # Battery.Test: 1 quick test, 3 abort.
+  test.battery.start.quick:
+    write:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    value: 1
+  # Never exercised on a unit; start and the beeper were.
+  test.battery.stop:
+    write:
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    value: 3

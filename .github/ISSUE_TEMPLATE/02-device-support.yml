@@ -1,0 +1,64 @@
+name: Device support
+description: Your UPS is not found, has no profile, or reads wrong or missing values.
+title: "[Device]: "
+labels: ["device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A dump of your UPS is what makes a profile possible. Thanks for taking the time.
+
+        See the [device coverage](https://github.com/jkaberg/rupsd/blob/main/docs/devices.md) list first: your UPS family may already be known.
+
+  - type: input
+    id: model
+    attributes:
+      label: UPS brand and model
+      placeholder: "APC Back-UPS BX2200MI"
+    validations:
+      required: true
+
+  - type: input
+    id: lsusb
+    attributes:
+      label: lsusb line
+      description: The line `lsusb` prints for the UPS.
+      placeholder: "Bus 001 Device 004: ID 051d:0002 American Power Conversion Uninterruptible Power Supply"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Not found, no profile, or which values are wrong or missing.
+    validations:
+      required: true
+
+  - type: textarea
+    id: truth
+    attributes:
+      label: What the UPS shows
+      description: |
+        What the UPS display or vendor software shows at the same time as the dump: input and output voltage, charge, load, runtime, on line or on battery.
+        This is how the profile's values get checked.
+    validations:
+      required: true
+
+  - type: textarea
+    id: dump
+    attributes:
+      label: Device dump
+      description: |
+        Run `rupsd dump --out ups.dump` (in Docker: `docker compose exec -T rupsd /rupsd dump > ups.dump`) and **attach the file** here by dragging it in.
+        Serial numbers are redacted by default.
+    validations:
+      required: true
+
+  - type: input
+    id: rupsd-version
+    attributes:
+      label: rupsd version
+      description: Output of `rupsd --version`.
+    validations:
+      required: true

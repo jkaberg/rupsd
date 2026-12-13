@@ -1,0 +1,101 @@
+# KSTAR UPS HI on 09d6:0001, matched with its own strings so other
+# models on the VID:PID run generic-pdc. A flat Power Device layout with
+# no vendor page: measurements sit directly under UPS, the capacities and
+# the AC, charging and discharging bits under UPS.PowerSummary without a
+# PresentStatus collection.
+schema: 1
+profile_version: 1
+id: kstar-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x09d6
+      pid: [0x0001]
+    strings:
+      manufacturer: KSTAR
+      product: UPS HI
+hid:
+  # Runtime is only in Input report 0x0f; the polled Feature 0x0f lacks
+  # it. Read the Input report beside it. Unverified that the unit answers
+  # GET_REPORT for it by type; if it sent the Feature bytes, runtime would
+  # read 272 s, too low (an early shutdown, never a late one).
+  input_reports: [0x0f]
+  descriptor_patches:
+    # Voltages on report 0x01 are sent in 0.1 V (2221 for 222.1 V) but
+    # declared with exponent 1 on the volt unit, which reads 0.002221 V.
+    # Exponent 6 gives 0.1 V. The first of the four is the input.
+    - path: UPS.Voltage
+      report: 0x01
+      set:
+        unit_exponent: 6
+    # Frequency is sent in 0.1 Hz (498 for 49.8 Hz) with exponent 1.
+    - path: UPS.Frequency
+      report: 0x01
+      set:
+        unit_exponent: -1
+# A read outside a bound is no value; bounds are inclusive.
+variables:
+  input.voltage:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Voltage
+  input.frequency:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Frequency
+  # RemainingCapacity and its limits are in capacity units (CapacityMode
+  # 1), with DesignCapacity and FullChargeCapacity both 1500 and a
+  # granularity of 15 (1 %): one unit is 1/15 %. The bound applies to the
+  # raw count, before the scale: 0..1500 is 0..100 %.
+  battery.charge:
+    from:
+      - UPS.PowerSummary.RemainingCapacity
+    valid:
+      min: 0
+      max: 1500
+    transform:
+      - scale: 0.06666666666666667
+      - round: 0
+  battery.charge.low:
+    from:
+      - UPS.PowerSummary.RemainingCapacityLimit
+    valid:
+      min: 0
+      max: 1500
+    transform:
+      - scale: 0.06666666666666667
+      - round: 0
+  battery.charge.warning:
+    from:
+      - UPS.PowerSummary.WarningCapacityLimit
+    valid:
+      min: 0
+      max: 1500
+    transform:
+      - scale: 0.06666666666666667
+      - round: 0
+# ACPresent, Charging and Discharging are plain PowerSummary bits here,
+# outside PresentStatus. ACPresent reads 1 on mains; the unit has not been
+# seen on battery, so on_battery as its inverse is the standard meaning,
+# unverified on this device. Nothing maps low battery or shutdown: the
+# bits under UPS on report 0x01 are not trusted (AwaitingPower reads 1
+# on mains).
+status:
+  on_line:
+    from:
+      - UPS.PowerSummary.ACPresent
+  on_battery:
+    from:
+      - path: UPS.PowerSummary.ACPresent
+        transform: [invert]
+  charging:
+    from:
+      - UPS.PowerSummary.Charging
+  discharging:
+    from:
+      - UPS.PowerSummary.Discharging

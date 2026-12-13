@@ -1,0 +1,34 @@
+# Family for the 06da:ffff units (several PowerWalker/BlueWalker/Phoenixtec
+# models share the VID:PID). Never matched; models extend it.
+schema: 1
+profile_version: 1
+id: phoenixtec-ppc-hid
+abstract: true
+driver: hid
+# Applied by VID:PID before the model is known (the device is still opening).
+pre_match:
+  # At least 50 ms between report reads.
+  hid.transport.pacing:
+    value: 50ms
+  # The unit drops off the bus 13.7 s after enumeration if unclaimed.
+  hid.claim_deadline:
+    value: 2s
+hid:
+  host:
+    # usbhid binding fights the userspace claim after every restart.
+    kernel_driver:
+      value: ignore
+    # A suspended unit drops off the bus.
+    autosuspend:
+      value: "off"
+identity:
+  serial_is_garbage: true
+variables:
+  ups.realpower:
+    # No measured power: ups.load (percent) times ups.realpower.nominal (W),
+    # over 100.
+    derive:
+      product:
+        - ups.load
+        - ups.realpower.nominal
+      scale: 0.01

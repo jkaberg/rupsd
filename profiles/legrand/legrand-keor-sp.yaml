@@ -1,0 +1,155 @@
+# Legrand Keor SP on 1cb0:0032, matched with its 825-byte descriptor so
+# a unit with another layout runs generic-pdc. The firmware sends volts
+# and hertz in tenths (2371 for 237.1 V, 500 for 50.0 Hz) but declares
+# unit exponent 1 on each, and declares several 16-bit fields with a
+# logical maximum of 255, so 2371 lies outside the range and reads as
+# no value. The patches widen those fields to 16 bits and set the
+# exponent the tenths need: 6 on volts (the volt unit carries 10^7), -1
+# on hertz. Mapping only: the status bits are the standard ones under
+# UPS.PowerSummary.PresentStatus, read as generic-pdc reads them.
+schema: 1
+profile_version: 1
+id: legrand-keor-sp
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x1cb0
+      pid: [0x0032]
+    # SHA-256 of the raw 825-byte report descriptor.
+    descriptor_sha256: "293bf813f571d7a49785cf73f4867138a15f51665f9609682d83f14f19649b54"
+hid:
+  descriptor_patches:
+    - path: UPS.PowerConverter.Input.Voltage
+      report: 0x18
+      set:
+        logical_max: 65535
+        unit_exponent: 6
+    - path: UPS.PowerConverter.Output.Voltage
+      report: 0x1b
+      set:
+        logical_max: 65535
+        unit_exponent: 6
+    # Declared 0..65535 already; only the exponent is wrong.
+    - path: UPS.PowerSummary.Input.Voltage
+      report: 0x31
+      set:
+        unit_exponent: 6
+    # A 12 V pack sends 136 (13.6 V) on mains, 121 on battery.
+    - path: UPS.BatterySystem.Battery.Voltage
+      report: 0x20
+      set:
+        unit_exponent: 6
+    - path: UPS.PowerConverter.Input.Frequency
+      report: 0x19
+      set:
+        logical_max: 65535
+        unit_exponent: -1
+    - path: UPS.PowerConverter.Output.Frequency
+      report: 0x1c
+      set:
+        logical_max: 65535
+        unit_exponent: -1
+    # Whole volts; the unit sends 280.
+    - path: UPS.PowerConverter.Output.HighVoltageTransfer
+      report: 0x09
+      set:
+        logical_max: 65535
+    # Whole watts, 16 bits wide; a load above 255 W would fall outside.
+    - path: UPS.PowerConverter.Output.ActivePower
+      report: 0x47
+      set:
+        logical_max: 65535
+# Bounds are inclusive and on the scaled value; a read outside them is no
+# value. The unit is a 230 V model whose high transfer point is 280 V.
+variables:
+  # Report 0x18 reads 0 V once the mains is lost. The 0x31 fallback was
+  # only seen read at start-up and may hold an old value.
+  input.voltage:
+    valid:
+      min: 0
+      max: 300
+    from:
+      - UPS.PowerConverter.Input.Voltage
+      - UPS.PowerSummary.Input.Voltage
+  input.voltage.nominal:
+    valid:
+      min: 0
+      max: 300
+    from:
+      - UPS.PowerSummary.Input.ConfigVoltage
+    refresh: once
+  input.frequency:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.PowerConverter.Input.Frequency
+  # The transfer points sit under the converter's output.
+  input.transfer.low:
+    valid:
+      min: 0
+      max: 300
+    from:
+      - UPS.PowerConverter.Output.LowVoltageTransfer
+  input.transfer.high:
+    valid:
+      min: 0
+      max: 300
+    from:
+      - UPS.PowerConverter.Output.HighVoltageTransfer
+  output.voltage:
+    valid:
+      min: 0
+      max: 300
+  output.frequency:
+    valid:
+      min: 0
+      max: 100
+  # The one UPS.Flow collection holds the nameplate: 230 V, 50 Hz, 800 VA.
+  output.voltage.nominal:
+    valid:
+      min: 0
+      max: 300
+    from:
+      - UPS.Flow.ConfigVoltage
+    refresh: once
+  output.frequency.nominal:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Flow.ConfigFrequency
+    refresh: once
+  ups.power.nominal:
+    valid:
+      min: 0
+      max: 100000
+    from:
+      - UPS.Flow.ConfigApparentPower
+    refresh: once
+  # 12 V and 24 V packs; a read above 60 V is no value.
+  battery.voltage:
+    valid:
+      min: 0
+      max: 60
+    from:
+      - UPS.BatterySystem.Battery.Voltage
+  battery.voltage.nominal:
+    valid:
+      min: 0
+      max: 60
+    from:
+      - UPS.BatterySystem.Battery.ConfigVoltage
+    refresh: once
+  # Percent of the rated load.
+  ups.load:
+    valid:
+      min: 0
+      max: 200
+    from:
+      - UPS.OutletSystem.Outlet.PercentLoad
+  # Output current is declared in tens of amps; the unit sent 2 at 67 W,
+  # which fits neither that nor tenths of an amp well enough to trust.
+  output.current:
+    remove: true

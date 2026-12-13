@@ -1,0 +1,15 @@
+# Minuteman units on 05dd:a011 run the Tripp Lite firmware layout. 05dd
+# is shared by other products, so the match also needs both strings.
+schema: 1
+profile_version: 1
+id: minuteman-hid
+extends: tripplite-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x05dd
+      pid: [0xa011]
+    strings:
+      manufacturer: "Minuteman"
+      product: "MINUTEMAN UPS"

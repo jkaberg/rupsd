@@ -1,0 +1,16 @@
+# The RS 1200S by its full product string: apc-hid plus the model name.
+schema: 1
+profile_version: 1
+id: apc-rs-1200s
+extends: apc-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x051d
+      pid: [0x0002]
+    strings:
+      # The full product string, firmware versions included.
+      product: "APC RS 1200S FW:943.c6 .A USB FW:c6"
+identity:
+  model_name: "APC RS 1200S"

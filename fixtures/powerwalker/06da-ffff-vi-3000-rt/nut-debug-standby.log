@@ -1,0 +1,673 @@
+Network UPS Tools - Generic HID driver 0.49 (2.8.0.1)
+USB communication driver (libusb 1.0) 0.45
+   0.000000     [D3] do_global_args: var='maxretry' val='3'
+   0.000061     [D3] main_arg: var='driver' val='usbhid-ups'
+   0.000066     [D3] main_arg: var='port' val='auto'
+   0.000118     [D1] Network UPS Tools version 2.8.0.1 configured with flags: --build=x86_64-linux-gnu --prefix=/usr --includedir=${prefix}/include --mandir=${prefix}/share/man --infodir=${prefix}/share/info --sysconfdir=/etc --localstatedir=/var --disable-option-checking --disable-silent-rules --libdir=${prefix}/lib/x86_64-linux-gnu --runstatedir=/run --disable-maintainer-mode --disable-dependency-tracking --prefix= --sysconfdir=/etc/nut --includedir=/usr/include --mandir=/usr/share/man --libdir=${prefix}/lib/x86_64-linux-gnu --libexecdir=/usr/libexec --with-ssl --with-nss --with-cgi --with-dev --enable-static --with-statepath=/run/nut --with-altpidpath=/run/nut --with-drvpath=/lib/nut --with-cgipath=/usr/lib/cgi-bin/nut --with-htmlpath=/usr/share/nut/www --with-pidpath=/run/nut --datadir=/usr/share/nut --with-pkgconfig-dir=/usr/lib/x86_64-linux-gnu/pkgconfig --with-user=nut --with-group=nut --with-udev-dir=/lib/udev --with-systemdsystemunitdir=/lib/systemd/system --with-systemdshutdowndir=/lib/systemd/system-shutdown --wi
+   0.000126     [D1] debug level is '4'
+   0.000825     [D1] Succeeded to become_user(nut): now UID=105 GID=111
+   0.000841     [D2] Initializing an USB-connected UPS with library libusb-1.0.26 (API: 0x1000109) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.45')
+   0.000845     [D1] upsdrv_initups (non-SHUT)...
+   0.005527     [D2] Checking device 1 of 9 (045B/0210)
+   0.100949     [D2] - VendorID: 045b
+   0.100958     [D2] - ProductID: 0210
+   0.100962     [D2] - Manufacturer: unknown
+   0.100965     [D2] - Product: unknown
+   0.100968     [D2] - Serial Number: unknown
+   0.100971     [D2] - Bus: 002
+   0.100975     [D2] - Device: 003
+   0.100992     [D2] - Device release number: 0100
+   0.101010     [D2] Trying to match device
+   0.101018     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.101034     [D2] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+   0.101042     [D2] Device does not match - skipping
+   0.127722     [D2] Checking device 2 of 9 (0BDA/0306)
+   0.153154     [D2] - VendorID: 0bda
+   0.153181     [D2] - ProductID: 0306
+   0.153191     [D2] - Manufacturer: Realtek
+   0.153200     [D2] - Product: USB3.0 Card Reader
+   0.153210     [D2] - Serial Number: REDACTEDXXXX
+   0.153222     [D2] - Bus: 002
+   0.153234     [D2] - Device: 004
+   0.153245     [D2] - Device release number: 0118
+   0.153256     [D2] Trying to match device
+   0.153270     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.153289     [D2] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+   0.153303     [D2] Device does not match - skipping
+   0.153329     [D2] Checking device 3 of 9 (045B/0210)
+   0.153380     [D2] - VendorID: 045b
+   0.153392     [D2] - ProductID: 0210
+   0.153402     [D2] - Manufacturer: unknown
+   0.153411     [D2] - Product: unknown
+   0.153424     [D2] - Serial Number: unknown
+   0.153441     [D2] - Bus: 002
+   0.153459     [D2] - Device: 002
+   0.153472     [D2] - Device release number: 0100
+   0.153484     [D2] Trying to match device
+   0.153498     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.153513     [D2] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+   0.153533     [D2] Device does not match - skipping
+   0.153560     [D2] Checking device 4 of 9 (1D6B/0003)
+   0.153860     [D2] - VendorID: 1d6b
+   0.153883     [D2] - ProductID: 0003
+   0.153893     [D2] - Manufacturer: Linux 6.0.0-6-amd64 xhci-hcd
+   0.153902     [D2] - Product: xHCI Host Controller
+   0.153912     [D2] - Serial Number: 0000:00:14.0
+   0.153923     [D2] - Bus: 002
+   0.153934     [D2] - Device: 001
+   0.153945     [D2] - Device release number: 0600
+   0.153956     [D2] Trying to match device
+   0.153970     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.153985     [D2] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+   0.153998     [D2] Device does not match - skipping
+   0.154025     [D2] Checking device 5 of 9 (045B/0209)
+   0.268307     [D2] - VendorID: 045b
+   0.268333     [D2] - ProductID: 0209
+   0.268343     [D2] - Manufacturer: unknown
+   0.268352     [D2] - Product: unknown
+   0.268362     [D2] - Serial Number: unknown
+   0.268373     [D2] - Bus: 001
+   0.268385     [D2] - Device: 002
+   0.268397     [D2] - Device release number: 0100
+   0.268408     [D2] Trying to match device
+   0.268422     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.268443     [D2] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+   0.268456     [D2] Device does not match - skipping
+   0.307717     [D2] Checking device 6 of 9 (06DA/FFFF)
+   0.309774     [D2] - VendorID: 06da
+   0.309801     [D2] - ProductID: ffff
+   0.309811     [D2] - Manufacturer: PPC
+   0.309821     [D2] - Product: HID UPS
+   0.309830     [D2] - Serial Number: REDACTEDXXXX
+   0.309842     [D2] - Bus: 001
+   0.309857     [D2] - Device: 107
+   0.309869     [D2] - Device release number: 0014
+   0.309880     [D2] Trying to match device
+   0.309898     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.309916     [D3] match_function_regex: matching a device...
+   0.309930     [D2] Device matches
+   0.309942     [D2] Reading first configuration descriptor
+   0.309965     [D3] libusb_kernel_driver_active() returned 1 (driver active)
+   0.309976     [D2] successfully set kernel driver auto-detach flag
+   0.310592     [D2] Claimed interface 0 successfully
+   0.310620     [D3] nut_usb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+   0.310897     [D2] Retrieved HID descriptor (expected 9, got 9)
+   0.310932     [D3] HID descriptor, method 1: (9 bytes) => 09 21 11 01 00 01 22 55 05
+   0.310950     [D3] HID descriptor length (method 1) 1365
+   0.310964     [D4] i=0, extra[i]=09, extra[i+1]=21
+   0.310982     [D3] HID descriptor, method 2: (9 bytes) => 09 21 11 01 00 01 22 55 05
+   0.310998     [D3] HID descriptor length (method 2) 1365
+   0.311010     [D2] HID descriptor length 1365
+   0.318282     [D2] Report Descriptor size = 1365
+   0.318293     [D3] Report Descriptor: (1365 bytes) => 05 84 09 04 a1 01 09 10 a1 00 09 12 a1
+   0.318300     [D3]  00 09 13 85 20 75 08 95 01 15 00 26 ff 00 65 00 55 00 b1 03 06 ff ff 09 90
+   0.318306     [D3]  85 21 b1 82 05 84 09 02 a1 02 09 60 85 27 75 08 26 ff 00 65 00 b1 83 09 60
+   0.318312     [D3]  81 83 06 ff ff 09 74 b1 83 09 74 81 83 c0 05 84 09 58 85 24 b1 82 06 ff ff
+   0.318318     [D3]  09 e3 85 e3 b1 82 09 45 85 25 75 20 27 ff ff ff 7f 66 01 10 b1 82 c0 05 84
+   0.318325     [D3]  09 11 85 20 75 08 26 ff 00 65 00 b1 03 09 14 a1 00 09 15 b1 03 06 ff ff 09
+   0.318331     [D3]  94 85 26 b1 83 05 84 09 02 a1 02 06 ff ff 09 79 85 27 b1 83 09 79 81 83 05
+   0.318337     [D3]  84 09 62 b1 83 09 62 81 83 09 6d b1 83 09 6d 81 83 c0 c0 c0 05 84 09 1e a1
+   0.318344     [D3]  81 09 42 85 14 66 01 f0 b1 83 09 40 85 15 67 21 d1 f0 00 55 07 b1 83 09 1f
+   0.318349     [D3]  85 0b 65 00 55 00 b1 03 c0 09 1e a1 84 09 44 85 74 75 10 27 ff ff 00 00 66
+   0.318356     [D3]  21 d1 55 07 b1 83 09 43 66 21 d1 b1 83 09 42 85 36 75 08 26 ff 00 66 01 f0
+   0.318362     [D3]  55 00 b1 82 09 45 85 16 65 00 b1 83 09 40 85 72 67 21 d1 f0 00 55 07 b1 82
+   0.318369     [D3]  09 1f 85 0b 65 00 55 00 b1 03 c0 09 18 a1 00 09 20 a1 81 09 1f 85 80 b1 03
+   0.318375     [D3]  09 21 b1 03 09 02 a1 02 09 6c 85 81 b1 03 c0 c0 09 20 a1 82 09 57 85 8d 75
+   0.318381     [D3]  20 15 ff 27 ff ff ff 7f 66 01 10 b1 82 09 56 85 90 b1 82 09 1f 85 80 75 08
+   0.318388     [D3]  15 00 26 ff 00 65 00 b1 03 09 21 b1 03 09 02 a1 02 09 6c 85 81 b1 03 09 6b
+   0.318393     [D3]  85 82 b1 83 09 6b 81 83 c0 06 ff ff 09 5d 85 87 75 20 27 ff ff ff 7f 66 01
+   0.318404     [D3]  10 b1 82 09 5e 85 8a b1 82 c0 05 84 09 20 a1 83 09 57 85 8e 15 ff b1 82 09
+   0.318417     [D3]  56 85 91 b1 82 09 1f 85 80 75 08 15 00 26 ff 00 65 00 b1 03 09 21 b1 03 09
+   0.318426     [D3]  02 a1 02 09 6c 85 81 b1 03 09 6b 85 82 b1 83 09 6b 81 83 c0 06 ff ff 09 5d
+   0.318433     [D3]  85 88 75 20 27 ff ff ff 7f 66 01 10 b1 82 09 5e 85 8b b1 82 c0 06 ff ff 09
+   0.318439     [D3]  c0 85 c0 75 08 26 ff 00 65 00 b1 82 05 84 09 19 85 80 b1 03 c0 09 16 a1 00
+   0.318445     [D3]  06 ff ff 09 41 85 4a b1 03 05 84 09 1a a1 81 06 ff ff 09 43 85 73 b1 82 09
+   0.318452     [D3]  94 85 c1 b1 82 05 84 09 1f 85 30 b1 03 09 32 85 31 75 10 27 ff ff 00 00 66
+   0.318464     [D3]  01 f0 55 0f b1 83 09 1b 85 30 75 08 26 ff 00 65 00 55 00 b1 03 09 02 a1 02
+   0.318471     [D3]  09 6e 85 2d b1 83 09 6e 81 83 09 6f b1 83 09 6f 81 83 09 64 85 32 b1 83 09
+   0.318478     [D3]  64 81 83 09 63 b1 83 09 63 81 83 06 ff ff 09 78 b1 83 09 78 81 83 c0 05 84
+   0.318484     [D3]  09 30 85 31 75 10 27 ff ff 00 00 67 21 d1 f0 00 55 07 b1 83 c0 05 84 09 1a
+   0.318490     [D3]  a1 83 06 ff ff 09 46 85 39 75 08 26 ff 00 65 00 55 00 b1 82 05 84 09 1f 85
+   0.318497     [D3]  30 b1 03 09 1b b1 03 09 02 a1 02 09 6d 85 3b b1 83 09 6d 81 83 c0 06 ff ff
+   0.318504     [D3]  09 47 85 3a b1 82 c0 09 14 a1 00 09 15 85 40 b1 03 05 84 09 02 a1 02 09 6d
+   0.318510     [D3]  85 41 b1 83 09 6d 81 83 06 ff ff 09 74 85 3e b1 83 09 74 81 83 09 75 b1 83
+   0.318516     [D3]  09 75 81 83 c0 c0 05 84 09 1c a1 00 09 34 85 42 75 10 27 ff ff 00 00 66 21
+   0.318523     [D3]  d1 55 07 b1 83 09 33 66 21 d1 b1 83 09 1f 85 40 75 08 26 ff 00 65 00 55 00
+   0.318529     [D3]  b1 03 05 84 09 32 85 42 75 10 27 ff ff 00 00 66 01 f0 55 0f b1 83 06 ff ff
+   0.318536     [D3]  09 53 85 4d 67 21 d1 f0 00 55 07 b1 82 05 84 09 54 85 48 b1 82 06 ff ff 09
+   0.318542     [D3]  50 85 4e b1 82 05 84 09 53 85 47 b1 82 09 1d 85 40 75 08 26 ff 00 65 00 55
+   0.318549     [D3]  00 b1 03 05 84 09 02 a1 02 06 ff ff 09 4a 85 49 65 00 b1 83 09 4a 81 83 c0
+   0.318555     [D3]  05 84 09 30 85 42 75 10 27 ff ff 00 00 67 21 d1 f0 00 55 07 b1 83 c0 09 17
+   0.318561     [D3]  85 40 75 08 26 ff 00 65 00 55 00 b1 03 c0 09 24 a1 00 09 5a 85 13 b1 82 05
+   0.318568     [D3]  85 09 8d 85 0c b1 03 09 2c b1 03 05 84 09 40 85 0d 67 21 d1 f0 00 55 07 b1
+   0.318575     [D3]  03 06 ff ff 09 95 85 0b 65 00 55 00 b1 03 05 84 09 57 85 09 75 20 15 ff 27
+   0.318582     [D3]  ff ff ff 7f 66 01 10 b1 82 09 56 85 0a b1 82 05 85 09 83 85 0c 75 08 15 00
+   0.318589     [D3]  26 ff 00 65 00 b1 03 05 84 09 1f 85 0b 65 00 b1 03 05 85 09 67 85 0c 65 00
+   0.318595     [D3]  b1 03 09 89 85 10 65 00 b1 03 05 84 09 fd b1 03 06 ff ff 09 f0 b1 03 05 84
+   0.318601     [D3]  09 fe b1 03 05 84 09 ff b1 03 06 ff ff 09 f1 b1 03 09 f2 b1 03 09 e2 85 e2
+   0.318608     [D3]  b1 83 05 84 09 35 85 07 65 00 b1 83 09 25 85 0b 65 00 b1 03 06 ff ff 09 94
+   0.318614     [D3]  85 e1 65 00 b1 83 05 84 09 02 a1 02 05 85 09 d0 85 01 b1 83 09 42 b1 83 09
+   0.318620     [D3]  44 b1 83 09 45 85 01 b1 83 06 ff ff 85 03 09 77 b1 83 09 77 81 83 05 84 09
+   0.318626     [D3]  61 85 01 b1 83 09 62 85 02 b1 83 09 62 81 83 05 85 09 4b b1 83 09 4b 81 83
+   0.318633     [D3]  05 84 09 65 b1 83 09 65 81 83 09 67 85 03 b1 83 09 67 81 83 c0 05 85 09 66
+   0.318640     [D3]  85 06 65 00 b1 83 05 85 09 68 85 06 75 20 27 ff ff ff 7f 66 01 10 b1 83 05
+   0.318646     [D3]  84 09 36 85 07 75 10 27 ff ff 00 00 67 01 00 01 00 55 0f b1 83 09 30 67 21
+   0.318652     [D3]  d1 f0 00 55 06 b1 83 c0 06 ff ff 09 10 a1 81 09 f0 85 f0 75 08 95 27 15 00
+   0.318659     [D3]  26 ff 00 65 00 55 00 b1 82 09 f1 85 f1 95 04 b1 82 09 ff 85 ff 95 01 b1 82
+   0.318663     [D3]  c0 c0
+   0.318735     Using subdriver: Phoenixtec/Liebert HID 0.41
+   0.318739     [D1] 136 HID objects found
+   0.318744     [D4] Entering libusb_get_report
+   0.318903     [D3] Report[get]: (4 bytes) => 20 01 01 01
+   0.318912     [D1] Path: UPS.BatterySystem.Battery.BatteryID, Type: Feature, ReportID: 0x20, Offset: 0, Size: 8, Value: 1
+   0.318916     [D4] Entering libusb_get_report
+   0.319065     [D3] Report[get]: (2 bytes) => 21 06
+   0.319072     [D1] Path: UPS.BatterySystem.Battery.ffff0090, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 6
+   0.319075     [D4] Entering libusb_get_report
+   0.319235     [D3] Report[get]: (6 bytes) => 27 01 00 01 00 01
+   0.319254     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.Present, Type: Feature, ReportID: 0x27, Offset: 0, Size: 8, Value: 1
+   0.319259     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.319263     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.Present, Type: Input, ReportID: 0x27, Offset: 0, Size: 8, Value: 1
+   0.319268     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.319274     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.ffff0074, Type: Feature, ReportID: 0x27, Offset: 8, Size: 8, Value: 0
+   0.319278     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.319283     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.ffff0074, Type: Input, ReportID: 0x27, Offset: 8, Size: 8, Value: 0
+   0.319287     [D4] Entering libusb_get_report
+   0.319437     [D3] Report[get]: (2 bytes) => 24 06
+   0.319443     [D1] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x24, Offset: 0, Size: 8, Value: 6
+   0.319447     [D4] Entering libusb_get_report
+   0.319699     [D3] Report[get]: (2 bytes) => e3 00
+   0.319712     [D1] Path: UPS.BatterySystem.Battery.ffff00e3, Type: Feature, ReportID: 0xe3, Offset: 0, Size: 8, Value: 0
+   0.319717     [D4] Entering libusb_get_report
+   0.319886     [D3] Report[get]: (5 bytes) => 25 00 ea 24 00
+   0.319899     [D1] Path: UPS.BatterySystem.Battery.ffff0045, Type: Feature, ReportID: 0x25, Offset: 0, Size: 32, Value: 2.4192e+06
+   0.319904     [D3] Report[buf]: (4 bytes) => 20 01 01 01
+   0.319908     [D1] Path: UPS.BatterySystem.BatterySystemID, Type: Feature, ReportID: 0x20, Offset: 8, Size: 8, Value: 1
+   0.319913     [D3] Report[buf]: (4 bytes) => 20 01 01 01
+   0.319919     [D1] Path: UPS.BatterySystem.Charger.ChargerID, Type: Feature, ReportID: 0x20, Offset: 16, Size: 8, Value: 1
+   0.319923     [D4] Entering libusb_get_report
+   0.320088     [D3] Report[get]: (2 bytes) => 26 03
+   0.320100     [D1] Path: UPS.BatterySystem.Charger.ffff0094, Type: Feature, ReportID: 0x26, Offset: 0, Size: 8, Value: 3
+   0.320105     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.320110     [D1] Path: UPS.BatterySystem.Charger.PresentStatus.ffff0079, Type: Feature, ReportID: 0x27, Offset: 16, Size: 8, Value: 1
+   0.320115     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.320120     [D1] Path: UPS.BatterySystem.Charger.PresentStatus.ffff0079, Type: Input, ReportID: 0x27, Offset: 16, Size: 8, Value: 1
+   0.320125     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.320130     [D1] Path: UPS.BatterySystem.Charger.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x27, Offset: 24, Size: 8, Value: 0
+   0.320135     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.320140     [D1] Path: UPS.BatterySystem.Charger.PresentStatus.InternalFailure, Type: Input, ReportID: 0x27, Offset: 24, Size: 8, Value: 0
+   0.320145     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.320150     [D1] Path: UPS.BatterySystem.Charger.PresentStatus.Used, Type: Feature, ReportID: 0x27, Offset: 32, Size: 8, Value: 1
+   0.320156     [D3] Report[buf]: (6 bytes) => 27 01 00 01 00 01
+   0.320161     [D1] Path: UPS.BatterySystem.Charger.PresentStatus.Used, Type: Input, ReportID: 0x27, Offset: 32, Size: 8, Value: 1
+   0.320165     [D4] Entering libusb_get_report
+   0.320304     [D3] Report[get]: (2 bytes) => 14 32
+   0.320317     [D1] Path: UPS.Flow.[1].ConfigFrequency, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 50
+   0.320323     [D4] Entering libusb_get_report
+   0.320458     [D3] Report[get]: (2 bytes) => 15 e6
+   0.320471     [D1] Path: UPS.Flow.[1].ConfigVoltage, Type: Feature, ReportID: 0x15, Offset: 0, Size: 8, Value: 230
+   0.320475     [D4] Entering libusb_get_report
+   0.320658     [D3] Report[get]: (6 bytes) => 0b 01 04 00 04 01
+   0.320669     [D1] Path: UPS.Flow.[1].FlowID, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 8, Value: 1
+   0.320673     [D4] Entering libusb_get_report
+   0.320877     [D3] Report[get]: (5 bytes) => 74 8c 0a b8 0b
+   0.320885     [D1] Path: UPS.Flow.[4].ConfigActivePower, Type: Feature, ReportID: 0x74, Offset: 0, Size: 16, Value: 2700
+   0.320889     [D3] Report[buf]: (5 bytes) => 74 8c 0a b8 0b
+   0.320894     [D1] Path: UPS.Flow.[4].ConfigApparentPower, Type: Feature, ReportID: 0x74, Offset: 16, Size: 16, Value: 3000
+   0.320899     [D4] Entering libusb_get_report
+   0.321043     [D3] Report[get]: (2 bytes) => 36 32
+   0.321049     [D1] Path: UPS.Flow.[4].ConfigFrequency, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 50
+   0.321052     [D4] Entering libusb_get_report
+   0.321168     [D3] Report[get]: (2 bytes) => 16 6e
+   0.321174     [D1] Path: UPS.Flow.[4].ConfigPercentLoad, Type: Feature, ReportID: 0x16, Offset: 0, Size: 8, Value: 110
+   0.321177     [D4] Entering libusb_get_report
+   0.321346     [D3] Report[get]: (2 bytes) => 72 e6
+   0.321351     [D1] Path: UPS.Flow.[4].ConfigVoltage, Type: Feature, ReportID: 0x72, Offset: 0, Size: 8, Value: 230
+   0.321356     [D3] Report[buf]: (6 bytes) => 0b 01 04 00 04 01
+   0.321360     [D1] Path: UPS.Flow.[4].FlowID, Type: Feature, ReportID: 0x0b, Offset: 8, Size: 8, Value: 4
+   0.321365     [D4] Entering libusb_get_report
+   0.321591     [D3] Report[get]: (8 bytes) => 80 04 00 04 01 04 02 01
+   0.321599     [D1] Path: UPS.OutletSystem.Outlet.[1].FlowID, Type: Feature, ReportID: 0x80, Offset: 0, Size: 8, Value: 4
+   0.321603     [D3] Report[buf]: (8 bytes) => 80 04 00 04 01 04 02 01
+   0.321609     [D1] Path: UPS.OutletSystem.Outlet.[1].OutletID, Type: Feature, ReportID: 0x80, Offset: 8, Size: 8, Value: 0
+   0.321612     [D4] Entering libusb_get_report
+   0.321865     [D3] Report[get]: (4 bytes) => 81 00 01 01
+   0.321885     [D1] Path: UPS.OutletSystem.Outlet.[1].PresentStatus.Switchable, Type: Feature, ReportID: 0x81, Offset: 0, Size: 8, Value: 0
+   0.321888     [D4] Entering libusb_get_report
+   0.322146     [D3] Report[get]: (5 bytes) => 8d ff ff ff ff
+   0.322169     [D1] Path: UPS.OutletSystem.Outlet.[2].DelayBeforeShutdown, Type: Feature, ReportID: 0x8d, Offset: 0, Size: 32, Value: -1
+   0.322174     [D4] Entering libusb_get_report
+   0.322406     [D3] Report[get]: (5 bytes) => 90 ff ff ff ff
+   0.322417     [D1] Path: UPS.OutletSystem.Outlet.[2].DelayBeforeStartup, Type: Feature, ReportID: 0x90, Offset: 0, Size: 32, Value: -1
+   0.322423     [D3] Report[buf]: (8 bytes) => 80 04 00 04 01 04 02 01
+   0.322428     [D1] Path: UPS.OutletSystem.Outlet.[2].FlowID, Type: Feature, ReportID: 0x80, Offset: 16, Size: 8, Value: 4
+   0.322434     [D3] Report[buf]: (8 bytes) => 80 04 00 04 01 04 02 01
+   0.322439     [D1] Path: UPS.OutletSystem.Outlet.[2].OutletID, Type: Feature, ReportID: 0x80, Offset: 24, Size: 8, Value: 1
+   0.322443     [D3] Report[buf]: (4 bytes) => 81 00 01 01
+   0.322448     [D1] Path: UPS.OutletSystem.Outlet.[2].PresentStatus.Switchable, Type: Feature, ReportID: 0x81, Offset: 8, Size: 8, Value: 1
+   0.322452     [D4] Entering libusb_get_report
+   0.322650     [D3] Report[get]: (3 bytes) => 82 00 00
+   0.322658     [D1] Path: UPS.OutletSystem.Outlet.[2].PresentStatus.SwitchOn/Off, Type: Feature, ReportID: 0x82, Offset: 0, Size: 8, Value: 0
+   0.322663     [D3] Report[buf]: (3 bytes) => 82 00 00
+   0.322668     [D1] Path: UPS.OutletSystem.Outlet.[2].PresentStatus.SwitchOn/Off, Type: Input, ReportID: 0x82, Offset: 0, Size: 8, Value: 0
+   0.322672     [D4] Entering libusb_get_report
+   0.322875     [D3] Report[get]: (5 bytes) => 87 ff ff ff ff
+   0.322884     [D1] Path: UPS.OutletSystem.Outlet.[2].ffff005d, Type: Feature, ReportID: 0x87, Offset: 0, Size: 32, Value: 2.14748e+09
+   0.322889     [D4] Entering libusb_get_report
+   0.323093     [D3] Report[get]: (5 bytes) => 8a 03 00 00 00
+   0.323101     [D1] Path: UPS.OutletSystem.Outlet.[2].ffff005e, Type: Feature, ReportID: 0x8a, Offset: 0, Size: 32, Value: 3
+   0.323104     [D4] Entering libusb_get_report
+   0.323305     [D3] Report[get]: (5 bytes) => 8e ff ff ff ff
+   0.323312     [D1] Path: UPS.OutletSystem.Outlet.[3].DelayBeforeShutdown, Type: Feature, ReportID: 0x8e, Offset: 0, Size: 32, Value: -1
+   0.323316     [D4] Entering libusb_get_report
+   0.323521     [D3] Report[get]: (5 bytes) => 91 ff ff ff ff
+   0.323528     [D1] Path: UPS.OutletSystem.Outlet.[3].DelayBeforeStartup, Type: Feature, ReportID: 0x91, Offset: 0, Size: 32, Value: -1
+   0.323534     [D3] Report[buf]: (8 bytes) => 80 04 00 04 01 04 02 01
+   0.323539     [D1] Path: UPS.OutletSystem.Outlet.[3].FlowID, Type: Feature, ReportID: 0x80, Offset: 32, Size: 8, Value: 4
+   0.323544     [D3] Report[buf]: (8 bytes) => 80 04 00 04 01 04 02 01
+   0.323549     [D1] Path: UPS.OutletSystem.Outlet.[3].OutletID, Type: Feature, ReportID: 0x80, Offset: 40, Size: 8, Value: 2
+   0.323554     [D3] Report[buf]: (4 bytes) => 81 00 01 01
+   0.323560     [D1] Path: UPS.OutletSystem.Outlet.[3].PresentStatus.Switchable, Type: Feature, ReportID: 0x81, Offset: 16, Size: 8, Value: 1
+   0.323564     [D3] Report[buf]: (3 bytes) => 82 00 00
+   0.323570     [D1] Path: UPS.OutletSystem.Outlet.[3].PresentStatus.SwitchOn/Off, Type: Feature, ReportID: 0x82, Offset: 8, Size: 8, Value: 0
+   0.323575     [D3] Report[buf]: (3 bytes) => 82 00 00
+   0.323584     [D1] Path: UPS.OutletSystem.Outlet.[3].PresentStatus.SwitchOn/Off, Type: Input, ReportID: 0x82, Offset: 8, Size: 8, Value: 0
+   0.323590     [D4] Entering libusb_get_report
+   0.323808     [D3] Report[get]: (5 bytes) => 88 ff ff ff ff
+   0.323822     [D1] Path: UPS.OutletSystem.Outlet.[3].ffff005d, Type: Feature, ReportID: 0x88, Offset: 0, Size: 32, Value: 2.14748e+09
+   0.323827     [D4] Entering libusb_get_report
+   0.324034     [D3] Report[get]: (5 bytes) => 8b 06 00 00 00
+   0.324043     [D1] Path: UPS.OutletSystem.Outlet.[3].ffff005e, Type: Feature, ReportID: 0x8b, Offset: 0, Size: 32, Value: 6
+   0.324047     [D4] Entering libusb_get_report
+   0.324265     [D3] Report[get]: (2 bytes) => c0 02
+   0.324272     [D1] Path: UPS.OutletSystem.ffff00c0, Type: Feature, ReportID: 0xc0, Offset: 0, Size: 8, Value: 2
+   0.324276     [D3] Report[buf]: (8 bytes) => 80 04 00 04 01 04 02 01
+   0.324281     [D1] Path: UPS.OutletSystem.OutletSystemID, Type: Feature, ReportID: 0x80, Offset: 48, Size: 8, Value: 1
+   0.324284     [D4] Entering libusb_get_report
+   0.324506     [D3] Report[get]: (2 bytes) => 4a 01
+   0.324524     [D1] Path: UPS.PowerConverter.ffff0041, Type: Feature, ReportID: 0x4a, Offset: 0, Size: 8, Value: 1
+   0.324527     [D4] Entering libusb_get_report
+   0.324762     [D3] Report[get]: (2 bytes) => 73 01
+   0.324780     [D1] Path: UPS.PowerConverter.Input.[1].ffff0043, Type: Feature, ReportID: 0x73, Offset: 0, Size: 8, Value: 1
+   0.324783     [D4] Entering libusb_get_report
+   0.325037     [D3] Report[get]: (2 bytes) => c1 01
+   0.325057     [D1] Path: UPS.PowerConverter.Input.[1].ffff0094, Type: Feature, ReportID: 0xc1, Offset: 0, Size: 8, Value: 1
+   0.325060     [D4] Entering libusb_get_report
+   0.325248     [D3] Report[get]: (5 bytes) => 30 01 01 03 03
+   0.325257     [D1] Path: UPS.PowerConverter.Input.[1].FlowID, Type: Feature, ReportID: 0x30, Offset: 0, Size: 8, Value: 1
+   0.325261     [D4] Entering libusb_get_report
+   0.325471     [D3] Report[get]: (5 bytes) => 31 f3 01 ee 00
+   0.325479     [D1] Path: UPS.PowerConverter.Input.[1].Frequency, Type: Feature, ReportID: 0x31, Offset: 0, Size: 16, Value: 49.9
+   0.325484     [D3] Report[buf]: (5 bytes) => 30 01 01 03 03
+   0.325489     [D1] Path: UPS.PowerConverter.Input.[1].InputID, Type: Feature, ReportID: 0x30, Offset: 8, Size: 8, Value: 1
+   0.325492     [D4] Entering libusb_get_report
+   0.325660     [D3] Report[get]: (3 bytes) => 2d 00 00
+   0.325679     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.Boost, Type: Feature, ReportID: 0x2d, Offset: 0, Size: 8, Value: 0
+   0.325683     [D3] Report[buf]: (3 bytes) => 2d 00 00
+   0.325688     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.Boost, Type: Input, ReportID: 0x2d, Offset: 0, Size: 8, Value: 0
+   0.325692     [D3] Report[buf]: (3 bytes) => 2d 00 00
+   0.325697     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.Buck, Type: Feature, ReportID: 0x2d, Offset: 8, Size: 8, Value: 0
+   0.325700     [D3] Report[buf]: (3 bytes) => 2d 00 00
+   0.325706     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.Buck, Type: Input, ReportID: 0x2d, Offset: 8, Size: 8, Value: 0
+   0.325709     [D4] Entering libusb_get_report
+   0.325930     [D3] Report[get]: (4 bytes) => 32 00 00 00
+   0.325943     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.FrequencyOutOfRange, Type: Feature, ReportID: 0x32, Offset: 0, Size: 8, Value: 0
+   0.325947     [D3] Report[buf]: (4 bytes) => 32 00 00 00
+   0.325952     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.FrequencyOutOfRange, Type: Input, ReportID: 0x32, Offset: 0, Size: 8, Value: 0
+   0.325957     [D3] Report[buf]: (4 bytes) => 32 00 00 00
+   0.325961     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.VoltageOutOfRange, Type: Feature, ReportID: 0x32, Offset: 8, Size: 8, Value: 0
+   0.325966     [D3] Report[buf]: (4 bytes) => 32 00 00 00
+   0.325971     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.VoltageOutOfRange, Type: Input, ReportID: 0x32, Offset: 8, Size: 8, Value: 0
+   0.325975     [D3] Report[buf]: (4 bytes) => 32 00 00 00
+   0.325981     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.ffff0078, Type: Feature, ReportID: 0x32, Offset: 16, Size: 8, Value: 0
+   0.325986     [D3] Report[buf]: (4 bytes) => 32 00 00 00
+   0.325990     [D1] Path: UPS.PowerConverter.Input.[1].PresentStatus.ffff0078, Type: Input, ReportID: 0x32, Offset: 16, Size: 8, Value: 0
+   0.325995     [D3] Report[buf]: (5 bytes) => 31 f3 01 ee 00
+   0.326001     [D1] Path: UPS.PowerConverter.Input.[1].Voltage, Type: Feature, ReportID: 0x31, Offset: 16, Size: 16, Value: 238
+   0.326005     [D4] Entering libusb_get_report
+   0.326169     [D3] Report[get]: (2 bytes) => 39 01
+   0.326178     [D1] Path: UPS.PowerConverter.Input.[3].ffff0046, Type: Feature, ReportID: 0x39, Offset: 0, Size: 8, Value: 1
+   0.326182     [D3] Report[buf]: (5 bytes) => 30 01 01 03 03
+   0.326186     [D1] Path: UPS.PowerConverter.Input.[3].FlowID, Type: Feature, ReportID: 0x30, Offset: 16, Size: 8, Value: 3
+   0.326191     [D3] Report[buf]: (5 bytes) => 30 01 01 03 03
+   0.326196     [D1] Path: UPS.PowerConverter.Input.[3].InputID, Type: Feature, ReportID: 0x30, Offset: 24, Size: 8, Value: 3
+   0.326200     [D4] Entering libusb_get_report
+   0.326339     [D3] Report[get]: (2 bytes) => 3b 01
+   0.326345     [D1] Path: UPS.PowerConverter.Input.[3].PresentStatus.Used, Type: Feature, ReportID: 0x3b, Offset: 0, Size: 8, Value: 1
+   0.326349     [D3] Report[buf]: (2 bytes) => 3b 01
+   0.326354     [D1] Path: UPS.PowerConverter.Input.[3].PresentStatus.Used, Type: Input, ReportID: 0x3b, Offset: 0, Size: 8, Value: 1
+   0.326360     [D4] Entering libusb_get_report
+   0.326500     [D3] Report[get]: (2 bytes) => 3a 01
+   0.326508     [D1] Path: UPS.PowerConverter.Input.[3].ffff0047, Type: Feature, ReportID: 0x3a, Offset: 0, Size: 8, Value: 1
+   0.326512     [D4] Entering libusb_get_report
+   0.326707     [D3] Report[get]: (5 bytes) => 40 01 04 01 01
+   0.326714     [D1] Path: UPS.PowerConverter.ffff0014.ffff0015, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 1
+   0.326718     [D4] Entering libusb_get_report
+   0.326946     [D3] Report[get]: (2 bytes) => 41 00
+   0.326963     [D1] Path: UPS.PowerConverter.ffff0014.PresentStatus.Used, Type: Feature, ReportID: 0x41, Offset: 0, Size: 8, Value: 0
+   0.326967     [D3] Report[buf]: (2 bytes) => 41 00
+   0.326971     [D1] Path: UPS.PowerConverter.ffff0014.PresentStatus.Used, Type: Input, ReportID: 0x41, Offset: 0, Size: 8, Value: 0
+   0.326975     [D4] Entering libusb_get_report
+   0.327194     [D3] Report[get]: (3 bytes) => 3e 00 00
+   0.327213     [D1] Path: UPS.PowerConverter.ffff0014.PresentStatus.ffff0074, Type: Feature, ReportID: 0x3e, Offset: 0, Size: 8, Value: 0
+   0.327216     [D3] Report[buf]: (3 bytes) => 3e 00 00
+   0.327221     [D1] Path: UPS.PowerConverter.ffff0014.PresentStatus.ffff0074, Type: Input, ReportID: 0x3e, Offset: 0, Size: 8, Value: 0
+   0.327225     [D3] Report[buf]: (3 bytes) => 3e 00 00
+   0.327230     [D1] Path: UPS.PowerConverter.ffff0014.PresentStatus.ffff0075, Type: Feature, ReportID: 0x3e, Offset: 8, Size: 8, Value: 0
+   0.327234     [D3] Report[buf]: (3 bytes) => 3e 00 00
+   0.327239     [D1] Path: UPS.PowerConverter.ffff0014.PresentStatus.ffff0075, Type: Input, ReportID: 0x3e, Offset: 8, Size: 8, Value: 0
+   0.327243     [D4] Entering libusb_get_report
+   0.327516     [D3] Report[get]: (9 bytes) => 42 00 00 00 00 00 00 00 00
+   0.327534     [D1] Path: UPS.PowerConverter.Output.ActivePower, Type: Feature, ReportID: 0x42, Offset: 0, Size: 16, Value: 0
+   0.327539     [D3] Report[buf]: (9 bytes) => 42 00 00 00 00 00 00 00 00
+   0.327543     [D1] Path: UPS.PowerConverter.Output.ApparentPower, Type: Feature, ReportID: 0x42, Offset: 16, Size: 16, Value: 0
+   0.327548     [D3] Report[buf]: (5 bytes) => 40 01 04 01 01
+   0.327553     [D1] Path: UPS.PowerConverter.Output.FlowID, Type: Feature, ReportID: 0x40, Offset: 8, Size: 8, Value: 4
+   0.327558     [D3] Report[buf]: (9 bytes) => 42 00 00 00 00 00 00 00 00
+   0.327563     [D1] Path: UPS.PowerConverter.Output.Frequency, Type: Feature, ReportID: 0x42, Offset: 32, Size: 16, Value: 0
+   0.327567     [D4] Entering libusb_get_report
+   0.327745     [D3] Report[get]: (3 bytes) => 4d f3 00
+   0.327754     [D1] Path: UPS.PowerConverter.Output.ffff0053, Type: Feature, ReportID: 0x4d, Offset: 0, Size: 16, Value: 243
+   0.327757     [D4] Entering libusb_get_report
+   0.327946     [D3] Report[get]: (3 bytes) => 48 0a 01
+   0.327964     [D1] Path: UPS.PowerConverter.Output.HighVoltageTransfer, Type: Feature, ReportID: 0x48, Offset: 0, Size: 16, Value: 266
+   0.327968     [D4] Entering libusb_get_report
+   0.328203     [D3] Report[get]: (3 bytes) => 4e cf 00
+   0.328222     [D1] Path: UPS.PowerConverter.Output.ffff0050, Type: Feature, ReportID: 0x4e, Offset: 0, Size: 16, Value: 207
+   0.328225     [D4] Entering libusb_get_report
+   0.328450     [D3] Report[get]: (3 bytes) => 47 ab 00
+   0.328469     [D1] Path: UPS.PowerConverter.Output.LowVoltageTransfer, Type: Feature, ReportID: 0x47, Offset: 0, Size: 16, Value: 171
+   0.328473     [D3] Report[buf]: (5 bytes) => 40 01 04 01 01
+   0.328477     [D1] Path: UPS.PowerConverter.Output.OutputID, Type: Feature, ReportID: 0x40, Offset: 16, Size: 8, Value: 1
+   0.328482     [D4] Entering libusb_get_report
+   0.328706     [D3] Report[get]: (2 bytes) => 49 00
+   0.328724     [D1] Path: UPS.PowerConverter.Output.PresentStatus.ffff004a, Type: Feature, ReportID: 0x49, Offset: 0, Size: 8, Value: 0
+   0.328728     [D3] Report[buf]: (2 bytes) => 49 00
+   0.328732     [D1] Path: UPS.PowerConverter.Output.PresentStatus.ffff004a, Type: Input, ReportID: 0x49, Offset: 0, Size: 8, Value: 0
+   0.328736     [D3] Report[buf]: (9 bytes) => 42 00 00 00 00 00 00 00 00
+   0.328741     [D1] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x42, Offset: 48, Size: 16, Value: 0
+   0.328745     [D3] Report[buf]: (5 bytes) => 40 01 04 01 01
+   0.328750     [D1] Path: UPS.PowerConverter.PowerConverterID, Type: Feature, ReportID: 0x40, Offset: 24, Size: 8, Value: 1
+   0.328754     [D4] Entering libusb_get_report
+   0.328923     [D3] Report[get]: (2 bytes) => 13 01
+   0.328941     [D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   0.328944     [D4] Entering libusb_get_report
+   0.329071     [D3] Report[get]: (5 bytes) => 0c 01 02 64 64
+   0.329078     [D1] Path: UPS.PowerSummary.CapacityGranularity1, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   0.329082     [D3] Report[buf]: (5 bytes) => 0c 01 02 64 64
+   0.329087     [D1] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x0c, Offset: 8, Size: 8, Value: 2
+   0.329091     [D4] Entering libusb_get_report
+   0.329217     [D3] Report[get]: (2 bytes) => 0d 48
+   0.329224     [D1] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 72
+   0.329229     [D3] Report[buf]: (6 bytes) => 0b 01 04 00 04 01
+   0.329233     [D1] Path: UPS.PowerSummary.ffff0095, Type: Feature, ReportID: 0x0b, Offset: 16, Size: 8, Value: 0
+   0.329237     [D4] Entering libusb_get_report
+   0.329363     [D3] Report[get]: (5 bytes) => 09 ff ff ff ff
+   0.329370     [D1] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x09, Offset: 0, Size: 32, Value: -1
+   0.329374     [D4] Entering libusb_get_report
+   0.329498     [D3] Report[get]: (5 bytes) => 0a ff ff ff ff
+   0.329504     [D1] Path: UPS.PowerSummary.DelayBeforeStartup, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 32, Value: -1
+   0.329508     [D3] Report[buf]: (5 bytes) => 0c 01 02 64 64
+   0.329513     [D1] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x0c, Offset: 16, Size: 8, Value: 100
+   0.329518     [D3] Report[buf]: (6 bytes) => 0b 01 04 00 04 01
+   0.329522     [D1] Path: UPS.PowerSummary.FlowID, Type: Feature, ReportID: 0x0b, Offset: 24, Size: 8, Value: 4
+   0.329527     [D3] Report[buf]: (5 bytes) => 0c 01 02 64 64
+   0.329531     [D1] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x0c, Offset: 24, Size: 8, Value: 100
+   0.329535     [D4] Entering libusb_get_report
+   0.329682     [D3] Report[get]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.329688     [D1] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 5
+   0.329692     [D3] Report[buf]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.329697     [D1] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x10, Offset: 8, Size: 8, Value: 1
+   0.329702     [D3] Report[buf]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.329707     [D1] Path: UPS.PowerSummary.ffff00f0, Type: Feature, ReportID: 0x10, Offset: 16, Size: 8, Value: 3
+   0.329712     [D3] Report[buf]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.329717     [D1] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x10, Offset: 24, Size: 8, Value: 2
+   0.329722     [D3] Report[buf]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.329726     [D1] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x10, Offset: 32, Size: 8, Value: 4
+   0.329731     [D3] Report[buf]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.329736     [D1] Path: UPS.PowerSummary.ffff00f1, Type: Feature, ReportID: 0x10, Offset: 40, Size: 8, Value: 6
+   0.329741     [D3] Report[buf]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.329746     [D1] Path: UPS.PowerSummary.ffff00f2, Type: Feature, ReportID: 0x10, Offset: 48, Size: 8, Value: 8
+   0.329749     [D4] Entering libusb_get_report
+   0.329938     [D3] Report[get]: (2 bytes) => e2 0c
+   0.329945     [D1] Path: UPS.PowerSummary.ffff00e2, Type: Feature, ReportID: 0xe2, Offset: 0, Size: 8, Value: 12
+   0.329949     [D4] Entering libusb_get_report
+   0.330065     [D3] Report[get]: (6 bytes) => 07 00 9c 0b 36 03
+   0.330071     [D1] Path: UPS.PowerSummary.PercentLoad, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 0
+   0.330076     [D3] Report[buf]: (6 bytes) => 0b 01 04 00 04 01
+   0.330081     [D1] Path: UPS.PowerSummary.PowerSummaryID, Type: Feature, ReportID: 0x0b, Offset: 32, Size: 8, Value: 1
+   0.330085     [D4] Entering libusb_get_report
+   0.330272     [D3] Report[get]: (2 bytes) => e1 01
+   0.330278     [D1] Path: UPS.PowerSummary.ffff0094, Type: Feature, ReportID: 0xe1, Offset: 0, Size: 8, Value: 1
+   0.330283     [D4] Entering libusb_get_report
+   0.330398     [D3] Report[get]: (6 bytes) => 01 01 00 01 00 00
+   0.330405     [D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   0.330410     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.330414     [D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   0.330420     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.330425     [D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   0.330429     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.330435     [D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   0.330438     [D4] Entering libusb_get_report
+   0.330572     [D3] Report[get]: (3 bytes) => 03 00 00
+   0.330579     [D1] Path: UPS.PowerSummary.PresentStatus.ffff0077, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 0
+   0.330583     [D3] Report[buf]: (3 bytes) => 03 00 00
+   0.330588     [D1] Path: UPS.PowerSummary.PresentStatus.ffff0077, Type: Input, ReportID: 0x03, Offset: 0, Size: 8, Value: 0
+   0.330593     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.330598     [D1] Path: UPS.PowerSummary.PresentStatus.Good, Type: Feature, ReportID: 0x01, Offset: 32, Size: 8, Value: 0
+   0.330603     [D4] Entering libusb_get_report
+   0.330714     [D3] Report[get]: (4 bytes) => 02 00 00 00
+   0.330721     [D1] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 0
+   0.330725     [D3] Report[buf]: (4 bytes) => 02 00 00 00
+   0.330730     [D1] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Input, ReportID: 0x02, Offset: 0, Size: 8, Value: 0
+   0.330735     [D3] Report[buf]: (4 bytes) => 02 00 00 00
+   0.330739     [D1] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x02, Offset: 8, Size: 8, Value: 0
+   0.330743     [D3] Report[buf]: (4 bytes) => 02 00 00 00
+   0.330748     [D1] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Input, ReportID: 0x02, Offset: 8, Size: 8, Value: 0
+   0.330751     [D3] Report[buf]: (4 bytes) => 02 00 00 00
+   0.330756     [D1] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x02, Offset: 16, Size: 8, Value: 0
+   0.330760     [D3] Report[buf]: (4 bytes) => 02 00 00 00
+   0.330765     [D1] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Input, ReportID: 0x02, Offset: 16, Size: 8, Value: 0
+   0.330770     [D3] Report[buf]: (3 bytes) => 03 00 00
+   0.330775     [D1] Path: UPS.PowerSummary.PresentStatus.OverTemperature, Type: Feature, ReportID: 0x03, Offset: 8, Size: 8, Value: 0
+   0.330781     [D3] Report[buf]: (3 bytes) => 03 00 00
+   0.330791     [D1] Path: UPS.PowerSummary.PresentStatus.OverTemperature, Type: Input, ReportID: 0x03, Offset: 8, Size: 8, Value: 0
+   0.330798     [D4] Entering libusb_get_report
+   0.330928     [D3] Report[get]: (6 bytes) => 06 5e 93 00 01 00
+   0.330935     [D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 94
+   0.330941     [D3] Report[buf]: (6 bytes) => 06 5e 93 00 01 00
+   0.330946     [D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x06, Offset: 8, Size: 32, Value: 65683
+   0.330951     [D3] Report[buf]: (6 bytes) => 07 00 9c 0b 36 03
+   0.330956     [D1] Path: UPS.PowerSummary.Temperature, Type: Feature, ReportID: 0x07, Offset: 8, Size: 16, Value: 297.2
+   0.330960     [D3] Report[buf]: (6 bytes) => 07 00 9c 0b 36 03
+   0.330966     [D1] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x07, Offset: 24, Size: 16, Value: 82.2
+   0.330969     [D4] Entering libusb_get_report
+   0.331185     nut_libusb_get_report: Success
+   0.331191     [D1] Can't retrieve Report f0: Resource temporarily unavailable
+   0.331197     [D1] Path: UPS.ffff0010.[1].ffff00f0, Type: Feature, ReportID: 0xf0, Offset: 0, Size: 8
+   0.331201     [D4] Entering libusb_get_report
+   0.331414     nut_libusb_get_report: Success
+   0.331419     [D1] Can't retrieve Report f1: Resource temporarily unavailable
+   0.331423     [D1] Path: UPS.ffff0010.[1].ffff00f1, Type: Feature, ReportID: 0xf1, Offset: 0, Size: 8
+   0.331426     [D4] Entering libusb_get_report
+   0.331651     [D3] Report[get]: (2 bytes) => ff 00
+   0.331658     [D1] Path: UPS.ffff0010.[1].ffff00ff, Type: Feature, ReportID: 0xff, Offset: 0, Size: 8, Value: 0
+   0.331669     [D2] Report descriptor retrieved (Reportlen = 1365)
+   0.331672     [D2] Found HID device
+   0.331677     [D1] Detected a UPS: PPC/HID UPS
+   0.331683     [D4] string_to_path: depth = 3
+   0.331690     [D3] Report[buf]: (6 bytes) => 07 00 9c 0b 36 03
+   0.331695     [D2] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x07, Offset: 24, Size: 16, Value: 82.2
+   0.331702     [D4] string_to_path: depth = 3
+   0.331707     [D3] Report[buf]: (2 bytes) => 0d 48
+   0.331712     [D2] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 72
+   0.331722     [D4] string_to_path: depth = 3
+   0.331727     [D3] Report[buf]: (6 bytes) => 06 5e 93 00 01 00
+   0.331731     [D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 94
+   0.331737     [D4] string_to_path: depth = 3
+   0.331743     [D3] Report[buf]: (6 bytes) => 06 5e 93 00 01 00
+   0.331748     [D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x06, Offset: 8, Size: 32, Value: 65683
+   0.331755     [D4] string_to_path: depth = 3
+   0.331761     [D3] Report[buf]: (8 bytes) => 10 05 01 03 02 04 06 08
+   0.331766     [D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 5
+   0.332096     [D4] string_to_path: depth = 3
+   0.332103     [D3] Report[buf]: (6 bytes) => 07 00 9c 0b 36 03
+   0.332110     [D2] Path: UPS.PowerSummary.PercentLoad, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 0
+   0.332116     [D4] string_to_path: depth = 4
+   0.332121     [D3] Report[buf]: (9 bytes) => 42 00 00 00 00 00 00 00 00
+   0.332127     [D2] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x42, Offset: 48, Size: 16, Value: 0
+   0.332133     [D4] string_to_path: depth = 4
+   0.332139     [D3] Report[buf]: (9 bytes) => 42 00 00 00 00 00 00 00 00
+   0.332143     [D2] Path: UPS.PowerConverter.Output.Frequency, Type: Feature, ReportID: 0x42, Offset: 32, Size: 16, Value: 0
+   0.332149     [D4] string_to_path: depth = 4
+   0.332154     [D3] Report[buf]: (3 bytes) => 48 0a 01
+   0.332158     [D2] Path: UPS.PowerConverter.Output.HighVoltageTransfer, Type: Feature, ReportID: 0x48, Offset: 0, Size: 16, Value: 266
+   0.332165     [D4] string_to_path: depth = 4
+   0.332170     [D3] Report[buf]: (3 bytes) => 47 ab 00
+   0.332174     [D2] Path: UPS.PowerConverter.Output.LowVoltageTransfer, Type: Feature, ReportID: 0x47, Offset: 0, Size: 16, Value: 171
+   0.332182     [D4] string_to_path: depth = 5
+   0.332187     [D3] Report[buf]: (5 bytes) => 31 f3 01 ee 00
+   0.332191     [D2] Path: UPS.PowerConverter.Input.[1].Voltage, Type: Feature, ReportID: 0x31, Offset: 16, Size: 16, Value: 238
+   0.332199     [D4] string_to_path: depth = 5
+   0.332204     [D3] Report[buf]: (5 bytes) => 31 f3 01 ee 00
+   0.332209     [D2] Path: UPS.PowerConverter.Input.[1].Frequency, Type: Feature, ReportID: 0x31, Offset: 0, Size: 16, Value: 49.9
+   0.332216     [D4] string_to_path: depth = 4
+   0.332223     [D4] string_to_path: depth = 4
+   0.332229     [D4] string_to_path: depth = 4
+   0.332235     [D4] string_to_path: depth = 4
+   0.332241     [D4] string_to_path: depth = 4
+   0.332246     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.332251     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   0.332258     [D4] string_to_path: depth = 4
+   0.332263     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.332269     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   0.332278     [D4] string_to_path: depth = 4
+   0.332288     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.332295     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   0.332305     [D4] string_to_path: depth = 4
+   0.332311     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   0.332315     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   0.332321     [D4] string_to_path: depth = 4
+   0.332326     [D3] Report[buf]: (4 bytes) => 02 00 00 00
+   0.332330     [D2] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x02, Offset: 16, Size: 8, Value: 0
+   0.332335     [D4] string_to_path: depth = 4
+   0.332343     [D2] find_nut_info: unknown info type: load.off.delay
+   0.332351     [D2] find_nut_info: unknown info type: load.on.delay
+   0.332358     [D2] find_nut_info: unknown info type: load.off.delay
+   0.332371     [D1] upsdrv_initinfo...
+   0.332379     [D1] upsdrv_updateinfo...
+   1.082538     [D2] nut_libusb_get_interrupt: Connection timed out
+   1.082547     [D1] Got 0 HID objects...
+   1.082551     [D1] Quick update...
+   1.082556     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   1.082561     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   1.082579     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   1.082601     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   1.082618     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   1.082633     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   1.082651     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   1.082665     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   1.082779     [D2] dstate_init: sock /run/nut/usbhid-ups-ups open on fd 9
+   1.082820     [D1] Driver initialization completed, beginning regular infinite loop
+   1.082841     [D1] upsdrv_updateinfo...
+   1.833093     [D2] nut_libusb_get_interrupt: Connection timed out
+   1.833121     [D1] Got 0 HID objects...
+   1.833133     [D1] Quick update...
+   1.833144     [D4] Entering libusb_get_report
+   1.833412     [D3] Report[get]: (6 bytes) => 01 01 00 01 00 00
+   1.833444     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   1.833461     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   1.833473     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   1.833492     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   1.833507     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   1.833523     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   1.833536     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   1.833591     sock_connect: enabling asynchronous mode (auto)
+   1.833610     [D3] new connection on fd 10
+   1.833642     [D2] send_to_one: sending SETINFO battery.charge "94"
+   1.833676     [D2] send_to_one: sending SETINFO battery.runtime "65683"
+   1.833694     [D2] send_to_one: sending SETINFO battery.type "PbAc"
+   1.833709     [D2] send_to_one: sending SETINFO battery.voltage "82.20"
+   1.833727     [D2] send_to_one: sending SETINFO battery.voltage.nominal "72.00"
+   1.833743     [D2] send_to_one: sending SETINFO device.mfr "PPC"
+   1.833760     [D2] send_to_one: sending SETINFO device.model "HID UPS"
+   1.833776     [D2] send_to_one: sending SETINFO device.serial "REDACTEDXXXX    "
+   1.833792     [D2] send_to_one: sending SETINFO device.type "ups"
+   1.833815     [D2] send_to_one: sending SETINFO driver.name "usbhid-ups"
+   1.833840     [D2] send_to_one: sending SETINFO driver.parameter.pollfreq "30"
+   1.833859     [D2] send_to_one: sending SETINFO driver.parameter.pollinterval "2"
+   1.833880     [D2] send_to_one: sending SETINFO driver.parameter.port "auto"
+   1.833908     [D2] send_to_one: sending SETINFO driver.parameter.synchronous "auto"
+   1.833938     [D2] send_to_one: sending SETINFO driver.state "quiet"
+   1.833957     [D2] send_to_one: sending SETINFO driver.version "2.8.0.1"
+   1.833985     [D2] send_to_one: sending SETINFO driver.version.data "Phoenixtec/Liebert HID 0.41"
+   1.834009     [D2] send_to_one: sending SETINFO driver.version.internal "0.49"
+   1.834035     [D2] send_to_one: sending SETINFO driver.version.usb "libusb-1.0.26 (API: 0x1000109)"
+   1.834063     [D2] send_to_one: sending SETINFO input.frequency "49.90"
+   1.834084     [D2] send_to_one: sending SETINFO input.voltage "238.0"
+   1.834110     [D2] send_to_one: sending SETINFO output.frequency "0.00"
+   1.834127     [D2] send_to_one: sending SETINFO output.transfer.high "266.0"
+   1.834149     [D2] send_to_one: sending SETINFO output.transfer.low "171.0"
+   1.834177     [D2] send_to_one: sending SETINFO output.voltage "0.0"
+   1.834199     [D2] send_to_one: sending SETINFO ups.load "0"
+   1.834219     [D2] send_to_one: sending SETINFO ups.mfr "PPC"
+   1.834244     [D2] send_to_one: sending SETINFO ups.model "HID UPS"
+   1.834267     [D2] send_to_one: sending SETINFO ups.productid "ffff"
+   1.834287     [D2] send_to_one: sending SETINFO ups.serial "REDACTEDXXXX    "
+   1.834310     [D2] send_to_one: sending SETINFO ups.status "OL CHRG"
+   1.834327     [D2] send_to_one: sending SETINFO ups.vendorid "06da"
+   1.834345     [D2] send_to_one: sending DATAOK
+   1.834363     [D2] send_to_one: sending DUMPDONE
+   3.084182     [D1] upsdrv_updateinfo...
+   3.834444     [D2] nut_libusb_get_interrupt: Connection timed out
+   3.834473     [D1] Got 0 HID objects...
+   3.834485     [D1] Quick update...
+   3.834496     [D4] Entering libusb_get_report
+   3.834773     [D3] Report[get]: (6 bytes) => 01 01 00 01 00 00
+   3.834805     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   3.834821     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   3.834836     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   3.834852     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   3.834866     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   3.834882     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   3.834895     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   5.085462     [D1] upsdrv_updateinfo...
+   5.835705     [D2] nut_libusb_get_interrupt: Connection timed out
+   5.835734     [D1] Got 0 HID objects...
+   5.835746     [D1] Quick update...
+   5.835756     [D4] Entering libusb_get_report
+   5.836025     [D3] Report[get]: (6 bytes) => 01 01 00 01 00 00
+   5.836057     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   5.836074     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   5.836086     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   5.836109     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   5.836122     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   5.836138     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   5.836150     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   7.086801     [D1] upsdrv_updateinfo...
+   7.837062     [D2] nut_libusb_get_interrupt: Connection timed out
+   7.837091     [D1] Got 0 HID objects...
+   7.837103     [D1] Quick update...
+   7.837114     [D4] Entering libusb_get_report
+   7.837382     [D3] Report[get]: (6 bytes) => 01 01 00 01 00 00
+   7.837415     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   7.837431     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   7.837444     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   7.837463     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   7.837480     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   7.837497     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   7.837510     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   9.088120     [D1] upsdrv_updateinfo...
+   9.838381     [D2] nut_libusb_get_interrupt: Connection timed out
+   9.838411     [D1] Got 0 HID objects...
+   9.838423     [D1] Quick update...
+   9.838434     [D4] Entering libusb_get_report
+   9.838703     [D3] Report[get]: (6 bytes) => 01 01 00 01 00 00
+   9.838736     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   9.838752     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   9.838765     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   9.838787     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   9.838800     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   9.838816     [D3] Report[buf]: (6 bytes) => 01 01 00 01 00 00
+   9.838834     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+^C

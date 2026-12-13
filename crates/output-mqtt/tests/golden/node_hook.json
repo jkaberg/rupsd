@@ -1,0 +1,134 @@
+{
+  "cmps": {
+    "action_hook_stop_vms_check": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "binary_sensor.rupsd_rack1_hook_stop_vms_check",
+      "device_class": "problem",
+      "entity_category": "diagnostic",
+      "name": "Hook stop-vms check",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/policy",
+      "unique_id": "rupsd_rack1_action_hook_stop_vms_check",
+      "value_template": "{% set a = (value_json.actions | selectattr('name', 'eq', 'hook:stop-vms') | list | first | default({})) %}{{ 'ON' if (a.enabled and not a.check.ok) else 'OFF' }}"
+    },
+    "action_poweroff_check": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "binary_sensor.rupsd_rack1_poweroff_check",
+      "device_class": "problem",
+      "entity_category": "diagnostic",
+      "name": "Poweroff check",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/policy",
+      "unique_id": "rupsd_rack1_action_poweroff_check",
+      "value_template": "{% set a = (value_json.actions | selectattr('name', 'eq', 'poweroff') | list | first | default({})) %}{{ 'ON' if (a.enabled and not a.check.ok) else 'OFF' }}"
+    },
+    "action_wake_alarm_check": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "binary_sensor.rupsd_rack1_wake_alarm_check",
+      "device_class": "problem",
+      "entity_category": "diagnostic",
+      "name": "Wake alarm check",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/policy",
+      "unique_id": "rupsd_rack1_action_wake_alarm_check",
+      "value_template": "{% set a = (value_json.actions | selectattr('name', 'eq', 'wake-alarm') | list | first | default({})) %}{{ 'ON' if (a.enabled and not a.check.ok) else 'OFF' }}"
+    },
+    "armed": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "binary_sensor.rupsd_rack1_shutdown_armed",
+      "entity_category": "diagnostic",
+      "icon": "mdi:shield-check",
+      "name": "Shutdown armed",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/policy",
+      "unique_id": "rupsd_rack1_armed",
+      "value_template": "{{ 'ON' if value_json.get('armed', false) else 'OFF' }}"
+    },
+    "config_invalid": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "binary_sensor.rupsd_rack1_configuration",
+      "device_class": "problem",
+      "entity_category": "diagnostic",
+      "name": "Configuration",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/policy",
+      "unique_id": "rupsd_rack1_config_invalid",
+      "value_template": "{% set ns = namespace(bad=false) %}{% for k, h in (value_json.health | default({})).items() %}{% if (k == 'config' or k.startswith('device.')) and h.get('state', 'ok') != 'ok' %}{% set ns.bad = true %}{% endif %}{% endfor %}{{ 'ON' if ns.bad else 'OFF' }}"
+    },
+    "policy": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "sensor.rupsd_rack1_shutdown_state",
+      "device_class": "enum",
+      "entity_category": "diagnostic",
+      "icon": "mdi:power",
+      "json_attributes_template": "{{ {'hooks': value_json.hooks | default([]), 'hooks_truncated': value_json.hooks_truncated | default(false)} | tojson }}",
+      "json_attributes_topic": "rupsd/rack1/policy",
+      "name": "Shutdown state",
+      "options": [
+        "Idle",
+        "Countdown",
+        "Committed"
+      ],
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/policy",
+      "unique_id": "rupsd_rack1_policy",
+      "value_template": "{% set s = 'committed' if value_json.commit else ('countdown' if value_json.countdown else 'idle') %}{{ {'idle': 'Idle', 'countdown': 'Countdown', 'committed': 'Committed'}.get(s) }}"
+    },
+    "shutdown_event": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "event.rupsd_rack1_shutdown_event",
+      "event_types": [
+        "shutdown_pending",
+        "shutdown_cancelled",
+        "shutdown_committed"
+      ],
+      "name": "Shutdown event",
+      "p": "event",
+      "state_topic": "rupsd/rack1/event",
+      "unique_id": "rupsd_rack1_shutdown_event",
+      "value_template": "{% if value_json.event in ['shutdown_pending', 'shutdown_cancelled', 'shutdown_committed'] %}{{ dict(value_json, event_type=value_json.event) | tojson }}{% endif %}"
+    }
+  },
+  "dev": {
+    "identifiers": [
+      "rupsd_rack1"
+    ],
+    "manufacturer": "rupsd",
+    "model": "rupsd daemon",
+    "name": "rupsd rack1",
+    "sw_version": "0.1.0"
+  },
+  "o": {
+    "name": "rupsd",
+    "sw_version": "0.1.0",
+    "url": "https://github.com/jkaberg/rupsd"
+  }
+}

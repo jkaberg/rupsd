@@ -1,0 +1,120 @@
+   0.088024	[D3:ups] Report[get]: (2 bytes) => 24 06
+   0.088035	[D1:ups] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x24, Offset: 0, Size: 8, Value: 6
+   0.138518	[D3:ups] Report[get]: (3 bytes) => 74 05 00
+   0.138530	[D1:ups] Path: UPS.Flow.[4].ConfigApparentPower, Type: Feature, ReportID: 0x74, Offset: 0, Size: 16, Value: 5
+   0.189053	[D3:ups] Report[get]: (2 bytes) => 36 32
+   0.189065	[D1:ups] Path: UPS.Flow.[4].ConfigFrequency, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 50
+   0.239508	[D3:ups] Report[get]: (2 bytes) => 72 e6
+   0.239520	[D1:ups] Path: UPS.Flow.[4].ConfigVoltage, Type: Feature, ReportID: 0x72, Offset: 0, Size: 8, Value: 230
+   0.290033	[D3:ups] Report[get]: (2 bytes) => 4a 01
+   0.290044	[D1:ups] Path: UPS.PowerConverter.ffff0041, Type: Feature, ReportID: 0x4a, Offset: 0, Size: 8, Value: 1
+   0.340549	[D3:ups] Report[get]: (3 bytes) => 31 e6 00
+   0.340563	[D1:ups] Path: UPS.PowerConverter.Input.[1].Voltage, Type: Feature, ReportID: 0x31, Offset: 0, Size: 16, Value: 230
+   0.391103	[D3:ups] Report[get]: (3 bytes) => 2d 00 00
+   0.391117	[D1:ups] Path: UPS.PowerConverter.Input.[1].PresentStatus.Boost, Type: Feature, ReportID: 0x2d, Offset: 0, Size: 8, Value: 0
+   0.391125	[D1:ups] Path: UPS.PowerConverter.Input.[1].PresentStatus.Boost, Type: Input, ReportID: 0x2d, Offset: 0, Size: 8, Value: 0
+   0.391131	[D1:ups] Path: UPS.PowerConverter.Input.[1].PresentStatus.Buck, Type: Feature, ReportID: 0x2d, Offset: 8, Size: 8, Value: 0
+   0.391136	[D1:ups] Path: UPS.PowerConverter.Input.[1].PresentStatus.Buck, Type: Input, ReportID: 0x2d, Offset: 8, Size: 8, Value: 0
+   0.441686	[D3:ups] Report[get]: (5 bytes) => 42 f0 01 e6 00
+   0.441700	[D1:ups] Path: UPS.PowerConverter.Output.Frequency, Type: Feature, ReportID: 0x42, Offset: 0, Size: 16, Value: 49.6
+   0.441709	[D1:ups] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x42, Offset: 16, Size: 16, Value: 230
+   0.492203	[D3:ups] Report[get]: (2 bytes) => 13 02
+   0.492217	[D1:ups] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 2
+   0.542875	[D3:ups] Report[get]: (5 bytes) => 09 ff ff ff ff
+   0.542887	[D1:ups] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x09, Offset: 0, Size: 32, Value: -1
+   0.593403	[D3:ups] Report[get]: (5 bytes) => 0a ff ff ff ff
+   0.593416	[D1:ups] Path: UPS.PowerSummary.DelayBeforeStartup, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 32, Value: -1
+   0.644082	[D3:ups] Report[get]: (6 bytes) => 10 05 01 03 02 04
+   0.644093	[D1:ups] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 5
+   0.644100	[D1:ups] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x10, Offset: 8, Size: 8, Value: 1
+   0.644121	[D1:ups] Path: UPS.PowerSummary.ffff00f0, Type: Feature, ReportID: 0x10, Offset: 16, Size: 8, Value: 3
+   0.644126	[D1:ups] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x10, Offset: 24, Size: 8, Value: 2
+   0.644131	[D1:ups] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x10, Offset: 32, Size: 8, Value: 4
+   0.694661	[D3:ups] Report[get]: (2 bytes) => e2 04
+   0.694675	[D1:ups] Path: UPS.PowerSummary.ffff00e2, Type: Feature, ReportID: 0xe2, Offset: 0, Size: 8, Value: 4
+   0.745242	[D3:ups] Report[get]: (4 bytes) => 07 13 0f 01
+   0.745254	[D1:ups] Path: UPS.PowerSummary.PercentLoad, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 19
+   0.795867	[D3:ups] Report[get]: (8 bytes) => 01 01 00 01 00 01 00 00
+   0.795882	[D1:ups] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   0.795890	[D1:ups] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   0.795921	[D1:ups] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   0.795927	[D1:ups] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   0.795933	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   0.795938	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   0.795943	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   0.795963	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   0.795968	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Good, Type: Feature, ReportID: 0x01, Offset: 32, Size: 8, Value: 1
+   0.795990	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Good, Type: Input, ReportID: 0x01, Offset: 32, Size: 8, Value: 1
+   0.796005	[D1:ups] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x01, Offset: 40, Size: 8, Value: 0
+   0.796010	[D1:ups] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Input, ReportID: 0x01, Offset: 40, Size: 8, Value: 0
+   0.796016	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x01, Offset: 48, Size: 8, Value: 0
+   0.796023	[D1:ups] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Input, ReportID: 0x01, Offset: 48, Size: 8, Value: 0
+   0.846484	[D3:ups] Report[get]: (5 bytes) => 0b 64 01 64 02
+   0.846496	[D1:ups] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 8, Value: 100
+   0.846504	[D1:ups] Path: UPS.PowerSummary.CapacityGranularity1, Type: Feature, ReportID: 0x0b, Offset: 8, Size: 8, Value: 1
+   0.846510	[D1:ups] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x0b, Offset: 16, Size: 8, Value: 100
+   0.846515	[D1:ups] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x0b, Offset: 24, Size: 8, Value: 2
+   0.897096	[D3:ups] Report[get]: (4 bytes) => 06 64 ff 09
+   0.897107	[D1:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 100
+   0.897114	[D1:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x06, Offset: 0, Size: 8, Value: 100
+   0.897120	[D1:ups] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x06, Offset: 8, Size: 16, Value: 2559
+   0.897124	[D1:ups] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x06, Offset: 8, Size: 16, Value: 2559
+   0.897130	[D1:ups] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x07, Offset: 8, Size: 16, Value: 27.1
+   0.897181	[D2:ups] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x07, Offset: 8, Size: 16, Value: 27.1
+   0.897215	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 100
+   0.897223	[D2:ups] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x0b, Offset: 16, Size: 8, Value: 100
+   0.897231	[D2:ups] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 8, Value: 100
+   0.897238	[D2:ups] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x06, Offset: 8, Size: 16, Value: 2559
+   0.897246	[D2:ups] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 5
+   0.898533	[D2:ups] Path: UPS.PowerSummary.PercentLoad, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 19
+   0.949070	[D3:ups] Report[get]: (2 bytes) => 24 06
+   0.949081	[D2:ups] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x24, Offset: 0, Size: 8, Value: 6
+   0.949095	[D2:ups] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 2
+   0.949103	[D2:ups] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x42, Offset: 16, Size: 16, Value: 230
+   0.999615	[D3:ups] Report[get]: (2 bytes) => 72 e6
+   0.999625	[D2:ups] Path: UPS.Flow.[4].ConfigVoltage, Type: Feature, ReportID: 0x72, Offset: 0, Size: 8, Value: 230
+   0.999640	[D2:ups] Path: UPS.PowerConverter.Output.Frequency, Type: Feature, ReportID: 0x42, Offset: 0, Size: 16, Value: 49.6
+   1.050184	[D3:ups] Report[get]: (2 bytes) => 36 32
+   1.050201	[D2:ups] Path: UPS.Flow.[4].ConfigFrequency, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 50
+   1.050255	[D2:ups] Path: UPS.PowerConverter.Input.[1].Voltage, Type: Feature, ReportID: 0x31, Offset: 0, Size: 16, Value: 230
+   1.050277	[D2:ups] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   1.050285	[D2:ups] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   1.050292	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   1.050299	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   1.050308	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x01, Offset: 48, Size: 8, Value: 0
+   1.050316	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Good, Type: Feature, ReportID: 0x01, Offset: 32, Size: 8, Value: 1
+   1.050322	[D2:ups] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x01, Offset: 40, Size: 8, Value: 0
+   1.050331	[D2:ups] Path: UPS.PowerConverter.Input.[1].PresentStatus.Buck, Type: Feature, ReportID: 0x2d, Offset: 8, Size: 8, Value: 0
+   1.050337	[D2:ups] Path: UPS.PowerConverter.Input.[1].PresentStatus.Boost, Type: Feature, ReportID: 0x2d, Offset: 0, Size: 8, Value: 0
+   1.050351	[D2:ups] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x24, Offset: 0, Size: 8, Value: 6
+   1.050359	[D2:ups] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x09, Offset: 0, Size: 32, Value: -1
+   1.050367	[D2:ups] Path: UPS.PowerSummary.DelayBeforeStartup, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 32, Value: -1
+   1.050375	[D2:ups] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x09, Offset: 0, Size: 32, Value: -1
+   1.050381	[D2:ups] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 2
+   1.050506	[D2:ups] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   1.050511	[D2:ups] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+   1.050517	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+   1.050522	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+   1.050526	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x01, Offset: 48, Size: 8, Value: 0
+   1.050533	[D2:ups] Path: UPS.PowerSummary.PresentStatus.Good, Type: Feature, ReportID: 0x01, Offset: 32, Size: 8, Value: 1
+   1.050537	[D2:ups] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x01, Offset: 40, Size: 8, Value: 0
+Dec  9 08:55:45 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+Dec  9 08:55:45 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x01, Offset: 8, Size: 8, Value: 0
+Dec  9 08:55:45 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x01, Offset: 16, Size: 8, Value: 1
+Dec  9 08:55:45 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x01, Offset: 24, Size: 8, Value: 0
+Dec  9 08:55:45 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x01, Offset: 48, Size: 8, Value: 0
+Dec  9 08:55:45 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PresentStatus.Good, Type: Feature, ReportID: 0x01, Offset: 32, Size: 8, Value: 1
+Dec  9 08:55:45 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x01, Offset: 40, Size: 8, Value: 0
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D3:ups] Report[get]: (4 bytes) => 07 12 10 01
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x07, Offset: 8, Size: 16, Value: 27.2
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D3:ups] Report[get]: (4 bytes) => 06 64 ec 08
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 100
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D3:ups] Report[get]: (5 bytes) => 0b 64 01 64 02
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x0b, Offset: 16, Size: 8, Value: 100
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 8, Value: 100
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x06, Offset: 8, Size: 16, Value: 2284
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D3:ups] Report[get]: (6 bytes) => 10 05 01 03 02 04
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 5
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.PowerSummary.PercentLoad, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 18
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D3:ups] Report[get]: (2 bytes) => 24 06
+Dec  9 08:55:46 6b7ed88f5190 daemon.debug usbhid-ups[62]: [D2:ups] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x24, Offset: 0, Size: 8, Value: 6

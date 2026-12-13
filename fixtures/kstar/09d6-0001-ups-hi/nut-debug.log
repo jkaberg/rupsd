@@ -1,0 +1,2482 @@
+root@REDACTEDX:/usr/lib/nut# ./usbhid-ups -DDD -a REDACTEDXX
+Network UPS Tools 2.8.4 release - Generic HID driver 0.67
+USB communication driver (libusb 0.1) 0.50
+   0.000000	[D1] upsdrv_makevartable...
+   0.000033	[D1] Using USB implementation: libusb-0.1 (or compat)
+   0.000095	[D3] do_global_args: var='maxretry' val='3'
+   0.000158	[D3] main_arg: var='driver' val='usbhid-ups'
+   0.000164	[D3] main_arg: var='port' val='auto'
+   0.000169	[D3] main_arg: var='vendorid' val='09d6'
+   0.000182	[D3] main_arg: var='productid' val='0001'
+   0.000189	[D3] main_arg: var='subdriver' val='MGE HID'
+   0.000200	[D3] main_arg: var='desc' val='KSTAR UPS (09d6:0001 via MGE HID)'
+   0.000206	[D3] main_arg: var='debug_min' val='5'
+   0.000219	[D1] Network UPS Tools version 2.8.4 release, 64-bit build for x86_64, built with gcc (Debian 12.2.0-14+deb12u1) 12.2.0 and configured with flags: --prefix= --sysconfdir=/etc/nut --includedir=/usr/include --mandir=/usr/share/man --libexecdir=/usr/libexec --enable-static --with-statepath=/run/nut --with-altpidpath=/run/nut --with-drvpath=/lib/nut --with-cgipath=/usr/lib/cgi-bin/nut --with-htmlpath=/usr/share/nut/www --with-pidpath=/run/nut --datadir=/usr/share/nut --with-user=nut --with-group=nut --with-udev-dir=/lib/udev --with-systemdsystemunitdir=/lib/systemd/system --with-systemdshutdowndir=/lib/systemd/system-shutdown --with-systemdtmpfilesdir=/usr/lib/tmpfiles.d
+   0.000238	[D1] debug level is '5'
+   0.000247	[D5] send_to_all: SETINFO driver.debug "5"
+   0.000253	[D5] send_to_all: SETFLAGS driver.debug RW NUMBER
+   0.000821	[D1] Succeeded to become_user(nut): now UID=109 GID=116
+   0.000838	[D1] Signalling UPS [REDACTEDXX]: driver.exit (quietly, no fuss if no driver is running or responding)
+   0.000863	[D5] upsdrvquery_write: write to driver socket: NOBROADCAST
+
+   0.000873	[D5] upsdrvquery_write: write to driver socket: PING
+
+   0.000879	[D5] upsdrvquery_prepare: waiting for a while to flush server messages
+   0.000884	[D5] upsdrvquery_read_timeout: tv={sec=3, usec=000000}
+   0.000928	[D5] upsdrvquery_read_timeout: received 5 bytes from driver socket: PONG
+
+   0.000932	[D5] upsdrvquery_prepare: got expected PONG
+   0.000934	[D5] upsdrvquery_prepare: ready for tracked commands
+   0.000942	[D5] upsdrvquery_write: write to driver socket: INSTCMD driver.exit TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+   0.000950	[D5] upsdrvquery_request: will wait up to 15.000000 sec for response to INSTCMD driver.exit
+
+   0.000958	[D5] upsdrvquery_read_timeout: tv={sec=15, usec=000000}
+   0.000988	[D5] upsdrvquery_read_timeout: received 48 bytes from driver socket: TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX 0
+
+   0.000998	[D5] upsdrvquery_request: parsed out command status: 0
+   0.001000	[D5] upsdrvquery_write: write to driver socket: BROADCAST 1
+
+   0.001005	[D5] upsdrvquery_restore_broadcast: restored broadcast for connection on socket [4]
+   0.001007	[D5] upsdrvquery_close: closing driver socket, try to say goodbye
+   0.001009	[D5] upsdrvquery_write: write to driver socket: LOGOUT
+
+   0.001012	[D5] upsdrvquery_close: okay
+   1.001139	[D1] Request for other driver to exit returned code 0
+   1.001152	Duplicate driver instance detected (local Unix socket exists)! Asked the other driver nicely to self-terminate!
+   6.001294	Can't open /run/nut/usbhid-ups-REDACTEDXX: No such file or directory
+   6.001310	[D1] Subsequent request for other driver to exit returned code -1
+   6.001317	[D5] send_to_all: SETINFO device.type "ups"
+   6.001324	[D5] send_to_all: SETINFO driver.state "init.device"
+   6.001328	[D1] upsdrv_initups (non-SHUT)...
+   6.001333	[D2] Initializing an USB-connected UPS with library libusb-0.1 (or compat) (NUT subdriver name='USB communication driver (libusb 0.1)' ver='0.50')
+   6.133410	[D3] usb_busses=0x63539cf99490
+   6.133423	[D2] Checking device (1D6B/0003) (004/001)
+   6.155637	[D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   6.205732	[D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   6.255834	[D1] nut_libusb_open: get Manufacturer string failed
+   6.255849	[D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   6.305960	[D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   6.356083	[D1] nut_libusb_open: get Product string failed
+   6.356099	[D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   6.406240	[D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   6.456316	[D1] nut_libusb_open: get Serial Number string failed
+   6.456331	[D2] - VendorID: 1d6b
+   6.456333	[D2] - ProductID: 0003
+   6.456335	[D2] - Manufacturer: unknown
+   6.456337	[D2] - Product: unknown
+   6.456339	[D2] - Serial Number: unknown
+   6.456340	[D2] - Bus: 004
+   6.456342	[D2] - Device: 001
+   6.456345	[D2] - Device release number: 0608
+   6.456351	[D2] Trying to match device
+   6.456358	[D2] match_function_subdriver_name: matching a subdriver by explicit name/regex: 'MGE HID'...
+   6.456363	[D2] match_function_subdriver_name: retry matching by regex 'as is'
+   6.456407	[D2] match_function_subdriver_name: retry matching by regex with added '.*'
+   6.456444	[D2] match_function_subdriver_name: found a match: MGE HID 1.55
+   6.456450	[D3] match_function_regex: matching a device...
+   6.456455	[D2] match_function_regex: failed match of VendorID: 1d6b
+   6.456458	[D2] Device does not match - skipping
+   6.456552	[D2] Checking device (09D6/0001) (003/003)
+   6.457911	[D2] - VendorID: 09d6
+   6.457917	[D2] - ProductID: 0001
+   6.457919	[D2] - Manufacturer: KSTAR
+   6.457921	[D2] - Product: UPS HI
+   6.457922	[D2] - Serial Number: REDAC
+   6.457924	[D2] - Bus: 003
+   6.457926	[D2] - Device: 003
+   6.457928	[D2] - Device release number: 0110
+   6.457929	[D2] Trying to match device
+   6.457932	[D2] match_function_subdriver_name: matching a subdriver by explicit name/regex: 'MGE HID'...
+   6.457939	[D2] match_function_subdriver_name: retry matching by regex 'as is'
+   6.457988	[D2] match_function_subdriver_name: retry matching by regex with added '.*'
+   6.458015	[D2] match_function_subdriver_name: found a match: MGE HID 1.55
+   6.458021	[D3] match_function_regex: matching a device...
+   6.458040	[D2] Device matches
+   6.458061	[D3] nut_libusb_set_altinterface: skipped usb_set_altinterface(udev, 0)
+   6.458238	[D2] Retrieved HID descriptor (expected 9, got 9)
+   6.458245	[D3] HID descriptor, method 1: (9 bytes) => e4 90 03 ee f0 a3 f0 f9 a3
+   6.458248	[D3] HID descriptor length (method 1) 41977
+   6.458253	[D4] i=0, extra[i]=09, extra[i+1]=21
+   6.458258	[D3] HID descriptor, method 2: (9 bytes) => 09 21 00 01 00 01 22 8f 02
+   6.458262	[D3] HID descriptor length (method 2) 655
+   6.458266	[D2] Warning: two different HID descriptors retrieved (Reportlen = 41977 vs. 655)
+   6.458270	[D2] HID descriptor length 655
+   6.461044	[D2] Report Descriptor size = 655
+   6.461052	[D3] Report Descriptor: (655 bytes) => 05 84 09 04 a1 01 85 01 09 30 75 10 95 04
+   6.461057	[D3]  17 00 00 00 00 27 fe ff 00 00 67 21 d1 f0 00 55 01 b2 83 00 09 35 75 08 95
+   6.461060	[D3]  01 16 00 00 26 ff 00 b2 83 00 09 32 75 10 95 01 17 00 00 00 00 27 fe ff 00
+   6.461064	[D3]  00 66 01 f0 55 01 b2 83 00 09 36 75 10 95 01 16 00 80 26 ff 7f 67 01 00 01
+   6.461068	[D3]  00 55 01 b2 83 00 65 00 09 6a 75 10 95 02 17 00 00 00 00 27 ff ff 00 00 b2
+   6.461074	[D3]  83 00 09 73 09 6a 09 63 09 6f 09 62 09 72 09 58 09 68 09 5a 75 01 95 09 15
+   6.461081	[D3]  00 25 01 b2 83 00 75 07 95 01 b2 03 00 85 02 09 58 75 08 95 01 15 00 25 0a
+   6.461089	[D3]  b2 82 00 85 03 09 51 75 08 95 01 15 00 25 0a b2 82 00 85 04 09 5a 75 08 95
+   6.461097	[D3]  01 15 00 25 0a b2 82 00 85 05 09 6a 75 08 95 01 15 00 25 0a 09 6a 75 10 95
+   6.461106	[D3]  01 16 01 00 26 0f 27 b2 82 00 85 64 09 6a 75 08 95 04 16 00 00 26 ff 00 b2
+   6.461114	[D3]  83 00 85 65 09 30 75 10 95 02 17 00 00 00 00 27 fe ff 00 00 67 21 d1 f0 00
+   6.461122	[D3]  55 05 b2 83 00 09 31 75 10 95 01 17 00 00 00 00 27 fe ff 00 00 67 01 00 10
+   6.461130	[D3]  00 55 0e b2 83 00 09 32 75 10 95 01 17 00 00 00 00 27 fe ff 00 00 66 01 f0
+   6.461139	[D3]  55 01 b2 83 00 65 00 85 66 09 6a 75 08 95 0f 16 00 00 26 ff 00 b2 83 00 09
+   6.461148	[D3]  6a 75 08 95 0a 16 00 00 26 ff 00 b2 83 00 09 6a 75 08 95 0a 16 00 00 26 ff
+   6.461156	[D3]  00 b2 83 00 85 67 09 6a 75 08 95 01 16 00 00 26 ff 00 b2 83 00 09 6a 75 10
+   6.461164	[D3]  95 0d 17 00 00 00 00 27 fe ff 00 00 b2 83 00 05 84 09 24 a1 00 85 0f 09 24
+   6.461173	[D3]  09 01 09 fe 09 ff 75 08 95 03 16 00 00 26 ff 00 b2 03 00 05 85 09 89 09 8f
+   6.461182	[D3]  75 08 95 02 16 00 00 26 ff 00 b2 03 00 09 d1 09 2c 09 8b 75 01 95 03 15 00
+   6.461190	[D3]  25 01 b2 03 00 75 05 95 01 b2 03 00 09 83 09 8c 09 29 09 8d 09 8e 75 18 95
+   6.461199	[D3]  05 17 00 00 00 00 27 ff ff ff 00 67 01 f0 10 00 55 00 b2 03 00 05 84 09 40
+   6.461208	[D3]  75 10 95 01 17 00 00 00 00 27 ff ff 00 00 67 21 d1 f0 00 55 05 b2 03 00 65
+   6.461217	[D3]  00 05 85 09 67 75 18 95 01 17 00 00 00 00 27 ff ff ff 00 67 01 f0 10 00 55
+   6.461225	[D3]  00 b2 83 00 09 66 95 01 b2 83 00 65 00 05 85 09 d0 09 44 09 45 75 01 95 03
+   6.461234	[D3]  15 00 25 01 b2 83 00 75 05 95 01 b2 03 00 09 66 75 18 95 01 17 00 00 00 00
+   6.461243	[D3]  27 ff ff ff 00 67 01 f0 10 00 55 00 81 83 65 00 09 68 75 10 95 01 17 00 00
+   6.461249	[D3]  00 00 27 ff ff 00 00 66 01 10 55 00 81 83 c0 c0
+   6.461307	[D2] match_function_subdriver_name: matching a subdriver by explicit name/regex: 'MGE HID'...
+   6.461311	[D2] match_function_subdriver_name: retry matching by regex 'as is'
+   6.461328	[D2] match_function_subdriver_name: retry matching by regex with added '.*'
+   6.461344	[D2] match_function_subdriver_name: found a match: MGE HID 1.55
+   6.461349	Using subdriver: MGE HID 1.55
+   6.461354	[D1] 48 HID objects found
+   6.461361	[D4] Entering nut_libusb_get_report
+   6.461999	[D3] Report[get]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462005	[D3]  78 00 20 01
+   6.462010	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65534, LogMin = 0
+   6.462014	[D5] Unit = 00f0d121, UnitExp = 1
+   6.462018	[D5] Exponent = -6
+   6.462022	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462027	[D5] hid_lookup_path: 00840030 -> Voltage
+   6.462033	[D1] Path: UPS.Voltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 16, Value: 0.002221
+   6.462040	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462045	[D3]  78 00 20 01
+   6.462049	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.462053	[D5] Unit = 00f0d121, UnitExp = 1
+   6.462057	[D5] Exponent = -6
+   6.462061	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462065	[D5] hid_lookup_path: 00840035 -> PercentLoad
+   6.462071	[D1] Path: UPS.PercentLoad, Type: Feature, ReportID: 0x01, Offset: 64, Size: 8, Value: 2.1e-05
+   6.462079	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462083	[D3]  78 00 20 01
+   6.462087	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65534, LogMin = 0
+   6.462091	[D5] Unit = 0000f001, UnitExp = 1
+   6.462095	[D5] Exponent = 1
+   6.462099	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462104	[D5] hid_lookup_path: 00840032 -> Frequency
+   6.462110	[D1] Path: UPS.Frequency, Type: Feature, ReportID: 0x01, Offset: 72, Size: 16, Value: 4980
+   6.462117	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462122	[D3]  78 00 20 01
+   6.462126	[D5] PhyMax = 0, PhyMin = 0, LogMax = 32767, LogMin = -32768
+   6.462130	[D5] Unit = 00010001, UnitExp = 1
+   6.462134	[D5] Exponent = 1
+   6.462138	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462143	[D5] hid_lookup_path: 00840036 -> Temperature
+   6.462148	[D1] Path: UPS.Temperature, Type: Feature, ReportID: 0x01, Offset: 88, Size: 16, Value: 0
+   6.462155	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462160	[D3]  78 00 20 01
+   6.462164	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.462168	[D5] Unit = 00000000, UnitExp = 1
+   6.462172	[D5] Exponent = 1
+   6.462176	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462180	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.462186	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x01, Offset: 104, Size: 16, Value: 1000
+   6.462194	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462198	[D3]  78 00 20 01
+   6.462202	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462206	[D5] Unit = 00000000, UnitExp = 1
+   6.462209	[D5] Exponent = 1
+   6.462213	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462218	[D5] hid_lookup_path: 00840073 -> CommunicationLost
+   6.462223	[D1] Path: UPS.CommunicationLost, Type: Feature, ReportID: 0x01, Offset: 136, Size: 1, Value: 0
+   6.462230	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462235	[D3]  78 00 20 01
+   6.462239	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462243	[D5] Unit = 00000000, UnitExp = 1
+   6.462246	[D5] Exponent = 1
+   6.462250	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462255	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.462260	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x01, Offset: 137, Size: 1, Value: 0
+   6.462267	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462272	[D3]  78 00 20 01
+   6.462284	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462288	[D5] Unit = 00000000, UnitExp = 1
+   6.462292	[D5] Exponent = 1
+   6.462296	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462300	[D5] hid_lookup_path: 00840063 -> VoltageOutOfRange
+   6.462305	[D1] Path: UPS.VoltageOutOfRange, Type: Feature, ReportID: 0x01, Offset: 138, Size: 1, Value: 0
+   6.462312	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462317	[D3]  78 00 20 01
+   6.462321	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462325	[D5] Unit = 00000000, UnitExp = 1
+   6.462329	[D5] Exponent = 1
+   6.462333	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462337	[D5] hid_lookup_path: 0084006f -> Buck
+   6.462342	[D1] Path: UPS.Buck, Type: Feature, ReportID: 0x01, Offset: 139, Size: 1, Value: 0
+   6.462350	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462355	[D3]  78 00 20 01
+   6.462359	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462363	[D5] Unit = 00000000, UnitExp = 1
+   6.462367	[D5] Exponent = 1
+   6.462370	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462375	[D5] hid_lookup_path: 00840062 -> InternalFailure
+   6.462380	[D1] Path: UPS.InternalFailure, Type: Feature, ReportID: 0x01, Offset: 140, Size: 1, Value: 0
+   6.462387	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462392	[D3]  78 00 20 01
+   6.462396	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462400	[D5] Unit = 00000000, UnitExp = 1
+   6.462404	[D5] Exponent = 1
+   6.462408	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462413	[D5] hid_lookup_path: 00840072 -> AwaitingPower
+   6.462418	[D1] Path: UPS.AwaitingPower, Type: Feature, ReportID: 0x01, Offset: 141, Size: 1, Value: 10
+   6.462425	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462430	[D3]  78 00 20 01
+   6.462434	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462438	[D5] Unit = 00000000, UnitExp = 1
+   6.462441	[D5] Exponent = 1
+   6.462445	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462450	[D5] hid_lookup_path: 00840058 -> Test
+   6.462454	[D1] Path: UPS.Test, Type: Feature, ReportID: 0x01, Offset: 142, Size: 1, Value: 0
+   6.462462	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462466	[D3]  78 00 20 01
+   6.462470	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462474	[D5] Unit = 00000000, UnitExp = 1
+   6.462478	[D5] Exponent = 1
+   6.462482	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462486	[D5] hid_lookup_path: 00840068 -> ShutdownRequested
+   6.462491	[D1] Path: UPS.ShutdownRequested, Type: Feature, ReportID: 0x01, Offset: 143, Size: 1, Value: 0
+   6.462498	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.462503	[D3]  78 00 20 01
+   6.462507	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.462511	[D5] Unit = 00000000, UnitExp = 1
+   6.462515	[D5] Exponent = 1
+   6.462519	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462523	[D5] hid_lookup_path: 0084005a -> AudibleAlarmControl
+   6.462528	[D1] Path: UPS.AudibleAlarmControl, Type: Feature, ReportID: 0x01, Offset: 144, Size: 1, Value: 10
+   6.462532	[D4] Entering nut_libusb_get_report
+   6.462709	[D3] Report[get]: (2 bytes) => 02 06
+   6.462715	[D5] PhyMax = 0, PhyMin = 0, LogMax = 10, LogMin = 0
+   6.462717	[D5] Unit = 00000000, UnitExp = 1
+   6.462719	[D5] Exponent = 1
+   6.462721	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462724	[D5] hid_lookup_path: 00840058 -> Test
+   6.462727	[D1] Path: UPS.Test, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 60
+   6.462730	[D4] Entering nut_libusb_get_report
+   6.462899	[D3] Report[get]: (2 bytes) => 03 00
+   6.462903	[D5] PhyMax = 0, PhyMin = 0, LogMax = 10, LogMin = 0
+   6.462907	[D5] Unit = 00000000, UnitExp = 1
+   6.462910	[D5] Exponent = 1
+   6.462914	[D5] hid_lookup_path: 00840004 -> UPS
+   6.462918	[D5] hid_lookup_path: 00840051 -> SwitchOffControl
+   6.462924	[D1] Path: UPS.SwitchOffControl, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 0
+   6.462928	[D4] Entering nut_libusb_get_report
+   6.463069	[D3] Report[get]: (2 bytes) => 04 02
+   6.463073	[D5] PhyMax = 0, PhyMin = 0, LogMax = 10, LogMin = 0
+   6.463077	[D5] Unit = 00000000, UnitExp = 1
+   6.463080	[D5] Exponent = 1
+   6.463084	[D5] hid_lookup_path: 00840004 -> UPS
+   6.463088	[D5] hid_lookup_path: 0084005a -> AudibleAlarmControl
+   6.463093	[D1] Path: UPS.AudibleAlarmControl, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 20
+   6.463097	[D4] Entering nut_libusb_get_report
+   6.463255	[D3] Report[get]: (3 bytes) => a1 01 05
+   6.463259	[D5] PhyMax = 0, PhyMin = 0, LogMax = 9999, LogMin = 1
+   6.463262	[D5] Unit = 00000000, UnitExp = 1
+   6.463266	[D5] Exponent = 1
+   6.463270	[D5] hid_lookup_path: 00840004 -> UPS
+   6.463282	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.463288	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x05, Offset: 0, Size: 16, Value: 12810
+   6.463292	[D4] Entering nut_libusb_get_report
+   6.463535	[D3] Report[get]: (5 bytes) => 64 01 00 02 00
+   6.463552	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.463554	[D5] Unit = 00000000, UnitExp = 1
+   6.463556	[D5] Exponent = 1
+   6.463558	[D5] hid_lookup_path: 00840004 -> UPS
+   6.463560	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.463565	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x64, Offset: 0, Size: 8, Value: 10
+   6.463569	[D4] Entering nut_libusb_get_report
+   6.463950	[D3] Report[get]: (9 bytes) => 65 98 08 b0 04 03 00 f4 01
+   6.463968	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65534, LogMin = 0
+   6.463980	[D5] Unit = 00f0d121, UnitExp = 5
+   6.463982	[D5] Exponent = -2
+   6.463984	[D5] hid_lookup_path: 00840004 -> UPS
+   6.463986	[D5] hid_lookup_path: 00840030 -> Voltage
+   6.463990	[D1] Path: UPS.Voltage, Type: Feature, ReportID: 0x65, Offset: 0, Size: 16, Value: 22
+   6.463995	[D3] Report[buf]: (9 bytes) => 65 98 08 b0 04 03 00 f4 01
+   6.463998	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65534, LogMin = 0
+   6.464002	[D5] Unit = 00100001, UnitExp = -2
+   6.464006	[D5] Exponent = -2
+   6.464010	[D5] hid_lookup_path: 00840004 -> UPS
+   6.464014	[D5] hid_lookup_path: 00840031 -> Current
+   6.464020	[D1] Path: UPS.Current, Type: Feature, ReportID: 0x65, Offset: 32, Size: 16, Value: 0.03
+   6.464026	[D3] Report[buf]: (9 bytes) => 65 98 08 b0 04 03 00 f4 01
+   6.464030	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65534, LogMin = 0
+   6.464034	[D5] Unit = 0000f001, UnitExp = 1
+   6.464038	[D5] Exponent = 1
+   6.464042	[D5] hid_lookup_path: 00840004 -> UPS
+   6.464046	[D5] hid_lookup_path: 00840032 -> Frequency
+   6.464051	[D1] Path: UPS.Frequency, Type: Feature, ReportID: 0x65, Offset: 48, Size: 16, Value: 5000
+   6.464056	[D4] Entering nut_libusb_get_report
+   6.464347	[D3] Report[get]: (33 bytes) => 66 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+   6.464356	[D3]  20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+   6.464362	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.464368	[D5] Unit = 00000000, UnitExp = 1
+   6.464370	[D5] Exponent = 1
+   6.464373	[D5] hid_lookup_path: 00840004 -> UPS
+   6.464376	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.464380	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x66, Offset: 0, Size: 8, Value: 320
+   6.464385	[D3] Report[buf]: (33 bytes) => 66 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+   6.464391	[D3]  20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+   6.464398	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.464403	[D5] Unit = 00000000, UnitExp = 1
+   6.464406	[D5] Exponent = 1
+   6.464410	[D5] hid_lookup_path: 00840004 -> UPS
+   6.464414	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.464417	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x66, Offset: 120, Size: 8, Value: 320
+   6.464421	[D3] Report[buf]: (33 bytes) => 66 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+   6.464425	[D3]  20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+   6.464427	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.464430	[D5] Unit = 00000000, UnitExp = 1
+   6.464434	[D5] Exponent = 1
+   6.464437	[D5] hid_lookup_path: 00840004 -> UPS
+   6.464441	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.464445	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x66, Offset: 200, Size: 8, Value: 320
+   6.464449	[D4] Entering nut_libusb_get_report
+   6.464751	[D3] Report[get]: (28 bytes) => 67 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.464757	[D3]  00 00 00 00 00 00 00 00 00 00 00 00
+   6.464760	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.464762	[D5] Unit = 00000000, UnitExp = 1
+   6.464764	[D5] Exponent = 1
+   6.464766	[D5] hid_lookup_path: 00840004 -> UPS
+   6.464768	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.464773	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x67, Offset: 0, Size: 8, Value: 0
+   6.464781	[D3] Report[buf]: (28 bytes) => 67 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.464787	[D3]  00 00 00 00 00 00 00 00 00 00 00 00
+   6.464791	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65534, LogMin = 0
+   6.464795	[D5] Unit = 00000000, UnitExp = 1
+   6.464799	[D5] Exponent = 1
+   6.464802	[D5] hid_lookup_path: 00840004 -> UPS
+   6.464806	[D5] hid_lookup_path: 0084006a -> not found in lookup table
+   6.464811	[D1] Path: UPS.0084006a, Type: Feature, ReportID: 0x67, Offset: 8, Size: 16, Value: 0
+   6.464814	[D4] Entering nut_libusb_get_report
+   6.465285	[D3] Report[get]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465294	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465299	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.465303	[D5] Unit = 00000000, UnitExp = 1
+   6.465306	[D5] Exponent = 1
+   6.465310	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465314	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465318	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465324	[D1] Path: UPS.PowerSummary.PowerSummary, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 8, Value: 170
+   6.465330	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465334	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465336	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.465339	[D5] Unit = 00000000, UnitExp = 1
+   6.465341	[D5] Exponent = 1
+   6.465345	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465349	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465353	[D5] hid_lookup_path: 00840001 -> iName
+   6.465357	[D1] Path: UPS.PowerSummary.iName, Type: Feature, ReportID: 0x0f, Offset: 8, Size: 8, Value: 20
+   6.465364	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465370	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465374	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.465377	[D5] Unit = 00000000, UnitExp = 1
+   6.465381	[D5] Exponent = 1
+   6.465385	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465388	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465392	[D5] hid_lookup_path: 008400fe -> iProduct
+   6.465396	[D1] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x0f, Offset: 16, Size: 8, Value: 30
+   6.465403	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465409	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465413	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.465416	[D5] Unit = 00000000, UnitExp = 1
+   6.465420	[D5] Exponent = 1
+   6.465423	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465427	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465431	[D5] hid_lookup_path: 00850089 -> iDeviceChemistry
+   6.465435	[D1] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x0f, Offset: 24, Size: 8, Value: 160
+   6.465442	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465448	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465452	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.465455	[D5] Unit = 00000000, UnitExp = 1
+   6.465458	[D5] Exponent = 1
+   6.465462	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465466	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465470	[D5] hid_lookup_path: 0085008f -> iOEMInformation
+   6.465474	[D1] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x0f, Offset: 32, Size: 8, Value: 10
+   6.465480	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465486	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465490	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.465493	[D5] Unit = 00000000, UnitExp = 1
+   6.465496	[D5] Exponent = 1
+   6.465500	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465504	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465508	[D5] hid_lookup_path: 008500d1 -> BatteryPresent
+   6.465512	[D1] Path: UPS.PowerSummary.BatteryPresent, Type: Feature, ReportID: 0x0f, Offset: 40, Size: 1, Value: 10
+   6.465518	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465524	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465528	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.465532	[D5] Unit = 00000000, UnitExp = 1
+   6.465535	[D5] Exponent = 1
+   6.465538	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465542	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465546	[D5] hid_lookup_path: 0085002c -> CapacityMode
+   6.465550	[D1] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x0f, Offset: 41, Size: 1, Value: 10
+   6.465557	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465563	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465566	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.465570	[D5] Unit = 00000000, UnitExp = 1
+   6.465573	[D5] Exponent = 1
+   6.465577	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465580	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465584	[D5] hid_lookup_path: 0085008b -> Rechargeable
+   6.465588	[D1] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x0f, Offset: 42, Size: 1, Value: 10
+   6.465595	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465601	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465605	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.465608	[D5] Unit = 0010f001, UnitExp = 0
+   6.465612	[D5] Exponent = 0
+   6.465615	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465619	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465623	[D5] hid_lookup_path: 00850083 -> DesignCapacity
+   6.465627	[D1] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x0f, Offset: 48, Size: 24, Value: 1500
+   6.465634	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465640	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465644	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.465647	[D5] Unit = 0010f001, UnitExp = 0
+   6.465650	[D5] Exponent = 0
+   6.465654	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465658	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465662	[D5] hid_lookup_path: 0085008c -> WarningCapacityLimit
+   6.465666	[D1] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x0f, Offset: 72, Size: 24, Value: 450
+   6.465673	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465679	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465682	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.465686	[D5] Unit = 0010f001, UnitExp = 0
+   6.465689	[D5] Exponent = 0
+   6.465693	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465696	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465700	[D5] hid_lookup_path: 00850029 -> RemainingCapacityLimit
+   6.465704	[D1] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x0f, Offset: 96, Size: 24, Value: 150
+   6.465711	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465717	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465721	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.465724	[D5] Unit = 0010f001, UnitExp = 0
+   6.465728	[D5] Exponent = 0
+   6.465731	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465735	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465739	[D5] hid_lookup_path: 0085008d -> CapacityGranularity1
+   6.465743	[D1] Path: UPS.PowerSummary.CapacityGranularity1, Type: Feature, ReportID: 0x0f, Offset: 120, Size: 24, Value: 15
+   6.465750	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465756	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465759	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.465762	[D5] Unit = 0010f001, UnitExp = 0
+   6.465766	[D5] Exponent = 0
+   6.465769	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465773	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465777	[D5] hid_lookup_path: 0085008e -> CapacityGranularity2
+   6.465781	[D1] Path: UPS.PowerSummary.CapacityGranularity2, Type: Feature, ReportID: 0x0f, Offset: 144, Size: 24, Value: 15
+   6.465788	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465794	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465797	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.465801	[D5] Unit = 00f0d121, UnitExp = 5
+   6.465804	[D5] Exponent = -2
+   6.465808	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465812	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465815	[D5] hid_lookup_path: 00840040 -> ConfigVoltage
+   6.465820	[D1] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0f, Offset: 168, Size: 16, Value: 12
+   6.465827	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465833	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465836	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.465840	[D5] Unit = 0010f001, UnitExp = 0
+   6.465843	[D5] Exponent = 0
+   6.465846	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465850	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465854	[D5] hid_lookup_path: 00850067 -> FullChargeCapacity
+   6.465858	[D1] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x0f, Offset: 184, Size: 24, Value: 1500
+   6.465865	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465871	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465875	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.465878	[D5] Unit = 0010f001, UnitExp = 0
+   6.465881	[D5] Exponent = 0
+   6.465885	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465889	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465893	[D5] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.465897	[D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x0f, Offset: 208, Size: 24, Value: 1500
+   6.465904	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465910	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465913	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.465917	[D5] Unit = 00000000, UnitExp = 0
+   6.465920	[D5] Exponent = 0
+   6.465924	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465927	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465931	[D5] hid_lookup_path: 008500d0 -> ACPresent
+   6.465935	[D1] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x0f, Offset: 232, Size: 1, Value: 1
+   6.465942	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465948	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465951	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.465955	[D5] Unit = 00000000, UnitExp = 0
+   6.465958	[D5] Exponent = 0
+   6.465962	[D5] hid_lookup_path: 00840004 -> UPS
+   6.465966	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.465969	[D5] hid_lookup_path: 00850044 -> Charging
+   6.465974	[D1] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x0f, Offset: 233, Size: 1, Value: 0
+   6.465980	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.465986	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.465990	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.465993	[D5] Unit = 00000000, UnitExp = 0
+   6.465996	[D5] Exponent = 0
+   6.466000	[D5] hid_lookup_path: 00840004 -> UPS
+   6.466004	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.466008	[D5] hid_lookup_path: 00850045 -> Discharging
+   6.466012	[D1] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x0f, Offset: 234, Size: 1, Value: 0
+   6.466018	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.466024	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.466028	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.466031	[D5] Unit = 0010f001, UnitExp = 0
+   6.466035	[D5] Exponent = 0
+   6.466038	[D5] hid_lookup_path: 00840004 -> UPS
+   6.466042	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.466046	[D5] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.466051	[D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0f, Offset: 0, Size: 24, Value: 197137
+   6.466057	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.466063	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.466067	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.466070	[D5] Unit = 00001001, UnitExp = 0
+   6.466073	[D5] Exponent = 0
+   6.466077	[D5] hid_lookup_path: 00840004 -> UPS
+   6.466081	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.466085	[D5] hid_lookup_path: 00850068 -> RunTimeToEmpty
+   6.466089	[D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x0f, Offset: 24, Size: 16, Value: 272
+   6.466100	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466106	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466112	[D5] hid_lookup_usage: iModel -> ffff00f0
+   6.466115	[D4] string_to_path: depth = 3
+   6.466121	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.iModel'
+   6.466126	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466132	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.466138	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.466141	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.466149	[D5] hid_lookup_usage: ConfigApparentPower -> 00840043
+   6.466152	[D4] string_to_path: depth = 4
+   6.466156	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigApparentPower'
+   6.466163	[D5] send_to_all: SETINFO ups.mfr "KSTAR"
+   6.466167	[D5] send_to_all: SETINFO ups.model "UPS HI"
+   6.466171	[D5] send_to_all: SETINFO ups.serial "REDAC"
+   6.466176	[D5] send_to_all: SETINFO ups.vendorid "09d6"
+   6.466180	[D5] send_to_all: SETINFO ups.productid "0001"
+   6.466184	[D2] Report descriptor retrieved (Reportlen = 655)
+   6.466187	[D2] Found HID device
+   6.466191	[D3] Using default, detected or customized USB HID numbers: usb_config_index=0 usb_hid_rep_index=0 usb_hid_desc_index=0 usb_hid_ep_in=1 usb_hid_ep_out=1
+   6.466195	[D1] Detected a UPS: KSTAR/UPS HI
+   6.466203	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466208	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466213	[D5] hid_lookup_usage: Country -> ffff0095
+   6.466216	[D4] string_to_path: depth = 3
+   6.466220	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Country'
+   6.466226	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466230	[D5] hid_lookup_usage: System -> ffff00e5
+   6.466234	[D5] hid_lookup_usage: USB -> ffff0005
+   6.466239	[D5] hid_lookup_usage: iVersion -> ffff00f1
+   6.466242	[D4] string_to_path: depth = 4
+   6.466246	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.System.USB.iVersion'
+   6.466251	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466257	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466263	[D5] hid_lookup_usage: RemainingCapacity -> 00850066
+   6.466266	[D4] string_to_path: depth = 3
+   6.466279	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.466286	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.466290	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.466293	[D5] Unit = 0010f001, UnitExp = 0
+   6.466296	[D5] Exponent = 0
+   6.466301	[D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x0f, Offset: 208, Size: 24, Value: 1500
+   6.466307	[D5] send_to_all: SETINFO battery.charge "1500"
+   6.466313	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466318	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466322	[D5] hid_lookup_usage: RemainingCapacityLimitSetting -> ffff004d
+   6.466326	[D4] string_to_path: depth = 3
+   6.466330	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.RemainingCapacityLimitSetting'
+   6.466335	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466341	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466347	[D5] hid_lookup_usage: RemainingCapacityLimit -> 00850029
+   6.466350	[D4] string_to_path: depth = 3
+   6.466357	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.466363	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.466367	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.466370	[D5] Unit = 0010f001, UnitExp = 0
+   6.466373	[D5] Exponent = 0
+   6.466378	[D2] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x0f, Offset: 96, Size: 24, Value: 150
+   6.466383	[D5] send_to_all: SETINFO battery.charge.low "150"
+   6.466389	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466394	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466398	[D5] hid_lookup_usage: RestartLevel -> ffff005f
+   6.466401	[D4] string_to_path: depth = 3
+   6.466405	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.RestartLevel'
+   6.466410	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466415	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.466420	[D5] hid_lookup_usage: Battery -> 00840012
+   6.466427	[D5] hid_lookup_usage: DesignCapacity -> 00850083
+   6.466430	[D4] string_to_path: depth = 4
+   6.466434	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.DesignCapacity'
+   6.466440	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466445	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466451	[D5] hid_lookup_usage: RunTimeToEmpty -> 00850068
+   6.466454	[D4] string_to_path: depth = 3
+   6.466458	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.RunTimeToEmpty'
+   6.466463	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466469	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466474	[D5] hid_lookup_usage: RemainingTimeLimit -> 0085002a
+   6.466478	[D4] string_to_path: depth = 3
+   6.466481	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.RemainingTimeLimit'
+   6.466487	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466490	[D5] hid_lookup_usage: StatisticSystem -> ffff0004
+   6.466496	[D5] hid_lookup_usage: Input -> 0084001a
+   6.466502	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.466505	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.466510	[D5] hid_lookup_usage: Statistic -> ffff0003
+   6.466516	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.466519	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.466524	[D5] hid_lookup_usage: Time -> ffff0097
+   6.466528	[D4] string_to_path: depth = 7
+   6.466531	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.StatisticSystem.Input.[1].Statistic.[1].Time'
+   6.466537	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466542	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466548	[D5] hid_lookup_usage: RemainingTimeLimit -> 0085002a
+   6.466551	[D4] string_to_path: depth = 3
+   6.466555	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.RemainingTimeLimit'
+   6.466561	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466566	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.466571	[D5] hid_lookup_usage: Battery -> 00840012
+   6.466576	[D5] hid_lookup_usage: Temperature -> 00840036
+   6.466579	[D4] string_to_path: depth = 4
+   6.466583	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Temperature'
+   6.466588	[D5] hid_lookup_usage: UPS -> 00840004
+   6.466593	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.466600	[D5] hid_lookup_usage: iDeviceChemistry -> 00850089
+   6.466603	[D4] string_to_path: depth = 3
+   6.466610	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.466616	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.466619	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.466623	[D5] Unit = 00000000, UnitExp = 1
+   6.466626	[D5] Exponent = 1
+   6.466631	[D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x0f, Offset: 24, Size: 8, Value: 160
+   6.467979	[D5] send_to_all: SETINFO battery.type "KSTAR?UPS"
+   6.468001	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468007	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468014	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.468017	[D4] string_to_path: depth = 3
+   6.468022	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Voltage'
+   6.468028	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468034	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468039	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.468042	[D4] string_to_path: depth = 3
+   6.468046	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Voltage'
+   6.468052	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468057	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468062	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.468066	[D4] string_to_path: depth = 3
+   6.468069	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.ConfigVoltage'
+   6.468075	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468080	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468085	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.468088	[D4] string_to_path: depth = 3
+   6.468097	[D3] Report[buf]: (31 bytes) => 0f 11 02 03 10 01 07 dc 05 00 c2 01 00 96 00 00
+   6.468103	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.468107	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.468111	[D5] Unit = 00f0d121, UnitExp = 5
+   6.468114	[D5] Exponent = -2
+   6.468120	[D2] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0f, Offset: 168, Size: 16, Value: 12
+   6.468124	[D5] Lookup [12] failed for [battery.voltage.nominal]
+   6.468130	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468135	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468140	[D5] hid_lookup_usage: Battery -> 00840012
+   6.468144	[D5] hid_lookup_usage: DeepDischargeProtection -> ffff0049
+   6.468147	[D4] string_to_path: depth = 4
+   6.468151	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.DeepDischargeProtection'
+   6.468156	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468161	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468166	[D5] hid_lookup_usage: Input -> 0084001a
+   6.468173	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.468177	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.468182	[D5] hid_lookup_usage: EnergySaving -> ffff0046
+   6.468186	[D4] string_to_path: depth = 5
+   6.468191	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[3].EnergySaving'
+   6.468196	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468201	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468206	[D5] hid_lookup_usage: Input -> 0084001a
+   6.468212	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.468215	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.468220	[D5] hid_lookup_usage: ConfigPercentLoad -> 00840045
+   6.468224	[D4] string_to_path: depth = 5
+   6.468227	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[3].ConfigPercentLoad'
+   6.468233	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468238	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468243	[D5] hid_lookup_usage: Input -> 0084001a
+   6.468249	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.468252	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.468256	[D5] hid_lookup_usage: EnergySaving -> ffff0046
+   6.468260	[D5] hid_lookup_usage: ShutdownTimer -> ffff005d
+   6.468264	[D4] string_to_path: depth = 6
+   6.468267	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[3].EnergySaving.ShutdownTimer'
+   6.468284	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468290	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468295	[D5] hid_lookup_usage: Input -> 0084001a
+   6.468302	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.468305	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.468310	[D5] hid_lookup_usage: ShutdownTimer -> ffff005d
+   6.468313	[D4] string_to_path: depth = 5
+   6.468317	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[3].ShutdownTimer'
+   6.468322	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468328	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468333	[D5] hid_lookup_usage: Input -> 0084001a
+   6.468339	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.468342	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.468348	[D5] hid_lookup_usage: ConfigActivePower -> 00840044
+   6.468351	[D4] string_to_path: depth = 5
+   6.468355	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[3].ConfigActivePower'
+   6.468360	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468365	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468370	[D5] hid_lookup_usage: Charger -> 00840014
+   6.468375	[D5] hid_lookup_usage: ABMEnable -> ffff0087
+   6.468378	[D4] string_to_path: depth = 4
+   6.468382	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.ABMEnable'
+   6.468387	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468392	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468397	[D5] hid_lookup_usage: Charger -> 00840014
+   6.468402	[D5] hid_lookup_usage: Mode -> ffff0094
+   6.468405	[D4] string_to_path: depth = 4
+   6.468409	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.Mode'
+   6.468414	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468419	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468424	[D5] hid_lookup_usage: Charger -> 00840014
+   6.468429	[D5] hid_lookup_usage: Status -> ffff00e9
+   6.468432	[D4] string_to_path: depth = 4
+   6.468436	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.Status'
+   6.468441	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468446	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468451	[D5] hid_lookup_usage: Charger -> 00840014
+   6.468456	[D5] hid_lookup_usage: Mode -> ffff0094
+   6.468459	[D4] string_to_path: depth = 4
+   6.468463	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.Mode'
+   6.468468	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468473	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468478	[D5] hid_lookup_usage: Charger -> 00840014
+   6.468483	[D5] hid_lookup_usage: Status -> ffff00e9
+   6.468486	[D4] string_to_path: depth = 4
+   6.468490	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.Status'
+   6.468496	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468501	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468506	[D5] hid_lookup_usage: Charger -> 00840014
+   6.468510	[D5] hid_lookup_usage: ChargerType -> ffff006b
+   6.468513	[D4] string_to_path: depth = 4
+   6.468517	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.ChargerType'
+   6.468522	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468527	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468533	[D5] hid_lookup_usage: Output -> 0084001c
+   6.468537	[D5] hid_lookup_usage: Efficiency -> ffff0086
+   6.468540	[D4] string_to_path: depth = 4
+   6.468544	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Efficiency'
+   6.468550	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468555	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468560	[D5] hid_lookup_usage: iVersion -> ffff00f1
+   6.468563	[D4] string_to_path: depth = 3
+   6.468567	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.iVersion'
+   6.468572	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468577	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468582	[D5] hid_lookup_usage: PercentLoad -> 00840035
+   6.468586	[D4] string_to_path: depth = 3
+   6.468589	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PercentLoad'
+   6.468595	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468600	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.468606	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.468610	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.468615	[D5] hid_lookup_usage: ConfigPercentLoad -> 00840045
+   6.468619	[D4] string_to_path: depth = 4
+   6.468622	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigPercentLoad'
+   6.468628	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468633	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468639	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.468642	[D4] string_to_path: depth = 3
+   6.468646	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeStartup'
+   6.468651	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468656	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468662	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.468665	[D4] string_to_path: depth = 3
+   6.468669	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeShutdown'
+   6.468674	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468679	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468685	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.468688	[D4] string_to_path: depth = 3
+   6.468692	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeStartup'
+   6.468697	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468702	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468708	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.468711	[D4] string_to_path: depth = 3
+   6.468715	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeShutdown'
+   6.468720	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468725	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468731	[D5] hid_lookup_usage: DelayBeforeReboot -> 00840055
+   6.468734	[D4] string_to_path: depth = 3
+   6.468738	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeReboot'
+   6.468743	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468748	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468753	[D5] hid_lookup_usage: Battery -> 00840012
+   6.468758	[D5] hid_lookup_usage: Test -> 00840058
+   6.468762	[D4] string_to_path: depth = 4
+   6.468765	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Test'
+   6.468771	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468776	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468781	[D5] hid_lookup_usage: Battery -> 00840012
+   6.468785	[D5] hid_lookup_usage: TestPeriod -> ffff0045
+   6.468788	[D4] string_to_path: depth = 4
+   6.468792	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.TestPeriod'
+   6.468797	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468802	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.468807	[D5] hid_lookup_usage: Battery -> 00840012
+   6.468812	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.468816	[D4] string_to_path: depth = 4
+   6.468819	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.AudibleAlarmControl'
+   6.468825	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468830	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468836	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.468839	[D4] string_to_path: depth = 3
+   6.468842	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.AudibleAlarmControl'
+   6.468848	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468853	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.468857	[D4] string_to_path: depth = 2
+   6.468864	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.468868	[D3]  78 00 20 01
+   6.468872	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.468876	[D5] Unit = 00000000, UnitExp = 1
+   6.468879	[D5] Exponent = 1
+   6.468883	[D2] Path: UPS.AudibleAlarmControl, Type: Feature, ReportID: 0x01, Offset: 144, Size: 1, Value: 10
+   6.468888	[D3] hu_find_infoval: no matching INFO_* value for this HID value (10)
+   6.468891	[D5] Lookup [10] failed for [ups.beeper.status]
+   6.468897	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468902	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.468907	[D5] hid_lookup_usage: Temperature -> 00840036
+   6.468910	[D4] string_to_path: depth = 3
+   6.468914	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Temperature'
+   6.468920	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468925	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468930	[D5] hid_lookup_usage: Output -> 0084001c
+   6.468935	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   6.468938	[D4] string_to_path: depth = 4
+   6.468942	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.ApparentPower'
+   6.468947	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468952	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468958	[D5] hid_lookup_usage: Output -> 0084001c
+   6.468961	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.468967	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.468971	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.468976	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   6.468980	[D4] string_to_path: depth = 6
+   6.468983	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[1].ApparentPower'
+   6.468989	[D5] hid_lookup_usage: UPS -> 00840004
+   6.468994	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.468999	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469002	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.469009	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.469012	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.469018	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   6.469021	[D4] string_to_path: depth = 6
+   6.469025	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[2].ApparentPower'
+   6.469030	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469035	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469040	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469044	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.469050	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.469053	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.469059	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   6.469062	[D4] string_to_path: depth = 6
+   6.469066	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[3].ApparentPower'
+   6.469071	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469076	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.469083	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.469086	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.469092	[D5] hid_lookup_usage: ConfigApparentPower -> 00840043
+   6.469095	[D4] string_to_path: depth = 4
+   6.469098	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigApparentPower'
+   6.469104	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469109	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469114	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469119	[D5] hid_lookup_usage: ActivePower -> 00840034
+   6.469123	[D4] string_to_path: depth = 4
+   6.469126	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.ActivePower'
+   6.469133	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469138	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.469144	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.469147	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.469153	[D5] hid_lookup_usage: ConfigApparentPower -> 00840043
+   6.469156	[D4] string_to_path: depth = 4
+   6.469160	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigApparentPower'
+   6.469165	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469170	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469175	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469179	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.469185	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.469188	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.469194	[D5] hid_lookup_usage: ActivePower -> 00840034
+   6.469197	[D4] string_to_path: depth = 6
+   6.469201	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[1].ActivePower'
+   6.469206	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469211	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469217	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469220	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.469226	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.469230	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.469236	[D5] hid_lookup_usage: ActivePower -> 00840034
+   6.469239	[D4] string_to_path: depth = 6
+   6.469243	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[2].ActivePower'
+   6.469248	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469253	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469258	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469261	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.469267	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.469271	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.469280	[D5] hid_lookup_usage: ActivePower -> 00840034
+   6.469284	[D4] string_to_path: depth = 6
+   6.469287	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[3].ActivePower'
+   6.469293	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469298	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.469305	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.469308	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.469313	[D5] hid_lookup_usage: ConfigActivePower -> 00840044
+   6.469317	[D4] string_to_path: depth = 4
+   6.469320	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigActivePower'
+   6.469326	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469331	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469336	[D5] hid_lookup_usage: Input -> 0084001a
+   6.469342	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.469346	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.469350	[D5] hid_lookup_usage: AutomaticRestart -> ffff0043
+   6.469353	[D4] string_to_path: depth = 5
+   6.469357	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].AutomaticRestart'
+   6.469362	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469367	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469372	[D5] hid_lookup_usage: Input -> 0084001a
+   6.469379	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.469382	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.469386	[D5] hid_lookup_usage: StartOnBattery -> ffff0047
+   6.469389	[D4] string_to_path: depth = 5
+   6.469393	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[3].StartOnBattery'
+   6.469398	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469403	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469408	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469412	[D5] hid_lookup_usage: ForcedReboot -> ffff0044
+   6.469415	[D4] string_to_path: depth = 4
+   6.469419	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.ForcedReboot'
+   6.469424	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469430	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469435	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469441	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.469444	[D4] string_to_path: depth = 4
+   6.469448	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.Switchable'
+   6.469453	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469458	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469463	[D5] hid_lookup_usage: Time -> ffff0097
+   6.469466	[D4] string_to_path: depth = 3
+   6.469470	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Time'
+   6.469475	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469480	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469485	[D5] hid_lookup_usage: Time -> ffff0097
+   6.469488	[D4] string_to_path: depth = 3
+   6.469492	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Time'
+   6.469497	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469502	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469506	[D5] hid_lookup_usage: ConverterType -> ffff0041
+   6.469509	[D4] string_to_path: depth = 3
+   6.469513	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.ConverterType'
+   6.469518	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469524	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469529	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469535	[D5] hid_lookup_usage: ACPresent -> 008500d0
+   6.469538	[D4] string_to_path: depth = 4
+   6.469542	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.ACPresent'
+   6.469547	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469552	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469558	[D5] hid_lookup_usage: Input -> 0084001a
+   6.469564	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.469567	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.469572	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469578	[D5] hid_lookup_usage: Used -> 0084006d
+   6.469581	[D4] string_to_path: depth = 6
+   6.469585	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[3].PresentStatus.Used'
+   6.469591	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469596	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469601	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469607	[D5] hid_lookup_usage: Discharging -> 00850045
+   6.469610	[D4] string_to_path: depth = 4
+   6.469613	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.Discharging'
+   6.469619	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469624	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469629	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469635	[D5] hid_lookup_usage: Charging -> 00850044
+   6.469638	[D4] string_to_path: depth = 4
+   6.469642	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.Charging'
+   6.469647	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469652	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.469657	[D5] hid_lookup_usage: Charger -> 00840014
+   6.469662	[D5] hid_lookup_usage: Mode -> ffff0094
+   6.469665	[D4] string_to_path: depth = 4
+   6.469669	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.Mode'
+   6.469674	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469679	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.469684	[D5] hid_lookup_usage: Charger -> 00840014
+   6.469689	[D5] hid_lookup_usage: Status -> ffff00e9
+   6.469692	[D4] string_to_path: depth = 4
+   6.469696	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.Status'
+   6.469702	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469707	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469712	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469718	[D5] hid_lookup_usage: BelowRemainingCapacityLimit -> 00850042
+   6.469721	[D4] string_to_path: depth = 4
+   6.469725	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit'
+   6.469730	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469735	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469740	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469746	[D5] hid_lookup_usage: Overload -> 00840065
+   6.469752	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.469756	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.469761	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469765	[D5] hid_lookup_usage: OverThreshold -> ffff007e
+   6.469768	[D4] string_to_path: depth = 7
+   6.469772	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Overload.[1].PresentStatus.OverThreshold'
+   6.469778	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469783	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469788	[D5] hid_lookup_usage: Output -> 0084001c
+   6.469793	[D5] hid_lookup_usage: Overload -> 00840065
+   6.469800	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.469803	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.469808	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469813	[D5] hid_lookup_usage: OverThreshold -> ffff007e
+   6.469816	[D4] string_to_path: depth = 7
+   6.469820	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Overload.[2].PresentStatus.OverThreshold'
+   6.469825	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469831	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469836	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469841	[D5] hid_lookup_usage: Overload -> 00840065
+   6.469845	[D4] string_to_path: depth = 4
+   6.469848	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.Overload'
+   6.469854	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469859	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.469864	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469870	[D5] hid_lookup_usage: NeedReplacement -> 0085004b
+   6.469873	[D4] string_to_path: depth = 4
+   6.469877	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.NeedReplacement'
+   6.469882	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469886	[D5] hid_lookup_usage: LCMSystem -> ffff0018
+   6.469889	[D5] hid_lookup_usage: LCMAlarm -> ffff001a
+   6.469896	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.469899	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.469904	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469909	[D5] hid_lookup_usage: TimerExpired -> ffff0093
+   6.469912	[D4] string_to_path: depth = 6
+   6.469916	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.LCMSystem.LCMAlarm.[2].PresentStatus.TimerExpired'
+   6.469921	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469926	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469931	[D5] hid_lookup_usage: Input -> 0084001a
+   6.469938	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.469941	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.469946	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469952	[D5] hid_lookup_usage: Buck -> 0084006f
+   6.469955	[D4] string_to_path: depth = 6
+   6.469959	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.Buck'
+   6.469964	[D5] hid_lookup_usage: UPS -> 00840004
+   6.469969	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.469974	[D5] hid_lookup_usage: Input -> 0084001a
+   6.469980	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.469983	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.469988	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.469994	[D5] hid_lookup_usage: Boost -> 0084006e
+   6.469997	[D4] string_to_path: depth = 6
+   6.470000	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.Boost'
+   6.470006	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470010	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470015	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470021	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470025	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470030	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470035	[D5] hid_lookup_usage: VoltageOutOfRange -> 00840063
+   6.470038	[D4] string_to_path: depth = 6
+   6.470042	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.VoltageOutOfRange'
+   6.470047	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470052	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470055	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470059	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470061	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470067	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470071	[D5] hid_lookup_usage: FrequencyOutOfRange -> 00840064
+   6.470073	[D4] string_to_path: depth = 6
+   6.470076	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.FrequencyOutOfRange'
+   6.470080	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470083	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.470086	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470089	[D5] hid_lookup_usage: Good -> 00840061
+   6.470091	[D4] string_to_path: depth = 4
+   6.470095	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.Good'
+   6.470100	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470105	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470110	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470116	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470119	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470124	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470129	[D5] hid_lookup_usage: Used -> 0084006d
+   6.470132	[D4] string_to_path: depth = 6
+   6.470136	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.Used'
+   6.470142	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470147	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470152	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470158	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.470161	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.470167	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470172	[D5] hid_lookup_usage: Used -> 0084006d
+   6.470175	[D4] string_to_path: depth = 6
+   6.470179	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].PresentStatus.Used'
+   6.470184	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470190	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470195	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470201	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.470204	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.470210	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470215	[D5] hid_lookup_usage: Used -> 0084006d
+   6.470218	[D4] string_to_path: depth = 6
+   6.470222	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[4].PresentStatus.Used'
+   6.470228	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470233	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470238	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470244	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.470247	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.470253	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470258	[D5] hid_lookup_usage: Used -> 0084006d
+   6.470262	[D4] string_to_path: depth = 6
+   6.470265	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].PresentStatus.Used'
+   6.470271	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470280	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.470285	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470289	[D5] hid_lookup_usage: FanFailure -> ffff0077
+   6.470292	[D4] string_to_path: depth = 4
+   6.470296	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.FanFailure'
+   6.470301	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470306	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.470311	[D5] hid_lookup_usage: Battery -> 00840012
+   6.470316	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470321	[D5] hid_lookup_usage: Present -> 00840060
+   6.470324	[D4] string_to_path: depth = 5
+   6.470327	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.PresentStatus.Present'
+   6.470332	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470335	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.470338	[D5] hid_lookup_usage: Charger -> 00840014
+   6.470343	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470348	[D5] hid_lookup_usage: InternalFailure -> 00840062
+   6.470351	[D4] string_to_path: depth = 5
+   6.470355	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.PresentStatus.InternalFailure'
+   6.470361	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470366	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.470371	[D5] hid_lookup_usage: Charger -> 00840014
+   6.470376	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470381	[D5] hid_lookup_usage: VoltageTooHigh -> ffff0074
+   6.470384	[D4] string_to_path: depth = 5
+   6.470388	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.PresentStatus.VoltageTooHigh'
+   6.470393	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470398	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470403	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470410	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470413	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470419	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470423	[D5] hid_lookup_usage: VoltageTooHigh -> ffff0074
+   6.470426	[D4] string_to_path: depth = 6
+   6.470430	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.VoltageTooHigh'
+   6.470435	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470440	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.470445	[D5] hid_lookup_usage: Battery -> 00840012
+   6.470450	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470455	[D5] hid_lookup_usage: VoltageTooHigh -> ffff0074
+   6.470458	[D4] string_to_path: depth = 5
+   6.470462	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.PresentStatus.VoltageTooHigh'
+   6.470467	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470472	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.470477	[D5] hid_lookup_usage: Charger -> 00840014
+   6.470482	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470487	[D5] hid_lookup_usage: VoltageTooLow -> ffff0075
+   6.470490	[D4] string_to_path: depth = 5
+   6.470494	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Charger.PresentStatus.VoltageTooLow'
+   6.470499	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470504	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470509	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470516	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470519	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470525	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470529	[D5] hid_lookup_usage: VoltageTooLow -> ffff0075
+   6.470532	[D4] string_to_path: depth = 6
+   6.470536	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.VoltageTooLow'
+   6.470541	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470546	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.470552	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470557	[D5] hid_lookup_usage: InternalFailure -> 00840062
+   6.470560	[D4] string_to_path: depth = 4
+   6.470564	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.InternalFailure'
+   6.470569	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470575	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.470580	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470585	[D5] hid_lookup_usage: OverTemperature -> 00840067
+   6.470588	[D4] string_to_path: depth = 4
+   6.470592	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.OverTemperature'
+   6.470598	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470603	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.470608	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470614	[D5] hid_lookup_usage: ShutdownImminent -> 00840069
+   6.470617	[D4] string_to_path: depth = 4
+   6.470620	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.ShutdownImminent'
+   6.470626	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470631	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.470636	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470640	[D5] hid_lookup_usage: EmergencyStop -> ffff0068
+   6.470644	[D4] string_to_path: depth = 4
+   6.470647	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.EmergencyStop'
+   6.470653	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470658	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470663	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470669	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470673	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470678	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470682	[D5] hid_lookup_usage: WiringFault -> ffff0078
+   6.470686	[D4] string_to_path: depth = 6
+   6.470689	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].PresentStatus.WiringFault'
+   6.470695	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470700	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.470705	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470709	[D5] hid_lookup_usage: ConfigurationFailure -> ffff002d
+   6.470712	[D4] string_to_path: depth = 4
+   6.470716	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.ConfigurationFailure'
+   6.470722	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470727	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470730	[D5] hid_lookup_usage: Inverter -> ffff0014
+   6.470735	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470739	[D5] hid_lookup_usage: VoltageTooHigh -> ffff0074
+   6.470743	[D4] string_to_path: depth = 5
+   6.470746	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Inverter.PresentStatus.VoltageTooHigh'
+   6.470752	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470757	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470761	[D5] hid_lookup_usage: Inverter -> ffff0014
+   6.470765	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470770	[D5] hid_lookup_usage: VoltageTooLow -> ffff0075
+   6.470773	[D4] string_to_path: depth = 5
+   6.470777	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Inverter.PresentStatus.VoltageTooLow'
+   6.470782	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470787	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470793	[D5] hid_lookup_usage: Output -> 0084001c
+   6.470797	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.470801	[D5] hid_lookup_usage: ShortCircuit -> ffff004a
+   6.470805	[D4] string_to_path: depth = 5
+   6.470808	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.PresentStatus.ShortCircuit'
+   6.470814	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470819	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470824	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470830	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470834	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470839	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.470842	[D4] string_to_path: depth = 5
+   6.470846	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Voltage'
+   6.470852	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470857	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470862	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470868	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470872	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470875	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.470882	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470885	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470891	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.470894	[D4] string_to_path: depth = 7
+   6.470897	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[1].Voltage'
+   6.470903	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470908	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470913	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470919	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470923	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470927	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.470933	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.470936	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.470942	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.470947	[D4] string_to_path: depth = 7
+   6.470951	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[2].Voltage'
+   6.470958	[D5] hid_lookup_usage: UPS -> 00840004
+   6.470963	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.470968	[D5] hid_lookup_usage: Input -> 0084001a
+   6.470975	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.470978	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.470982	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.470988	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.470991	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.470997	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.471000	[D4] string_to_path: depth = 7
+   6.471003	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[3].Voltage'
+   6.471009	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471014	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471019	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471025	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471028	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471032	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.471038	[D5] hid_lookup_usage: [12] -> not found in lookup table
+   6.471042	[D5] string_to_path: hid_lookup_usage failed, checking if token [12] is a raw value
+   6.471047	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.471050	[D4] string_to_path: depth = 7
+   6.471054	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[12].Voltage'
+   6.471060	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471065	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471070	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471076	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471079	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471083	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.471089	[D5] hid_lookup_usage: [23] -> not found in lookup table
+   6.471093	[D5] string_to_path: hid_lookup_usage failed, checking if token [23] is a raw value
+   6.471098	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.471101	[D4] string_to_path: depth = 7
+   6.471105	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[23].Voltage'
+   6.471110	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471115	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471120	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471128	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471132	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471135	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.471142	[D5] hid_lookup_usage: [31] -> not found in lookup table
+   6.471145	[D5] string_to_path: hid_lookup_usage failed, checking if token [31] is a raw value
+   6.471150	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.471154	[D4] string_to_path: depth = 7
+   6.471157	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[31].Voltage'
+   6.471163	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471168	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.471174	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471177	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471183	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.471186	[D4] string_to_path: depth = 4
+   6.471190	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[1].ConfigVoltage'
+   6.471195	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471200	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471205	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471212	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471215	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471220	[D5] hid_lookup_usage: Current -> 00840031
+   6.471223	[D4] string_to_path: depth = 5
+   6.471227	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Current'
+   6.471233	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471238	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471243	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471249	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471252	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471256	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.471262	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471266	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471271	[D5] hid_lookup_usage: Current -> 00840031
+   6.471278	[D4] string_to_path: depth = 7
+   6.471281	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[1].Current'
+   6.471287	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471292	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471297	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471303	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471307	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471310	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.471320	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.471328	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.471333	[D5] hid_lookup_usage: Current -> 00840031
+   6.471336	[D4] string_to_path: depth = 7
+   6.471339	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[2].Current'
+   6.471344	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471351	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471357	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471363	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471366	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471370	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.471377	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.471380	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.471386	[D5] hid_lookup_usage: Current -> 00840031
+   6.471389	[D4] string_to_path: depth = 7
+   6.471397	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Phase.[3].Current'
+   6.471403	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471410	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.471418	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471421	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471426	[D5] hid_lookup_usage: ConfigCurrent -> 00840041
+   6.471429	[D4] string_to_path: depth = 4
+   6.471433	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[1].ConfigCurrent'
+   6.471438	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471443	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471448	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471455	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471458	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471463	[D5] hid_lookup_usage: Frequency -> 00840032
+   6.471466	[D4] string_to_path: depth = 5
+   6.471470	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[1].Frequency'
+   6.471475	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471480	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.471486	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.471490	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.471495	[D5] hid_lookup_usage: ConfigFrequency -> 00840042
+   6.471498	[D4] string_to_path: depth = 4
+   6.471502	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[1].ConfigFrequency'
+   6.471507	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471512	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471517	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471522	[D5] hid_lookup_usage: LowVoltageTransfer -> 00840053
+   6.471525	[D4] string_to_path: depth = 4
+   6.471529	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.LowVoltageTransfer'
+   6.471534	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471539	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471544	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471549	[D5] hid_lookup_usage: LowVoltageEcoTransfer -> ffff005a
+   6.471552	[D4] string_to_path: depth = 4
+   6.471556	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.LowVoltageEcoTransfer'
+   6.471561	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471567	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471572	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471576	[D5] hid_lookup_usage: LowVoltageBypassTransfer -> ffff0057
+   6.471579	[D4] string_to_path: depth = 4
+   6.471583	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.LowVoltageBypassTransfer'
+   6.471588	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471594	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471599	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471603	[D5] hid_lookup_usage: LowVoltageBoostTransfer -> ffff0050
+   6.471606	[D4] string_to_path: depth = 4
+   6.471610	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.LowVoltageBoostTransfer'
+   6.471615	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471620	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471625	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471629	[D5] hid_lookup_usage: HighVoltageBoostTransfer -> ffff0051
+   6.471632	[D4] string_to_path: depth = 4
+   6.471636	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.HighVoltageBoostTransfer'
+   6.471642	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471647	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471652	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471656	[D5] hid_lookup_usage: LowVoltageBuckTransfer -> ffff0052
+   6.471659	[D4] string_to_path: depth = 4
+   6.471663	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.LowVoltageBuckTransfer'
+   6.471668	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471673	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471678	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471684	[D5] hid_lookup_usage: HighVoltageTransfer -> 00840054
+   6.471687	[D4] string_to_path: depth = 4
+   6.471691	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.HighVoltageTransfer'
+   6.471696	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471701	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471707	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471711	[D5] hid_lookup_usage: HighVoltageEcoTransfer -> ffff005b
+   6.471714	[D4] string_to_path: depth = 4
+   6.471718	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.HighVoltageEcoTransfer'
+   6.471723	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471728	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471733	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471737	[D5] hid_lookup_usage: HighVoltageBypassTransfer -> ffff0058
+   6.471741	[D4] string_to_path: depth = 4
+   6.471744	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.HighVoltageBypassTransfer'
+   6.471750	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471755	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471760	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471764	[D5] hid_lookup_usage: FrequencyRangeBypassTransfer -> ffff0059
+   6.471767	[D4] string_to_path: depth = 4
+   6.471771	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.FrequencyRangeBypassTransfer'
+   6.471777	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471782	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471787	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471791	[D5] hid_lookup_usage: FrequencyRangeEcoTransfer -> ffff005c
+   6.471794	[D4] string_to_path: depth = 4
+   6.471798	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.FrequencyRangeEcoTransfer'
+   6.471804	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471809	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471814	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471818	[D5] hid_lookup_usage: HysteresisVoltageTransfer -> ffff009c
+   6.471822	[D4] string_to_path: depth = 4
+   6.471825	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.HysteresisVoltageTransfer'
+   6.471831	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471836	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471841	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471847	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.471851	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.471855	[D5] hid_lookup_usage: ForcedTransferEnable -> ffff0056
+   6.471859	[D4] string_to_path: depth = 5
+   6.471862	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].ForcedTransferEnable'
+   6.471868	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471873	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471878	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471884	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.471888	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.471892	[D5] hid_lookup_usage: OverloadTransferEnable -> ffff0054
+   6.471895	[D4] string_to_path: depth = 5
+   6.471899	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].OverloadTransferEnable'
+   6.471904	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471909	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471914	[D5] hid_lookup_usage: Input -> 0084001a
+   6.471921	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.471924	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.471930	[D5] hid_lookup_usage: OutOfToleranceTransferEnable -> ffff0055
+   6.471933	[D4] string_to_path: depth = 5
+   6.471937	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].OutOfToleranceTransferEnable'
+   6.471942	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471947	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471952	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471956	[D5] hid_lookup_usage: HighVoltageBuckTransfer -> ffff0053
+   6.471959	[D4] string_to_path: depth = 4
+   6.471963	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.HighVoltageBuckTransfer'
+   6.471968	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471972	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.471977	[D5] hid_lookup_usage: Output -> 0084001c
+   6.471981	[D5] hid_lookup_usage: SensitivityMode -> ffff004c
+   6.471984	[D4] string_to_path: depth = 4
+   6.471988	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.SensitivityMode'
+   6.471993	[D5] hid_lookup_usage: UPS -> 00840004
+   6.471998	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472003	[D5] hid_lookup_usage: Output -> 0084001c
+   6.472007	[D5] hid_lookup_usage: ExtendedVoltageMode -> ffff004b
+   6.472010	[D4] string_to_path: depth = 4
+   6.472013	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.ExtendedVoltageMode'
+   6.472018	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472021	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472024	[D5] hid_lookup_usage: Output -> 0084001c
+   6.472027	[D5] hid_lookup_usage: ExtendedFrequencyMode -> ffff004e
+   6.472029	[D4] string_to_path: depth = 4
+   6.472033	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.ExtendedFrequencyMode'
+   6.472039	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472044	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472049	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472055	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472058	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472063	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472066	[D4] string_to_path: depth = 5
+   6.472070	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Voltage'
+   6.472075	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472081	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472086	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472092	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472095	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472099	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472105	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.472109	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.472114	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472117	[D4] string_to_path: depth = 7
+   6.472121	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[1].Voltage'
+   6.472127	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472132	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472137	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472143	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472146	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472150	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472156	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472160	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472165	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472169	[D4] string_to_path: depth = 7
+   6.472172	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[2].Voltage'
+   6.472178	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472183	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472188	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472194	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472197	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472201	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472208	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.472211	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.472216	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472220	[D4] string_to_path: depth = 7
+   6.472223	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[3].Voltage'
+   6.472229	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472234	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472239	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472245	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472249	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472252	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472259	[D5] hid_lookup_usage: [12] -> not found in lookup table
+   6.472262	[D5] string_to_path: hid_lookup_usage failed, checking if token [12] is a raw value
+   6.472268	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472271	[D4] string_to_path: depth = 7
+   6.472280	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[12].Voltage'
+   6.472285	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472290	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472295	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472302	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472305	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472309	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472315	[D5] hid_lookup_usage: [23] -> not found in lookup table
+   6.472319	[D5] string_to_path: hid_lookup_usage failed, checking if token [23] is a raw value
+   6.472324	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472328	[D4] string_to_path: depth = 7
+   6.472332	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[23].Voltage'
+   6.472337	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472342	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472347	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472354	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472357	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472360	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472367	[D5] hid_lookup_usage: [31] -> not found in lookup table
+   6.472370	[D5] string_to_path: hid_lookup_usage failed, checking if token [31] is a raw value
+   6.472376	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472379	[D4] string_to_path: depth = 7
+   6.472383	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[31].Voltage'
+   6.472388	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472393	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.472400	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472403	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472409	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.472412	[D4] string_to_path: depth = 4
+   6.472416	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[2].ConfigVoltage'
+   6.472421	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472426	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472431	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472438	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472441	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472446	[D5] hid_lookup_usage: Current -> 00840031
+   6.472449	[D4] string_to_path: depth = 5
+   6.472453	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Current'
+   6.472459	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472464	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472469	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472475	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472478	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472482	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472489	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.472492	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.472497	[D5] hid_lookup_usage: Current -> 00840031
+   6.472500	[D4] string_to_path: depth = 7
+   6.472504	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[1].Current'
+   6.472510	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472515	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472520	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472526	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472530	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472533	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472540	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472543	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472548	[D5] hid_lookup_usage: Current -> 00840031
+   6.472552	[D4] string_to_path: depth = 7
+   6.472555	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[2].Current'
+   6.472561	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472566	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472571	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472577	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472580	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472584	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472590	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.472593	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.472598	[D5] hid_lookup_usage: Current -> 00840031
+   6.472601	[D4] string_to_path: depth = 7
+   6.472605	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Phase.[3].Current'
+   6.472610	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472615	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.472621	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472625	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472630	[D5] hid_lookup_usage: ConfigCurrent -> 00840041
+   6.472633	[D4] string_to_path: depth = 4
+   6.472637	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[2].ConfigCurrent'
+   6.472642	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472647	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472652	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472658	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472661	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472666	[D5] hid_lookup_usage: Frequency -> 00840032
+   6.472669	[D4] string_to_path: depth = 5
+   6.472673	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Frequency'
+   6.472678	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472683	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.472689	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472693	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472698	[D5] hid_lookup_usage: ConfigFrequency -> 00840042
+   6.472701	[D4] string_to_path: depth = 4
+   6.472704	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[2].ConfigFrequency'
+   6.472708	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472711	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472714	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472718	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472720	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472727	[D5] hid_lookup_usage: SwitchOnControl -> 00840050
+   6.472729	[D4] string_to_path: depth = 5
+   6.472733	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].SwitchOnControl'
+   6.472736	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472739	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472742	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472746	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472748	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472753	[D5] hid_lookup_usage: SwitchOffControl -> 00840051
+   6.472757	[D4] string_to_path: depth = 5
+   6.472760	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].SwitchOffControl'
+   6.472766	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472771	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472775	[D5] hid_lookup_usage: Input -> 0084001a
+   6.472781	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472784	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472790	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.472793	[D4] string_to_path: depth = 5
+   6.472797	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].Switchable'
+   6.472802	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472807	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472813	[D5] hid_lookup_usage: Output -> 0084001c
+   6.472818	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472821	[D4] string_to_path: depth = 4
+   6.472825	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Voltage'
+   6.472830	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472835	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472840	[D5] hid_lookup_usage: Output -> 0084001c
+   6.472844	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472850	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.472853	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.472859	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472862	[D4] string_to_path: depth = 6
+   6.472866	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[1].Voltage'
+   6.472871	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472876	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472882	[D5] hid_lookup_usage: Output -> 0084001c
+   6.472885	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472891	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.472895	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.472900	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472903	[D4] string_to_path: depth = 6
+   6.472907	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[2].Voltage'
+   6.472913	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472918	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472923	[D5] hid_lookup_usage: Output -> 0084001c
+   6.472926	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472933	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.472936	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.472941	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472945	[D4] string_to_path: depth = 6
+   6.472948	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[3].Voltage'
+   6.472954	[D5] hid_lookup_usage: UPS -> 00840004
+   6.472959	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.472964	[D5] hid_lookup_usage: Output -> 0084001c
+   6.472968	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.472974	[D5] hid_lookup_usage: [12] -> not found in lookup table
+   6.472977	[D5] string_to_path: hid_lookup_usage failed, checking if token [12] is a raw value
+   6.472983	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.472986	[D4] string_to_path: depth = 6
+   6.472990	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[12].Voltage'
+   6.472995	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473000	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473005	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473009	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.473015	[D5] hid_lookup_usage: [23] -> not found in lookup table
+   6.473018	[D5] string_to_path: hid_lookup_usage failed, checking if token [23] is a raw value
+   6.473024	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.473027	[D4] string_to_path: depth = 6
+   6.473031	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[23].Voltage'
+   6.473036	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473041	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473046	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473050	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.473056	[D5] hid_lookup_usage: [31] -> not found in lookup table
+   6.473060	[D5] string_to_path: hid_lookup_usage failed, checking if token [31] is a raw value
+   6.473066	[D5] hid_lookup_usage: Voltage -> 00840030
+   6.473069	[D4] string_to_path: depth = 6
+   6.473073	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[31].Voltage'
+   6.473078	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473083	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.473089	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.473092	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.473098	[D5] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.473101	[D4] string_to_path: depth = 4
+   6.473104	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigVoltage'
+   6.473110	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473114	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473119	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473125	[D5] hid_lookup_usage: Current -> 00840031
+   6.473128	[D4] string_to_path: depth = 4
+   6.473131	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Current'
+   6.473137	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473142	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473147	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473150	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.473156	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473159	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473165	[D5] hid_lookup_usage: Current -> 00840031
+   6.473168	[D4] string_to_path: depth = 6
+   6.473171	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[1].Current'
+   6.473177	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473182	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473187	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473190	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.473196	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.473199	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.473205	[D5] hid_lookup_usage: Current -> 00840031
+   6.473208	[D4] string_to_path: depth = 6
+   6.473211	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[2].Current'
+   6.473216	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473219	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473222	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473225	[D5] hid_lookup_usage: Phase -> ffff0010
+   6.473229	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.473231	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.473235	[D5] hid_lookup_usage: Current -> 00840031
+   6.473237	[D4] string_to_path: depth = 6
+   6.473241	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Phase.[3].Current'
+   6.473246	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473251	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.473257	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.473260	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.473266	[D5] hid_lookup_usage: ConfigCurrent -> 00840041
+   6.473268	[D4] string_to_path: depth = 4
+   6.473276	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigCurrent'
+   6.473282	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473287	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473292	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473298	[D5] hid_lookup_usage: Frequency -> 00840032
+   6.473301	[D4] string_to_path: depth = 4
+   6.473305	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Frequency'
+   6.473310	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473315	[D5] hid_lookup_usage: Flow -> 0084001e
+   6.473321	[D5] hid_lookup_usage: [4] -> not found in lookup table
+   6.473325	[D5] string_to_path: hid_lookup_usage failed, checking if token [4] is a raw value
+   6.473330	[D5] hid_lookup_usage: ConfigFrequency -> 00840042
+   6.473334	[D4] string_to_path: depth = 4
+   6.473337	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.[4].ConfigFrequency'
+   6.473342	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473347	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.473352	[D5] hid_lookup_usage: Output -> 0084001c
+   6.473356	[D5] hid_lookup_usage: PowerFactor -> ffff0069
+   6.473359	[D4] string_to_path: depth = 4
+   6.473363	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.PowerFactor'
+   6.473368	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473373	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473378	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473384	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473387	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473392	[D5] hid_lookup_usage: OutletID -> 00840021
+   6.473396	[D4] string_to_path: depth = 5
+   6.473399	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].OutletID'
+   6.473404	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473409	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473414	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473420	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473424	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473429	[D5] hid_lookup_usage: OutletID -> 00840021
+   6.473432	[D4] string_to_path: depth = 5
+   6.473435	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].OutletID'
+   6.473439	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473443	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473446	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473450	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473452	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473456	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.473459	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.473462	[D4] string_to_path: depth = 6
+   6.473466	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].PresentStatus.Switchable'
+   6.473470	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473473	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473477	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473480	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473483	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473488	[D5] hid_lookup_usage: ConfigApparentPower -> 00840043
+   6.473491	[D4] string_to_path: depth = 5
+   6.473495	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].ConfigApparentPower'
+   6.473500	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473505	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473510	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473516	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473519	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473524	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   6.473528	[D4] string_to_path: depth = 5
+   6.473531	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].ApparentPower'
+   6.473537	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473542	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473547	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473553	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473557	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473562	[D5] hid_lookup_usage: ActivePower -> 00840034
+   6.473566	[D4] string_to_path: depth = 5
+   6.473569	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].ActivePower'
+   6.473575	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473580	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473585	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473591	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473595	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473600	[D5] hid_lookup_usage: Current -> 00840031
+   6.473603	[D4] string_to_path: depth = 5
+   6.473607	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].Current'
+   6.473612	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473618	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473623	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473629	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473633	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473637	[D5] hid_lookup_usage: PowerFactor -> ffff0069
+   6.473640	[D4] string_to_path: depth = 5
+   6.473644	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].PowerFactor'
+   6.473649	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473654	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473659	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473666	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.473669	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.473674	[D5] hid_lookup_usage: OutletID -> 00840021
+   6.473678	[D4] string_to_path: depth = 5
+   6.473681	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].OutletID'
+   6.473687	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473692	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473697	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473704	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.473707	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.473712	[D5] hid_lookup_usage: OutletID -> 00840021
+   6.473715	[D4] string_to_path: depth = 5
+   6.473719	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].OutletID'
+   6.473724	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473730	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473735	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473741	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.473744	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.473750	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.473756	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.473759	[D4] string_to_path: depth = 6
+   6.473763	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].PresentStatus.Switchable'
+   6.473768	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473773	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473778	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473785	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.473788	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.473793	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.473799	[D5] hid_lookup_usage: SwitchOn/Off -> 0084006b
+   6.473802	[D4] string_to_path: depth = 6
+   6.473806	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].PresentStatus.SwitchOn/Off'
+   6.473811	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473816	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473822	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473828	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473831	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473837	[D5] hid_lookup_usage: Status -> ffff00e9
+   6.473840	[D4] string_to_path: depth = 5
+   6.473843	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].Status'
+   6.473849	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473854	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473859	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473866	[D5] hid_lookup_usage: [1] -> not found in lookup table
+   6.473869	[D5] string_to_path: hid_lookup_usage failed, checking if token [1] is a raw value
+   6.473874	[D5] hid_lookup_usage: iDesignator -> ffff00ba
+   6.473877	[D4] string_to_path: depth = 5
+   6.473881	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[1].iDesignator'
+   6.473886	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473892	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.473897	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.473903	[D5] hid_lookup_usage: ACPresent -> 008500d0
+   6.473906	[D4] string_to_path: depth = 4
+   6.473910	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.ACPresent'
+   6.473916	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473921	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473926	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473932	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.473935	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.473942	[D5] hid_lookup_usage: RemainingCapacityLimit -> 00850029
+   6.473946	[D4] string_to_path: depth = 5
+   6.473950	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].RemainingCapacityLimit'
+   6.473956	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473960	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473965	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.473971	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.473975	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.473979	[D5] hid_lookup_usage: ShutdownTimer -> ffff005d
+   6.473982	[D4] string_to_path: depth = 5
+   6.473986	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].ShutdownTimer'
+   6.473991	[D5] hid_lookup_usage: UPS -> 00840004
+   6.473995	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.473998	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474001	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.474004	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.474007	[D5] hid_lookup_usage: StartupTimer -> ffff005e
+   6.474010	[D4] string_to_path: depth = 5
+   6.474013	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].StartupTimer'
+   6.474019	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474024	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474029	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474035	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.474038	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.474043	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   6.474046	[D4] string_to_path: depth = 5
+   6.474050	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].ApparentPower'
+   6.474056	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474061	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474066	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474073	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.474076	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.474082	[D5] hid_lookup_usage: ActivePower -> 00840034
+   6.474085	[D4] string_to_path: depth = 5
+   6.474088	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].ActivePower'
+   6.474094	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474099	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474104	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474111	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.474114	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.474120	[D5] hid_lookup_usage: Current -> 00840031
+   6.474123	[D4] string_to_path: depth = 5
+   6.474127	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].Current'
+   6.474132	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474137	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474142	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474149	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.474152	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.474157	[D5] hid_lookup_usage: PowerFactor -> ffff0069
+   6.474160	[D4] string_to_path: depth = 5
+   6.474164	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].PowerFactor'
+   6.474169	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474174	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474180	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474186	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.474189	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.474194	[D5] hid_lookup_usage: ECOControl -> ffff0085
+   6.474197	[D4] string_to_path: depth = 5
+   6.474201	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].ECOControl'
+   6.474207	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474212	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474217	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474223	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474227	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474232	[D5] hid_lookup_usage: OutletID -> 00840021
+   6.474236	[D4] string_to_path: depth = 5
+   6.474239	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].OutletID'
+   6.474245	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474250	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474255	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474262	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474265	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474270	[D5] hid_lookup_usage: OutletID -> 00840021
+   6.474280	[D4] string_to_path: depth = 5
+   6.474284	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].OutletID'
+   6.474289	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474294	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474300	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474306	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474309	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474315	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.474320	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.474324	[D4] string_to_path: depth = 6
+   6.474328	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].PresentStatus.Switchable'
+   6.474333	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474338	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474343	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474350	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474353	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474358	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.474364	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.474367	[D4] string_to_path: depth = 6
+   6.474371	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].PresentStatus.Switchable'
+   6.474377	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474382	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474387	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474393	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474397	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474402	[D5] hid_lookup_usage: PresentStatus -> 00840002
+   6.474408	[D5] hid_lookup_usage: SwitchOn/Off -> 0084006b
+   6.474411	[D4] string_to_path: depth = 6
+   6.474415	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].PresentStatus.SwitchOn/Off'
+   6.474421	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474426	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474431	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474437	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474441	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474446	[D5] hid_lookup_usage: Status -> ffff00e9
+   6.474449	[D4] string_to_path: depth = 5
+   6.474453	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].Status'
+   6.474458	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474463	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474468	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474475	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474478	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474484	[D5] hid_lookup_usage: RemainingCapacityLimit -> 00850029
+   6.474488	[D4] string_to_path: depth = 5
+   6.474491	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].RemainingCapacityLimit'
+   6.474497	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474502	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474507	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474514	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474517	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474522	[D5] hid_lookup_usage: ShutdownTimer -> ffff005d
+   6.474525	[D4] string_to_path: depth = 5
+   6.474528	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].ShutdownTimer'
+   6.474534	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474539	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474544	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474551	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474554	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474558	[D5] hid_lookup_usage: StartupTimer -> ffff005e
+   6.474562	[D4] string_to_path: depth = 5
+   6.474565	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].StartupTimer'
+   6.474571	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474576	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474581	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474587	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474591	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474596	[D5] hid_lookup_usage: ApparentPower -> 00840033
+   6.474599	[D4] string_to_path: depth = 5
+   6.474603	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].ApparentPower'
+   6.474609	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474614	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474619	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474625	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474629	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474634	[D5] hid_lookup_usage: ActivePower -> 00840034
+   6.474637	[D4] string_to_path: depth = 5
+   6.474641	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].ActivePower'
+   6.474647	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474652	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474657	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474663	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474667	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474672	[D5] hid_lookup_usage: Current -> 00840031
+   6.474675	[D4] string_to_path: depth = 5
+   6.474679	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].Current'
+   6.474684	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474690	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474695	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474701	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474704	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474708	[D5] hid_lookup_usage: PowerFactor -> ffff0069
+   6.474712	[D4] string_to_path: depth = 5
+   6.474715	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].PowerFactor'
+   6.474721	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474726	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.474731	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.474738	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.474741	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.474746	[D5] hid_lookup_usage: ECOControl -> ffff0085
+   6.474749	[D4] string_to_path: depth = 5
+   6.474753	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].ECOControl'
+   6.474758	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474763	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.474768	[D5] hid_lookup_usage: Battery -> 00840012
+   6.474774	[D5] hid_lookup_usage: Test -> 00840058
+   6.474777	[D4] string_to_path: depth = 4
+   6.474780	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Test'
+   6.474786	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474791	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.474796	[D5] hid_lookup_usage: Battery -> 00840012
+   6.474801	[D5] hid_lookup_usage: Test -> 00840058
+   6.474804	[D4] string_to_path: depth = 4
+   6.474808	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Test'
+   6.474813	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474818	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.474823	[D5] hid_lookup_usage: Battery -> 00840012
+   6.474829	[D5] hid_lookup_usage: Test -> 00840058
+   6.474832	[D4] string_to_path: depth = 4
+   6.474835	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Test'
+   6.474841	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474846	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.474852	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.474855	[D4] string_to_path: depth = 3
+   6.474859	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeShutdown'
+   6.474865	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474870	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.474875	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.474879	[D4] string_to_path: depth = 3
+   6.474882	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeStartup'
+   6.474888	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474893	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.474898	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.474902	[D4] string_to_path: depth = 3
+   6.474905	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeShutdown'
+   6.474911	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474916	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.474921	[D5] hid_lookup_usage: DelayBeforeReboot -> 00840055
+   6.474924	[D4] string_to_path: depth = 3
+   6.474928	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeReboot'
+   6.474933	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474939	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.474944	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.474948	[D4] string_to_path: depth = 3
+   6.474951	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.AudibleAlarmControl'
+   6.474957	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474962	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.474967	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.474970	[D4] string_to_path: depth = 3
+   6.474974	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.AudibleAlarmControl'
+   6.474980	[D5] hid_lookup_usage: UPS -> 00840004
+   6.474985	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.474990	[D5] hid_lookup_usage: Battery -> 00840012
+   6.474995	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.474998	[D4] string_to_path: depth = 4
+   6.475002	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.AudibleAlarmControl'
+   6.475007	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475013	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.475018	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.475021	[D4] string_to_path: depth = 3
+   6.475025	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.AudibleAlarmControl'
+   6.475030	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475036	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.475041	[D5] hid_lookup_usage: Battery -> 00840012
+   6.475046	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.475049	[D4] string_to_path: depth = 4
+   6.475053	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.AudibleAlarmControl'
+   6.475058	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475064	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.475069	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.475072	[D4] string_to_path: depth = 3
+   6.475076	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.AudibleAlarmControl'
+   6.475081	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475086	[D5] hid_lookup_usage: BatterySystem -> 00840010
+   6.475091	[D5] hid_lookup_usage: Battery -> 00840012
+   6.475097	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.475100	[D4] string_to_path: depth = 4
+   6.475104	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.AudibleAlarmControl'
+   6.475109	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475115	[D5] hid_lookup_usage: PowerSummary -> 00840024
+   6.475120	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.475123	[D4] string_to_path: depth = 3
+   6.475127	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.AudibleAlarmControl'
+   6.475132	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475138	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.475141	[D4] string_to_path: depth = 2
+   6.475149	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.475153	[D3]  78 00 20 01
+   6.475156	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.475160	[D5] Unit = 00000000, UnitExp = 1
+   6.475163	[D5] Exponent = 1
+   6.475168	[D2] Path: UPS.AudibleAlarmControl, Type: Feature, ReportID: 0x01, Offset: 144, Size: 1, Value: 10
+   6.475171	[D3] Adding command 'beeper.disable' using Path 'UPS.AudibleAlarmControl'
+   6.475176	[D5] send_to_all: ADDCMD beeper.disable
+   6.475181	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475186	[D5] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.475190	[D4] string_to_path: depth = 2
+   6.475196	[D3] Report[buf]: (20 bytes) => 01 ad 08 a7 08 b1 08 5a 05 15 f2 01 00 00 64 00
+   6.475200	[D3]  78 00 20 01
+   6.475204	[D5] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.475207	[D5] Unit = 00000000, UnitExp = 1
+   6.475211	[D5] Exponent = 1
+   6.475214	[D2] Path: UPS.AudibleAlarmControl, Type: Feature, ReportID: 0x01, Offset: 144, Size: 1, Value: 10
+   6.475218	[D3] Adding command 'beeper.enable' using Path 'UPS.AudibleAlarmControl'
+   6.475222	[D5] send_to_all: ADDCMD beeper.enable
+   6.475227	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475232	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.475238	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.475244	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.475247	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.475253	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.475256	[D4] string_to_path: depth = 5
+   6.475260	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].DelayBeforeShutdown'
+   6.475265	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475270	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.475279	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.475285	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.475287	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.475293	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.475296	[D4] string_to_path: depth = 5
+   6.475300	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[2].DelayBeforeStartup'
+   6.475305	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475310	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.475316	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.475322	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.475325	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.475331	[D5] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.475334	[D4] string_to_path: depth = 5
+   6.475338	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].DelayBeforeShutdown'
+   6.475344	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475349	[D5] hid_lookup_usage: OutletSystem -> 00840018
+   6.475354	[D5] hid_lookup_usage: Outlet -> 00840020
+   6.475360	[D5] hid_lookup_usage: [3] -> not found in lookup table
+   6.475364	[D5] string_to_path: hid_lookup_usage failed, checking if token [3] is a raw value
+   6.475370	[D5] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.475373	[D4] string_to_path: depth = 5
+   6.475377	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.[3].DelayBeforeStartup'
+   6.475382	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475388	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475393	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475399	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.475403	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.475409	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.475412	[D4] string_to_path: depth = 5
+   6.475415	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].Switchable'
+   6.475421	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475426	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475431	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475438	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.475441	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.475447	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.475450	[D4] string_to_path: depth = 5
+   6.475454	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].Switchable'
+   6.475460	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475465	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475470	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475476	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.475480	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.475485	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.475489	[D4] string_to_path: depth = 5
+   6.475492	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].Switchable'
+   6.475498	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475503	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475508	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475514	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.475517	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.475523	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.475526	[D4] string_to_path: depth = 5
+   6.475530	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].Switchable'
+   6.475535	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475541	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475546	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475552	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.475555	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.475561	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.475564	[D4] string_to_path: depth = 5
+   6.475568	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].Switchable'
+   6.475573	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475578	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475584	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475590	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.475593	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.475599	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.475602	[D4] string_to_path: depth = 5
+   6.475606	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].Switchable'
+   6.475612	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475617	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475622	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475629	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.475632	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.475637	[D5] hid_lookup_usage: SwitchOnControl -> 00840050
+   6.475641	[D4] string_to_path: depth = 5
+   6.475644	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].SwitchOnControl'
+   6.475650	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475655	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475661	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475667	[D5] hid_lookup_usage: [2] -> not found in lookup table
+   6.475670	[D5] string_to_path: hid_lookup_usage failed, checking if token [2] is a raw value
+   6.475676	[D5] hid_lookup_usage: SwitchOffControl -> 00840051
+   6.475679	[D4] string_to_path: depth = 5
+   6.475683	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[2].SwitchOffControl'
+   6.475688	[D5] hid_lookup_usage: UPS -> 00840004
+   6.475693	[D5] hid_lookup_usage: PowerConverter -> 00840016
+   6.475699	[D5] hid_lookup_usage: Input -> 0084001a
+   6.475705	[D5] hid_lookup_usage: [5] -> not found in lookup table
+   6.475708	[D5] string_to_path: hid_lookup_usage failed, checking if token [5] is a raw value
+   6.475714	[D5] hid_lookup_usage: Switchable -> 0084006c
+   6.475717	[D4] string_to_path: depth = 5
+   6.475721	[D4] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.[5].Switchable'
+   6.475729	[D2] find_nut_info: unknown info type: load.off.delay
+   6.475734	[D2] find_nut_info: unknown info type: load.on.delay
+   6.475740	[D2] find_nut_info: unknown info type: load.off.delay
+   6.475745	[D5] send_to_all: SETINFO driver.state "init.quiet"
+   6.475750	[D5] send_to_all: SETINFO driver.version "2.8.4"
+   6.475754	[D5] send_to_all: SETINFO driver.version.internal "0.67"
+   6.475759	[D5] send_to_all: SETINFO driver.name "usbhid-ups"
+   6.475763	[D5] send_to_all: SETINFO driver.state "init.info"
+   6.475767	[D1] upsdrv_initinfo...
+   6.475771	[D5] send_to_all: SETINFO driver.version.data "MGE HID 1.55"
+   6.475776	[D5] send_to_all: SETINFO driver.parameter.pollfreq "30"
+   6.475781	[D5] send_to_all: SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+   6.475785	[D5] send_to_all: ADDCMD shutdown.default
+   6.475790	[D5] send_to_all: SETINFO driver.state "init.updateinfo"
+   6.475793	[D1] upsdrv_updateinfo...
+   6.481512	[D2] file_report_buffer: expected 31 bytes, but got 6 instead
+   6.481521	[D3] Report[err]: (6 bytes) => 0f dc 05 00 20 1c
+   6.481525	[D1] Got 2 HID objects...
+   6.481532	[D3] Report[buf]: (31 bytes) => 0f dc 05 00 20 1c 07 dc 05 00 c2 01 00 96 00 00
+   6.481538	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.481542	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+   6.481545	[D5] Unit = 0010f001, UnitExp = 0
+   6.481547	[D5] Exponent = 0
+   6.481549	[D5] hid_lookup_path: 00840004 -> UPS
+   6.481552	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.481555	[D5] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.481559	[D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0f, Offset: 0, Size: 24, Value: 1500
+   6.481565	[D3] Report[buf]: (31 bytes) => 0f dc 05 00 20 1c 07 dc 05 00 c2 01 00 96 00 00
+   6.481569	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+   6.481572	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.481576	[D5] Unit = 00001001, UnitExp = 0
+   6.481579	[D5] Exponent = 0
+   6.481582	[D5] hid_lookup_path: 00840004 -> UPS
+   6.481586	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.481590	[D5] hid_lookup_path: 00850068 -> RunTimeToEmpty
+   6.481595	[D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x0f, Offset: 24, Size: 16, Value: 7200
+   6.481600	[D3] NUT doesn't use this HID object
+   6.481604	[D1] Quick update...
+   6.481612	[D5] send_to_all: SETINFO ups.status "OB"
+   6.481616	[D5] send_to_all: DATAOK
+   6.481620	[D5] send_to_all: SETINFO driver.state "init.quiet"
+   6.481676	Listening on socket /run/nut/usbhid-ups-REDACTEDXX
+   6.481681	[D2] dstate_init: sock /run/nut/usbhid-ups-REDACTEDXX open on fd 5
+   6.481686	[D5] send_to_all: SETINFO driver.parameter.pollinterval "2"
+   6.481690	[D5] send_to_all: SETINFO driver.parameter.synchronous "auto"
+   6.481695	[D5] send_to_all: SETINFO device.mfr "KSTAR"
+   6.481700	[D5] send_to_all: SETINFO device.model "UPS HI"
+   6.481704	[D5] send_to_all: SETINFO device.serial "REDAC"
+   6.481707	Running as foreground process, not saving a PID file
+   6.481712	[D5] send_to_all: SETINFO driver.flag.allow_killpower "0"
+   6.481716	[D5] send_to_all: SETFLAGS driver.flag.allow_killpower RW NUMBER
+   6.481720	[D5] send_to_all: ADDCMD driver.killpower
+   6.481724	[D5] send_to_all: ADDCMD driver.reload
+   6.481727	[D5] send_to_all: ADDCMD driver.reload-or-exit
+   6.481731	[D5] send_to_all: ADDCMD driver.reload-or-error
+   6.481735	[D5] send_to_all: SETINFO driver.state "quiet"
+   6.481738	[D1] Driver initialization completed, beginning regular infinite loop
+   6.481743	upsnotify: notify about state NOTIFY_STATE_READY_WITH_PID with libsystemd: was requested, but not running as a service unit now, will not spam more about it
+   6.481747	[D1] On systems without service units, consider `export NUT_QUIET_INIT_UPSNOTIFY=true`
+   6.481751	upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+   6.481755	upsnotify: logged the systemd watchdog situation once, will not spam more about it
+   6.481759	[D5] send_to_all: SETINFO driver.state "updateinfo"
+   6.481762	[D1] upsdrv_updateinfo...
+   7.232679	[D2] nut_libusb_get_interrupt: Connection timed out
+   7.232694	[D1] Got 0 HID objects (1 times in a row, tolerance is -1)...
+   7.232699	[D1] Quick update...
+   7.232710	[D5] send_to_all: SETINFO driver.state "quiet"
+   8.483093	[D5] send_to_all: SETINFO driver.state "updateinfo"
+   8.483111	[D1] upsdrv_updateinfo...
+   9.233360	[D2] nut_libusb_get_interrupt: Connection timed out
+   9.233376	[D1] Got 0 HID objects (2 times in a row, tolerance is -1)...
+   9.233380	[D1] Quick update...
+   9.233388	[D5] send_to_all: SETINFO driver.state "quiet"
+  10.484420	[D5] send_to_all: SETINFO driver.state "updateinfo"
+  10.484439	[D1] upsdrv_updateinfo...
+  10.489468	[D2] file_report_buffer: expected 31 bytes, but got 6 instead
+  10.489484	[D3] Report[err]: (6 bytes) => 0f dc 05 00 20 1c
+  10.489487	[D1] Got 2 HID objects...
+  10.489491	[D3] Report[buf]: (31 bytes) => 0f dc 05 00 20 1c 07 dc 05 00 c2 01 00 96 00 00
+  10.489494	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+  10.489496	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+  10.489500	[D5] Unit = 0010f001, UnitExp = 0
+  10.489503	[D5] Exponent = 0
+  10.489508	[D5] hid_lookup_path: 00840004 -> UPS
+  10.489513	[D5] hid_lookup_path: 00840024 -> PowerSummary
+  10.489517	[D5] hid_lookup_path: 00850066 -> RemainingCapacity
+  10.489523	[D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0f, Offset: 0, Size: 24, Value: 1500
+  10.489533	[D3] Report[buf]: (31 bytes) => 0f dc 05 00 20 1c 07 dc 05 00 c2 01 00 96 00 00
+  10.489538	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+  10.489542	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  10.489546	[D5] Unit = 00001001, UnitExp = 0
+  10.489549	[D5] Exponent = 0
+  10.489554	[D5] hid_lookup_path: 00840004 -> UPS
+  10.489558	[D5] hid_lookup_path: 00840024 -> PowerSummary
+  10.489562	[D5] hid_lookup_path: 00850068 -> RunTimeToEmpty
+  10.489567	[D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x0f, Offset: 24, Size: 16, Value: 7200
+  10.489572	[D3] NUT doesn't use this HID object
+  10.489577	[D1] Quick update...
+  10.489595	[D5] send_to_all: SETINFO driver.state "quiet"
+  12.486494	[D5] send_to_all: SETINFO driver.state "updateinfo"
+  12.486512	[D1] upsdrv_updateinfo...
+  12.833488	[D2] file_report_buffer: expected 31 bytes, but got 6 instead
+  12.833503	[D3] Report[err]: (6 bytes) => 0f dc 05 00 20 1c
+  12.833506	[D1] Got 2 HID objects...
+  12.833510	[D3] Report[buf]: (31 bytes) => 0f dc 05 00 20 1c 07 dc 05 00 c2 01 00 96 00 00
+  12.833513	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+  12.833516	[D5] PhyMax = 0, PhyMin = 0, LogMax = 16777215, LogMin = 0
+  12.833521	[D5] Unit = 0010f001, UnitExp = 0
+  12.833525	[D5] Exponent = 0
+  12.833530	[D5] hid_lookup_path: 00840004 -> UPS
+  12.833534	[D5] hid_lookup_path: 00840024 -> PowerSummary
+  12.833537	[D5] hid_lookup_path: 00850066 -> RemainingCapacity
+  12.833540	[D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0f, Offset: 0, Size: 24, Value: 1500
+  12.833549	[D3] Report[buf]: (31 bytes) => 0f dc 05 00 20 1c 07 dc 05 00 c2 01 00 96 00 00
+  12.833552	[D3]  0f 00 00 0f 00 00 b0 04 dc 05 00 dc 05 00 01
+  12.833555	[D5] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+  12.833557	[D5] Unit = 00001001, UnitExp = 0
+  12.833560	[D5] Exponent = 0
+  12.833562	[D5] hid_lookup_path: 00840004 -> UPS
+  12.833565	[D5] hid_lookup_path: 00840024 -> PowerSummary
+  12.833567	[D5] hid_lookup_path: 00850068 -> RunTimeToEmpty
+  12.833571	[D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x0f, Offset: 24, Size: 16, Value: 7200
+  12.833574	[D3] NUT doesn't use this HID object
+  12.833578	[D1] Quick update...
+  12.833585	[D5] send_to_all: SETINFO driver.state "quiet"
+  14.488182	[D5] send_to_all: SETINFO driver.state "updateinfo"
+  14.488197	[D1] upsdrv_updateinfo...
+  15.238955	[D2] nut_libusb_get_interrupt: Connection timed out
+  15.238972	[D1] Got 0 HID objects (1 times in a row, tolerance is -1)...
+  15.238977	[D1] Quick update...
+  15.238988	[D5] send_to_all: SETINFO driver.state "quiet"
+  15.239017	sock_connect: enabling asynchronous mode (auto)
+  15.239024	[D3] sock_connect: new connection on fd 6
+  15.239038	[D1] sock_arg: socket 6 requested NOBROADCAST mode
+  15.239045	[D2] send_to_one: sending PONG
+  15.239048	[D5] send_to_one: PONG
+  15.239131	[D3] sock_arg: TRACKING = REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+  15.239140	[D2] entering main_instcmd(driver.exit, (null)) for [REDACTEDXX] on socket 6
+  15.239158	[D1] set_exit_flag: raising exit flag due to signal -2
+  15.239163	[D2] send_to_one: sending TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX 0
+  15.239167	[D5] send_to_one: TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX 0
+  15.239176	Signal -2: exiting
+  15.239186	[D5] send_to_all: SETINFO driver.state "cleanup.upsdrv"
+  15.239190	[D1] upsdrv_cleanup...
+  15.239230	[D5] send_to_all: SETINFO driver.state "cleanup.exit"
+  15.239262	[D3] sock_disconnect: disconnecting socket 6
+  15.239271	[D5] sock_disconnect: finishing parsing context
+  15.239293	[D5] sock_disconnect: relinking the chain of connections
+  15.239297	[D5] sock_disconnect: freeing the conn object
+

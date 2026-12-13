@@ -1,0 +1,14 @@
+# Ippon Smart Power Pro II Euro 1200: a Cyber Energy board on 0483:a430
+# with a 24 V battery, rated 720 W.
+schema: 1
+profile_version: 1
+id: ippon-smart-power-pro-ii-1200
+extends: cyber-energy-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x0483
+      pid: [0xa430]
+    strings:
+      product: Smart Power Pro II Euro 1200

@@ -1,0 +1,16 @@
+# <path>: <regex> # <why this match is allowed>
+crates/model/src/explain.rs: x == "on_battery" # a status flag name compared in a setting value, not an event
+crates/model/src/settings.rs: T::List\(Some\(&\["on_battery", "test_in_progress", "calibrating"\]\)\) # default status flags, not events
+crates/model/src/settings.rs: ^\s*"(on_line|on_battery|low_battery)",$ # STATUS_FLAGS entries, not events
+crates/model/src/settings.rs: T::Enum\(&\["auto", "systemd", "docker", "plain"\]\) # the `runtime` setting's values (where the daemon runs), not a hook backend
+crates/output-mqtt/src/discovery.rs: "options": \["on_line", "on_battery"\] # HA select options for the power state, not events
+crates/output-mqtt/src/discovery.rs: ^\s*"(comms_lost|needs_intervention|config_invalid)"(\.into\(\))?,$ # HA component keys and object ids, not events
+crates/output-mqtt/src/discovery.rs: &uid\("(comms_lost|needs_intervention)"\) # HA unique ids, not events
+crates/policy/src/engine.rs: Rule::CommsLost => "comms_lost" # the source_critical rule name, not an event
+crates/types/src/device.rs: LifecycleState::NeedsIntervention \{ \.\. \} => "needs_intervention" # the lifecycle state name, not an event
+crates/types/src/snapshot.rs: Flag::\w+ => "(on_line|on_battery|low_battery)" # status flag wire names, not events
+crates/rupsd/src/control/mod.rs: Self::ConfigInvalid => "config_invalid" # the control socket error code, not an event
+crates/rupsd/src/control/client.rs: "config_invalid" => 3 # the control socket error code, not an event
+crates/rupsd/src/control/client.rs: "device_command" # the control socket op name, not an event
+crates/rupsd/src/commands.rs: Self::OnBattery => "on_battery" # a command reason code, not an event
+crates/output-mqtt/src/commands.rs: R::OnBattery => "on_battery" # a command reason code, not an event

@@ -1,0 +1,911 @@
+   0.000003	[D3] setproctag: starting first tagging as 'usbhid-ups'...
+   0.000328	[D3] getprocname: /proc is an accessible directory, investigating
+   0.000407	[D3] getprocname: located symlink for PID REDACTED at: /proc/REDACTED/exe
+   0.000478	[D1] getprocname: determined process name for PID REDACTED: /usr/lib/nut/usbhid-ups
+Network UPS Tools 2.8.5 release - Generic HID driver 0.71
+USB communication driver (libusb 1.0) 0.53
+   0.000640	[D1:usbhid-ups] upsdrv_makevartable...
+   0.000755	[D1:usbhid-ups] Using USB implementation: libusb-1.0.26 (API: 0x01000109)
+   0.000895	[D3:usbhid-ups] main_arg: var='driver' val='usbhid-ups'
+   0.000949	[D3:usbhid-ups] main_arg: var='port' val='auto'
+   0.000991	[D3:usbhid-ups] main_arg: var='vendorid' val='10af'
+   0.001037	[D3:usbhid-ups] main_arg: var='productid' val='1000'
+   0.001087	[D3:usbhid-ups] main_arg: var='desc' val='Liebert/Vertiv (vendor-match fallback)'
+   0.001128	[D1] Network UPS Tools version 2.8.5 release, 32-bit build for armv7l, built with gcc (Debian 12.2.0-14+deb12u1) 12.2.0 and configured with flags: --prefix=/usr --sysconfdir=/etc/nut --with-drvpath=/lib/nut --with-statepath=/run/nut --with-user=nut --with-group=nut --with-usb=yes --with-ssl=no --with-serial=no --with-snmp=no --with-neon=no --datadir=/usr/share/nut
+   0.001166	[D1:ups] debug level is '4'
+   0.001977	[D1:ups] Succeeded to become_user(nut): now UID=105 GID=111
+   0.002052	[D1:ups] Signalling UPS [ups]: driver.exit (quietly, no fuss if no driver is running or responding)
+   0.002107	Can't open /run/nut/usbhid-ups-ups: No such file or directory
+   0.002132	[D1:ups] Request for other driver to exit returned code -1
+   0.002157	[D1:ups] Socket dialog with the other driver instance (may be absent) failed: Success
+   0.002215	[D1:ups] upsdrv_initups (non-SHUT)...
+   0.002242	[D2:ups] Initializing an USB-connected UPS with backend libusb-1.0.26 (API: 0x01000109) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.53')
+   0.025475	[D2:ups] Checking device 1 of 5 (1D6B/0002)
+   0.025609	[D1:ups] Failed to open device (1D6B/0002), skipping: Access denied (insufficient permissions)
+   0.025639	[D2:ups] Checking device 2 of 5 (1D6B/0003)
+   0.025682	[D1:ups] Failed to open device (1D6B/0003), skipping: Access denied (insufficient permissions)
+   0.025708	[D2:ups] Checking device 3 of 5 (10AF/1000)
+   0.033543	[D2:ups] - VendorID: 10af
+   0.033587	[D2:ups] - ProductID: 1000
+   0.033609	[D2:ups] - Manufacturer: Vertiv
+   0.033629	[D2:ups] - Product: GXT5
+   0.033649	[D2:ups] - Serial Number: <REDACTED-SERIAL>
+   0.033668	[D2:ups] - Bus: 001
+   0.033687	[D2:ups] - Bus Port: 003
+   0.033706	[D2:ups] - Device: 003
+   0.033726	[D2:ups] - Device release number: 0000
+   0.033745	[D2:ups] Trying to match device
+   0.033772	[D2:ups] match_function_subdriver (non-SHUT mode): matching a device...
+   0.033801	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.033824	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x0463:0x0001 (custom init handler is NOT available)
+   0.033845	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.033867	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x0463:0xFFFF (custom init handler is NOT available)
+   0.033887	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.033909	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x047C:0xFFFF (custom init handler is NOT available)
+   0.033928	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.033950	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x0592:0x0004 (custom init handler is NOT available)
+   0.033969	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.033990	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE5 (custom init handler is NOT available)
+   0.034054	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034077	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE6 (custom init handler is NOT available)
+   0.034098	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034119	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE7 (custom init handler is NOT available)
+   0.034138	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034159	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE8 (custom init handler is NOT available)
+   0.034178	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034199	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2B2D:0xFFFF (custom init handler is NOT available)
+   0.034219	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034239	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   0.034259	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034280	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x04B3:0x0001 (custom init handler is NOT available)
+   0.034299	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034320	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x09D6:0x0001 (custom init handler is NOT available)
+   0.034339	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034362	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.034383	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0000 (custom init handler is NOT available)
+   0.034403	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034424	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0002 (custom init handler is available)
+   0.034443	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034464	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0003 (custom init handler is available)
+   0.034483	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034504	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0004 (custom init handler is available)
+   0.034524	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034545	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0005 (custom init handler is NOT available)
+   0.034564	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034586	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.034607	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x0036 (custom init handler is NOT available)
+   0.034627	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034648	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x8036 (custom init handler is NOT available)
+   0.034667	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034689	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0036 (custom init handler is NOT available)
+   0.034708	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034729	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8036 (custom init handler is NOT available)
+   0.034748	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034769	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0040 (custom init handler is NOT available)
+   0.034806	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034829	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8040 (custom init handler is NOT available)
+   0.034849	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034871	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.034893	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0980 (custom init handler is NOT available)
+   0.034912	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034934	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0900 (custom init handler is NOT available)
+   0.034953	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.034974	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0910 (custom init handler is NOT available)
+   0.034994	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035015	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0912 (custom init handler is NOT available)
+   0.035035	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035056	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0551 (custom init handler is NOT available)
+   0.035075	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035096	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0750 (custom init handler is NOT available)
+   0.035115	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035136	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0751 (custom init handler is NOT available)
+   0.035156	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035177	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0375 (custom init handler is NOT available)
+   0.035196	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035217	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0F51 (custom init handler is NOT available)
+   0.035236	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035257	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x1100 (custom init handler is NOT available)
+   0.035277	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.035298	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0000 (custom init handler is NOT available)
+   0.035318	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.035339	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0001 (custom init handler is NOT available)
+   0.035359	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.035380	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0002 (custom init handler is NOT available)
+   0.035400	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.035421	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0004 (custom init handler is NOT available)
+   0.035440	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.035461	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0008 (custom init handler is NOT available)
+   0.035481	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.035505	[D3:ups] match_function_regex: matching a device...
+   0.035712	[D2:ups] Device matches
+   0.035736	[D2:ups] Reading configuration descriptor 1 of 1
+   0.035785	[D3:ups] libusb_kernel_driver_active() returned 0: Success
+   0.035916	[D2:ups] Claimed interface 0 successfully
+   0.035947	[D3:ups] nut_libusb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+   0.038567	[D2:ups] Retrieved HID descriptor (expected 9, got 9)
+   0.038628	[D3:ups] HID descriptor, method 1: (9 bytes) => 09 21 00 01 00 01 22 f8 01
+   0.038652	[D3:ups] HID descriptor length (method 1) 504
+   0.038674	[D4:ups] i=0, extra[i]=09, extra[i+1]=21
+   0.038704	[D3:ups] HID descriptor, method 2: (9 bytes) => 09 21 00 01 00 01 22 f8 01
+   0.038732	[D3:ups] HID descriptor length (method 2) 504
+   0.038753	[D2:ups] Trying HID descriptor length 504
+   0.043299	[D2:ups] Report Descriptor size = 504
+   0.043353	[D3:ups] Report Descriptor: (504 bytes) => 05 84 09 04 a1 01 09 24 a1 02 85 01 09 40
+   0.043396	[D3:ups]  09 40 09 40 75 10 95 03 67 21 d1 f0 00 55 07 15 00 27 fe ff 00 00 b1 83 85
+   0.043437	[D3:ups]  02 09 41 09 41 09 41 75 10 95 03 67 01 00 10 00 55 0e 15 00 27 fe ff 00 00
+   0.043477	[D3:ups]  b1 83 85 03 09 42 09 42 09 42 75 08 95 03 66 01 f0 55 00 15 00 25 3c b1 83
+   0.043517	[D3:ups]  85 04 09 fe 09 ff 09 fd 75 08 95 03 15 00 26 ff 00 65 00 b1 83 05 85 09 8f
+   0.043557	[D3:ups]  75 08 95 01 b1 83 85 05 09 2a 75 18 95 01 15 00 27 fe ff ff 00 b1 02 09 2c
+   0.043597	[D3:ups]  75 02 95 01 15 00 25 03 b1 83 09 8b 09 d1 75 01 95 02 15 00 25 01 b1 83 75
+   0.043638	[D3:ups]  01 95 04 15 00 25 01 b1 83 85 06 09 83 09 67 09 8c 75 08 95 03 15 00 25 64
+   0.043678	[D3:ups]  b1 02 85 07 09 66 75 08 95 01 15 00 25 64 b1 83 09 68 05 84 09 36 75 10 95
+   0.043718	[D3:ups]  02 15 00 27 fe ff 00 00 b1 02 85 08 05 85 09 d0 09 44 09 45 09 42 09 d1 09
+   0.043758	[D3:ups]  46 09 47 05 84 09 65 75 01 95 08 15 00 25 01 b1 83 05 85 09 4b 05 84 09 67
+   0.043798	[D3:ups]  09 73 09 63 09 6d 75 01 95 05 15 00 25 01 b1 83 09 91 75 03 95 01 15 00 25
+   0.043838	[D3:ups]  07 b1 83 85 09 05 84 09 30 09 30 75 10 95 02 67 21 d1 f0 00 55 05 15 00 27
+   0.043878	[D3:ups]  fe ff 00 00 b1 83 85 0a 09 31 09 31 75 10 95 02 67 01 00 10 00 55 0e 15 00
+   0.043918	[D3:ups]  27 fe ff 00 00 b1 83 85 0b 09 40 09 40 75 10 95 02 67 21 d1 f0 00 55 05 15
+   0.043958	[D3:ups]  00 27 fe ff 00 00 b1 83 85 0c 09 41 09 41 75 10 95 02 67 01 00 10 00 55 0e
+   0.043998	[D3:ups]  15 00 27 fe ff 00 00 b1 83 85 0d 09 42 09 42 75 08 95 02 66 01 f0 55 00 15
+   0.044038	[D3:ups]  00 25 3c b1 83 85 0e 09 43 09 43 75 10 95 02 15 00 27 fe ff 00 00 b1 83 85
+   0.044078	[D3:ups]  0f 09 44 09 44 75 10 95 02 15 00 27 fe ff 00 00 b1 83 85 10 09 35 09 35 75
+   0.044117	[D3:ups]  10 95 02 15 00 27 fe ff 00 00 b1 83 85 11 09 58 75 08 95 01 15 00 25 06 b1
+   0.044149	[D3:ups]  83 09 58 75 08 95 01 15 00 25 06 81 82 c0 c0
+   0.044402	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.044442	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x0463:0x0001 (custom init handler is NOT available)
+   0.044464	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044486	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x0463:0xFFFF (custom init handler is NOT available)
+   0.044505	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044527	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x047C:0xFFFF (custom init handler is NOT available)
+   0.044546	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044567	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x0592:0x0004 (custom init handler is NOT available)
+   0.044586	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044607	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE5 (custom init handler is NOT available)
+   0.044626	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044671	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE6 (custom init handler is NOT available)
+   0.044692	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044713	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE7 (custom init handler is NOT available)
+   0.044732	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044753	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE8 (custom init handler is NOT available)
+   0.044772	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044793	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2B2D:0xFFFF (custom init handler is NOT available)
+   0.044812	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044833	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   0.044852	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044873	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x04B3:0x0001 (custom init handler is NOT available)
+   0.044892	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044913	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x09D6:0x0001 (custom init handler is NOT available)
+   0.044933	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.044954	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.044975	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0000 (custom init handler is NOT available)
+   0.044995	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045015	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0002 (custom init handler is available)
+   0.045035	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045055	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0003 (custom init handler is available)
+   0.045074	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045095	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0004 (custom init handler is available)
+   0.045114	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045135	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0005 (custom init handler is NOT available)
+   0.045155	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045176	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.045197	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x0036 (custom init handler is NOT available)
+   0.045216	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045237	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x8036 (custom init handler is NOT available)
+   0.045256	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045277	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0036 (custom init handler is NOT available)
+   0.045296	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045317	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8036 (custom init handler is NOT available)
+   0.045336	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045357	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0040 (custom init handler is NOT available)
+   0.045376	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045397	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8040 (custom init handler is NOT available)
+   0.045433	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045456	[D3:ups] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x10AF:0x1000
+   0.045478	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0980 (custom init handler is NOT available)
+   0.045497	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045518	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0900 (custom init handler is NOT available)
+   0.045538	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045558	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0910 (custom init handler is NOT available)
+   0.045578	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045599	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0912 (custom init handler is NOT available)
+   0.045618	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045639	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0551 (custom init handler is NOT available)
+   0.045658	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045679	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0750 (custom init handler is NOT available)
+   0.045698	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045719	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0751 (custom init handler is NOT available)
+   0.045738	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045759	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0375 (custom init handler is NOT available)
+   0.045779	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045799	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0F51 (custom init handler is NOT available)
+   0.045819	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045840	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x1100 (custom init handler is NOT available)
+   0.045859	[D4:ups] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.045880	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0000 (custom init handler is NOT available)
+   0.045900	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.045921	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0001 (custom init handler is NOT available)
+   0.045940	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.045961	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0002 (custom init handler is NOT available)
+   0.045980	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.046001	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0004 (custom init handler is NOT available)
+   0.046020	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.046041	[D4:ups] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0008 (custom init handler is NOT available)
+   0.046060	[D4:ups] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.046082	Using subdriver: Belkin/Liebert HID 0.23
+   0.046104	[D1:ups] callback: calling HIDDumpTree(); in case of problems with device data please note that a wrong subdriver could have been chosen above; consider testing others with an explicit driver option
+   0.046124	[D1:ups] 55 HID objects found
+   0.046155	[D4:ups] Entering libusb_get_report
+   0.048309	[D3:ups] Report[get]: (7 bytes) => 01 f0 00 00 00 00 00
+   0.048391	[D1:ups] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 16, Value: 240
+   0.048424	[D3:ups] Report[buf]: (7 bytes) => 01 f0 00 00 00 00 00
+   0.048456	[D1:ups] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 16, Size: 16, Value: 0
+   0.048486	[D3:ups] Report[buf]: (7 bytes) => 01 f0 00 00 00 00 00
+   0.048516	[D1:ups] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 32, Size: 16, Value: 0
+   0.048537	[D4:ups] Entering libusb_get_report
+   0.051305	[D3:ups] Report[get]: (7 bytes) => 02 00 00 00 00 00 00
+   0.051343	[D1:ups] Path: UPS.PowerSummary.ConfigCurrent, Type: Feature, ReportID: 0x02, Offset: 0, Size: 16, Value: 0
+   0.051372	[D3:ups] Report[buf]: (7 bytes) => 02 00 00 00 00 00 00
+   0.051401	[D1:ups] Path: UPS.PowerSummary.ConfigCurrent, Type: Feature, ReportID: 0x02, Offset: 16, Size: 16, Value: 0
+   0.051429	[D3:ups] Report[buf]: (7 bytes) => 02 00 00 00 00 00 00
+   0.051457	[D1:ups] Path: UPS.PowerSummary.ConfigCurrent, Type: Feature, ReportID: 0x02, Offset: 32, Size: 16, Value: 0
+   0.051478	[D4:ups] Entering libusb_get_report
+   0.054303	[D3:ups] Report[get]: (4 bytes) => 03 32 00 00
+   0.054356	[D1:ups] Path: UPS.PowerSummary.ConfigFrequency, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 50
+   0.054384	[D3:ups] Report[buf]: (4 bytes) => 03 32 00 00
+   0.054415	[D1:ups] Path: UPS.PowerSummary.ConfigFrequency, Type: Feature, ReportID: 0x03, Offset: 8, Size: 8, Value: 0
+   0.054441	[D3:ups] Report[buf]: (4 bytes) => 03 32 00 00
+   0.054471	[D1:ups] Path: UPS.PowerSummary.ConfigFrequency, Type: Feature, ReportID: 0x03, Offset: 16, Size: 8, Value: 0
+   0.054492	[D4:ups] Entering libusb_get_report
+   0.057304	[D3:ups] Report[get]: (5 bytes) => 04 02 03 01 01
+   0.057355	[D1:ups] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 2
+   0.057383	[D3:ups] Report[buf]: (5 bytes) => 04 02 03 01 01
+   0.057412	[D1:ups] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x04, Offset: 8, Size: 8, Value: 3
+   0.057439	[D3:ups] Report[buf]: (5 bytes) => 04 02 03 01 01
+   0.057467	[D1:ups] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x04, Offset: 16, Size: 8, Value: 1
+   0.057493	[D3:ups] Report[buf]: (5 bytes) => 04 02 03 01 01
+   0.057524	[D1:ups] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 24, Size: 8, Value: 1
+   0.057545	[D4:ups] Entering libusb_get_report
+   0.060304	[D3:ups] Report[get]: (5 bytes) => 05 ff ff ff 0e
+   0.060358	[D1:ups] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x05, Offset: 0, Size: 24, Value: 1.67772e+07
+   0.060388	[D3:ups] Report[buf]: (5 bytes) => 05 ff ff ff 0e
+   0.060418	[D1:ups] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x05, Offset: 24, Size: 2, Value: 2
+   0.060445	[D3:ups] Report[buf]: (5 bytes) => 05 ff ff ff 0e
+   0.060476	[D1:ups] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x05, Offset: 26, Size: 1, Value: 1
+   0.060502	[D3:ups] Report[buf]: (5 bytes) => 05 ff ff ff 0e
+   0.060531	[D1:ups] Path: UPS.PowerSummary.BatteryPresent, Type: Feature, ReportID: 0x05, Offset: 27, Size: 1, Value: 1
+   0.060552	[D4:ups] Entering libusb_get_report
+   0.063303	[D3:ups] Report[get]: (4 bytes) => 06 64 64 14
+   0.063344	[D1:ups] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 100
+   0.063371	[D3:ups] Report[buf]: (4 bytes) => 06 64 64 14
+   0.063402	[D1:ups] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x06, Offset: 8, Size: 8, Value: 100
+   0.063428	[D3:ups] Report[buf]: (4 bytes) => 06 64 64 14
+   0.063459	[D1:ups] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x06, Offset: 16, Size: 8, Value: 20
+   0.063502	[D4:ups] Entering libusb_get_report
+   0.066306	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+   0.066359	[D1:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   0.066389	[D3:ups] Report[buf]: (6 bytes) => 07 64 24 00 ff ff
+   0.066421	[D1:ups] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x07, Offset: 8, Size: 16, Value: 36
+   0.066448	[D3:ups] Report[buf]: (6 bytes) => 07 64 24 00 ff ff
+   0.066479	[D1:ups] Path: UPS.PowerSummary.Temperature, Type: Feature, ReportID: 0x07, Offset: 24, Size: 16, Value: 65534
+   0.066501	[D4:ups] Entering libusb_get_report
+   0.069302	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+   0.069352	[D1:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+   0.069379	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069408	[D1:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   0.069433	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069462	[D1:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   0.069487	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069516	[D1:ups] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x08, Offset: 3, Size: 1, Value: 0
+   0.069540	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069569	[D1:ups] Path: UPS.PowerSummary.BatteryPresent, Type: Feature, ReportID: 0x08, Offset: 4, Size: 1, Value: 0
+   0.069594	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069622	[D1:ups] Path: UPS.PowerSummary.FullyCharged, Type: Feature, ReportID: 0x08, Offset: 5, Size: 1, Value: 1
+   0.069647	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069675	[D1:ups] Path: UPS.PowerSummary.FullyDischarged, Type: Feature, ReportID: 0x08, Offset: 6, Size: 1, Value: 0
+   0.069700	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069728	[D1:ups] Path: UPS.PowerSummary.Overload, Type: Feature, ReportID: 0x08, Offset: 7, Size: 1, Value: 0
+   0.069753	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069781	[D1:ups] Path: UPS.PowerSummary.NeedReplacement, Type: Feature, ReportID: 0x08, Offset: 8, Size: 1, Value: 0
+   0.069805	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069834	[D1:ups] Path: UPS.PowerSummary.OverTemperature, Type: Feature, ReportID: 0x08, Offset: 9, Size: 1, Value: 0
+   0.069858	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069887	[D1:ups] Path: UPS.PowerSummary.CommunicationLost, Type: Feature, ReportID: 0x08, Offset: 10, Size: 1, Value: 0
+   0.069911	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069940	[D1:ups] Path: UPS.PowerSummary.VoltageOutOfRange, Type: Feature, ReportID: 0x08, Offset: 11, Size: 1, Value: 0
+   0.069964	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.069992	[D1:ups] Path: UPS.PowerSummary.Used, Type: Feature, ReportID: 0x08, Offset: 12, Size: 1, Value: 1
+   0.070016	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.070047	[D1:ups] Path: UPS.PowerSummary.00840091, Type: Feature, ReportID: 0x08, Offset: 13, Size: 3, Value: 0
+   0.070068	[D4:ups] Entering libusb_get_report
+   0.072305	[D3:ups] Report[get]: (5 bytes) => 09 29 00 00 00
+   0.072357	[D1:ups] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 0.41
+   0.072385	[D3:ups] Report[buf]: (5 bytes) => 09 29 00 00 00
+   0.072414	[D1:ups] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x09, Offset: 16, Size: 16, Value: 0
+   0.072435	[D4:ups] Entering libusb_get_report
+   0.075304	[D3:ups] Report[get]: (5 bytes) => 0a 00 00 00 00
+   0.075341	[D1:ups] Path: UPS.PowerSummary.Current, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 16, Value: 0
+   0.075389	[D3:ups] Report[buf]: (5 bytes) => 0a 00 00 00 00
+   0.075421	[D1:ups] Path: UPS.PowerSummary.Current, Type: Feature, ReportID: 0x0a, Offset: 16, Size: 16, Value: 0
+   0.075443	[D4:ups] Entering libusb_get_report
+   0.078395	[D3:ups] Report[get]: (5 bytes) => 0b ef 00 00 00
+   0.078446	[D1:ups] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 16, Value: 2.39
+   0.078475	[D3:ups] Report[buf]: (5 bytes) => 0b ef 00 00 00
+   0.078504	[D1:ups] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0b, Offset: 16, Size: 16, Value: 0
+   0.078526	[D4:ups] Entering libusb_get_report
+   0.081315	[D3:ups] Report[get]: (5 bytes) => 0c 00 00 00 00
+   0.081365	[D1:ups] Path: UPS.PowerSummary.ConfigCurrent, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 16, Value: 0
+   0.081393	[D3:ups] Report[buf]: (5 bytes) => 0c 00 00 00 00
+   0.081422	[D1:ups] Path: UPS.PowerSummary.ConfigCurrent, Type: Feature, ReportID: 0x0c, Offset: 16, Size: 16, Value: 0
+   0.081443	[D4:ups] Entering libusb_get_report
+   0.084276	[D3:ups] Report[get]: (3 bytes) => 0d 31 00
+   0.084305	[D1:ups] Path: UPS.PowerSummary.ConfigFrequency, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 49
+   0.084320	[D3:ups] Report[buf]: (3 bytes) => 0d 31 00
+   0.084336	[D1:ups] Path: UPS.PowerSummary.ConfigFrequency, Type: Feature, ReportID: 0x0d, Offset: 8, Size: 8, Value: 0
+   0.084347	[D4:ups] Entering libusb_get_report
+   0.085274	[D3:ups] Report[get]: (5 bytes) => 0e 5a 00 00 00
+   0.085296	[D1:ups] Path: UPS.PowerSummary.ConfigApparentPower, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 16, Value: 90
+   0.085312	[D3:ups] Report[buf]: (5 bytes) => 0e 5a 00 00 00
+   0.085327	[D1:ups] Path: UPS.PowerSummary.ConfigApparentPower, Type: Feature, ReportID: 0x0e, Offset: 16, Size: 16, Value: 0
+   0.085339	[D4:ups] Entering libusb_get_report
+   0.086276	[D3:ups] Report[get]: (5 bytes) => 0f 32 00 00 00
+   0.086297	[D1:ups] Path: UPS.PowerSummary.ConfigActivePower, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 16, Value: 50
+   0.086312	[D3:ups] Report[buf]: (5 bytes) => 0f 32 00 00 00
+   0.086328	[D1:ups] Path: UPS.PowerSummary.ConfigActivePower, Type: Feature, ReportID: 0x0f, Offset: 16, Size: 16, Value: 0
+   0.086339	[D4:ups] Entering libusb_get_report
+   0.087275	[D3:ups] Report[get]: (5 bytes) => 10 09 00 00 00
+   0.087296	[D1:ups] Path: UPS.PowerSummary.PercentLoad, Type: Feature, ReportID: 0x10, Offset: 0, Size: 16, Value: 9
+   0.087311	[D3:ups] Report[buf]: (5 bytes) => 10 09 00 00 00
+   0.087327	[D1:ups] Path: UPS.PowerSummary.PercentLoad, Type: Feature, ReportID: 0x10, Offset: 16, Size: 16, Value: 0
+   0.087339	[D4:ups] Entering libusb_get_report
+   0.088276	[D3:ups] Report[get]: (2 bytes) => 11 06
+   0.088303	[D1:ups] Path: UPS.PowerSummary.Test, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 6
+   0.088317	[D3:ups] Report[buf]: (2 bytes) => 11 06
+   0.088333	[D1:ups] Path: UPS.PowerSummary.Test, Type: Input, ReportID: 0x11, Offset: 0, Size: 8, Value: 6
+   0.088372	[D2:ups] Report descriptor retrieved (Reportlen = 504)
+   0.088384	[D2:ups] Found HID device
+   0.088396	[D3:ups] Using default, detected or customized USB HID numbers: usb_config_index=0 usb_hid_rep_index=0 usb_hid_desc_index=0 usb_hid_ep_in=1 usb_hid_ep_out=1
+   0.088411	[D1:ups] Detected a UPS: Vertiv/GXT5
+   0.088430	[D1:ups] upsdrv_initups: finished
+   0.088465	[D1:ups] upsdrv_initinfo...
+   0.088483	[D1:ups] upsdrv_initinfo: Performing an initial UPS data walk with subdriver Belkin/Liebert HID 0.23...
+   0.088507	[D4:ups] string_to_path: depth = 3
+   0.088524	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINBatterySystem.BELKINCharge'
+   0.088546	[D4:ups] string_to_path: depth = 3
+   0.088563	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.RemainingCapacityLimit'
+   0.088597	[D4:ups] string_to_path: depth = 3
+   0.088619	[D3:ups] Report[buf]: (4 bytes) => 06 64 64 14
+   0.088635	[D2:ups] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x06, Offset: 16, Size: 8, Value: 20
+   0.088664	[D4:ups] string_to_path: depth = 3
+   0.088683	[D3:ups] Report[buf]: (6 bytes) => 07 64 24 00 ff ff
+   0.088698	[D2:ups] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x07, Offset: 8, Size: 16, Value: 36
+   0.088726	[D4:ups] string_to_path: depth = 3
+   0.088742	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.iDeviceChemistry'
+   0.088758	[D4:ups] string_to_path: depth = 3
+   0.088772	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINBatterySystem.BELKINVoltage'
+   0.088786	[D4:ups] string_to_path: depth = 3
+   0.088799	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINConfigBatteryVoltage'
+   0.088816	[D4:ups] string_to_path: depth = 4
+   0.088829	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINPowerState.BELKINInput.BELKINFrequency'
+   0.088842	[D4:ups] string_to_path: depth = 3
+   0.088855	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINConfigFrequency'
+   0.088871	[D4:ups] string_to_path: depth = 3
+   0.088884	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINDevice.BELKINVoltageSensitivity'
+   0.088897	[D4:ups] string_to_path: depth = 3
+   0.088910	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINHighVoltageTransfer'
+   0.088924	[D4:ups] string_to_path: depth = 3
+   0.088937	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINHighVoltageTransferMax'
+   0.088951	[D4:ups] string_to_path: depth = 3
+   0.088964	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINHighVoltageTransferMin'
+   0.088977	[D4:ups] string_to_path: depth = 3
+   0.088990	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINLowVoltageTransfer'
+   0.089003	[D4:ups] string_to_path: depth = 3
+   0.089016	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINLowVoltageTransferMax'
+   0.089030	[D4:ups] string_to_path: depth = 3
+   0.089043	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINLowVoltageTransferMin'
+   0.089060	[D4:ups] string_to_path: depth = 4
+   0.089073	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINPowerState.BELKINInput.BELKINVoltage'
+   0.089086	[D4:ups] string_to_path: depth = 3
+   0.089099	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINConfigVoltage'
+   0.089116	[D4:ups] string_to_path: depth = 4
+   0.089129	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINPowerState.BELKINOutput.BELKINFrequency'
+   0.089146	[D4:ups] string_to_path: depth = 4
+   0.089159	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINPowerState.BELKINOutput.BELKINVoltage'
+   0.089174	[D4:ups] string_to_path: depth = 3
+   0.089187	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINAudibleAlarmControl'
+   0.089202	[D4:ups] string_to_path: depth = 3
+   0.089214	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeStartup'
+   0.089229	[D4:ups] string_to_path: depth = 3
+   0.089242	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeShutdown'
+   0.089257	[D4:ups] string_to_path: depth = 3
+   0.089280	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeStartup'
+   0.089297	[D4:ups] string_to_path: depth = 3
+   0.089310	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeShutdown'
+   0.089324	[D4:ups] string_to_path: depth = 3
+   0.089337	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeReboot'
+   0.089352	[D4:ups] string_to_path: depth = 3
+   0.089365	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINDevice.BELKINUPSType'
+   0.089383	[D4:ups] string_to_path: depth = 4
+   0.089395	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINPowerState.BELKINOutput.BELKINPercentLoad'
+   0.089409	[D4:ups] string_to_path: depth = 3
+   0.089422	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINConfigOverloadTransfer'
+   0.089441	[D4:ups] string_to_path: depth = 3
+   0.089456	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.ManufacturerDate'
+   0.089470	[D4:ups] string_to_path: depth = 3
+   0.089483	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINConfig.BELKINConfigApparentPower'
+   0.089500	[D4:ups] string_to_path: depth = 3
+   0.089518	[D4:ups] string_to_path: depth = 3
+   0.089531	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINTest'
+   0.089546	[D4:ups] string_to_path: depth = 3
+   0.089559	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINDevice.BELKINUPSType'
+   0.089578	[D4:ups] string_to_path: depth = 3
+   0.089597	[D3:ups] Report[buf]: (6 bytes) => 07 64 24 00 ff ff
+   0.089612	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   0.089636	[D4:ups] string_to_path: depth = 3
+   0.089650	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.Frequency'
+   0.089666	[D4:ups] string_to_path: depth = 3
+   0.089680	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.Voltage'
+   0.089696	[D4:ups] string_to_path: depth = 3
+   0.089709	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Voltage'
+   0.089725	[D4:ups] string_to_path: depth = 3
+   0.089744	[D3:ups] Report[buf]: (5 bytes) => 09 29 00 00 00
+   0.089759	[D2:ups] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 0.41
+   0.089770	LineVoltage exponent looks wrong, but not correcting.
+   0.089795	[D4:ups] string_to_path: depth = 3
+   0.089812	[D3:ups] Report[buf]: (7 bytes) => 01 f0 00 00 00 00 00
+   0.089827	[D2:ups] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 16, Value: 240
+   0.089852	[D4:ups] string_to_path: depth = 3
+   0.089865	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.PercentLoad'
+   0.089882	[D4:ups] string_to_path: depth = 3
+   0.089895	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.ConfigVoltage'
+   0.089913	[D4:ups] string_to_path: depth = 4
+   0.089926	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.Frequency'
+   0.089943	[D4:ups] string_to_path: depth = 4
+   0.089956	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Input.Voltage'
+   0.089973	[D4:ups] string_to_path: depth = 3
+   0.089986	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.ConfigVoltage'
+   0.090004	[D4:ups] string_to_path: depth = 4
+   0.090017	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Frequency'
+   0.090034	[D4:ups] string_to_path: depth = 4
+   0.090057	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerConverter.Output.Voltage'
+   0.090076	[D4:ups] string_to_path: depth = 4
+   0.090089	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.OutletSystem.Outlet.PercentLoad'
+   0.090107	[D4:ups] string_to_path: depth = 4
+   0.090120	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Voltage'
+   0.090138	[D4:ups] string_to_path: depth = 4
+   0.090151	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.ConfigVoltage'
+   0.090168	[D4:ups] string_to_path: depth = 3
+   0.090181	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Flow.ConfigApparentPower'
+   0.090199	[D4:ups] string_to_path: depth = 3
+   0.090217	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.090231	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   0.090252	[D4:ups] string_to_path: depth = 3
+   0.090269	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.090283	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   0.090303	[D4:ups] string_to_path: depth = 3
+   0.090318	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.ShutdownImminent'
+   0.090339	[D4:ups] string_to_path: depth = 3
+   0.090356	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.090369	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+   0.090391	[D4:ups] string_to_path: depth = 4
+   0.090406	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.Discharging'
+   0.090427	[D4:ups] string_to_path: depth = 4
+   0.090443	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.Charging'
+   0.090462	[D4:ups] string_to_path: depth = 4
+   0.090477	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.ShutdownImminent'
+   0.090498	[D4:ups] string_to_path: depth = 4
+   0.090513	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.ACPresent'
+   0.090533	[D4:ups] string_to_path: depth = 4
+   0.090549	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.NeedReplacement'
+   0.090570	[D4:ups] string_to_path: depth = 4
+   0.090585	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit'
+   0.090603	[D4:ups] string_to_path: depth = 3
+   0.090616	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINPowerStatus'
+   0.090633	[D4:ups] string_to_path: depth = 3
+   0.090646	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINPowerStatus'
+   0.090663	[D4:ups] string_to_path: depth = 3
+   0.090676	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINPowerStatus'
+   0.090692	[D4:ups] string_to_path: depth = 3
+   0.090705	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINPowerStatus'
+   0.090722	[D4:ups] string_to_path: depth = 3
+   0.090735	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINPowerStatus'
+   0.090751	[D4:ups] string_to_path: depth = 3
+   0.090764	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINBatteryStatus'
+   0.090781	[D4:ups] string_to_path: depth = 3
+   0.090794	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINBatteryStatus'
+   0.090810	[D4:ups] string_to_path: depth = 3
+   0.090833	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINStatus.BELKINBatteryStatus'
+   0.090849	[D4:ups] string_to_path: depth = 3
+   0.090862	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINTest'
+   0.090877	[D4:ups] string_to_path: depth = 3
+   0.090890	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINTest'
+   0.090904	[D4:ups] string_to_path: depth = 3
+   0.090917	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINTest'
+   0.090932	[D4:ups] string_to_path: depth = 3
+   0.090945	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINAudibleAlarmControl'
+   0.090960	[D4:ups] string_to_path: depth = 3
+   0.090972	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINAudibleAlarmControl'
+   0.090987	[D4:ups] string_to_path: depth = 3
+   0.091000	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINAudibleAlarmControl'
+   0.091015	[D4:ups] string_to_path: depth = 3
+   0.091027	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINAudibleAlarmControl'
+   0.091042	[D4:ups] string_to_path: depth = 3
+   0.091055	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINAudibleAlarmControl'
+   0.091069	[D4:ups] string_to_path: depth = 3
+   0.091082	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeShutdown'
+   0.091097	[D4:ups] string_to_path: depth = 3
+   0.091110	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeStartup'
+   0.091125	[D4:ups] string_to_path: depth = 3
+   0.091138	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeShutdown'
+   0.091152	[D4:ups] string_to_path: depth = 3
+   0.091165	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeStartup'
+   0.091180	[D4:ups] string_to_path: depth = 3
+   0.091193	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeShutdown'
+   0.091207	[D4:ups] string_to_path: depth = 3
+   0.091220	[D4:ups] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BELKINControls.BELKINDelayBeforeReboot'
+   0.091232	[D1:ups] analyze_mapping_usage: checking if the subdriver code (mappings) consults all data points from the device report
+   0.091365	[D1:ups] analyze_mapping_usage: buffer overflowed, trying to re-allocate as 2048
+   0.091503	[D1:ups] analyze_mapping_usage: 55 items are present in the report descriptor from HID UPS, but 42 of them were completely not used by name via the mapping defined in the selected NUT subdriver Belkin/Liebert HID 0.23: UPS.PowerSummary.ConfigCurrent (Feature), UPS.PowerSummary.ConfigCurrent (Feature), UPS.PowerSummary.ConfigCurrent (Feature), UPS.PowerSummary.ConfigFrequency (Feature), UPS.PowerSummary.ConfigFrequency (Feature), UPS.PowerSummary.ConfigFrequency (Feature), UPS.PowerSummary.iProduct (Feature), UPS.PowerSummary.iSerialNumber (Feature), UPS.PowerSummary.iManufacturer (Feature), UPS.PowerSummary.iOEMInformation (Feature), UPS.PowerSummary.RemainingTimeLimit (Feature), UPS.PowerSummary.CapacityMode (Feature), UPS.PowerSummary.Rechargeable (Feature), UPS.PowerSummary.BatteryPresent (Feature), UPS.PowerSummary.DesignCapacity (Feature), UPS.PowerSummary.FullChargeCapacity (Feature), UPS.PowerSummary.Temperature (Feature), UPS.PowerSummary.BelowRemainingCapacityLimit (Feature), UPS.PowerSummary.BatteryPresent (Feature), UPS.PowerSummary.FullyCharged (Feature), UPS.PowerSummary.FullyDischarged (Feature), UPS.PowerSummary.Overload (Feature), UPS.PowerSummary.NeedReplacement (Feature), UPS.PowerSummary.OverTemperature (Feature), UPS.PowerSummary.CommunicationLost (Feature), UPS.PowerSummary.VoltageOutOfRange (Feature), UPS.PowerSummary.Used (Feature), UPS.PowerSummary.00840091 (Feature), UPS.PowerSummary.Current (Feature), UPS.PowerSummary.Current (Feature), UPS.PowerSummary.ConfigCurrent (Feature), UPS.PowerSummary.ConfigCurrent (Feature), UPS.PowerSummary.ConfigFrequency (Feature), UPS.PowerSummary.ConfigFrequency (Feature), UPS.PowerSummary.ConfigApparentPower (Feature), UPS.PowerSummary.ConfigApparentPower (Feature), UPS.PowerSummary.ConfigActivePower (Feature), UPS.PowerSummary.ConfigActivePower (Feature), UPS.PowerSummary.PercentLoad (Feature), UPS.PowerSummary.PercentLoad (Feature), UPS.PowerSummary.Test (Feature), UPS.PowerSummary.Test (Input)
+   0.091538	[D1:ups] analyze_mapping_usage: 55 items are present in the report descriptor from HID UPS, but 5 of them have several Types named by same Path value, where at least one of the names was used and other(s) were not used by the mapping defined in the selected NUT subdriver Belkin/Liebert HID 0.23: UPS.PowerSummary.ConfigVoltage (Feature), UPS.PowerSummary.ConfigVoltage (Feature), UPS.PowerSummary.Voltage (Feature), UPS.PowerSummary.ConfigVoltage (Feature), UPS.PowerSummary.ConfigVoltage (Feature)
+   0.091553	analyze_mapping_usage: 83 mapping entries are defined, and 8 were actually used from USB HID report, in the selected NUT subdriver Belkin/Liebert HID 0.23
+   0.091571	Please check if there is a newer version of NUT available (may be not packaged for your distribution yet), try a custom build of development branch to test latest driver code per https://www.networkupstools.org/historic/v2.8.5/docs/user-manual.chunked/_installation_instructions.html#Installing_inplace, and see https://www.networkupstools.org/historic/v2.8.5/docs/developer-guide.chunked/new-drivers.html#hid-subdrivers for suggestions how you can help improve this driver.
+   0.091583	[D1:ups] upsdrv_initinfo: Optionally adjust some threshold values, if applicable and requested to...
+   0.091597	[D1:ups] upsdrv_initinfo: Optionally enable instant commands related to shutdown, if applicable...
+   0.091612	[D2:ups] find_nut_info: unknown info type: load.off.delay
+   0.091625	[D2:ups] find_nut_info: unknown info type: load.on.delay
+   0.091639	[D2:ups] find_nut_info: unknown info type: load.off.delay
+   0.091670	[D1:ups] upsdrv_updateinfo...
+   0.842188	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+   0.842264	[D1:ups] Got 0 HID objects (1 times in a row, tolerance is -1)...
+   0.842291	[D1:ups] Quick update...
+   0.842326	[D3:ups] Report[buf]: (6 bytes) => 07 64 24 00 ff ff
+   0.842356	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   0.842398	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.842424	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   0.842452	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.842477	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   0.842503	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   0.842528	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+   0.842770	Listening on socket /run/nut/usbhid-ups-ups
+   0.842799	[D2:ups] dstate_init: sock /run/nut/usbhid-ups-ups open on fd 9
+   0.842870	Running as foreground process, not saving a PID file
+   0.842926	[D1:ups] Driver initialization completed, beginning regular infinite loop
+   0.842950	upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+   0.842971	[D1:ups] On systems without service units, consider `export NUT_QUIET_INIT_UPSNOTIFY=true`
+   0.843020	[D1:ups] upsdrv_updateinfo...
+   1.593490	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+   1.593595	[D1:ups] Got 0 HID objects (2 times in a row, tolerance is -1)...
+   1.593623	[D1:ups] Quick update...
+   1.593648	[D4:ups] Entering libusb_get_report
+   1.595518	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+   1.595555	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   1.595592	[D4:ups] Entering libusb_get_report
+   1.598511	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+   1.598557	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   1.598586	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   1.598611	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   1.598637	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   1.598661	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+   2.844340	[D1:ups] upsdrv_updateinfo...
+   3.594943	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+   3.595033	[D1:ups] Got 0 HID objects (3 times in a row, tolerance is -1)...
+   3.595062	[D1:ups] Quick update...
+   3.595090	[D4:ups] Entering libusb_get_report
+   3.597786	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+   3.597839	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   3.597879	[D4:ups] Entering libusb_get_report
+   3.600797	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+   3.600843	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   3.600874	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   3.600899	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   3.600925	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   3.600949	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+   4.845652	[D1:ups] upsdrv_updateinfo...
+   5.596287	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+   5.596364	[D1:ups] Got 0 HID objects (4 times in a row, tolerance is -1)...
+   5.596393	[D1:ups] Quick update...
+   5.596421	[D4:ups] Entering libusb_get_report
+   5.598047	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+   5.598090	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   5.598128	[D4:ups] Entering libusb_get_report
+   5.601043	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+   5.601105	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   5.601136	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   5.601162	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   5.601189	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   5.601213	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+   6.846970	[D1:ups] upsdrv_updateinfo...
+   7.597559	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+   7.597662	[D1:ups] Got 0 HID objects (5 times in a row, tolerance is -1)...
+   7.597692	[D1:ups] Quick update...
+   7.597721	[D4:ups] Entering libusb_get_report
+   7.600306	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+   7.600360	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   7.600401	[D4:ups] Entering libusb_get_report
+   7.603289	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+   7.603324	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   7.603354	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   7.603380	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   7.603458	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   7.603485	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+   8.848307	[D1:ups] upsdrv_updateinfo...
+   9.598912	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+   9.598979	[D1:ups] Got 0 HID objects (6 times in a row, tolerance is -1)...
+   9.599008	[D1:ups] Quick update...
+   9.599035	[D4:ups] Entering libusb_get_report
+   9.600564	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+   9.600617	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   9.600657	[D4:ups] Entering libusb_get_report
+   9.603551	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+   9.603586	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+   9.603616	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   9.603642	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+   9.603669	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+   9.603694	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  10.849639	[D1:ups] upsdrv_updateinfo...
+  11.600247	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  11.600347	[D1:ups] Got 0 HID objects (7 times in a row, tolerance is -1)...
+  11.600378	[D1:ups] Quick update...
+  11.600407	[D4:ups] Entering libusb_get_report
+  11.602826	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  11.602866	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  11.602905	[D4:ups] Entering libusb_get_report
+  11.605816	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  11.605864	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  11.605897	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  11.605924	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  11.605952	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  11.605978	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  12.850934	[D1:ups] upsdrv_updateinfo...
+  13.601535	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  13.601612	[D1:ups] Got 0 HID objects (8 times in a row, tolerance is -1)...
+  13.601642	[D1:ups] Quick update...
+  13.601670	[D4:ups] Entering libusb_get_report
+  13.603082	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  13.603122	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  13.603161	[D4:ups] Entering libusb_get_report
+  13.606073	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  13.606123	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  13.606155	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  13.606182	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  13.606211	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  13.606237	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  14.852294	[D1:ups] upsdrv_updateinfo...
+  15.602885	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  15.602977	[D1:ups] Got 0 HID objects (9 times in a row, tolerance is -1)...
+  15.603008	[D1:ups] Quick update...
+  15.603037	[D4:ups] Entering libusb_get_report
+  15.605351	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  15.605404	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  15.605445	[D4:ups] Entering libusb_get_report
+  15.608338	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  15.608387	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  15.608420	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  15.608448	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  15.608477	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  15.608503	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  16.853548	[D1:ups] upsdrv_updateinfo...
+  17.604140	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  17.604307	[D1:ups] Got 0 HID objects (10 times in a row, tolerance is -1)...
+  17.604342	[D1:ups] Quick update...
+  17.604372	[D4:ups] Entering libusb_get_report
+  17.605609	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+  17.605650	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  17.605691	[D4:ups] Entering libusb_get_report
+  17.608599	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  17.608649	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  17.608682	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  17.608710	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  17.608739	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  17.608765	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  18.854851	[D1:ups] upsdrv_updateinfo...
+  19.605464	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  19.605543	[D1:ups] Got 0 HID objects (11 times in a row, tolerance is -1)...
+  19.605573	[D1:ups] Quick update...
+  19.605602	[D4:ups] Entering libusb_get_report
+  19.607866	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  19.607907	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  19.607946	[D4:ups] Entering libusb_get_report
+  19.610858	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  19.610906	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  19.610939	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  19.610966	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  19.610994	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  19.611021	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  20.856144	[D1:ups] upsdrv_updateinfo...
+  21.606873	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  21.606948	[D1:ups] Got 0 HID objects (12 times in a row, tolerance is -1)...
+  21.606978	[D1:ups] Quick update...
+  21.607006	[D4:ups] Entering libusb_get_report
+  21.608123	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  21.608163	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  21.608245	[D4:ups] Entering libusb_get_report
+  21.611122	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  21.611158	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  21.611189	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  21.611216	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  21.611245	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  21.611271	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  22.856339	[D1:ups] upsdrv_updateinfo...
+  23.606914	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  23.607018	[D1:ups] Got 0 HID objects (13 times in a row, tolerance is -1)...
+  23.607094	[D1:ups] Quick update...
+  23.607126	[D4:ups] Entering libusb_get_report
+  23.608393	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  23.608435	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  23.608476	[D4:ups] Entering libusb_get_report
+  23.611378	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  23.611416	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  23.611450	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  23.611478	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  23.611507	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  23.611534	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  24.857651	[D1:ups] upsdrv_updateinfo...
+  25.608290	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  25.608372	[D1:ups] Got 0 HID objects (14 times in a row, tolerance is -1)...
+  25.608402	[D1:ups] Quick update...
+  25.608432	[D4:ups] Entering libusb_get_report
+  25.610649	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+  25.610690	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  25.610731	[D4:ups] Entering libusb_get_report
+  25.613642	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  25.613693	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  25.613727	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  25.613755	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  25.613784	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  25.613810	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  26.858951	[D1:ups] upsdrv_updateinfo...
+  27.609540	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  27.609654	[D1:ups] Got 0 HID objects (15 times in a row, tolerance is -1)...
+  27.609686	[D1:ups] Quick update...
+  27.609718	[D4:ups] Entering libusb_get_report
+  27.610914	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  27.610956	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  27.610998	[D4:ups] Entering libusb_get_report
+  27.613904	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  27.613954	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  27.613989	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  27.614017	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  27.614047	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  27.614075	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  28.860296	[D1:ups] upsdrv_updateinfo...
+  29.610911	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  29.611005	[D1:ups] Got 0 HID objects (16 times in a row, tolerance is -1)...
+  29.611037	[D1:ups] Quick update...
+  29.611066	[D4:ups] Entering libusb_get_report
+  29.613175	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+  29.613216	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  29.613255	[D4:ups] Entering libusb_get_report
+  29.616161	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  29.616227	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  29.616282	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  29.616312	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  29.616342	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  29.616428	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  30.861617	[D1:ups] upsdrv_updateinfo...
+  31.612179	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  31.612293	[D1:ups] Got 0 HID objects (17 times in a row, tolerance is -1)...
+  31.612331	[D1:ups] Full update...
+  31.612368	[D4:ups] Entering libusb_get_report
+  31.613432	[D3:ups] Report[get]: (4 bytes) => 06 64 64 14
+  31.613484	[D2:ups] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x06, Offset: 16, Size: 8, Value: 20
+  31.613531	[D4:ups] Entering libusb_get_report
+  31.616427	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+  31.616482	[D2:ups] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x07, Offset: 8, Size: 16, Value: 37
+  31.616542	[D3:ups] Report[buf]: (6 bytes) => 07 64 25 00 ff ff
+  31.616579	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  31.616622	[D4:ups] Entering libusb_get_report
+  31.619422	[D3:ups] Report[get]: (5 bytes) => 09 29 00 00 00
+  31.619471	[D2:ups] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 0.41
+  31.619500	LineVoltage exponent looks wrong, but not correcting.
+  31.619545	[D4:ups] Entering libusb_get_report
+  31.622422	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  31.622474	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  31.622514	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  31.622550	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  31.622588	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  31.622623	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  32.862910	[D1:ups] upsdrv_updateinfo...
+  33.613467	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  33.613546	[D1:ups] Got 0 HID objects (18 times in a row, tolerance is -1)...
+  33.613584	[D1:ups] Quick update...
+  33.613621	[D4:ups] Entering libusb_get_report
+  33.615696	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  33.615747	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  33.615795	[D4:ups] Entering libusb_get_report
+  33.618685	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  33.618739	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  33.618780	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  33.618817	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  33.618855	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  33.618890	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  34.864246	[D1:ups] upsdrv_updateinfo...
+  35.614859	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  35.614954	[D1:ups] Got 0 HID objects (19 times in a row, tolerance is -1)...
+  35.614993	[D1:ups] Quick update...
+  35.615029	[D4:ups] Entering libusb_get_report
+  35.617958	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+  35.618009	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  35.618058	[D4:ups] Entering libusb_get_report
+  35.620947	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  35.620999	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  35.621040	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  35.621077	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  35.621114	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  35.621193	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  36.865514	[D1:ups] upsdrv_updateinfo...
+  37.616103	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  37.616196	[D1:ups] Got 0 HID objects (20 times in a row, tolerance is -1)...
+  37.616260	[D1:ups] Quick update...
+  37.616285	[D4:ups] Entering libusb_get_report
+  37.618198	[D3:ups] Report[get]: (6 bytes) => 07 64 25 00 ff ff
+  37.618231	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  37.618263	[D4:ups] Entering libusb_get_report
+  37.619311	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  37.619339	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  37.619364	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  37.619385	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  37.619407	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  37.619427	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  38.866819	[D1:ups] upsdrv_updateinfo...
+  39.617386	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  39.617471	[D1:ups] Got 0 HID objects (21 times in a row, tolerance is -1)...
+  39.617502	[D1:ups] Quick update...
+  39.617531	[D4:ups] Entering libusb_get_report
+  39.618602	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  39.618644	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  39.618684	[D4:ups] Entering libusb_get_report
+  39.621594	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  39.621643	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  39.621677	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  39.621705	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  39.621734	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  39.621761	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  40.868132	[D1:ups] upsdrv_updateinfo...
+  41.618794	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  41.618886	[D1:ups] Got 0 HID objects (22 times in a row, tolerance is -1)...
+  41.618917	[D1:ups] Quick update...
+  41.618946	[D4:ups] Entering libusb_get_report
+  41.620865	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  41.620906	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  41.620946	[D4:ups] Entering libusb_get_report
+  41.623850	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  41.623887	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  41.623919	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  41.623946	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  41.623975	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  41.624001	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  42.869432	[D1:ups] upsdrv_updateinfo...
+  43.620015	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  43.620083	[D1:ups] Got 0 HID objects (23 times in a row, tolerance is -1)...
+  43.620112	[D1:ups] Quick update...
+  43.620140	[D4:ups] Entering libusb_get_report
+  43.621248	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  43.621289	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  43.621328	[D4:ups] Entering libusb_get_report
+  43.624255	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  43.624305	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  43.624414	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  43.624444	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  43.624473	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  43.624500	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  44.870686	[D1:ups] upsdrv_updateinfo...
+  44.996409	[D1:ups] set_exit_flag: raising exit flag due to signal 15
+  45.621074	[D2:ups] nut_libusb_get_interrupt: Connection timed out
+  45.621106	[D1:ups] Got 0 HID objects (24 times in a row, tolerance is -1)...
+  45.621118	[D1:ups] Quick update...
+  45.621128	[D4:ups] Entering libusb_get_report
+  45.623455	[D3:ups] Report[get]: (6 bytes) => 07 64 24 00 ff ff
+  45.623470	[D2:ups] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+  45.623485	[D4:ups] Entering libusb_get_report
+  45.624449	[D3:ups] Report[get]: (3 bytes) => 08 23 10
+  45.624465	[D2:ups] Path: UPS.PowerSummary.Discharging, Type: Feature, ReportID: 0x08, Offset: 2, Size: 1, Value: 0
+  45.624477	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  45.624486	[D2:ups] Path: UPS.PowerSummary.Charging, Type: Feature, ReportID: 0x08, Offset: 1, Size: 1, Value: 1
+  45.624496	[D3:ups] Report[buf]: (3 bytes) => 08 23 10
+  45.624505	[D2:ups] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x08, Offset: 0, Size: 1, Value: 1
+  46.871911	Signal 15: exiting
+  46.871972	[D1:ups] upsdrv_cleanup...
+  46.872243	[D3:ups] procname_cleanup: starting for: myProcName=[/usr/lib/nut/usbhid-ups] myProcBaseName=[usbhid-ups] proctag=[ups] proctag_lib=[(null)]
+  46.872264	[D3:ups] proctag_cleanup:  starting for: myProcName=[/usr/lib/nut/usbhid-ups] myProcBaseName=[usbhid-ups] proctag=[ups] proctag_lib=[(null)]
+  46.872275	[D2:ups] a usbhid-ups sub-process (ups) is exiting now
+  46.872362	[D1] exit_cleanup: finished, exiting

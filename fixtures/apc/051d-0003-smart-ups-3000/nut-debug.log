@@ -1,0 +1,466 @@
+Network UPS Tools - Generic HID driver 0.52 (2.8.1.1)
+USB communication driver (libusb 1.0) 0.46
+   0.000000     [D3] main_arg: var='driver' val='usbhid-ups'
+   0.000024     [D3] main_arg: var='port' val='auto'
+   0.000047     [D1] Network UPS Tools version 2.8.1.1 (release/snapshot of 2.8.1.1) built with FreeBSD clang version 16.0.6 (https://github.com/llvm/llvm-project.git llvmorg-16.0.6-0-g7cbf1a259152); Target: x86_64-unknown-freebsd14.0; Thread model: posix and configured with flags: --sysconfdir=/usr/local/etc/nut --program-transform-name= --localstatedir=/var/db/nut --datadir=/usr/local/etc/nut --with-devd-dir=/usr/local/etc/devd --with-drvpath=/usr/local/libexec/nut --with-statepath=/var/db/nut --with-altpidpath=/var/db/nut --with-pidpath=/var/db/nut --with-pkgconfig-dir=/usr/local/libdata/pkgconfig --with-user=nut --with-group=nut --with-python=/usr/local/bin/python3.11 --without-python2 --with-python3=/usr/local/bin/python3.11 --without-nut_monitor --with-ltdl --with-nut-scanner --with-avahi --with-cgi --with-cgipath=/usr/local/www/cgi-bin/nut --with-htmlpath=/usr/local/www/nut --with-gd-includes=-I/usr/local/include --with-gd-libs='-L/usr/local/lib -lgd' --without-dev --with-freeipmi --without-ipmi --with-doc=no --with-modbus --with-neon --without-nss --with-openssl --with-powerman --with-serial --with-snmp --with-usb=auto --prefix=/usr/local --mandir=/usr/local/man --disable-silent-rules --infodir=/usr/local/share/info/ --build=amd64-portbld-freebsd14.0
+   0.000061     [D1] debug level is '3'
+   0.005367     [D1] Succeeded to become_user(nut): now UID=316 GID=316
+   0.005485     [D1] upsdrv_initups (non-SHUT)...
+   0.005495     [D2] Initializing an USB-connected UPS with library libusb-1.0.0 (API: 0x1000102) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.46')
+   0.005735     [D2] Checking device 1 of 1 (051D/0003)
+   0.041092     [D2] - VendorID: 051d
+   0.041114     [D2] - ProductID: 0003
+   0.041119     [D2] - Manufacturer: American Power Conversion
+   0.041124     [D2] - Product: Smart-UPS_3000 FW:UPS 06.0 / ID=1027
+   0.041128     [D2] - Serial Number: REDACTEDXXXX
+   0.041132     [D2] - Bus: 000
+   0.041136     [D2] - Bus Port: 001
+   0.041140     [D2] - Device: 002
+   0.041144     [D2] - Device release number: 0001
+   0.041148     [D2] Trying to match device
+   0.041156     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.041164     interrupt pipe disabled (add 'pollonly' flag to 'ups.conf' to get rid of this message)
+   0.041169     [D3] match_function_regex: matching a device...
+   0.041176     [D2] Device matches
+   0.041180     [D2] Reading configuration descriptor 1 of 1
+   0.041218     [D3] libusb_kernel_driver_active() returned 0: Success
+   0.041228     [D2] Claimed interface 0 successfully
+   0.041235     [D3] nut_usb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+   0.044168     [D2] Retrieved HID descriptor (expected 9, got 9)
+   0.044207     [D3] HID descriptor, method 1: (9 bytes) => 09 21 11 01 21 01 22 c4 01
+   0.044212     [D3] HID descriptor length (method 1) 452
+   0.044220     [D3] HID descriptor, method 2: (9 bytes) => 09 21 11 01 21 01 22 c4 01
+   0.044238     [D3] HID descriptor length (method 2) 452
+   0.044243     [D2] HID descriptor length 452
+   0.047827     [D2] Report Descriptor size = 452
+   0.047883     [D3] Report Descriptor: (452 bytes) => 05 84 09 04 a1 01 09 24 a1 02 75 08 95 01
+   0.047897     [D3]  15 00 26 ff 00 85 01 09 fe 79 02 b1 23 85 02 09 ff 79 03 b1 23 85 03 09 fd
+   0.047908     [D3]  79 01 b1 23 05 85 85 04 09 8f 79 01 b1 23 85 05 09 89 79 04 b1 23 85 06 09
+   0.047917     [D3]  8b b1 23 09 2c b1 23 85 0e 09 83 25 64 b1 23 09 67 b1 23 85 0c 09 66 81 23
+   0.047927     [D3]  09 66 b1 a3 85 10 09 8d b1 23 09 8e b1 23 85 0f 09 8c b1 a2 85 11 09 29 b1
+   0.047937     [D3]  a2 85 09 09 85 75 10 27 ff ff 00 00 b1 a3 85 0d 09 68 66 01 10 55 00 75 20
+   0.047946     [D3]  15 00 27 ff ff ff 00 81 a3 09 68 b1 a3 05 84 85 12 09 57 17 ff ff ff ff 26
+   0.047956     [D3]  ff 7f 81 22 09 57 b1 a2 85 13 09 55 75 20 17 ff ff ff ff 25 00 81 22 09 55
+   0.047966     [D3]  b1 a2 05 85 85 08 09 2a 75 10 15 00 27 ff ff 00 00 81 22 09 2a b1 a2 05 84
+   0.047975     [D3]  85 0a 09 40 67 21 d1 f0 00 55 05 b1 23 85 0b 09 30 b1 a3 85 14 09 5a 75 08
+   0.047985     [D3]  15 01 25 03 65 00 55 00 81 22 09 5a b1 a2 09 02 a1 02 85 07 05 85 75 01 15
+   0.047995     [D3]  00 25 01 09 44 81 a3 09 44 b1 a3 09 45 81 a3 09 45 b1 a3 09 d0 81 a3 09 d0
+   0.048004     [D3]  b1 a3 09 d1 81 a3 09 d1 b1 a3 09 42 81 a3 09 42 b1 a3 05 84 09 68 81 a2 09
+   0.048037     [D3]  68 b1 a2 09 69 81 a3 09 69 b1 a3 05 85 09 43 81 a2 09 43 b1 a2 05 84 09 73
+   0.048051     [D3]  81 a3 09 73 b1 a3 05 85 09 4b 81 a3 09 4b b1 a3 05 84 09 65 81 a3 09 65 b1
+   0.048061     [D3]  a3 05 85 09 db 81 a3 09 db b1 a3 95 04 81 01 b1 01 c0 c0 06 86 ff 85 89 09
+   0.048071     [D3]  fd 15 00 26 ff 00 75 08 95 3f 81 02 85 90 09 fc 95 3f 91 02 85 96 09 f1 95
+   0.048080     [D3]  3f b1 22 85 8d 09 f7 95 02 b1 22 85 92 09 f4 b1 23 85 93 09 f3 b1 22 85 94
+   0.048088     [D3]  09 f2 b1 23 85 8e 09 f6 95 04 b1 23 c0
+   0.048314     Using subdriver: APC HID 0.100
+   0.048323     [D1] 60 HID objects found
+   0.050198     [D3] Report[get]: (2 bytes) => 01 02
+   0.050246     [D1] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 2
+   0.053026     [D3] Report[get]: (2 bytes) => 02 03
+   0.053061     [D1] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 3
+   0.055994     [D3] Report[get]: (2 bytes) => 03 01
+   0.056045     [D1] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 1
+   0.059199     [D3] Report[get]: (2 bytes) => 04 01
+   0.059236     [D1] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 1
+   0.062149     [D3] Report[get]: (2 bytes) => 05 04
+   0.062172     [D1] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x05, Offset: 0, Size: 8, Value: 4
+   0.065084     [D3] Report[get]: (3 bytes) => 06 01 02
+   0.065126     [D1] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 1
+   0.065133     [D3] Report[buf]: (3 bytes) => 06 01 02
+   0.065141     [D1] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x06, Offset: 8, Size: 8, Value: 2
+   0.068165     [D3] Report[get]: (3 bytes) => 0e 64 64
+   0.068209     [D1] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 8, Value: 100
+   0.068217     [D3] Report[buf]: (3 bytes) => 0e 64 64
+   0.068225     [D1] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x0e, Offset: 8, Size: 8, Value: 100
+   0.071076     [D3] Report[get]: (2 bytes) => 0c 64
+   0.071116     [D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+   0.071124     [D3] Report[buf]: (2 bytes) => 0c 64
+   0.071132     [D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+   0.075206     [D3] Report[get]: (3 bytes) => 10 01 01
+   0.075240     [D1] Path: UPS.PowerSummary.CapacityGranularity1, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 1
+   0.075247     [D3] Report[buf]: (3 bytes) => 10 01 01
+   0.075255     [D1] Path: UPS.PowerSummary.CapacityGranularity2, Type: Feature, ReportID: 0x10, Offset: 8, Size: 8, Value: 1
+   0.077186     [D3] Report[get]: (2 bytes) => 0f 32
+   0.077219     [D1] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 8, Value: 50
+   0.080108     [D3] Report[get]: (2 bytes) => 11 0a
+   0.080183     [D1] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 10
+   0.083063     [D3] Report[get]: (3 bytes) => 09 2d 56
+   0.083093     [D1] Path: UPS.PowerSummary.ManufacturerDate, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 22061
+   0.086140     [D3] Report[get]: (5 bytes) => 0d bc 04 00 00
+   0.086175     [D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x0d, Offset: 0, Size: 32, Value: 1212
+   0.086183     [D3] Report[buf]: (5 bytes) => 0d bc 04 00 00
+   0.086191     [D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 32, Value: 1212
+   0.089052     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+   0.089081     [D3] Report[err]: (3 bytes) => 12 ff ff
+   0.089095     [D1] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Input, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   0.089103     [D3] Report[buf]: (5 bytes) => 12 ff ff 00 00
+   0.089110     [D1] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   0.092054     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+   0.092090     [D1] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Input, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   0.092098     [D3] Report[buf]: (5 bytes) => 13 ff ff ff ff
+   0.092106     [D1] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   0.095213     [D3] Report[get]: (3 bytes) => 08 96 00
+   0.095246     [D1] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Input, ReportID: 0x08, Offset: 0, Size: 16, Value: 150
+   0.095254     [D3] Report[buf]: (3 bytes) => 08 96 00
+   0.095261     [D1] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x08, Offset: 0, Size: 16, Value: 150
+   0.098019     [D3] Report[get]: (3 bytes) => 0a c0 12
+   0.098050     [D1] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 16, Value: 48
+   0.100963     [D3] Report[get]: (3 bytes) => 0b 08 14
+   0.100999     [D1] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 16, Value: 51.28
+   0.104182     [D3] Report[get]: (2 bytes) => 14 02
+   0.104216     [D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Input, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.104224     [D3] Report[buf]: (2 bytes) => 14 02
+   0.104232     [D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.107024     [D3] Report[get]: (3 bytes) => 07 0c 00
+   0.107057     [D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   0.107065     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107072     [D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   0.107078     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107086     [D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   0.107092     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107099     [D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   0.107106     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107116     [D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   0.107122     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107129     [D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   0.107135     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107143     [D1] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Input, ReportID: 0x07, Offset: 3, Size: 1, Value: 1
+   0.107148     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107155     [D1] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Feature, ReportID: 0x07, Offset: 3, Size: 1, Value: 1
+   0.107161     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107169     [D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   0.107174     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107182     [D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   0.107187     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107194     [D1] Path: UPS.PowerSummary.PresentStatus.ShutdownRequested, Type: Input, ReportID: 0x07, Offset: 5, Size: 1, Value: 0
+   0.107200     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107207     [D1] Path: UPS.PowerSummary.PresentStatus.ShutdownRequested, Type: Feature, ReportID: 0x07, Offset: 5, Size: 1, Value: 0
+   0.107212     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107219     [D1] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Input, ReportID: 0x07, Offset: 6, Size: 1, Value: 0
+   0.107225     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107231     [D1] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Feature, ReportID: 0x07, Offset: 6, Size: 1, Value: 0
+   0.107237     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107490     [D1] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x07, Offset: 7, Size: 1, Value: 0
+   0.107505     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107513     [D1] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x07, Offset: 7, Size: 1, Value: 0
+   0.107518     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107525     [D1] Path: UPS.PowerSummary.PresentStatus.CommunicationLost, Type: Input, ReportID: 0x07, Offset: 8, Size: 1, Value: 0
+   0.107531     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107538     [D1] Path: UPS.PowerSummary.PresentStatus.CommunicationLost, Type: Feature, ReportID: 0x07, Offset: 8, Size: 1, Value: 0
+   0.107551     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107560     [D1] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Input, ReportID: 0x07, Offset: 9, Size: 1, Value: 0
+   0.107566     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107574     [D1] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x07, Offset: 9, Size: 1, Value: 0
+   0.107579     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107586     [D1] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Input, ReportID: 0x07, Offset: 10, Size: 1, Value: 0
+   0.107592     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107599     [D1] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x07, Offset: 10, Size: 1, Value: 0
+   0.107604     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107612     [D1] Path: UPS.PowerSummary.PresentStatus.VoltageNotRegulated, Type: Input, ReportID: 0x07, Offset: 11, Size: 1, Value: 0
+   0.107618     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.107625     [D1] Path: UPS.PowerSummary.PresentStatus.VoltageNotRegulated, Type: Feature, ReportID: 0x07, Offset: 11, Size: 1, Value: 0
+   0.110100     [D2] refresh_report_buffer: expected 33 bytes, but got 1 instead
+   0.110138     [D3] Report[err]: (1 bytes) => 89
+   0.110151     [D1] Path: UPS.ff8600fd, Type: Input, ReportID: 0x89, Offset: 0, Size: 8, Value: 0
+   0.113138     [D2] refresh_report_buffer: expected 33 bytes, but got 1 instead
+   0.113171     [D3] Report[err]: (1 bytes) => 90
+   0.113184     [D1] Path: UPS.ff8600fc, Type: Output, ReportID: 0x90, Offset: 0, Size: 8, Value: 0
+   0.116014     [D2] refresh_report_buffer: expected 33 bytes, but got 2 instead
+   0.116068     [D3] Report[err]: (2 bytes) => 96 00
+   0.116084     [D1] Path: UPS.ff8600f1, Type: Feature, ReportID: 0x96, Offset: 0, Size: 8, Value: 0
+   0.120939     [D2] refresh_report_buffer: expected 3 bytes, but got 2 instead
+   0.120962     [D3] Report[err]: (2 bytes) => 8d 00
+   0.120974     [D1] Path: UPS.ff8600f7, Type: Feature, ReportID: 0x8d, Offset: 0, Size: 8, Value: 0
+   0.122373     [D3] Report[get]: (3 bytes) => 92 7f f8
+   0.122402     [D1] Path: UPS.ff8600f4, Type: Feature, ReportID: 0x92, Offset: 0, Size: 8, Value: 127
+   0.125195     [D3] Report[get]: (3 bytes) => 93 a0 00
+   0.125223     [D1] Path: UPS.ff8600f3, Type: Feature, ReportID: 0x93, Offset: 0, Size: 8, Value: 160
+   0.128165     [D3] Report[get]: (3 bytes) => 94 e0 00
+   0.128240     [D1] Path: UPS.ff8600f2, Type: Feature, ReportID: 0x94, Offset: 0, Size: 8, Value: 224
+   0.131069     [D3] Report[get]: (5 bytes) => 8e 00 00 00 00
+   0.131103     [D1] Path: UPS.ff8600f6, Type: Feature, ReportID: 0x8e, Offset: 0, Size: 8, Value: 0
+   0.131156     [D2] Report descriptor retrieved (Reportlen = 452)
+   0.131162     [D2] Found HID device
+   0.131174     [D1] Detected a UPS: American Power Conversion /Smart-UPS_3000 FW:UPS 06.0 / ID=1027
+   0.131436     [D3] Report[buf]: (2 bytes) => 0c 64
+   0.131451     [D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+   0.131472     [D3] Report[buf]: (2 bytes) => 11 0a
+   0.131494     [D2] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 10
+   0.131523     [D3] Report[buf]: (2 bytes) => 0f 32
+   0.131530     [D2] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 8, Value: 50
+   0.131560     [D3] Report[buf]: (5 bytes) => 0d bc 04 00 00
+   0.131568     [D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 32, Value: 1212
+   0.131595     [D3] Report[buf]: (3 bytes) => 08 96 00
+   0.131602     [D2] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x08, Offset: 0, Size: 16, Value: 150
+   0.131679     [D3] Report[buf]: (3 bytes) => 0b 08 14
+   0.131690     [D2] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 16, Value: 51.28
+   0.131720     [D3] Report[buf]: (3 bytes) => 0a c0 12
+   0.131742     [D2] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 16, Value: 48
+   0.131775     [D3] Report[buf]: (2 bytes) => 05 04
+   0.131782     [D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x05, Offset: 0, Size: 8, Value: 4
+   0.143147     [D3] Report[buf]: (5 bytes) => 12 ff ff 00 00
+   0.143189     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   0.143209     [D3] Report[buf]: (5 bytes) => 13 ff ff ff ff
+   0.143221     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   0.143343     [D3] Report[buf]: (2 bytes) => 14 02
+   0.143351     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.143379     [D3] Report[buf]: (3 bytes) => 09 2d 56
+   0.143386     [D2] Path: UPS.PowerSummary.ManufacturerDate, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 22061
+   0.143423     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143429     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   0.143447     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143453     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   0.143470     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143476     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   0.143491     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143497     [D2] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Feature, ReportID: 0x07, Offset: 6, Size: 1, Value: 0
+   0.143538     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143548     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   0.143564     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143570     [D2] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x07, Offset: 10, Size: 1, Value: 0
+   0.143588     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143593     [D2] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x07, Offset: 9, Size: 1, Value: 0
+   0.143611     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143617     [D2] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x07, Offset: 7, Size: 1, Value: 0
+   0.143636     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.143643     [D2] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Feature, ReportID: 0x07, Offset: 3, Size: 1, Value: 1
+   0.143850     [D3] Report[buf]: (5 bytes) => 12 ff ff 00 00
+   0.143860     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   0.143867     [D3] Adding command 'load.off.delay' using Path 'UPS.PowerSummary.DelayBeforeShutdown'
+   0.143890     [D3] Report[buf]: (5 bytes) => 12 ff ff 00 00
+   0.143897     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   0.143901     [D3] Adding command 'shutdown.stop' using Path 'UPS.PowerSummary.DelayBeforeShutdown'
+   0.143915     [D3] Report[buf]: (5 bytes) => 13 ff ff ff ff
+   0.143922     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   0.143926     [D3] Adding command 'shutdown.reboot' using Path 'UPS.PowerSummary.DelayBeforeReboot'
+   0.143984     [D3] Report[buf]: (2 bytes) => 14 02
+   0.143991     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.143996     [D3] Adding command 'beeper.on' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.144011     [D3] Report[buf]: (2 bytes) => 14 02
+   0.144017     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.144022     [D3] Adding command 'beeper.off' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.144037     [D3] Report[buf]: (2 bytes) => 14 02
+   0.144047     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.144051     [D3] Adding command 'beeper.enable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.144066     [D3] Report[buf]: (2 bytes) => 14 02
+   0.144072     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.144077     [D3] Adding command 'beeper.disable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.144091     [D3] Report[buf]: (2 bytes) => 14 02
+   0.144097     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 2
+   0.144102     [D3] Adding command 'beeper.mute' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.144119     [D2] find_nut_info: unknown info type: load.on.delay
+   0.144131     [D2] find_nut_info: unknown info type: load.on.delay
+   0.144155     [D1] upsdrv_initinfo...
+   0.144177     [D1] upsdrv_updateinfo...
+   0.144185     [D1] Not using interrupt pipe...
+   0.144191     [D1] Quick update...
+   0.144198     [D3] Report[buf]: (5 bytes) => 12 ff ff 00 00
+   0.144205     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   0.144214     [D3] Report[buf]: (5 bytes) => 13 ff ff ff ff
+   0.144220     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   0.144229     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144235     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   0.144242     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144248     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   0.144254     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144260     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   0.144266     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144272     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   0.144665     [D2] dstate_init: sock /var/db/nut/usbhid-ups-apcsu3000 open on fd 9
+   0.144721     Running as foreground process, not saving a PID file
+   0.144740     [D1] Driver initialization completed, beginning regular infinite loop
+   0.144746     upsnotify: failed to notify about state 2: no notification tech defined, will not spam more about it
+   0.144753     [D1] upsdrv_updateinfo...
+   0.144758     [D1] Not using interrupt pipe...
+   0.144763     [D1] Quick update...
+   0.144770     [D3] Report[buf]: (5 bytes) => 12 ff ff 00 00
+   0.144776     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   0.144784     [D3] Report[buf]: (5 bytes) => 13 ff ff ff ff
+   0.144798     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   0.144808     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144814     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   0.144821     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144826     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   0.144836     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144842     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   0.144848     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   0.144854     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   2.145731     [D1] upsdrv_updateinfo...
+   2.145760     [D1] Not using interrupt pipe...
+   2.145768     [D1] Quick update...
+   2.147209     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+   2.147239     [D3] Report[err]: (3 bytes) => 12 ff ff
+   2.147250     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   2.149990     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+   2.150017     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   2.153144     [D3] Report[get]: (3 bytes) => 07 0c 00
+   2.153198     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   2.153213     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   2.153222     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   2.153230     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   2.153237     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   2.153243     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   2.153249     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   4.146748     [D1] upsdrv_updateinfo...
+   4.146785     [D1] Not using interrupt pipe...
+   4.146793     [D1] Quick update...
+   4.148082     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+   4.148189     [D3] Report[err]: (3 bytes) => 12 ff ff
+   4.148201     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   4.151090     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+   4.151124     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   4.154004     [D3] Report[get]: (3 bytes) => 07 0c 00
+   4.154017     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   4.154026     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   4.154033     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   4.154040     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   4.154047     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   4.154053     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   4.154060     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   6.147730     [D1] upsdrv_updateinfo...
+   6.147759     [D1] Not using interrupt pipe...
+   6.147769     [D1] Quick update...
+   6.148944     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+   6.148971     [D3] Report[err]: (3 bytes) => 12 ff ff
+   6.148982     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   6.152080     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+   6.152117     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   6.154981     [D3] Report[get]: (3 bytes) => 07 0c 00
+   6.155015     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   6.155027     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   6.155033     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   6.155043     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   6.155049     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   6.155057     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   6.155064     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+   8.148747     [D1] upsdrv_updateinfo...
+   8.148778     [D1] Not using interrupt pipe...
+   8.148787     [D1] Quick update...
+   8.149821     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+   8.149846     [D3] Report[err]: (3 bytes) => 12 ff ff
+   8.149857     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+   8.152976     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+   8.152992     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+   8.155922     [D3] Report[get]: (3 bytes) => 07 0c 00
+   8.155950     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+   8.155961     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   8.155967     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+   8.155975     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   8.155981     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+   8.155987     [D3] Report[buf]: (3 bytes) => 07 0c 00
+   8.155993     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+  10.155733     [D1] upsdrv_updateinfo...
+  10.155778     [D1] Not using interrupt pipe...
+  10.155787     [D1] Quick update...
+  10.156795     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+  10.156827     [D3] Report[err]: (3 bytes) => 12 ff ff
+  10.156840     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+  10.159935     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+  10.159971     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+  10.162794     [D3] Report[get]: (3 bytes) => 07 0c 00
+  10.162830     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+  10.162842     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  10.162849     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+  10.162857     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  10.162864     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+  10.162873     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  10.162879     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+  12.156760     [D1] upsdrv_updateinfo...
+  12.156803     [D1] Not using interrupt pipe...
+  12.156814     [D1] Quick update...
+  12.157813     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+  12.157869     [D3] Report[err]: (3 bytes) => 12 ff ff
+  12.157881     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+  12.160957     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+  12.160992     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+  12.163861     [D3] Report[get]: (3 bytes) => 07 0c 00
+  12.163917     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+  12.163930     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  12.163937     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+  12.163961     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  12.163973     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+  12.163982     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  12.163999     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+  14.157742     [D1] upsdrv_updateinfo...
+  14.157776     [D1] Not using interrupt pipe...
+  14.157785     [D1] Quick update...
+  14.158811     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+  14.158846     [D3] Report[err]: (3 bytes) => 12 ff ff
+  14.158857     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+  14.161720     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+  14.161752     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+  14.164821     [D3] Report[get]: (3 bytes) => 07 0c 00
+  14.164856     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+  14.164875     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  14.164882     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+  14.164890     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  14.164896     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+  14.164903     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  14.164910     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+  16.158730     [D1] upsdrv_updateinfo...
+  16.158759     [D1] Not using interrupt pipe...
+  16.158769     [D1] Quick update...
+  16.159706     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+  16.159734     [D3] Report[err]: (3 bytes) => 12 ff ff
+  16.159747     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+  16.162800     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+  16.162816     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+  16.166614     [D3] Report[get]: (3 bytes) => 07 0c 00
+  16.166640     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+  16.166649     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  16.166656     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+  16.166663     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  16.166669     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+  16.166676     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  16.166682     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+  18.170735     [D1] upsdrv_updateinfo...
+  18.170765     [D1] Not using interrupt pipe...
+  18.170774     [D1] Quick update...
+  18.172666     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+  18.172679     [D3] Report[err]: (3 bytes) => 12 ff ff
+  18.172692     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+  18.175730     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+  18.175763     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+  18.178681     [D3] Report[get]: (3 bytes) => 07 0c 00
+  18.178716     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+  18.178728     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  18.178737     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+  18.178744     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  18.178750     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+  18.178757     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  18.178763     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+  20.171747     [D1] upsdrv_updateinfo...
+  20.171785     [D1] Not using interrupt pipe...
+  20.171795     [D1] Quick update...
+  20.173685     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+  20.173727     [D3] Report[err]: (3 bytes) => 12 ff ff
+  20.173740     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+  20.176789     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+  20.176820     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+  20.179588     [D3] Report[get]: (3 bytes) => 07 0c 00
+  20.179620     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+  20.179631     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  20.179638     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+  20.179647     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  20.179653     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+  20.179660     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  20.179666     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+  22.172756     [D1] upsdrv_updateinfo...
+  22.172789     [D1] Not using interrupt pipe...
+  22.172799     [D1] Quick update...
+  22.174702     [D2] refresh_report_buffer: expected 5 bytes, but got 3 instead
+  22.174731     [D3] Report[err]: (3 bytes) => 12 ff ff
+  22.174742     [D2] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x12, Offset: 0, Size: 32, Value: -1
+  22.177556     [D3] Report[get]: (5 bytes) => 13 ff ff ff ff
+  22.177570     [D2] Path: UPS.PowerSummary.DelayBeforeReboot, Type: Feature, ReportID: 0x13, Offset: 0, Size: 32, Value: -1
+  22.182661     [D3] Report[get]: (3 bytes) => 07 0c 00
+  22.182695     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x07, Offset: 2, Size: 1, Value: 1
+  22.182705     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  22.182712     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x07, Offset: 1, Size: 1, Value: 0
+  22.182719     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  22.182725     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x07, Offset: 0, Size: 1, Value: 0
+  22.182732     [D3] Report[buf]: (3 bytes) => 07 0c 00
+  22.182738     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 4, Size: 1, Value: 0
+^C  23.710312   [D1] set_exit_flag: raising exit flag due to signal 2
+  23.710341     Signal 2: exiting
+  23.710372     [D1] upsdrv_cleanup...

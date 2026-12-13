@@ -1,0 +1,42 @@
+# Liebert PSI5, PowerSure PST and Vertiv Edge LI (10af:0002), one
+# layout. The firmware sends volts and hertz in tenths but declares unit
+# exponent 1 on each, so 273 (27.3 V) reads as 0.00027 V and 600
+# (60.0 Hz) as 6000 Hz. The patches set the exponent the tenths need: 6
+# on volts (the volt unit carries 10^7), -1 on hertz. The family maps
+# the battery, input, load and nameplate paths of this layout.
+# The power-device descriptor is on USB interface 1, after a short
+# vendor one on interface 0; the driver opens the interface whose
+# descriptor is a power device.
+schema: 1
+profile_version: 1
+id: liebert-psi5
+extends: liebert-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x10af
+      pid: [0x0002]
+hid:
+  descriptor_patches:
+    - path: UPS.PowerConverter.Input.Voltage
+      report: 0x18
+      set:
+        unit_exponent: 6
+    - path: UPS.PowerConverter.Output.Voltage
+      report: 0x1b
+      set:
+        unit_exponent: 6
+    # A 24 V pack sends 273 (27.3 V).
+    - path: UPS.BatterySystem.Battery.Voltage
+      report: 0x20
+      set:
+        unit_exponent: 6
+    - path: UPS.PowerConverter.Input.Frequency
+      report: 0x19
+      set:
+        unit_exponent: -1
+    - path: UPS.PowerConverter.Output.Frequency
+      report: 0x1c
+      set:
+        unit_exponent: -1

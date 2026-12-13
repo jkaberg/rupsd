@@ -1,0 +1,50 @@
+# GoldenMate LiFePO4 units on 075d:0300 that report as "-BMS-" /
+# "Smart-Battery", matched with their strings and their 270-byte
+# descriptor so other devices on the vendor id, and units with another
+# layout, run generic-pdc. One Feature report (0x01) carries everything
+# under UPS.PowerSummary. Charge and the AC, charging and discharging
+# bits read as generic-pdc reads them. Runtime, the battery voltages and
+# the delay timers hold fixed figures, not measurements, and have no
+# value. Two status bits carry battery-page usages 0x61 and 0x69 where
+# the power-device Good and ShutdownImminent bits would sit; they read 1
+# and 0 on every read, which does not settle what they mean, so neither
+# is mapped.
+schema: 1
+profile_version: 1
+id: goldenmate-bms
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x075d
+      pid: [0x0300]
+    # SHA-256 of the raw 270-byte report descriptor.
+    descriptor_sha256: "15f932c4d9e345ecd355c6a260109d673b067941df063553fbe3fab98c06af33"
+    strings:
+      manufacturer: "-BMS-"
+      product: Smart-Battery
+variables:
+  # Percent (CapacityMode 2, full charge 100).
+  battery.charge:
+    valid:
+      min: 0
+      max: 100
+  # RunTimeToEmpty reads 0 s on mains at full charge, in both reports
+  # that carry it, which no runtime estimate would give.
+  battery.runtime:
+    remove: true
+  # Voltage sends 221 on two units at every read, unchanged; declared as
+  # 2.21 V, it fits no pack at full charge, and the scale that would make
+  # it one is not known.
+  battery.voltage:
+    remove: true
+  # ConfigVoltage reads 0 on one unit and 370 on another of the same pack
+  # size, so it is not the pack's nominal voltage.
+  battery.voltage.nominal:
+    remove: true
+  # The delay reports hold 1 s and 257 s on every read and never count
+  # down: no timer is running.
+  ups.timer.shutdown:
+    remove: true
+  ups.timer.start:
+    remove: true

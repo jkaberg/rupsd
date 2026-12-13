@@ -1,0 +1,2319 @@
+   0.000000	[D5] send_to_all: SETINFO driver.state "init.starting"
+   0.000020	[D3] setproctag: starting first tagging as 'usbhid-ups'...
+   0.000036	[D3] getprocname: /proc is an accessible directory, investigating
+   0.000053	[D3] getprocname: located symlink for PID REDACTED at: /proc/REDACTED/exe
+   0.000064	[D1] getprocname: determined process name for PID REDACTED: /usr/lib/nut/usbhid-ups
+   0.000067	[D5] setmyprocname: registered nut_common_atexit(procname_cleanup)
+   0.000069	[D5] setproctag: registered nut_common_atexit(proctag_cleanup)
+Network UPS Tools 2.8.5.853-853+g28e3bf0bc (development iteration after 2.8.5) - Generic HID driver 0.72
+USB communication driver (libusb 1.0) 0.54
+   0.000105	[D1:usbhid-ups] upsdrv_makevartable...
+   0.000136	[D5:usbhid-ups] send_to_all: SETINFO driver.version.usb "libusb-1.0.28 (API: 0x0100010A)"
+   0.000138	[D1:usbhid-ups] Using USB implementation: libusb-1.0.28 (API: 0x0100010A)
+   0.000198	[D5:usbhid-ups] do_upsconf_args: confupsname=(null), var=maxretry, val=3
+   0.000200	[D5:usbhid-ups] do_upsconf_args: call do_global_args()
+   0.000202	[D3:usbhid-ups] do_global_args: var='maxretry' val='3'
+   0.000267	[D5:usbhid-ups] do_upsconf_args: confupsname=REDACTE, var=driver, val=usbhid-ups
+   0.000269	[D5:usbhid-ups] do_upsconf_args: call main_arg()
+   0.000271	[D3:usbhid-ups] main_arg: var='driver' val='usbhid-ups'
+   0.000272	[D5:usbhid-ups] do_upsconf_args: not a main_arg()
+   0.000274	[D5:usbhid-ups] do_upsconf_args: this is a 'driver' setting, may we proceed?
+   0.000276	[D5:usbhid-ups] do_upsconf_args: 'driver' setting already applied with this value
+   0.000279	[D5:usbhid-ups] do_upsconf_args: confupsname=REDACTE, var=port, val=auto
+   0.000280	[D5:usbhid-ups] do_upsconf_args: call main_arg()
+   0.000282	[D3:usbhid-ups] main_arg: var='port' val='auto'
+   0.000284	[D5:usbhid-ups] send_to_all: SETINFO driver.parameter.port "auto"
+   0.000287	[D5:usbhid-ups] do_upsconf_args: confupsname=REDACTE, var=vendorid, val=1CB0
+   0.000288	[D5:usbhid-ups] do_upsconf_args: call main_arg()
+   0.000290	[D3:usbhid-ups] main_arg: var='vendorid' val='1CB0'
+   0.000292	[D5:usbhid-ups] do_upsconf_args: not a main_arg()
+   0.000293	[D5:usbhid-ups] do_upsconf_args: process as value
+   0.000297	[D5:usbhid-ups] send_to_all: SETINFO driver.parameter.vendorid "1CB0"
+   0.000306	[D1] Network UPS Tools version 2.8.5.853-853+g28e3bf0bc (development iteration after 2.8.5), 64-bit build for x86_64, built with gcc (Debian 14.2.0-19) 14.2.0 and configured with flags: --with-usb --with-user=nut --with-group=nut --with-statepath=/run/nut --sysconfdir=/etc/nut
+   0.000312	[D1:REDACTE] debug level is '5'
+   0.000314	[D5:REDACTE] send_to_all: SETINFO driver.debug "5"
+   0.000317	[D5:REDACTE] send_to_all: SETFLAGS driver.debug RW NUMBER
+   0.001031	[D1:REDACTE] Succeeded to become_user(nut): now UID=108 GID=110
+   0.001044	[D1:REDACTE] Signalling UPS [REDACTE]: driver.exit (quietly, no fuss if no driver is running or responding)
+   0.001070	[D5:REDACTE] upsdrvquery_write: write to driver socket: NOBROADCAST
+
+   0.001075	[D5:REDACTE] upsdrvquery_prepare: waiting for a while to flush server messages - posting a PING, waiting for PONG
+   0.001077	[D5:REDACTE] upsdrvquery_write: write to driver socket: PING
+
+   0.001080	[D5:REDACTE] upsdrvquery_read_timeout: tv={sec=3, usec=000000}
+   0.001142	[D5:REDACTE] upsdrvquery_read_timeout: received 5 bytes from driver socket: PONG
+
+   0.001149	[D5:REDACTE] upsdrvquery_ping: upsdrvquery_read_timeout() returned 5: Success
+   0.001152	[D5:REDACTE] upsdrvquery_ping: got expected PONG
+   0.001154	[D5:REDACTE] upsdrvquery_prepare: ready for tracked commands
+   0.001159	[D5:REDACTE] upsdrvquery_write: write to driver socket: INSTCMD driver.exit TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+   0.001165	[D5:REDACTE] upsdrvquery_request: will wait up to 15.000000 sec for response to INSTCMD driver.exit
+
+   0.001168	[D5:REDACTE] upsdrvquery_read_timeout: tv={sec=15, usec=000000}
+   0.001190	[D5:REDACTE] upsdrvquery_read_timeout: received 48 bytes from driver socket: TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX 0
+
+   0.001199	[D5:REDACTE] upsdrvquery_request: parsed out command status: 0
+   0.001203	[D5:REDACTE] upsdrvquery_write: write to driver socket: BROADCAST 1
+
+   0.001207	[D5:REDACTE] upsdrvquery_restore_broadcast: restored broadcast for connection on socket [4]
+   0.001209	[D5:REDACTE] upsdrvquery_close: closing driver socket, try to say goodbye
+   0.001211	[D5:REDACTE] upsdrvquery_write: write to driver socket: LOGOUT
+
+   0.001214	[D5:REDACTE] upsdrvquery_close: okay
+   1.001358	[D1:REDACTE] Request for other driver to exit returned code 0
+   1.001379	Duplicate driver instance detected (local Unix socket exists)! Asked the other driver nicely to self-terminate!
+   6.001478	Can't open /run/nut/usbhid-ups-REDACTE: No such file or directory
+   6.001489	[D1:REDACTE] Subsequent request for other driver to exit returned code -1
+   6.001494	[D5:REDACTE] send_to_all: SETINFO device.type "ups"
+   6.001498	[D5:REDACTE] send_to_all: SETINFO driver.state "init.device"
+   6.001500	[D1:REDACTE] upsdrv_initups (non-SHUT)...
+   6.001504	[D2:REDACTE] Initializing an USB-connected UPS with backend libusb-1.0.28 (API: 0x0100010A) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.54')
+   6.004549	[D2:REDACTE] Checking device 1 of 4 (1D6B/0003)
+   6.004578	[D1:REDACTE] Failed to open device (1D6B/0003), skipping: Access denied (insufficient permissions)
+   6.004583	[D2:REDACTE] Checking device 2 of 4 (1CB0/0032)
+   6.005409	[D2:REDACTE] - VendorID: 1cb0
+   6.005415	[D2:REDACTE] - ProductID: 0032
+   6.005417	[D2:REDACTE] - Manufacturer: Legrand  
+   6.005418	[D2:REDACTE] - Product: Legrand UPS 
+   6.005419	[D2:REDACTE] - Serial Number:  
+   6.005420	[D2:REDACTE] - Bus: 001
+   6.005422	[D2:REDACTE] - Bus Port: 008
+   6.005423	[D2:REDACTE] - Device: 005
+   6.005424	[D2:REDACTE] - Device release number: 0100
+   6.005425	[D2:REDACTE] Trying to match device
+   6.005428	[D2:REDACTE] match_function_subdriver (non-SHUT mode): matching a device...
+   6.005431	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005434	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0463:0x0001 (custom init handler is NOT available)
+   6.005438	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005440	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0463:0xFFFF (custom init handler is NOT available)
+   6.005444	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005447	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x047C:0xFFFF (custom init handler is NOT available)
+   6.005450	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005452	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0592:0x0004 (custom init handler is NOT available)
+   6.005456	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005459	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE5 (custom init handler is NOT available)
+   6.005462	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005465	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE6 (custom init handler is NOT available)
+   6.005469	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005471	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE7 (custom init handler is NOT available)
+   6.005475	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005477	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE8 (custom init handler is NOT available)
+   6.005481	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005484	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2B2D:0xFFFF (custom init handler is NOT available)
+   6.005487	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005490	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   6.005493	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005496	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x04B3:0x0001 (custom init handler is NOT available)
+   6.005499	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005502	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x09D6:0x0001 (custom init handler is NOT available)
+   6.005505	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005507	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005508	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0000 (custom init handler is NOT available)
+   6.005510	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005511	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0002 (custom init handler is available)
+   6.005513	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005514	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0003 (custom init handler is available)
+   6.005517	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005519	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0004 (custom init handler is available)
+   6.005523	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005526	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0005 (custom init handler is NOT available)
+   6.005531	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005533	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005536	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x0036 (custom init handler is NOT available)
+   6.005541	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005543	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x8036 (custom init handler is NOT available)
+   6.005546	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005549	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0036 (custom init handler is NOT available)
+   6.005553	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005557	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8036 (custom init handler is NOT available)
+   6.005561	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005564	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0040 (custom init handler is NOT available)
+   6.005568	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005571	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8040 (custom init handler is NOT available)
+   6.005574	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005577	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005580	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0980 (custom init handler is NOT available)
+   6.005583	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005586	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0900 (custom init handler is NOT available)
+   6.005589	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005591	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0910 (custom init handler is NOT available)
+   6.005594	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005596	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0912 (custom init handler is NOT available)
+   6.005599	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005602	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0551 (custom init handler is NOT available)
+   6.005605	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005607	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0750 (custom init handler is NOT available)
+   6.005610	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005613	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0751 (custom init handler is NOT available)
+   6.005615	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005618	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0375 (custom init handler is NOT available)
+   6.005621	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005623	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0F51 (custom init handler is NOT available)
+   6.005626	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005628	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x1100 (custom init handler is NOT available)
+   6.005631	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005634	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0000 (custom init handler is NOT available)
+   6.005637	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005639	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0001 (custom init handler is NOT available)
+   6.005642	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005644	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0002 (custom init handler is NOT available)
+   6.005647	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005649	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0004 (custom init handler is NOT available)
+   6.005652	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005654	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0008 (custom init handler is NOT available)
+   6.005656	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005658	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005661	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0764:0x0005 (custom init handler is NOT available)
+   6.005663	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005665	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0764:0x0501 (custom init handler is available)
+   6.005668	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005670	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0764:0x0601 (custom init handler is NOT available)
+   6.005673	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005675	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0483:0xA430 (custom init handler is NOT available)
+   6.005678	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005680	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005698	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x05DD:0x041B (custom init handler is NOT available)
+   6.005702	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005705	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005708	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x3746:0xFFFF (custom init handler is NOT available)
+   6.005711	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005714	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005717	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0483:0xA113 (custom init handler is NOT available)
+   6.005720	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005724	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2E51:0xFFFF (custom init handler is NOT available)
+   6.005727	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005730	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2E51:0x0000 (custom init handler is NOT available)
+   6.005734	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005736	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005739	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x075D:0x0300 (custom init handler is NOT available)
+   6.005743	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005745	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   6.005749	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.005752	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.005755	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x1CB0:0x0038 (custom init handler is available)
+   6.005759	[D4:REDACTE] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   6.005761	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x1CB0:0x0032 (custom init handler is available)
+   6.005765	[D4:REDACTE] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   6.005767	[D4:REDACTE] is_usb_device_supported: call the custom init handler
+   6.005770	interrupt pipe disabled (add 'pollonly' flag to 'ups.conf' to get rid of this message)
+   6.005772	[D4:REDACTE] is_usb_device_supported: SUPPORTED: known vendor and product IDs
+   6.005775	[D3:REDACTE] match_function_regex: matching a device...
+   6.005827	[D2:REDACTE] Device matches
+   6.005832	[D2:REDACTE] Reading configuration descriptor 1 of 1
+   6.005840	[D3:REDACTE] libusb_kernel_driver_active() returned 0: Success
+   6.005857	[D2:REDACTE] Claimed interface 0 successfully
+   6.005862	[D3:REDACTE] nut_libusb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+   6.006003	[D2:REDACTE] Retrieved HID descriptor (expected 9, got 9)
+   6.006007	[D3:REDACTE] HID descriptor, method 1: (9 bytes) => 09 21 11 01 21 01 22 39 03
+   6.006008	[D3:REDACTE] HID descriptor length (method 1) 825
+   6.006009	[D4:REDACTE] i=0, extra[i]=09, extra[i+1]=21
+   6.006012	[D3:REDACTE] HID descriptor, method 2: (9 bytes) => 09 21 11 01 21 01 22 39 03
+   6.006015	[D3:REDACTE] HID descriptor length (method 2) 825
+   6.006018	[D2:REDACTE] Trying HID descriptor length 825
+   6.008828	[D2:REDACTE] Report Descriptor size = 825
+   6.008835	[D3:REDACTE] Report Descriptor: (825 bytes) => 05 84 09 04 a1 01 09 24 a1 00 85 28 09 fe
+   6.008839	[D3:REDACTE]  79 01 75 08 95 01 15 00 26 ff 00 b1 03 85 2b 09 fd 79 03 b1 03 09 1a a1 02
+   6.008842	[D3:REDACTE]  85 30 09 40 67 21 d1 f0 00 55 07 b1 83 85 31 09 30 75 10 95 01 15 00 27 ff
+   6.008846	[D3:REDACTE]  ff 00 00 67 21 d1 f0 00 55 01 b1 02 c0 85 11 09 5a 75 08 95 01 15 01 25 03
+   6.008849	[D3:REDACTE]  65 00 55 00 b1 82 09 02 a1 02 85 32 75 01 95 07 15 00 25 01 81 03 b1 03 09
+   6.008852	[D3:REDACTE]  62 95 01 b1 a2 09 62 81 a2 b1 01 81 01 09 69 b1 a2 09 69 81 a2 95 06 b1 01
+   6.008855	[D3:REDACTE]  81 01 05 85 09 d0 95 01 81 a2 09 d0 b1 a2 81 01 b1 01 95 06 09 42 09 46 09
+   6.008857	[D3:REDACTE]  44 09 45 09 47 09 4b 81 a2 09 42 09 46 09 44 09 45 09 47 09 4b b1 a2 c0 85
+   6.008860	[D3:REDACTE]  2a 09 89 79 04 75 08 95 01 15 00 26 ff 00 b1 03 85 62 09 8f 79 02 b1 03 85
+   6.008862	[D3:REDACTE]  33 09 2c b1 03 85 34 09 66 81 a2 09 66 b1 a2 85 37 09 67 b1 03 85 36 09 83
+   6.008864	[D3:REDACTE]  b1 03 85 38 09 8c b1 a2 85 2c 09 8b b1 03 85 35 09 68 75 10 27 ff ff 00 00
+   6.008867	[D3:REDACTE]  66 01 10 55 00 81 a2 09 68 b1 a2 c0 05 84 09 10 a1 02 09 12 a1 02 85 04 09
+   6.008869	[D3:REDACTE]  40 67 21 d1 f0 00 55 07 b1 02 85 20 09 30 67 21 d1 f0 00 55 01 b1 a2 09 02
+   6.008872	[D3:REDACTE]  a1 02 85 23 75 01 95 02 15 00 25 01 65 00 55 00 b1 01 95 06 05 85 09 42 09
+   6.008877	[D3:REDACTE]  46 09 44 09 45 09 47 09 4b b1 82 c0 85 21 09 66 75 08 95 01 25 64 b1 a2 85
+   6.008884	[D3:REDACTE]  10 05 84 09 58 25 06 b1 82 c0 c0 09 1e a1 00 85 01 09 40 26 ff 00 67 21 d1
+   6.008891	[D3:REDACTE]  f0 00 55 07 b1 03 85 02 09 42 66 01 f0 55 00 b1 03 85 03 09 43 75 10 27 ff
+   6.008897	[D3:REDACTE]  ff 00 00 66 21 d1 55 07 b1 03 06 ff ff 85 55 09 93 75 08 26 ff 00 b1 03 c0
+   6.008904	[D3:REDACTE]  05 84 09 16 a1 00 09 1a 75 10 a1 02 85 18 09 30 67 21 d1 f0 00 55 01 b1 82
+   6.008912	[D3:REDACTE]  85 19 09 32 66 01 f0 55 01 b1 82 c0 09 1c a1 02 85 1b 09 30 67 21 d1 f0 00
+   6.008922	[D3:REDACTE]  55 01 b1 82 85 1c 09 32 66 01 f0 55 01 b1 82 85 46 09 31 67 01 00 10 00 55
+   6.008930	[D3:REDACTE]  01 b1 82 85 47 09 34 66 21 d1 55 07 b1 82 85 06 09 53 67 21 d1 f0 00 55 07
+   6.008936	[D3:REDACTE]  b1 a2 85 09 09 54 b1 a2 c0 09 02 a1 02 85 22 75 01 95 03 15 00 25 01 65 00
+   6.008944	[D3:REDACTE]  55 00 09 63 09 6f 09 6e b1 82 95 01 b1 03 09 65 b1 82 09 6d b1 03 09 67 09
+   6.008950	[D3:REDACTE]  62 95 02 b1 82 95 06 b1 03 95 01 09 72 b1 82 b1 01 c0 c0 09 18 a1 02 09 20
+   6.008956	[D3:REDACTE]  a1 02 85 15 09 57 75 10 95 01 27 ff ff 00 00 66 01 10 55 00 b1 82 06 ff ff
+   6.008963	[D3:REDACTE]  85 16 09 56 15 ff 26 ff 7f 35 c4 47 c4 ff 1d 00 66 01 10 b1 82 05 84 85 17
+   6.008970	[D3:REDACTE]  09 55 15 00 27 ff ff 00 00 35 00 45 00 b1 82 85 61 09 56 b1 82 85 1e 09 35
+   6.008976	[D3:REDACTE]  75 08 26 ff 00 65 00 b1 82 06 ff ff 85 41 09 81 66 01 10 b1 82 85 51 09 91
+   6.008983	[D3:REDACTE]  65 00 b1 82 c0 c0 06 ff ff 09 fe a1 02 75 08 95 01 15 00 26 ff 00 85 0d 09
+   6.008990	[D3:REDACTE]  75 b1 03 85 0e 09 76 b1 03 85 0f 09 7c b1 03 85 43 09 9c 75 08 26 ff 00 b1
+   6.008997	[D3:REDACTE]  82 85 57 09 a0 b1 03 85 58 09 a1 b1 03 85 59 09 a2 b1 03 85 6c 09 7d 75 10
+   6.009006	[D3:REDACTE]  27 ff ff 00 00 b1 03 c0 06 ff ff 09 ff a1 02 85 e3 09 ef 75 08 95 07 26 ff
+   6.009014	[D3:REDACTE]  00 15 00 81 82 09 ef b1 82 c0 c0
+   6.009081	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009087	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0463:0x0001 (custom init handler is NOT available)
+   6.009090	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009092	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0463:0xFFFF (custom init handler is NOT available)
+   6.009094	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009095	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x047C:0xFFFF (custom init handler is NOT available)
+   6.009098	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009100	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0592:0x0004 (custom init handler is NOT available)
+   6.009103	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009106	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE5 (custom init handler is NOT available)
+   6.009109	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009112	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE6 (custom init handler is NOT available)
+   6.009126	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009129	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE7 (custom init handler is NOT available)
+   6.009133	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009136	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE8 (custom init handler is NOT available)
+   6.009139	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009143	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2B2D:0xFFFF (custom init handler is NOT available)
+   6.009145	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009147	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   6.009150	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009152	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x04B3:0x0001 (custom init handler is NOT available)
+   6.009155	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009157	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x09D6:0x0001 (custom init handler is NOT available)
+   6.009159	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009162	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009164	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0000 (custom init handler is NOT available)
+   6.009167	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009169	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0002 (custom init handler is available)
+   6.009171	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009173	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0003 (custom init handler is available)
+   6.009176	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009178	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0004 (custom init handler is available)
+   6.009181	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009183	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0005 (custom init handler is NOT available)
+   6.009185	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009187	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009190	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x0036 (custom init handler is NOT available)
+   6.009192	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009194	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2341:0x8036 (custom init handler is NOT available)
+   6.009197	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009199	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0036 (custom init handler is NOT available)
+   6.009201	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009203	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8036 (custom init handler is NOT available)
+   6.009206	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009208	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x0040 (custom init handler is NOT available)
+   6.009211	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009213	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2A03:0x8040 (custom init handler is NOT available)
+   6.009216	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009219	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009221	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0980 (custom init handler is NOT available)
+   6.009228	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009232	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0900 (custom init handler is NOT available)
+   6.009237	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009240	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0910 (custom init handler is NOT available)
+   6.009243	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009246	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0912 (custom init handler is NOT available)
+   6.009249	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009252	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0551 (custom init handler is NOT available)
+   6.009255	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009258	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0750 (custom init handler is NOT available)
+   6.009261	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009264	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0751 (custom init handler is NOT available)
+   6.009266	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009270	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0375 (custom init handler is NOT available)
+   6.009273	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009274	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x0F51 (custom init handler is NOT available)
+   6.009277	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009278	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x050D:0x1100 (custom init handler is NOT available)
+   6.009281	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009284	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0000 (custom init handler is NOT available)
+   6.009287	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009290	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0001 (custom init handler is NOT available)
+   6.009293	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009295	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0002 (custom init handler is NOT available)
+   6.009299	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009301	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0004 (custom init handler is NOT available)
+   6.009304	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009307	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x10AF:0x0008 (custom init handler is NOT available)
+   6.009309	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009311	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009313	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0764:0x0005 (custom init handler is NOT available)
+   6.009316	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009318	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0764:0x0501 (custom init handler is available)
+   6.009320	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009322	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0764:0x0601 (custom init handler is NOT available)
+   6.009325	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009327	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0483:0xA430 (custom init handler is NOT available)
+   6.009330	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009332	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009335	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x05DD:0x041B (custom init handler is NOT available)
+   6.009338	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009339	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009341	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x3746:0xFFFF (custom init handler is NOT available)
+   6.009344	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009346	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009349	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x0483:0xA113 (custom init handler is NOT available)
+   6.009352	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009354	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2E51:0xFFFF (custom init handler is NOT available)
+   6.009357	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009358	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x2E51:0x0000 (custom init handler is NOT available)
+   6.009361	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009363	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009365	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x075D:0x0300 (custom init handler is NOT available)
+   6.009368	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009370	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   6.009373	[D4:REDACTE] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   6.009376	[D3:REDACTE] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x1CB0:0x0032
+   6.009379	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x1CB0:0x0038 (custom init handler is available)
+   6.009382	[D4:REDACTE] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   6.009383	[D4:REDACTE] is_usb_device_supported: checking table entry for VID:PID 0x1CB0:0x0032 (custom init handler is available)
+   6.009386	[D4:REDACTE] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   6.009387	[D4:REDACTE] is_usb_device_supported: call the custom init handler
+   6.009389	[D4:REDACTE] is_usb_device_supported: SUPPORTED: known vendor and product IDs
+   6.009392	Using subdriver: Legrand HID 0.2
+   6.009394	[D1:REDACTE] callback: calling HIDDumpTree(); in case of problems with device data please note that a wrong subdriver could have been chosen above; consider testing others with an explicit driver option
+   6.009398	[D1:REDACTE] 81 HID objects found
+   6.009404	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.008400fe
+   6.009407	[D4:REDACTE] Entering libusb_get_report
+   6.009527	[D3:REDACTE] Report[get]: (2 bytes) => 28 01
+   6.009537	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.009539	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.009541	[D5:REDACTE] Exponent = 0
+   6.009543	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.009546	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.009548	[D5:REDACTE] hid_lookup_path: 008400fe -> iProduct
+   6.009550	[D1:REDACTE] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x28, Offset: 0, Size: 8, Value: 1
+   6.009553	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.008400fd
+   6.009555	[D4:REDACTE] Entering libusb_get_report
+   6.009658	[D3:REDACTE] Report[get]: (2 bytes) => 2b 03
+   6.009664	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.009667	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.009670	[D5:REDACTE] Exponent = 0
+   6.009673	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.009675	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.009678	[D5:REDACTE] hid_lookup_path: 008400fd -> iManufacturer
+   6.009682	[D1:REDACTE] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x2b, Offset: 0, Size: 8, Value: 3
+   6.009686	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.0084001a.00840040
+   6.009688	[D4:REDACTE] Entering libusb_get_report
+   6.009851	[D3:REDACTE] Report[get]: (2 bytes) => 30 e6
+   6.009856	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.009860	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.009862	[D5:REDACTE] Exponent = 0
+   6.009865	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.009868	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.009871	[D5:REDACTE] hid_lookup_path: 0084001a -> Input
+   6.009874	[D5:REDACTE] hid_lookup_path: 00840040 -> ConfigVoltage
+   6.009878	[D1:REDACTE] Path: UPS.PowerSummary.Input.ConfigVoltage, Type: Feature, ReportID: 0x30, Offset: 0, Size: 8, Value: 230
+   6.009881	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.0084001a.00840030
+   6.009882	[D4:REDACTE] Entering libusb_get_report
+   6.010029	[D3:REDACTE] Report[get]: (3 bytes) => 31 43 09
+   6.010033	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.010035	[D5:REDACTE] Unit = 00f0d121, UnitExp = 1
+   6.010037	[D5:REDACTE] Exponent = -6
+   6.010040	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010043	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010046	[D5:REDACTE] hid_lookup_path: 0084001a -> Input
+   6.010049	[D5:REDACTE] hid_lookup_path: 00840030 -> Voltage
+   6.010054	[D1:REDACTE] Path: UPS.PowerSummary.Input.Voltage, Type: Feature, ReportID: 0x31, Offset: 0, Size: 16, Value: 0.002371
+   6.010059	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.0084005a
+   6.010061	[D4:REDACTE] Entering libusb_get_report
+   6.010183	[D3:REDACTE] Report[get]: (2 bytes) => 11 02
+   6.010186	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   6.010188	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010189	[D5:REDACTE] Exponent = 0
+   6.010190	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010192	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010194	[D5:REDACTE] hid_lookup_path: 0084005a -> AudibleAlarmControl
+   6.010198	[D1:REDACTE] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 2
+   6.010232	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00840002.00840062
+   6.010234	[D4:REDACTE] Entering libusb_get_report
+   6.010379	[D3:REDACTE] Report[get]: (4 bytes) => 32 00 00 11
+   6.010383	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010384	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010386	[D5:REDACTE] Exponent = 0
+   6.010388	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010390	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010392	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010394	[D5:REDACTE] hid_lookup_path: 00840062 -> InternalFailure
+   6.010396	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x32, Offset: 7, Size: 1, Value: 0
+   6.010400	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010402	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010404	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010406	[D5:REDACTE] Exponent = 0
+   6.010408	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010410	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010411	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010414	[D5:REDACTE] hid_lookup_path: 00840062 -> InternalFailure
+   6.010417	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Input, ReportID: 0x32, Offset: 7, Size: 1, Value: 0
+   6.010421	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010424	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010426	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010427	[D5:REDACTE] Exponent = 0
+   6.010429	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010431	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010433	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010436	[D5:REDACTE] hid_lookup_path: 00840069 -> ShutdownImminent
+   6.010438	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Feature, ReportID: 0x32, Offset: 9, Size: 1, Value: 0
+   6.010441	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010443	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010445	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010447	[D5:REDACTE] Exponent = 0
+   6.010449	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010451	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010453	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010455	[D5:REDACTE] hid_lookup_path: 00840069 -> ShutdownImminent
+   6.010458	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Input, ReportID: 0x32, Offset: 9, Size: 1, Value: 0
+   6.010461	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010463	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010465	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010467	[D5:REDACTE] Exponent = 0
+   6.010469	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010471	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010473	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010475	[D5:REDACTE] hid_lookup_path: 008500d0 -> ACPresent
+   6.010478	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   6.010481	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010483	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010485	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010487	[D5:REDACTE] Exponent = 0
+   6.010489	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010491	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010493	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010495	[D5:REDACTE] hid_lookup_path: 008500d0 -> ACPresent
+   6.010497	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   6.010501	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010503	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010505	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010507	[D5:REDACTE] Exponent = 0
+   6.010509	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010511	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010513	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010515	[D5:REDACTE] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+   6.010518	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   6.010521	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010523	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010525	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010527	[D5:REDACTE] Exponent = 0
+   6.010529	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010531	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010533	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010535	[D5:REDACTE] hid_lookup_path: 00850046 -> FullyCharged
+   6.010537	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Input, ReportID: 0x32, Offset: 19, Size: 1, Value: 0
+   6.010541	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010543	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010545	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010547	[D5:REDACTE] Exponent = 0
+   6.010549	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010551	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010553	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010555	[D5:REDACTE] hid_lookup_path: 00850044 -> Charging
+   6.010558	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   6.010561	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010563	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010565	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010567	[D5:REDACTE] Exponent = 0
+   6.010570	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010574	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010578	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010581	[D5:REDACTE] hid_lookup_path: 00850045 -> Discharging
+   6.010585	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   6.010589	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010592	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010621	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010625	[D5:REDACTE] Exponent = 0
+   6.010627	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010630	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010633	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010636	[D5:REDACTE] hid_lookup_path: 00850047 -> FullyDischarged
+   6.010639	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.FullyDischarged, Type: Input, ReportID: 0x32, Offset: 22, Size: 1, Value: 0
+   6.010643	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010646	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010649	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010651	[D5:REDACTE] Exponent = 0
+   6.010653	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010656	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010659	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010662	[D5:REDACTE] hid_lookup_path: 0085004b -> NeedReplacement
+   6.010665	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Input, ReportID: 0x32, Offset: 23, Size: 1, Value: 0
+   6.010669	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010672	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010674	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010675	[D5:REDACTE] Exponent = 0
+   6.010677	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010679	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010680	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010682	[D5:REDACTE] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+   6.010684	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   6.010687	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010690	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010692	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010695	[D5:REDACTE] Exponent = 0
+   6.010697	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010700	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010701	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010703	[D5:REDACTE] hid_lookup_path: 00850046 -> FullyCharged
+   6.010705	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x32, Offset: 19, Size: 1, Value: 0
+   6.010708	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010710	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010712	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010714	[D5:REDACTE] Exponent = 0
+   6.010715	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010717	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010719	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010721	[D5:REDACTE] hid_lookup_path: 00850044 -> Charging
+   6.010723	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   6.010726	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010729	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010731	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010732	[D5:REDACTE] Exponent = 0
+   6.010734	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010735	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010737	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010739	[D5:REDACTE] hid_lookup_path: 00850045 -> Discharging
+   6.010740	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   6.010743	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010745	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010747	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010749	[D5:REDACTE] Exponent = 0
+   6.010750	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010752	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010753	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010755	[D5:REDACTE] hid_lookup_path: 00850047 -> FullyDischarged
+   6.010757	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.FullyDischarged, Type: Feature, ReportID: 0x32, Offset: 22, Size: 1, Value: 0
+   6.010761	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.010763	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.010764	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010766	[D5:REDACTE] Exponent = 0
+   6.010768	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010770	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010772	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.010774	[D5:REDACTE] hid_lookup_path: 0085004b -> NeedReplacement
+   6.010776	[D1:REDACTE] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x32, Offset: 23, Size: 1, Value: 0
+   6.010779	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00850089
+   6.010781	[D4:REDACTE] Entering libusb_get_report
+   6.010894	[D3:REDACTE] Report[get]: (2 bytes) => 2a 04
+   6.010899	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.010901	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.010904	[D5:REDACTE] Exponent = 0
+   6.010907	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.010909	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.010912	[D5:REDACTE] hid_lookup_path: 00850089 -> iDeviceChemistry
+   6.010914	[D1:REDACTE] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x2a, Offset: 0, Size: 8, Value: 4
+   6.010917	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.0085008f
+   6.010919	[D4:REDACTE] Entering libusb_get_report
+   6.011010	[D3:REDACTE] Report[get]: (2 bytes) => 62 02
+   6.011014	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.011016	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.011018	[D5:REDACTE] Exponent = 0
+   6.011019	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.011021	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.011023	[D5:REDACTE] hid_lookup_path: 0085008f -> iOEMInformation
+   6.011046	[D1:REDACTE] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x62, Offset: 0, Size: 8, Value: 2
+   6.011051	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.0085002c
+   6.011053	[D4:REDACTE] Entering libusb_get_report
+   6.011146	[D3:REDACTE] Report[get]: (2 bytes) => 33 02
+   6.011150	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.011153	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.011155	[D5:REDACTE] Exponent = 0
+   6.011156	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.011158	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.011172	[D5:REDACTE] hid_lookup_path: 0085002c -> CapacityMode
+   6.011190	[D1:REDACTE] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x33, Offset: 0, Size: 8, Value: 2
+   6.011193	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00850066
+   6.011195	[D4:REDACTE] Entering libusb_get_report
+   6.011337	[D3:REDACTE] Report[get]: (2 bytes) => 34 5d
+   6.011341	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.011343	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.011345	[D5:REDACTE] Exponent = 0
+   6.011347	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.011350	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.011353	[D5:REDACTE] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.011359	[D1:REDACTE] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x34, Offset: 0, Size: 8, Value: 93
+   6.011363	[D3:REDACTE] Report[buf]: (2 bytes) => 34 5d
+   6.011368	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.011370	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.011372	[D5:REDACTE] Exponent = 0
+   6.011375	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.011377	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.011380	[D5:REDACTE] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.011383	[D1:REDACTE] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x34, Offset: 0, Size: 8, Value: 93
+   6.011386	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00850067
+   6.011388	[D4:REDACTE] Entering libusb_get_report
+   6.011486	[D3:REDACTE] Report[get]: (2 bytes) => 37 64
+   6.011493	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.011494	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.011496	[D5:REDACTE] Exponent = 0
+   6.011499	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.011502	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.011503	[D5:REDACTE] hid_lookup_path: 00850067 -> FullChargeCapacity
+   6.011507	[D1:REDACTE] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x37, Offset: 0, Size: 8, Value: 100
+   6.011511	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00850083
+   6.011512	[D4:REDACTE] Entering libusb_get_report
+   6.011613	[D3:REDACTE] Report[get]: (2 bytes) => 36 64
+   6.011622	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.011625	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.011627	[D5:REDACTE] Exponent = 0
+   6.011630	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.011633	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.011635	[D5:REDACTE] hid_lookup_path: 00850083 -> DesignCapacity
+   6.011638	[D1:REDACTE] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 100
+   6.011641	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.0085008c
+   6.011642	[D4:REDACTE] Entering libusb_get_report
+   6.011868	[D3:REDACTE] Report[get]: (2 bytes) => 38 1e
+   6.011877	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.011879	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.011880	[D5:REDACTE] Exponent = 0
+   6.011883	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.011884	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.011887	[D5:REDACTE] hid_lookup_path: 0085008c -> WarningCapacityLimit
+   6.011890	[D1:REDACTE] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x38, Offset: 0, Size: 8, Value: 30
+   6.011894	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.0085008b
+   6.011897	[D4:REDACTE] Entering libusb_get_report
+   6.012012	[D3:REDACTE] Report[get]: (2 bytes) => 2c 01
+   6.012017	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.012020	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.012022	[D5:REDACTE] Exponent = 0
+   6.012024	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.012027	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.012029	[D5:REDACTE] hid_lookup_path: 0085008b -> Rechargeable
+   6.012032	[D1:REDACTE] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x2c, Offset: 0, Size: 8, Value: 1
+   6.012035	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00850068
+   6.012037	[D4:REDACTE] Entering libusb_get_report
+   6.012192	[D3:REDACTE] Report[get]: (3 bytes) => 35 fc 0a
+   6.012199	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.012201	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.012202	[D5:REDACTE] Exponent = 0
+   6.012204	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.012206	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.012208	[D5:REDACTE] hid_lookup_path: 00850068 -> RunTimeToEmpty
+   6.012211	[D1:REDACTE] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x35, Offset: 0, Size: 16, Value: 2812
+   6.012214	[D3:REDACTE] Report[buf]: (3 bytes) => 35 fc 0a
+   6.012216	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.012217	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.012219	[D5:REDACTE] Exponent = 0
+   6.012220	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.012222	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.012224	[D5:REDACTE] hid_lookup_path: 00850068 -> RunTimeToEmpty
+   6.012226	[D1:REDACTE] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x35, Offset: 0, Size: 16, Value: 2812
+   6.012228	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840010.00840012.00840040
+   6.012230	[D4:REDACTE] Entering libusb_get_report
+   6.012352	[D3:REDACTE] Report[get]: (3 bytes) => 04 0c 00
+   6.012356	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.012358	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.012360	[D5:REDACTE] Exponent = 0
+   6.012362	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.012363	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.012365	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.012367	[D5:REDACTE] hid_lookup_path: 00840040 -> ConfigVoltage
+   6.012370	[D1:REDACTE] Path: UPS.BatterySystem.Battery.ConfigVoltage, Type: Feature, ReportID: 0x04, Offset: 0, Size: 16, Value: 12
+   6.012373	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840010.00840012.00840030
+   6.012375	[D4:REDACTE] Entering libusb_get_report
+   6.014041	[D3:REDACTE] Report[get]: (3 bytes) => 20 88 00
+   6.014049	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.014052	[D5:REDACTE] Unit = 00f0d121, UnitExp = 1
+   6.014055	[D5:REDACTE] Exponent = -6
+   6.014059	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014061	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014063	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014066	[D5:REDACTE] hid_lookup_path: 00840030 -> Voltage
+   6.014071	[D1:REDACTE] Path: UPS.BatterySystem.Battery.Voltage, Type: Feature, ReportID: 0x20, Offset: 0, Size: 16, Value: 0.000136
+   6.014076	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840010.00840012.00840002.00850042
+   6.014078	[D4:REDACTE] Entering libusb_get_report
+   6.014246	[D3:REDACTE] Report[get]: (2 bytes) => 23 10
+   6.014251	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.014254	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014256	[D5:REDACTE] Exponent = 0
+   6.014259	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014262	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014265	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014268	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.014271	[D5:REDACTE] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+   6.014275	[D1:REDACTE] Path: UPS.BatterySystem.Battery.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x23, Offset: 2, Size: 1, Value: 0
+   6.014279	[D3:REDACTE] Report[buf]: (2 bytes) => 23 10
+   6.014282	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.014285	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014288	[D5:REDACTE] Exponent = 0
+   6.014290	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014293	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014296	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014299	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.014302	[D5:REDACTE] hid_lookup_path: 00850046 -> FullyCharged
+   6.014306	[D1:REDACTE] Path: UPS.BatterySystem.Battery.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x23, Offset: 3, Size: 1, Value: 0
+   6.014310	[D3:REDACTE] Report[buf]: (2 bytes) => 23 10
+   6.014313	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.014315	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014317	[D5:REDACTE] Exponent = 0
+   6.014320	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014323	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014326	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014328	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.014331	[D5:REDACTE] hid_lookup_path: 00850044 -> Charging
+   6.014335	[D1:REDACTE] Path: UPS.BatterySystem.Battery.PresentStatus.Charging, Type: Feature, ReportID: 0x23, Offset: 4, Size: 1, Value: 1
+   6.014339	[D3:REDACTE] Report[buf]: (2 bytes) => 23 10
+   6.014341	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.014344	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014346	[D5:REDACTE] Exponent = 0
+   6.014349	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014351	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014354	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014357	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.014360	[D5:REDACTE] hid_lookup_path: 00850045 -> Discharging
+   6.014363	[D1:REDACTE] Path: UPS.BatterySystem.Battery.PresentStatus.Discharging, Type: Feature, ReportID: 0x23, Offset: 5, Size: 1, Value: 0
+   6.014367	[D3:REDACTE] Report[buf]: (2 bytes) => 23 10
+   6.014370	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.014372	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014375	[D5:REDACTE] Exponent = 0
+   6.014377	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014380	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014383	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014385	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.014388	[D5:REDACTE] hid_lookup_path: 00850047 -> FullyDischarged
+   6.014392	[D1:REDACTE] Path: UPS.BatterySystem.Battery.PresentStatus.FullyDischarged, Type: Feature, ReportID: 0x23, Offset: 6, Size: 1, Value: 0
+   6.014395	[D3:REDACTE] Report[buf]: (2 bytes) => 23 10
+   6.014399	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.014401	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014404	[D5:REDACTE] Exponent = 0
+   6.014407	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014410	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014412	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014415	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.014418	[D5:REDACTE] hid_lookup_path: 0085004b -> NeedReplacement
+   6.014422	[D1:REDACTE] Path: UPS.BatterySystem.Battery.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x23, Offset: 7, Size: 1, Value: 0
+   6.014426	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840010.00840012.00850066
+   6.014429	[D4:REDACTE] Entering libusb_get_report
+   6.014547	[D3:REDACTE] Report[get]: (2 bytes) => 21 5d
+   6.014552	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+   6.014554	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014556	[D5:REDACTE] Exponent = 0
+   6.014559	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014562	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014579	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014583	[D5:REDACTE] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.014587	[D1:REDACTE] Path: UPS.BatterySystem.Battery.RemainingCapacity, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 93
+   6.014592	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840010.00840012.00840058
+   6.014595	[D4:REDACTE] Entering libusb_get_report
+   6.014711	[D3:REDACTE] Report[get]: (2 bytes) => 10 00
+   6.014715	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   6.014718	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.014720	[D5:REDACTE] Exponent = 0
+   6.014723	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014725	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.014728	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.014731	[D5:REDACTE] hid_lookup_path: 00840058 -> Test
+   6.014734	[D1:REDACTE] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 0
+   6.014737	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.0084001e.00840040
+   6.014740	[D4:REDACTE] Entering libusb_get_report
+   6.014838	[D3:REDACTE] Report[get]: (2 bytes) => 01 e6
+   6.014842	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.014845	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.014847	[D5:REDACTE] Exponent = 0
+   6.014850	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014853	[D5:REDACTE] hid_lookup_path: 0084001e -> Flow
+   6.014856	[D5:REDACTE] hid_lookup_path: 00840040 -> ConfigVoltage
+   6.014859	[D1:REDACTE] Path: UPS.Flow.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 230
+   6.014863	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.0084001e.00840042
+   6.014865	[D4:REDACTE] Entering libusb_get_report
+   6.014973	[D3:REDACTE] Report[get]: (2 bytes) => 02 32
+   6.014977	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.014979	[D5:REDACTE] Unit = 0000f001, UnitExp = 0
+   6.014981	[D5:REDACTE] Exponent = 0
+   6.014984	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.014987	[D5:REDACTE] hid_lookup_path: 0084001e -> Flow
+   6.014990	[D5:REDACTE] hid_lookup_path: 00840042 -> ConfigFrequency
+   6.014993	[D1:REDACTE] Path: UPS.Flow.ConfigFrequency, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 50
+   6.014996	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.0084001e.00840043
+   6.014999	[D4:REDACTE] Entering libusb_get_report
+   6.015113	[D3:REDACTE] Report[get]: (3 bytes) => 03 20 03
+   6.015129	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.015133	[D5:REDACTE] Unit = 0000d121, UnitExp = 7
+   6.015136	[D5:REDACTE] Exponent = 0
+   6.015139	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.015142	[D5:REDACTE] hid_lookup_path: 0084001e -> Flow
+   6.015144	[D5:REDACTE] hid_lookup_path: 00840043 -> ConfigApparentPower
+   6.015148	[D1:REDACTE] Path: UPS.Flow.ConfigApparentPower, Type: Feature, ReportID: 0x03, Offset: 0, Size: 16, Value: 800
+   6.015152	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.0084001e.ffff0093
+   6.015154	[D4:REDACTE] Entering libusb_get_report
+   6.015292	[D3:REDACTE] Report[get]: (2 bytes) => 55 00
+   6.015296	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.015299	[D5:REDACTE] Unit = 0000d121, UnitExp = 7
+   6.015301	[D5:REDACTE] Exponent = 0
+   6.015303	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.015306	[D5:REDACTE] hid_lookup_path: 0084001e -> Flow
+   6.015309	[D5:REDACTE] hid_lookup_path: ffff0093 -> not found in lookup table
+   6.015312	[D1:REDACTE] Path: UPS.Flow.ffff0093, Type: Feature, ReportID: 0x55, Offset: 0, Size: 8, Value: 0
+   6.015316	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001a.00840030
+   6.015318	[D4:REDACTE] Entering libusb_get_report
+   6.015431	[D3:REDACTE] Report[get]: (3 bytes) => 18 43 09
+   6.015435	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.015438	[D5:REDACTE] Unit = 00f0d121, UnitExp = 1
+   6.015440	[D5:REDACTE] Exponent = -6
+   6.015443	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.015446	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.015449	[D5:REDACTE] hid_lookup_path: 0084001a -> Input
+   6.015451	[D5:REDACTE] hid_lookup_path: 00840030 -> Voltage
+   6.015456	[D1:REDACTE] Path: UPS.PowerConverter.Input.Voltage, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 6.7e-05
+   6.015460	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001a.00840032
+   6.015463	[D4:REDACTE] Entering libusb_get_report
+   6.015612	[D3:REDACTE] Report[get]: (3 bytes) => 19 f4 01
+   6.015619	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.015622	[D5:REDACTE] Unit = 0000f001, UnitExp = 1
+   6.015625	[D5:REDACTE] Exponent = 1
+   6.015627	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.015629	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.015630	[D5:REDACTE] hid_lookup_path: 0084001a -> Input
+   6.015631	[D5:REDACTE] hid_lookup_path: 00840032 -> Frequency
+   6.015634	[D1:REDACTE] Path: UPS.PowerConverter.Input.Frequency, Type: Feature, ReportID: 0x19, Offset: 0, Size: 16, Value: 2440
+   6.015637	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001c.00840030
+   6.015638	[D4:REDACTE] Entering libusb_get_report
+   6.015777	[D3:REDACTE] Report[get]: (3 bytes) => 1b 68 09
+   6.015781	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.015784	[D5:REDACTE] Unit = 00f0d121, UnitExp = 1
+   6.015786	[D5:REDACTE] Exponent = -6
+   6.015788	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.015790	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.015793	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.015795	[D5:REDACTE] hid_lookup_path: 00840030 -> Voltage
+   6.015799	[D1:REDACTE] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x1b, Offset: 0, Size: 16, Value: 0.000104
+   6.015804	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001c.00840032
+   6.015806	[D4:REDACTE] Entering libusb_get_report
+   6.015919	[D3:REDACTE] Report[get]: (3 bytes) => 1c f4 01
+   6.015923	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.015925	[D5:REDACTE] Unit = 0000f001, UnitExp = 1
+   6.015927	[D5:REDACTE] Exponent = 1
+   6.015929	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.015931	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.015933	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.015935	[D5:REDACTE] hid_lookup_path: 00840032 -> Frequency
+   6.015938	[D1:REDACTE] Path: UPS.PowerConverter.Output.Frequency, Type: Feature, ReportID: 0x1c, Offset: 0, Size: 16, Value: 2440
+   6.015942	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001c.00840031
+   6.015943	[D4:REDACTE] Entering libusb_get_report
+   6.016078	[D3:REDACTE] Report[get]: (3 bytes) => 46 00 00
+   6.016082	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.016084	[D5:REDACTE] Unit = 00100001, UnitExp = 1
+   6.016086	[D5:REDACTE] Exponent = 1
+   6.016089	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016092	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016095	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.016098	[D5:REDACTE] hid_lookup_path: 00840031 -> Current
+   6.016101	[D1:REDACTE] Path: UPS.PowerConverter.Output.Current, Type: Feature, ReportID: 0x46, Offset: 0, Size: 16, Value: 0
+   6.016105	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001c.00840034
+   6.016108	[D4:REDACTE] Entering libusb_get_report
+   6.016277	[D3:REDACTE] Report[get]: (3 bytes) => 47 00 00
+   6.016281	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.016283	[D5:REDACTE] Unit = 0000d121, UnitExp = 7
+   6.016284	[D5:REDACTE] Exponent = 0
+   6.016287	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016289	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016292	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.016295	[D5:REDACTE] hid_lookup_path: 00840034 -> ActivePower
+   6.016299	[D1:REDACTE] Path: UPS.PowerConverter.Output.ActivePower, Type: Feature, ReportID: 0x47, Offset: 0, Size: 16, Value: 0
+   6.016303	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001c.00840053
+   6.016306	[D4:REDACTE] Entering libusb_get_report
+   6.016418	[D3:REDACTE] Report[get]: (3 bytes) => 06 aa 00
+   6.016420	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.016422	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.016423	[D5:REDACTE] Exponent = 0
+   6.016424	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016425	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016427	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.016428	[D5:REDACTE] hid_lookup_path: 00840053 -> LowVoltageTransfer
+   6.016430	[D1:REDACTE] Path: UPS.PowerConverter.Output.LowVoltageTransfer, Type: Feature, ReportID: 0x06, Offset: 0, Size: 16, Value: 170
+   6.016435	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.0084001c.00840054
+   6.016437	[D4:REDACTE] Entering libusb_get_report
+   6.016550	[D3:REDACTE] Report[get]: (3 bytes) => 09 18 01
+   6.016554	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.016556	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.016558	[D5:REDACTE] Exponent = 0
+   6.016560	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016563	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016566	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.016569	[D5:REDACTE] hid_lookup_path: 00840054 -> HighVoltageTransfer
+   6.016573	[D1:REDACTE] Path: UPS.PowerConverter.Output.HighVoltageTransfer, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 24
+   6.016576	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840016.00840002.00840063
+   6.016579	[D4:REDACTE] Entering libusb_get_report
+   6.016716	[D3:REDACTE] Report[get]: (3 bytes) => 22 20 00
+   6.016719	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016722	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016723	[D5:REDACTE] Exponent = 0
+   6.016726	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016728	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016731	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016733	[D5:REDACTE] hid_lookup_path: 00840063 -> VoltageOutOfRange
+   6.016737	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.VoltageOutOfRange, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 0
+   6.016741	[D3:REDACTE] Report[buf]: (3 bytes) => 22 20 00
+   6.016744	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016746	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016749	[D5:REDACTE] Exponent = 0
+   6.016751	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016754	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016757	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016760	[D5:REDACTE] hid_lookup_path: 0084006f -> Buck
+   6.016764	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.Buck, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+   6.016768	[D3:REDACTE] Report[buf]: (3 bytes) => 22 20 00
+   6.016771	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016774	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016776	[D5:REDACTE] Exponent = 0
+   6.016779	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016781	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016784	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016787	[D5:REDACTE] hid_lookup_path: 0084006e -> Boost
+   6.016790	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.Boost, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+   6.016795	[D3:REDACTE] Report[buf]: (3 bytes) => 22 20 00
+   6.016798	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016800	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016803	[D5:REDACTE] Exponent = 0
+   6.016806	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016808	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016811	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016814	[D5:REDACTE] hid_lookup_path: 00840065 -> Overload
+   6.016818	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.Overload, Type: Feature, ReportID: 0x22, Offset: 4, Size: 1, Value: 0
+   6.016822	[D3:REDACTE] Report[buf]: (3 bytes) => 22 20 00
+   6.016825	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016827	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016830	[D5:REDACTE] Exponent = 0
+   6.016832	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016835	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016838	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016841	[D5:REDACTE] hid_lookup_path: 0084006d -> Used
+   6.016845	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.Used, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 1
+   6.016849	[D3:REDACTE] Report[buf]: (3 bytes) => 22 20 00
+   6.016852	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016854	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016857	[D5:REDACTE] Exponent = 0
+   6.016859	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016862	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016865	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016868	[D5:REDACTE] hid_lookup_path: 00840067 -> OverTemperature
+   6.016871	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.OverTemperature, Type: Feature, ReportID: 0x22, Offset: 6, Size: 1, Value: 0
+   6.016876	[D3:REDACTE] Report[buf]: (3 bytes) => 22 20 00
+   6.016879	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016881	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016884	[D5:REDACTE] Exponent = 0
+   6.016886	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016889	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016892	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016895	[D5:REDACTE] hid_lookup_path: 00840062 -> InternalFailure
+   6.016898	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x22, Offset: 7, Size: 1, Value: 0
+   6.016902	[D3:REDACTE] Report[buf]: (3 bytes) => 22 20 00
+   6.016905	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.016908	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.016911	[D5:REDACTE] Exponent = 0
+   6.016913	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.016916	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.016919	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.016922	[D5:REDACTE] hid_lookup_path: 00840072 -> AwaitingPower
+   6.016925	[D1:REDACTE] Path: UPS.PowerConverter.PresentStatus.AwaitingPower, Type: Feature, ReportID: 0x22, Offset: 14, Size: 1, Value: 0
+   6.016929	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840018.00840020.00840057
+   6.016932	[D4:REDACTE] Entering libusb_get_report
+   6.017046	[D3:REDACTE] Report[get]: (3 bytes) => 15 ff ff
+   6.017049	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.017051	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.017053	[D5:REDACTE] Exponent = 0
+   6.017055	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.017058	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.017061	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.017064	[D5:REDACTE] hid_lookup_path: 00840057 -> DelayBeforeShutdown
+   6.017068	[D1:REDACTE] Path: UPS.OutletSystem.Outlet.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: 65535
+   6.017072	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840018.00840020.ffff0056
+   6.017075	[D4:REDACTE] Entering libusb_get_report
+   6.017188	[D3:REDACTE] Report[get]: (3 bytes) => 16 ff ff
+   6.017192	[D5:REDACTE] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+   6.017194	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.017196	[D5:REDACTE] Exponent = 0
+   6.017198	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.017201	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.017204	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.017207	[D5:REDACTE] hid_lookup_path: ffff0056 -> not found in lookup table
+   6.017210	[D1:REDACTE] Path: UPS.OutletSystem.Outlet.ffff0056, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: -60
+   6.017214	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840018.00840020.00840055
+   6.017216	[D4:REDACTE] Entering libusb_get_report
+   6.017329	[D3:REDACTE] Report[get]: (3 bytes) => 17 ff ff
+   6.017332	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.017334	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.017335	[D5:REDACTE] Exponent = 0
+   6.017336	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.017337	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.017339	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.017340	[D5:REDACTE] hid_lookup_path: 00840055 -> DelayBeforeReboot
+   6.017342	[D1:REDACTE] Path: UPS.OutletSystem.Outlet.DelayBeforeReboot, Type: Feature, ReportID: 0x17, Offset: 0, Size: 16, Value: 65535
+   6.017344	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840018.00840020.00840056
+   6.017345	[D4:REDACTE] Entering libusb_get_report
+   6.017506	[D3:REDACTE] Report[get]: (3 bytes) => 61 ff ff
+   6.017509	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.017510	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.017511	[D5:REDACTE] Exponent = 0
+   6.017512	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.017514	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.017516	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.017519	[D5:REDACTE] hid_lookup_path: 00840056 -> DelayBeforeStartup
+   6.017523	[D1:REDACTE] Path: UPS.OutletSystem.Outlet.DelayBeforeStartup, Type: Feature, ReportID: 0x61, Offset: 0, Size: 16, Value: 65535
+   6.017528	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840018.00840020.00840035
+   6.017530	[D4:REDACTE] Entering libusb_get_report
+   6.017639	[D3:REDACTE] Report[get]: (2 bytes) => 1e 00
+   6.017641	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.017642	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.017643	[D5:REDACTE] Exponent = 0
+   6.017645	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.017646	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.017647	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.017648	[D5:REDACTE] hid_lookup_path: 00840035 -> PercentLoad
+   6.017650	[D1:REDACTE] Path: UPS.OutletSystem.Outlet.PercentLoad, Type: Feature, ReportID: 0x1e, Offset: 0, Size: 8, Value: 0
+   6.017651	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840018.00840020.ffff0081
+   6.017652	[D4:REDACTE] Entering libusb_get_report
+   6.017874	[D3:REDACTE] Report[get]: (2 bytes) => 41 00
+   6.017879	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.017880	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.017882	[D5:REDACTE] Exponent = 0
+   6.017884	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.017887	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.017890	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.017893	[D5:REDACTE] hid_lookup_path: ffff0081 -> not found in lookup table
+   6.017897	[D1:REDACTE] Path: UPS.OutletSystem.Outlet.ffff0081, Type: Feature, ReportID: 0x41, Offset: 0, Size: 8, Value: 0
+   6.017901	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840018.00840020.ffff0091
+   6.017903	[D4:REDACTE] Entering libusb_get_report
+   6.018158	[D3:REDACTE] Report[get]: (2 bytes) => 51 00
+   6.018162	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.018164	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.018165	[D5:REDACTE] Exponent = 0
+   6.018167	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.018168	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.018169	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.018171	[D5:REDACTE] hid_lookup_path: ffff0091 -> not found in lookup table
+   6.018172	[D1:REDACTE] Path: UPS.OutletSystem.Outlet.ffff0091, Type: Feature, ReportID: 0x51, Offset: 0, Size: 8, Value: 0
+   6.018174	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff0075
+   6.018175	[D4:REDACTE] Entering libusb_get_report
+   6.018318	[D3:REDACTE] Report[get]: (2 bytes) => 0d 06
+   6.018322	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.018324	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.018325	[D5:REDACTE] Exponent = 0
+   6.018326	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.018328	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.018329	[D5:REDACTE] hid_lookup_path: ffff0075 -> not found in lookup table
+   6.018331	[D1:REDACTE] Path: UPS.ffff00fe.ffff0075, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 6
+   6.018333	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff0076
+   6.018334	[D4:REDACTE] Entering libusb_get_report
+   6.018471	[D3:REDACTE] Report[get]: (2 bytes) => 0e 06
+   6.018475	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.018477	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.018478	[D5:REDACTE] Exponent = 0
+   6.018480	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.018481	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.018483	[D5:REDACTE] hid_lookup_path: ffff0076 -> not found in lookup table
+   6.018484	[D1:REDACTE] Path: UPS.ffff00fe.ffff0076, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 8, Value: 6
+   6.018486	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff007c
+   6.018487	[D4:REDACTE] Entering libusb_get_report
+   6.018631	[D3:REDACTE] Report[get]: (2 bytes) => 0f 02
+   6.018635	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.018637	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.018638	[D5:REDACTE] Exponent = 0
+   6.018641	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.018644	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.018647	[D5:REDACTE] hid_lookup_path: ffff007c -> not found in lookup table
+   6.018651	[D1:REDACTE] Path: UPS.ffff00fe.ffff007c, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 8, Value: 2
+   6.018654	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff009c
+   6.018656	[D4:REDACTE] Entering libusb_get_report
+   6.018960	[D3:REDACTE] Report[get]: (2 bytes) => 43 01
+   6.018964	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.018965	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.018967	[D5:REDACTE] Exponent = 0
+   6.018968	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.018969	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.018971	[D5:REDACTE] hid_lookup_path: ffff009c -> not found in lookup table
+   6.018973	[D1:REDACTE] Path: UPS.ffff00fe.ffff009c, Type: Feature, ReportID: 0x43, Offset: 0, Size: 8, Value: 1
+   6.018974	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff00a0
+   6.018975	[D4:REDACTE] Entering libusb_get_report
+   6.019111	[D3:REDACTE] Report[get]: (2 bytes) => 57 00
+   6.019115	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.019122	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.019124	[D5:REDACTE] Exponent = 0
+   6.019128	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.019129	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.019131	[D5:REDACTE] hid_lookup_path: ffff00a0 -> not found in lookup table
+   6.019134	[D1:REDACTE] Path: UPS.ffff00fe.ffff00a0, Type: Feature, ReportID: 0x57, Offset: 0, Size: 8, Value: 0
+   6.019137	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff00a1
+   6.019139	[D4:REDACTE] Entering libusb_get_report
+   6.019389	[D3:REDACTE] Report[get]: (2 bytes) => 58 00
+   6.019393	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.019395	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.019396	[D5:REDACTE] Exponent = 0
+   6.019398	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.019399	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.019401	[D5:REDACTE] hid_lookup_path: ffff00a1 -> not found in lookup table
+   6.019402	[D1:REDACTE] Path: UPS.ffff00fe.ffff00a1, Type: Feature, ReportID: 0x58, Offset: 0, Size: 8, Value: 0
+   6.019404	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff00a2
+   6.019405	[D4:REDACTE] Entering libusb_get_report
+   6.019542	[D3:REDACTE] Report[get]: (2 bytes) => 59 00
+   6.019546	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.019547	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.019549	[D5:REDACTE] Exponent = 0
+   6.019550	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.019552	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.019553	[D5:REDACTE] hid_lookup_path: ffff00a2 -> not found in lookup table
+   6.019555	[D1:REDACTE] Path: UPS.ffff00fe.ffff00a2, Type: Feature, ReportID: 0x59, Offset: 0, Size: 8, Value: 0
+   6.019556	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00fe.ffff007d
+   6.019558	[D4:REDACTE] Entering libusb_get_report
+   6.019723	[D3:REDACTE] Report[get]: (3 bytes) => 6c 02 80
+   6.019727	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.019729	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.019730	[D5:REDACTE] Exponent = 0
+   6.019731	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.019733	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.019734	[D5:REDACTE] hid_lookup_path: ffff007d -> not found in lookup table
+   6.019736	[D1:REDACTE] Path: UPS.ffff00fe.ffff007d, Type: Feature, ReportID: 0x6c, Offset: 0, Size: 16, Value: 32770
+   6.019738	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.ffff00ff.ffff00ef
+   6.019739	[D4:REDACTE] Entering libusb_get_report
+   6.019873	[D3:REDACTE] Report[get]: (8 bytes) => e3 00 00 00 00 00 00 00
+   6.019877	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.019880	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.019884	[D5:REDACTE] Exponent = 0
+   6.019888	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.019891	[D5:REDACTE] hid_lookup_path: ffff00ff -> not found in lookup table
+   6.019894	[D5:REDACTE] hid_lookup_path: ffff00ef -> not found in lookup table
+   6.019897	[D1:REDACTE] Path: UPS.ffff00ff.ffff00ef, Type: Input, ReportID: 0xe3, Offset: 0, Size: 8, Value: 0
+   6.019902	[D3:REDACTE] Report[buf]: (8 bytes) => e3 00 00 00 00 00 00 00
+   6.019905	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.019907	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.019908	[D5:REDACTE] Exponent = 0
+   6.019910	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.019913	[D5:REDACTE] hid_lookup_path: ffff00ff -> not found in lookup table
+   6.019916	[D5:REDACTE] hid_lookup_path: ffff00ef -> not found in lookup table
+   6.019920	[D1:REDACTE] Path: UPS.ffff00ff.ffff00ef, Type: Feature, ReportID: 0xe3, Offset: 0, Size: 8, Value: 0
+   6.019927	[D5:REDACTE] send_to_all: SETINFO ups.mfr "Legrand  "
+   6.019935	[D5:REDACTE] send_to_all: SETINFO ups.model "Legrand UPS "
+   6.019940	[D5:REDACTE] send_to_all: SETINFO ups.serial " "
+   6.019945	[D5:REDACTE] send_to_all: SETINFO ups.vendorid "1cb0"
+   6.019949	[D5:REDACTE] send_to_all: SETINFO ups.productid "0032"
+   6.019952	[D2:REDACTE] Report descriptor retrieved (Reportlen = 825)
+   6.019955	[D2:REDACTE] Found HID device
+   6.019958	[D3:REDACTE] Using default, detected or customized USB HID numbers: usb_config_index=0 usb_hid_rep_index=0 usb_hid_desc_index=0 usb_hid_ep_in=1 usb_hid_ep_out=1
+   6.019964	[D1:REDACTE] Detected a UPS: Legrand  /Legrand UPS 
+   6.019970	[D1:REDACTE] upsdrv_initups: finished
+   6.019974	[D5:REDACTE] send_to_all: SETINFO driver.state "init.quiet"
+   6.019979	[D5:REDACTE] send_to_all: SETINFO driver.version "2.8.5.853-853+g28e3bf0bc"
+   6.019983	[D5:REDACTE] send_to_all: SETINFO driver.version.internal "0.72"
+   6.019987	[D5:REDACTE] send_to_all: SETINFO driver.name "usbhid-ups"
+   6.019991	[D5:REDACTE] send_to_all: SETINFO driver.state "init.info"
+   6.019994	[D1:REDACTE] upsdrv_initinfo...
+   6.019997	[D5:REDACTE] send_to_all: SETINFO driver.version.data "Legrand HID 0.2"
+   6.020000	[D1:REDACTE] upsdrv_initinfo: Performing an initial UPS data walk with subdriver Legrand HID 0.2...
+   6.020006	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020009	[D5:REDACTE] hid_lookup_usage: Input -> 0084001a
+   6.020013	[D5:REDACTE] hid_lookup_usage: Voltage -> 00840030
+   6.020016	[D4:REDACTE] string_to_path: depth = 3
+   6.020022	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.Voltage'
+   6.020025	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020028	[D5:REDACTE] hid_lookup_usage: PowerConverter -> 00840016
+   6.020031	[D5:REDACTE] hid_lookup_usage: Input -> 0084001a
+   6.020034	[D5:REDACTE] hid_lookup_usage: Voltage -> 00840030
+   6.020037	[D4:REDACTE] string_to_path: depth = 4
+   6.020043	[D3:REDACTE] Report[buf]: (3 bytes) => 18 43 09
+   6.020046	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020048	[D5:REDACTE] Unit = 00f0d121, UnitExp = 1
+   6.020051	[D5:REDACTE] Exponent = -6
+   6.020055	[D2:REDACTE] Path: UPS.PowerConverter.Input.Voltage, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 6.7e-05
+   6.020060	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerConverter.Input.Voltage' (Feature) as handled
+   6.020065	[D5:REDACTE] send_to_all: SETINFO input.voltage "67.0"
+   6.020068	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020071	[D5:REDACTE] hid_lookup_usage: Input -> 0084001a
+   6.020075	[D5:REDACTE] hid_lookup_usage: HighVoltageTransfer -> 00840054
+   6.020077	[D4:REDACTE] string_to_path: depth = 3
+   6.020081	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.HighVoltageTransfer'
+   6.020085	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020088	[D5:REDACTE] hid_lookup_usage: PowerConverter -> 00840016
+   6.020091	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020094	[D5:REDACTE] hid_lookup_usage: HighVoltageTransfer -> 00840054
+   6.020097	[D4:REDACTE] string_to_path: depth = 4
+   6.020102	[D3:REDACTE] Report[buf]: (3 bytes) => 09 18 01
+   6.020105	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020108	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.020110	[D5:REDACTE] Exponent = 0
+   6.020114	[D2:REDACTE] Path: UPS.PowerConverter.Output.HighVoltageTransfer, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 24
+   6.020125	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerConverter.Output.HighVoltageTransfer' (Feature) as handled
+   6.020130	[D5:REDACTE] send_to_all: SETINFO input.transfer.high "240.0"
+   6.020133	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020136	[D5:REDACTE] hid_lookup_usage: Input -> 0084001a
+   6.020140	[D5:REDACTE] hid_lookup_usage: LowVoltageTransfer -> 00840053
+   6.020142	[D4:REDACTE] string_to_path: depth = 3
+   6.020147	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.LowVoltageTransfer'
+   6.020150	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020153	[D5:REDACTE] hid_lookup_usage: PowerConverter -> 00840016
+   6.020155	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020159	[D5:REDACTE] hid_lookup_usage: LowVoltageTransfer -> 00840053
+   6.020161	[D4:REDACTE] string_to_path: depth = 4
+   6.020166	[D3:REDACTE] Report[buf]: (3 bytes) => 06 aa 00
+   6.020169	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020172	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.020174	[D5:REDACTE] Exponent = 0
+   6.020178	[D2:REDACTE] Path: UPS.PowerConverter.Output.LowVoltageTransfer, Type: Feature, ReportID: 0x06, Offset: 0, Size: 16, Value: 170
+   6.020182	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerConverter.Output.LowVoltageTransfer' (Feature) as handled
+   6.020188	[D5:REDACTE] send_to_all: SETINFO input.transfer.low "170"
+   6.020191	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020194	[D5:REDACTE] hid_lookup_usage: Input -> 0084001a
+   6.020198	[D5:REDACTE] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.020201	[D4:REDACTE] string_to_path: depth = 3
+   6.020204	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.ConfigVoltage'
+   6.020208	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020211	[D5:REDACTE] hid_lookup_usage: Flow -> 0084001e
+   6.020215	[D5:REDACTE] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.020218	[D4:REDACTE] string_to_path: depth = 3
+   6.020222	[D3:REDACTE] Report[buf]: (2 bytes) => 01 e6
+   6.020225	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020228	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.020231	[D5:REDACTE] Exponent = 0
+   6.020234	[D2:REDACTE] Path: UPS.Flow.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 230
+   6.020237	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.Flow.ConfigVoltage' (Feature) as handled
+   6.020242	[D5:REDACTE] send_to_all: SETINFO input.voltage.nominal "230"
+   6.020245	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020249	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020252	[D5:REDACTE] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.020254	[D4:REDACTE] string_to_path: depth = 3
+   6.020258	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.ConfigVoltage'
+   6.020261	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020264	[D5:REDACTE] hid_lookup_usage: BatterySystem -> 00840010
+   6.020267	[D5:REDACTE] hid_lookup_usage: Battery -> 00840012
+   6.020270	[D5:REDACTE] hid_lookup_usage: ConfigVoltage -> 00840040
+   6.020273	[D4:REDACTE] string_to_path: depth = 4
+   6.020277	[D3:REDACTE] Report[buf]: (3 bytes) => 04 0c 00
+   6.020280	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.020283	[D5:REDACTE] Unit = 00f0d121, UnitExp = 7
+   6.020285	[D5:REDACTE] Exponent = 0
+   6.020289	[D2:REDACTE] Path: UPS.BatterySystem.Battery.ConfigVoltage, Type: Feature, ReportID: 0x04, Offset: 0, Size: 16, Value: 12
+   6.020293	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.BatterySystem.Battery.ConfigVoltage' (Feature) as handled
+   6.020299	[D5:REDACTE] send_to_all: SETINFO battery.voltage.nominal "12"
+   6.020303	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020306	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020309	[D5:REDACTE] hid_lookup_usage: Voltage -> 00840030
+   6.020311	[D4:REDACTE] string_to_path: depth = 3
+   6.020316	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Voltage'
+   6.020319	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020322	[D5:REDACTE] hid_lookup_usage: BatterySystem -> 00840010
+   6.020324	[D5:REDACTE] hid_lookup_usage: Battery -> 00840012
+   6.020327	[D5:REDACTE] hid_lookup_usage: Voltage -> 00840030
+   6.020330	[D4:REDACTE] string_to_path: depth = 4
+   6.020334	[D3:REDACTE] Report[buf]: (3 bytes) => 20 88 00
+   6.020337	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.020340	[D5:REDACTE] Unit = 00f0d121, UnitExp = 1
+   6.020342	[D5:REDACTE] Exponent = -6
+   6.020346	[D2:REDACTE] Path: UPS.BatterySystem.Battery.Voltage, Type: Feature, ReportID: 0x20, Offset: 0, Size: 16, Value: 0.000136
+   6.020351	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.BatterySystem.Battery.Voltage' (Feature) as handled
+   6.020356	[D5:REDACTE] send_to_all: SETINFO battery.voltage "13.6"
+   6.020359	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020362	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020368	[D5:REDACTE] hid_lookup_usage: RemainingCapacity -> 00850066
+   6.020371	[D4:REDACTE] string_to_path: depth = 3
+   6.020375	[D3:REDACTE] Report[buf]: (2 bytes) => 34 5d
+   6.020378	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020380	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020383	[D5:REDACTE] Exponent = 0
+   6.020386	[D2:REDACTE] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x34, Offset: 0, Size: 8, Value: 93
+   6.020389	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerSummary.RemainingCapacity' (Feature) as handled
+   6.020395	[D5:REDACTE] send_to_all: SETINFO battery.charge "93"
+   6.020398	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020401	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020406	[D5:REDACTE] hid_lookup_usage: RuntimeToEmpty -> 00850068
+   6.020409	[D4:REDACTE] string_to_path: depth = 3
+   6.020413	[D3:REDACTE] Report[buf]: (3 bytes) => 35 fc 0a
+   6.020417	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.020419	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.020422	[D5:REDACTE] Exponent = 0
+   6.020425	[D2:REDACTE] Path: UPS.PowerSummary.RuntimeToEmpty, Type: Feature, ReportID: 0x35, Offset: 0, Size: 16, Value: 2812
+   6.020428	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerSummary.RuntimeToEmpty' (Feature) as handled
+   6.020434	[D5:REDACTE] send_to_all: SETINFO battery.runtime "2812"
+   6.020437	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020440	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020445	[D5:REDACTE] hid_lookup_usage: WarningCapacityLimit -> 0085008c
+   6.020448	[D4:REDACTE] string_to_path: depth = 3
+   6.020452	[D3:REDACTE] Report[buf]: (2 bytes) => 38 1e
+   6.020454	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020457	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020459	[D5:REDACTE] Exponent = 0
+   6.020463	[D2:REDACTE] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x38, Offset: 0, Size: 8, Value: 30
+   6.020467	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerSummary.WarningCapacityLimit' (Feature) as handled
+   6.020474	[D5:REDACTE] send_to_all: SETINFO battery.charge.warning "30"
+   6.020477	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020481	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020485	[D5:REDACTE] hid_lookup_usage: RemainingCapacityLimit -> 00850029
+   6.020488	[D4:REDACTE] string_to_path: depth = 3
+   6.020492	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.RemainingCapacityLimit'
+   6.020494	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020498	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020501	[D5:REDACTE] hid_lookup_usage: Voltage -> 00840030
+   6.020503	[D4:REDACTE] string_to_path: depth = 3
+   6.020507	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Voltage'
+   6.020510	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020513	[D5:REDACTE] hid_lookup_usage: PowerConverter -> 00840016
+   6.020515	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020518	[D5:REDACTE] hid_lookup_usage: Voltage -> 00840030
+   6.020521	[D4:REDACTE] string_to_path: depth = 4
+   6.020525	[D3:REDACTE] Report[buf]: (3 bytes) => 1b 68 09
+   6.020528	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020531	[D5:REDACTE] Unit = 00f0d121, UnitExp = 1
+   6.020533	[D5:REDACTE] Exponent = -6
+   6.020537	[D2:REDACTE] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x1b, Offset: 0, Size: 16, Value: 0.000104
+   6.020541	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerConverter.Output.Voltage' (Feature) as handled
+   6.020547	[D5:REDACTE] send_to_all: SETINFO output.voltage "1040.0"
+   6.020550	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020553	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020556	[D5:REDACTE] hid_lookup_usage: Frequency -> 00840032
+   6.020559	[D4:REDACTE] string_to_path: depth = 3
+   6.020562	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Frequency'
+   6.020565	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020568	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020571	[D5:REDACTE] hid_lookup_usage: PercentLoad -> 00840035
+   6.020573	[D4:REDACTE] string_to_path: depth = 3
+   6.020577	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.PercentLoad'
+   6.020580	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020583	[D5:REDACTE] hid_lookup_usage: OutletSystem -> 00840018
+   6.020586	[D5:REDACTE] hid_lookup_usage: Outlet -> 00840020
+   6.020589	[D5:REDACTE] hid_lookup_usage: PercentLoad -> 00840035
+   6.020592	[D4:REDACTE] string_to_path: depth = 4
+   6.020597	[D3:REDACTE] Report[buf]: (2 bytes) => 1e 00
+   6.020600	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.020602	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020605	[D5:REDACTE] Exponent = 0
+   6.020608	[D2:REDACTE] Path: UPS.OutletSystem.Outlet.PercentLoad, Type: Feature, ReportID: 0x1e, Offset: 0, Size: 8, Value: 0
+   6.020610	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.OutletSystem.Outlet.PercentLoad' (Feature) as handled
+   6.020615	[D5:REDACTE] send_to_all: SETINFO ups.load "0"
+   6.020618	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020621	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020625	[D5:REDACTE] hid_lookup_usage: ConfigActivePower -> 00840044
+   6.020627	[D4:REDACTE] string_to_path: depth = 3
+   6.020631	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ConfigActivePower'
+   6.020634	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020636	[D5:REDACTE] hid_lookup_usage: Flow -> 0084001e
+   6.020640	[D5:REDACTE] hid_lookup_usage: ConfigApparentPower -> 00840043
+   6.020642	[D4:REDACTE] string_to_path: depth = 3
+   6.020646	[D3:REDACTE] Report[buf]: (3 bytes) => 03 20 03
+   6.020649	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.020652	[D5:REDACTE] Unit = 0000d121, UnitExp = 7
+   6.020655	[D5:REDACTE] Exponent = 0
+   6.020658	[D2:REDACTE] Path: UPS.Flow.ConfigApparentPower, Type: Feature, ReportID: 0x03, Offset: 0, Size: 16, Value: 800
+   6.020661	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.Flow.ConfigApparentPower' (Feature) as handled
+   6.020667	[D5:REDACTE] send_to_all: SETINFO ups.realpower.nominal "800"
+   6.020670	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020674	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020676	[D5:REDACTE] hid_lookup_usage: PresentStatus -> 00840002
+   6.020681	[D5:REDACTE] hid_lookup_usage: ACPresent -> 008500d0
+   6.020684	[D4:REDACTE] string_to_path: depth = 4
+   6.020688	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.020691	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.020694	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020697	[D5:REDACTE] Exponent = 0
+   6.020701	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   6.020705	[D5:REDACTE] hu_find_infoval: found online (value: 1)
+   6.020707	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerSummary.PresentStatus.ACPresent' (Feature) as handled
+   6.020711	[D5:REDACTE] process_boolean_info: online
+   6.020713	[D5:REDACTE] process_boolean_info: !offline
+   6.020716	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020720	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020723	[D5:REDACTE] hid_lookup_usage: PresentStatus -> 00840002
+   6.020727	[D5:REDACTE] hid_lookup_usage: BelowRemainingCapacityLimit -> 00850042
+   6.020730	[D4:REDACTE] string_to_path: depth = 4
+   6.020734	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.020737	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.020739	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020742	[D5:REDACTE] Exponent = 0
+   6.020745	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   6.020749	[D5:REDACTE] hu_find_infoval: found !lowbatt (value: 0)
+   6.020751	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' (Feature) as handled
+   6.020755	[D5:REDACTE] process_boolean_info: !lowbatt
+   6.020758	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020761	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020764	[D5:REDACTE] hid_lookup_usage: PresentStatus -> 00840002
+   6.020769	[D5:REDACTE] hid_lookup_usage: Charging -> 00850044
+   6.020771	[D4:REDACTE] string_to_path: depth = 4
+   6.020775	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.020778	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.020780	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020783	[D5:REDACTE] Exponent = 0
+   6.020785	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   6.020788	[D5:REDACTE] hu_find_infoval: found chrg (value: 1)
+   6.020790	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Charging' (Feature) as handled
+   6.020792	[D5:REDACTE] process_boolean_info: chrg
+   6.020795	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020797	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.020799	[D5:REDACTE] hid_lookup_usage: PresentStatus -> 00840002
+   6.020802	[D5:REDACTE] hid_lookup_usage: Discharging -> 00850045
+   6.020804	[D4:REDACTE] string_to_path: depth = 4
+   6.020807	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.020809	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.020811	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020813	[D5:REDACTE] Exponent = 0
+   6.020815	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   6.020818	[D5:REDACTE] hu_find_infoval: found !dischrg (value: 0)
+   6.020820	[D5:REDACTE] ups_infoval_set: setting report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Discharging' (Feature) as handled
+   6.020822	[D5:REDACTE] process_boolean_info: !dischrg
+   6.020824	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020827	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020829	[D5:REDACTE] hid_lookup_usage: Overload -> 00840065
+   6.020831	[D4:REDACTE] string_to_path: depth = 3
+   6.020834	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Overload'
+   6.020836	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020838	[D5:REDACTE] hid_lookup_usage: OutletSystem -> 00840018
+   6.020841	[D5:REDACTE] hid_lookup_usage: Outlet -> 00840020
+   6.020843	[D5:REDACTE] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.020845	[D4:REDACTE] string_to_path: depth = 4
+   6.020849	[D5:REDACTE] send_to_all: SETINFO ups.delay.shutdown "20"
+   6.020852	[D5:REDACTE] send_to_all: SETFLAGS ups.delay.shutdown RW STRING
+   6.020854	[D5:REDACTE] send_to_all: SETAUX ups.delay.shutdown 10
+   6.020856	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020858	[D5:REDACTE] hid_lookup_usage: OutletSystem -> 00840018
+   6.020860	[D5:REDACTE] hid_lookup_usage: Outlet -> 00840020
+   6.020863	[D5:REDACTE] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.020865	[D4:REDACTE] string_to_path: depth = 4
+   6.020868	[D5:REDACTE] send_to_all: SETINFO ups.delay.start "30"
+   6.020871	[D5:REDACTE] send_to_all: SETFLAGS ups.delay.start RW STRING
+   6.020873	[D5:REDACTE] send_to_all: SETAUX ups.delay.start 10
+   6.020875	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020878	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020880	[D5:REDACTE] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.020882	[D4:REDACTE] string_to_path: depth = 3
+   6.020885	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeShutdown'
+   6.020887	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020889	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020892	[D5:REDACTE] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.020894	[D4:REDACTE] string_to_path: depth = 3
+   6.020896	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeStartup'
+   6.020898	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020901	[D5:REDACTE] hid_lookup_usage: OutletSystem -> 00840018
+   6.020903	[D5:REDACTE] hid_lookup_usage: Outlet -> 00840020
+   6.020905	[D5:REDACTE] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.020907	[D4:REDACTE] string_to_path: depth = 4
+   6.020911	[D3:REDACTE] Report[buf]: (3 bytes) => 15 ff ff
+   6.020913	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.020915	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.020917	[D5:REDACTE] Exponent = 0
+   6.020919	[D2:REDACTE] Path: UPS.OutletSystem.Outlet.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: 65535
+   6.020922	[D3:REDACTE] Adding command 'load.off.delay' using Path 'UPS.OutletSystem.Outlet.DelayBeforeShutdown'
+   6.020925	[D5:REDACTE] send_to_all: ADDCMD load.off.delay
+   6.020927	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020929	[D5:REDACTE] hid_lookup_usage: OutletSystem -> 00840018
+   6.020931	[D5:REDACTE] hid_lookup_usage: Outlet -> 00840020
+   6.020934	[D5:REDACTE] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.020936	[D4:REDACTE] string_to_path: depth = 4
+   6.020939	[D3:REDACTE] Report[buf]: (3 bytes) => 61 ff ff
+   6.020941	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+   6.020943	[D5:REDACTE] Unit = 00001001, UnitExp = 0
+   6.020945	[D5:REDACTE] Exponent = 0
+   6.020947	[D2:REDACTE] Path: UPS.OutletSystem.Outlet.DelayBeforeStartup, Type: Feature, ReportID: 0x61, Offset: 0, Size: 16, Value: 65535
+   6.020950	[D3:REDACTE] Adding command 'load.on.delay' using Path 'UPS.OutletSystem.Outlet.DelayBeforeStartup'
+   6.020952	[D5:REDACTE] send_to_all: ADDCMD load.on.delay
+   6.020955	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020957	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020959	[D5:REDACTE] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+   6.020961	[D4:REDACTE] string_to_path: depth = 3
+   6.020964	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeShutdown'
+   6.020966	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020968	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.020971	[D5:REDACTE] hid_lookup_usage: DelayBeforeStartup -> 00840056
+   6.020973	[D4:REDACTE] string_to_path: depth = 3
+   6.020976	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeStartup'
+   6.020978	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.020980	[D5:REDACTE] hid_lookup_usage: BatterySystem -> 00840010
+   6.020982	[D5:REDACTE] hid_lookup_usage: Battery -> 00840012
+   6.020985	[D5:REDACTE] hid_lookup_usage: Test -> 00840058
+   6.020987	[D4:REDACTE] string_to_path: depth = 4
+   6.020990	[D3:REDACTE] Report[buf]: (2 bytes) => 10 00
+   6.020992	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   6.020994	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.020996	[D5:REDACTE] Exponent = 0
+   6.020999	[D2:REDACTE] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 0
+   6.021000	[D3:REDACTE] Adding command 'test.battery.start.quick' using Path 'UPS.BatterySystem.Battery.Test'
+   6.021003	[D5:REDACTE] send_to_all: ADDCMD test.battery.start.quick
+   6.021005	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.021007	[D5:REDACTE] hid_lookup_usage: BatterySystem -> 00840010
+   6.021009	[D5:REDACTE] hid_lookup_usage: Battery -> 00840012
+   6.021012	[D5:REDACTE] hid_lookup_usage: Test -> 00840058
+   6.021014	[D4:REDACTE] string_to_path: depth = 4
+   6.021017	[D3:REDACTE] Report[buf]: (2 bytes) => 10 00
+   6.021019	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   6.021021	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.021023	[D5:REDACTE] Exponent = 0
+   6.021025	[D2:REDACTE] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 0
+   6.021027	[D3:REDACTE] Adding command 'test.battery.start.deep' using Path 'UPS.BatterySystem.Battery.Test'
+   6.021029	[D5:REDACTE] send_to_all: ADDCMD test.battery.start.deep
+   6.021031	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.021033	[D5:REDACTE] hid_lookup_usage: BatterySystem -> 00840010
+   6.021035	[D5:REDACTE] hid_lookup_usage: Battery -> 00840012
+   6.021038	[D5:REDACTE] hid_lookup_usage: Test -> 00840058
+   6.021042	[D4:REDACTE] string_to_path: depth = 4
+   6.021046	[D3:REDACTE] Report[buf]: (2 bytes) => 10 00
+   6.021048	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+   6.021050	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.021052	[D5:REDACTE] Exponent = 0
+   6.021054	[D2:REDACTE] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 0
+   6.021056	[D3:REDACTE] Adding command 'test.battery.stop' using Path 'UPS.BatterySystem.Battery.Test'
+   6.021058	[D5:REDACTE] send_to_all: ADDCMD test.battery.stop
+   6.021060	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.021062	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.021065	[D5:REDACTE] hid_lookup_usage: Test -> 00840058
+   6.021067	[D4:REDACTE] string_to_path: depth = 3
+   6.021070	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Test'
+   6.021072	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.021074	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.021077	[D5:REDACTE] hid_lookup_usage: Test -> 00840058
+   6.021079	[D4:REDACTE] string_to_path: depth = 3
+   6.021082	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Test'
+   6.021084	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.021086	[D5:REDACTE] hid_lookup_usage: Output -> 0084001c
+   6.021089	[D5:REDACTE] hid_lookup_usage: Test -> 00840058
+   6.021092	[D4:REDACTE] string_to_path: depth = 3
+   6.021094	[D4:REDACTE] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Test'
+   6.021097	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.021099	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.021102	[D5:REDACTE] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.021104	[D4:REDACTE] string_to_path: depth = 3
+   6.021107	[D3:REDACTE] Report[buf]: (2 bytes) => 11 02
+   6.021109	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   6.021111	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.021113	[D5:REDACTE] Exponent = 0
+   6.021128	[D2:REDACTE] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 2
+   6.021132	[D3:REDACTE] Adding command 'beeper.enable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   6.021136	[D5:REDACTE] send_to_all: ADDCMD beeper.enable
+   6.021139	[D5:REDACTE] hid_lookup_usage: UPS -> 00840004
+   6.021141	[D5:REDACTE] hid_lookup_usage: PowerSummary -> 00840024
+   6.021145	[D5:REDACTE] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+   6.021148	[D4:REDACTE] string_to_path: depth = 3
+   6.021152	[D3:REDACTE] Report[buf]: (2 bytes) => 11 02
+   6.021154	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+   6.021156	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.021158	[D5:REDACTE] Exponent = 0
+   6.021161	[D2:REDACTE] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 2
+   6.021164	[D3:REDACTE] Adding command 'beeper.disable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   6.021166	[D5:REDACTE] send_to_all: ADDCMD beeper.disable
+   6.021168	[D1:REDACTE] analyze_mapping_usage: checking if the subdriver code (mappings) consults all data points from the device report
+   6.021171	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021174	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021176	[D5:REDACTE] hid_lookup_path: 008400fe -> iProduct
+   6.021179	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.iProduct (Feature)' (25 bytes) to buffer of 0/1024 bytes
+   6.021182	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021184	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021187	[D5:REDACTE] hid_lookup_path: 008400fd -> iManufacturer
+   6.021190	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.iManufacturer (Feature)' (30 bytes) to buffer of 35/1024 bytes
+   6.021193	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021195	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021197	[D5:REDACTE] hid_lookup_path: 0084001a -> Input
+   6.021200	[D5:REDACTE] hid_lookup_path: 00840040 -> ConfigVoltage
+   6.021203	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.Input.ConfigVoltage (Feature)' (36 bytes) to buffer of 77/1024 bytes
+   6.021206	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021208	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021210	[D5:REDACTE] hid_lookup_path: 0084001a -> Input
+   6.021213	[D5:REDACTE] hid_lookup_path: 00840030 -> Voltage
+   6.021215	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.Input.Voltage (Feature)' (30 bytes) to buffer of 125/1024 bytes
+   6.021219	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021222	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021225	[D5:REDACTE] hid_lookup_path: 0084005a -> AudibleAlarmControl
+   6.021230	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.AudibleAlarmControl (Feature)' (36 bytes) to buffer of 167/1024 bytes
+   6.021235	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021237	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021240	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021243	[D5:REDACTE] hid_lookup_path: 00840062 -> InternalFailure
+   6.021246	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.InternalFailure (Feature)' (46 bytes) to buffer of 215/1024 bytes
+   6.021250	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021253	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021256	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021258	[D5:REDACTE] hid_lookup_path: 00840062 -> InternalFailure
+   6.021262	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.InternalFailure (Input)' (46 bytes) to buffer of 273/1024 bytes
+   6.021266	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021268	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021273	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021278	[D5:REDACTE] hid_lookup_path: 00840069 -> ShutdownImminent
+   6.021282	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.ShutdownImminent (Feature)' (47 bytes) to buffer of 329/1024 bytes
+   6.021286	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021288	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021291	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021294	[D5:REDACTE] hid_lookup_path: 00840069 -> ShutdownImminent
+   6.021297	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.ShutdownImminent (Input)' (47 bytes) to buffer of 388/1024 bytes
+   6.021302	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021305	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021307	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021313	[D5:REDACTE] hid_lookup_path: 008500d0 -> ACPresent
+   6.021316	[D5:REDACTE] analyze_mapping_usage: Path 'UPS.PowerSummary.PresentStatus.ACPresent' is half-used: Type 'Input' was not touched via mapping, but 'Feature' was used
+   6.021321	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.ACPresent (Input)' (40 bytes) to buffer of 0/1024 bytes
+   6.021325	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021327	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021329	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021331	[D5:REDACTE] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+   6.021334	[D5:REDACTE] analyze_mapping_usage: Path 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' is half-used: Type 'Input' was not touched via mapping, but 'Feature' was used
+   6.021338	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit (Input)' (58 bytes) to buffer of 48/1024 bytes
+   6.021340	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021342	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021344	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021346	[D5:REDACTE] hid_lookup_path: 00850046 -> FullyCharged
+   6.021352	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.FullyCharged (Input)' (43 bytes) to buffer of 445/1024 bytes
+   6.021355	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021358	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021360	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021363	[D5:REDACTE] hid_lookup_path: 00850044 -> Charging
+   6.021366	[D5:REDACTE] analyze_mapping_usage: Path 'UPS.PowerSummary.PresentStatus.Charging' is half-used: Type 'Input' was not touched via mapping, but 'Feature' was used
+   6.021370	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.Charging (Input)' (39 bytes) to buffer of 116/1024 bytes
+   6.021372	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021374	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021375	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021376	[D5:REDACTE] hid_lookup_path: 00850045 -> Discharging
+   6.021377	[D5:REDACTE] analyze_mapping_usage: Path 'UPS.PowerSummary.PresentStatus.Discharging' is half-used: Type 'Input' was not touched via mapping, but 'Feature' was used
+   6.021379	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.Discharging (Input)' (42 bytes) to buffer of 165/1024 bytes
+   6.021381	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021382	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021383	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021385	[D5:REDACTE] hid_lookup_path: 00850047 -> FullyDischarged
+   6.021386	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.FullyDischarged (Input)' (46 bytes) to buffer of 498/1024 bytes
+   6.021388	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021389	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021392	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021394	[D5:REDACTE] hid_lookup_path: 0085004b -> NeedReplacement
+   6.021398	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.NeedReplacement (Input)' (46 bytes) to buffer of 554/1024 bytes
+   6.021402	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021404	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021406	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021409	[D5:REDACTE] hid_lookup_path: 00850046 -> FullyCharged
+   6.021411	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.FullyCharged (Feature)' (43 bytes) to buffer of 610/1024 bytes
+   6.021414	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021416	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021418	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021421	[D5:REDACTE] hid_lookup_path: 00850047 -> FullyDischarged
+   6.021424	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.FullyDischarged (Feature)' (46 bytes) to buffer of 665/1024 bytes
+   6.021428	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021431	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021433	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021436	[D5:REDACTE] hid_lookup_path: 0085004b -> NeedReplacement
+   6.021438	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.PresentStatus.NeedReplacement (Feature)' (46 bytes) to buffer of 723/1024 bytes
+   6.021442	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021445	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021448	[D5:REDACTE] hid_lookup_path: 00850089 -> iDeviceChemistry
+   6.021452	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.iDeviceChemistry (Feature)' (33 bytes) to buffer of 781/1024 bytes
+   6.021457	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021461	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021464	[D5:REDACTE] hid_lookup_path: 0085008f -> iOEMInformation
+   6.021468	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.iOEMInformation (Feature)' (32 bytes) to buffer of 826/1024 bytes
+   6.021472	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021475	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021478	[D5:REDACTE] hid_lookup_path: 0085002c -> CapacityMode
+   6.021482	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.CapacityMode (Feature)' (29 bytes) to buffer of 870/1024 bytes
+   6.021485	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021488	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021491	[D5:REDACTE] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.021494	[D5:REDACTE] analyze_mapping_usage: Path 'UPS.PowerSummary.RemainingCapacity' is half-used: Type 'Input' was not touched via mapping, but 'Feature' was used
+   6.021498	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.RemainingCapacity (Input)' (34 bytes) to buffer of 217/1024 bytes
+   6.021502	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021504	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021507	[D5:REDACTE] hid_lookup_path: 00850067 -> FullChargeCapacity
+   6.021511	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.FullChargeCapacity (Feature)' (35 bytes) to buffer of 911/1024 bytes
+   6.021514	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021517	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021520	[D5:REDACTE] hid_lookup_path: 00850083 -> DesignCapacity
+   6.021523	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.DesignCapacity (Feature)' (31 bytes) to buffer of 958/1024 bytes
+   6.021527	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021530	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021533	[D5:REDACTE] hid_lookup_path: 0085008b -> Rechargeable
+   6.021536	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.Rechargeable (Feature)' (29 bytes) to buffer of 1001/1024 bytes
+   6.021540	[D1:REDACTE] analyze_mapping_usage: buffer overflowed, trying to re-allocate as 2048
+   6.021543	[D5:REDACTE] analyze_mapping_usage: buffer overflowed, but reallocated successfully - retrying
+   6.021546	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.Rechargeable (Feature)' (29 bytes) to buffer of 1001/2048 bytes
+   6.021550	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021553	[D5:REDACTE] hid_lookup_path: 00840024 -> PowerSummary
+   6.021555	[D5:REDACTE] hid_lookup_path: 00850068 -> RunTimeToEmpty
+   6.021558	[D5:REDACTE] analyze_mapping_usage: Path 'UPS.PowerSummary.RunTimeToEmpty' is half-used: Type 'Input' was not touched via mapping, but 'Feature' was used
+   6.021562	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerSummary.RunTimeToEmpty (Input)' (31 bytes) to buffer of 261/1024 bytes
+   6.021566	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021569	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021571	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021574	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021577	[D5:REDACTE] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+   6.021581	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.PresentStatus.BelowRemainingCapacityLimit (Feature)' (67 bytes) to buffer of 1042/2048 bytes
+   6.021584	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021587	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021590	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021592	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021595	[D5:REDACTE] hid_lookup_path: 00850046 -> FullyCharged
+   6.021598	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.PresentStatus.FullyCharged (Feature)' (52 bytes) to buffer of 1121/2048 bytes
+   6.021602	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021605	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021607	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021610	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021612	[D5:REDACTE] hid_lookup_path: 00850044 -> Charging
+   6.021616	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.PresentStatus.Charging (Feature)' (48 bytes) to buffer of 1185/2048 bytes
+   6.021620	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021622	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021625	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021627	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021630	[D5:REDACTE] hid_lookup_path: 00850045 -> Discharging
+   6.021634	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.PresentStatus.Discharging (Feature)' (51 bytes) to buffer of 1245/2048 bytes
+   6.021637	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021640	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021643	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021645	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021648	[D5:REDACTE] hid_lookup_path: 00850047 -> FullyDischarged
+   6.021651	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.PresentStatus.FullyDischarged (Feature)' (55 bytes) to buffer of 1308/2048 bytes
+   6.021655	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021658	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021660	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021663	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021665	[D5:REDACTE] hid_lookup_path: 0085004b -> NeedReplacement
+   6.021669	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.PresentStatus.NeedReplacement (Feature)' (55 bytes) to buffer of 1375/2048 bytes
+   6.021673	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021675	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021678	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021681	[D5:REDACTE] hid_lookup_path: 00850066 -> RemainingCapacity
+   6.021684	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.RemainingCapacity (Feature)' (43 bytes) to buffer of 1442/2048 bytes
+   6.021688	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021691	[D5:REDACTE] hid_lookup_path: 00840010 -> BatterySystem
+   6.021693	[D5:REDACTE] hid_lookup_path: 00840012 -> Battery
+   6.021696	[D5:REDACTE] hid_lookup_path: 00840058 -> Test
+   6.021700	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.BatterySystem.Battery.Test (Feature)' (30 bytes) to buffer of 1497/2048 bytes
+   6.021703	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021706	[D5:REDACTE] hid_lookup_path: 0084001e -> Flow
+   6.021709	[D5:REDACTE] hid_lookup_path: 00840042 -> ConfigFrequency
+   6.021712	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.Flow.ConfigFrequency (Feature)' (24 bytes) to buffer of 1539/2048 bytes
+   6.021716	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021719	[D5:REDACTE] hid_lookup_path: 0084001e -> Flow
+   6.021722	[D5:REDACTE] hid_lookup_path: ffff0093 -> not found in lookup table
+   6.021725	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.Flow.ffff0093 (Feature)' (17 bytes) to buffer of 1575/2048 bytes
+   6.021728	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021731	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021733	[D5:REDACTE] hid_lookup_path: 0084001a -> Input
+   6.021736	[D5:REDACTE] hid_lookup_path: 00840032 -> Frequency
+   6.021739	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.Input.Frequency (Feature)' (34 bytes) to buffer of 1604/2048 bytes
+   6.021743	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021746	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021749	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.021751	[D5:REDACTE] hid_lookup_path: 00840032 -> Frequency
+   6.021755	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.Output.Frequency (Feature)' (35 bytes) to buffer of 1650/2048 bytes
+   6.021758	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021761	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021764	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.021767	[D5:REDACTE] hid_lookup_path: 00840031 -> Current
+   6.021772	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.Output.Current (Feature)' (33 bytes) to buffer of 1697/2048 bytes
+   6.021776	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021778	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021781	[D5:REDACTE] hid_lookup_path: 0084001c -> Output
+   6.021784	[D5:REDACTE] hid_lookup_path: 00840034 -> ActivePower
+   6.021787	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.Output.ActivePower (Feature)' (37 bytes) to buffer of 1742/2048 bytes
+   6.021791	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021794	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021797	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021800	[D5:REDACTE] hid_lookup_path: 00840063 -> VoltageOutOfRange
+   6.021803	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.VoltageOutOfRange (Feature)' (50 bytes) to buffer of 1791/2048 bytes
+   6.021807	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021811	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021814	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021816	[D5:REDACTE] hid_lookup_path: 0084006f -> Buck
+   6.021820	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.Buck (Feature)' (37 bytes) to buffer of 1853/2048 bytes
+   6.021824	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021826	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021827	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021829	[D5:REDACTE] hid_lookup_path: 0084006e -> Boost
+   6.021832	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.Boost (Feature)' (38 bytes) to buffer of 1902/2048 bytes
+   6.021834	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021836	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021837	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021839	[D5:REDACTE] hid_lookup_path: 00840065 -> Overload
+   6.021842	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.Overload (Feature)' (41 bytes) to buffer of 1952/2048 bytes
+   6.021845	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021848	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021851	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021853	[D5:REDACTE] hid_lookup_path: 0084006d -> Used
+   6.021855	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.Used (Feature)' (37 bytes) to buffer of 2005/2048 bytes
+   6.021858	[D1:REDACTE] analyze_mapping_usage: buffer overflowed, trying to re-allocate as 3072
+   6.021861	[D5:REDACTE] analyze_mapping_usage: buffer overflowed, but reallocated successfully - retrying
+   6.021863	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.Used (Feature)' (37 bytes) to buffer of 2005/3072 bytes
+   6.021865	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021867	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021869	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021871	[D5:REDACTE] hid_lookup_path: 00840067 -> OverTemperature
+   6.021873	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.OverTemperature (Feature)' (48 bytes) to buffer of 2054/3072 bytes
+   6.021876	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021877	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021879	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021880	[D5:REDACTE] hid_lookup_path: 00840062 -> InternalFailure
+   6.021883	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.InternalFailure (Feature)' (48 bytes) to buffer of 2114/3072 bytes
+   6.021885	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021887	[D5:REDACTE] hid_lookup_path: 00840016 -> PowerConverter
+   6.021888	[D5:REDACTE] hid_lookup_path: 00840002 -> PresentStatus
+   6.021890	[D5:REDACTE] hid_lookup_path: 00840072 -> AwaitingPower
+   6.021892	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.PowerConverter.PresentStatus.AwaitingPower (Feature)' (46 bytes) to buffer of 2174/3072 bytes
+   6.021896	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021898	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.021900	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.021902	[D5:REDACTE] hid_lookup_path: 00840057 -> DelayBeforeShutdown
+   6.021906	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.OutletSystem.Outlet.DelayBeforeShutdown (Feature)' (43 bytes) to buffer of 2232/3072 bytes
+   6.021909	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021911	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.021913	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.021916	[D5:REDACTE] hid_lookup_path: ffff0056 -> not found in lookup table
+   6.021920	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.OutletSystem.Outlet.ffff0056 (Feature)' (32 bytes) to buffer of 2287/3072 bytes
+   6.021923	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021926	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.021930	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.021934	[D5:REDACTE] hid_lookup_path: 00840055 -> DelayBeforeReboot
+   6.021937	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.OutletSystem.Outlet.DelayBeforeReboot (Feature)' (41 bytes) to buffer of 2331/3072 bytes
+   6.021941	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021943	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.021945	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.021948	[D5:REDACTE] hid_lookup_path: 00840056 -> DelayBeforeStartup
+   6.021952	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.OutletSystem.Outlet.DelayBeforeStartup (Feature)' (42 bytes) to buffer of 2384/3072 bytes
+   6.021956	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021958	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.021961	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.021964	[D5:REDACTE] hid_lookup_path: ffff0081 -> not found in lookup table
+   6.021967	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.OutletSystem.Outlet.ffff0081 (Feature)' (32 bytes) to buffer of 2438/3072 bytes
+   6.021971	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021974	[D5:REDACTE] hid_lookup_path: 00840018 -> OutletSystem
+   6.021976	[D5:REDACTE] hid_lookup_path: 00840020 -> Outlet
+   6.021979	[D5:REDACTE] hid_lookup_path: ffff0091 -> not found in lookup table
+   6.021982	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.OutletSystem.Outlet.ffff0091 (Feature)' (32 bytes) to buffer of 2482/3072 bytes
+   6.021986	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.021989	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.021992	[D5:REDACTE] hid_lookup_path: ffff0075 -> not found in lookup table
+   6.021995	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff0075 (Feature)' (21 bytes) to buffer of 2526/3072 bytes
+   6.021999	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022002	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.022004	[D5:REDACTE] hid_lookup_path: ffff0076 -> not found in lookup table
+   6.022008	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff0076 (Feature)' (21 bytes) to buffer of 2559/3072 bytes
+   6.022011	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022014	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.022017	[D5:REDACTE] hid_lookup_path: ffff007c -> not found in lookup table
+   6.022020	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff007c (Feature)' (21 bytes) to buffer of 2592/3072 bytes
+   6.022024	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022027	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.022030	[D5:REDACTE] hid_lookup_path: ffff009c -> not found in lookup table
+   6.022033	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff009c (Feature)' (21 bytes) to buffer of 2625/3072 bytes
+   6.022036	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022039	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.022042	[D5:REDACTE] hid_lookup_path: ffff00a0 -> not found in lookup table
+   6.022045	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff00a0 (Feature)' (21 bytes) to buffer of 2658/3072 bytes
+   6.022049	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022052	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.022054	[D5:REDACTE] hid_lookup_path: ffff00a1 -> not found in lookup table
+   6.022058	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff00a1 (Feature)' (21 bytes) to buffer of 2691/3072 bytes
+   6.022061	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022064	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.022067	[D5:REDACTE] hid_lookup_path: ffff00a2 -> not found in lookup table
+   6.022070	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff00a2 (Feature)' (21 bytes) to buffer of 2724/3072 bytes
+   6.022074	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022077	[D5:REDACTE] hid_lookup_path: ffff00fe -> not found in lookup table
+   6.022079	[D5:REDACTE] hid_lookup_path: ffff007d -> not found in lookup table
+   6.022083	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00fe.ffff007d (Feature)' (21 bytes) to buffer of 2757/3072 bytes
+   6.022086	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022089	[D5:REDACTE] hid_lookup_path: ffff00ff -> not found in lookup table
+   6.022092	[D5:REDACTE] hid_lookup_path: ffff00ef -> not found in lookup table
+   6.022095	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00ff.ffff00ef (Input)' (21 bytes) to buffer of 2790/3072 bytes
+   6.022098	[D5:REDACTE] hid_lookup_path: 00840004 -> UPS
+   6.022101	[D5:REDACTE] hid_lookup_path: ffff00ff -> not found in lookup table
+   6.022103	[D5:REDACTE] hid_lookup_path: ffff00ef -> not found in lookup table
+   6.022107	[D5:REDACTE] analyze_mapping_usage: adding 'UPS.ffff00ff.ffff00ef (Feature)' (21 bytes) to buffer of 2821/3072 bytes
+   6.022114	[D1:REDACTE] analyze_mapping_usage: 81 items are present in the report descriptor from HID UPS, but 59 of them were completely not used by name via the mapping defined in the selected NUT subdriver Legrand HID 0.2: UPS.PowerSummary.iProduct (Feature), UPS.PowerSummary.iManufacturer (Feature), UPS.PowerSummary.Input.ConfigVoltage (Feature), UPS.PowerSummary.Input.Voltage (Feature), UPS.PowerSummary.AudibleAlarmControl (Feature), UPS.PowerSummary.PresentStatus.InternalFailure (Feature), UPS.PowerSummary.PresentStatus.InternalFailure (Input), UPS.PowerSummary.PresentStatus.ShutdownImminent (Feature), UPS.PowerSummary.PresentStatus.ShutdownImminent (Input), UPS.PowerSummary.PresentStatus.FullyCharged (Input), UPS.PowerSummary.PresentStatus.FullyDischarged (Input), UPS.PowerSummary.PresentStatus.NeedReplacement (Input), UPS.PowerSummary.PresentStatus.FullyCharged (Feature), UPS.PowerSummary.PresentStatus.FullyDischarged (Feature), UPS.PowerSummary.PresentStatus.NeedReplacement (Feature), UPS.PowerSummary.iDeviceChemistry (Feature), UPS.PowerSummary.iOEMInformation (Feature), UPS.PowerSummary.CapacityMode (Feature), UPS.PowerSummary.FullChargeCapacity (Feature), UPS.PowerSummary.DesignCapacity (Feature), UPS.PowerSummary.Rechargeable (Feature), UPS.BatterySystem.Battery.PresentStatus.BelowRemainingCapacityLimit (Feature), UPS.BatterySystem.Battery.PresentStatus.FullyCharged (Feature), UPS.BatterySystem.Battery.PresentStatus.Charging (Feature), UPS.BatterySystem.Battery.PresentStatus.Discharging (Feature), UPS.BatterySystem.Battery.PresentStatus.FullyDischarged (Feature), UPS.BatterySystem.Battery.PresentStatus.NeedReplacement (Feature), UPS.BatterySystem.Battery.RemainingCapacity (Feature), UPS.BatterySystem.Battery.Test (Feature), UPS.Flow.ConfigFrequency (Feature), UPS.Flow.ffff0093 (Feature), UPS.PowerConverter.Input.Frequency (Feature), UPS.PowerConverter.Output.Frequency (Feature), UPS.PowerConverter.Output.Current (Feature), UPS.PowerConverter.Output.ActivePower (Feature), UPS.PowerConverter.PresentStatus.VoltageOutOfRange (Feature), UPS.PowerConverter.PresentStatus.Buck (Feature), UPS.PowerConverter.PresentStatus.Boost (Feature), UPS.PowerConverter.PresentStatus.Overload (Feature), UPS.PowerConverter.PresentStatus.Used (Feature), UPS.PowerConverter.PresentStatus.OverTemperature (Feature), UPS.PowerConverter.PresentStatus.InternalFailure (Feature), UPS.PowerConverter.PresentStatus.AwaitingPower (Feature), UPS.OutletSystem.Outlet.DelayBeforeShutdown (Feature), UPS.OutletSystem.Outlet.ffff0056 (Feature), UPS.OutletSystem.Outlet.DelayBeforeReboot (Feature), UPS.OutletSystem.Outlet.DelayBeforeStartup (Feature), UPS.OutletSystem.Outlet.ffff0081 (Feature), UPS.OutletSystem.Outlet.ffff0091 (Feature), UPS.ffff00fe.ffff0075 (Feature), UPS.ffff00fe.ffff0076 (Feature), UPS.ffff00fe.ffff007c (Feature), UPS.ffff00fe.ffff009c (Feature), UPS.ffff00fe.ffff00a0 (Feature), UPS.ffff00fe.ffff00a1 (Feature), UPS.ffff00fe.ffff00a2 (Feature), UPS.ffff00fe.ffff007d (Feature), UPS.ffff00ff.ffff00ef (Input), UPS.ffff00ff.ffff00ef (Feature)
+   6.022148	[D1:REDACTE] analyze_mapping_usage: 81 items are present in the report descriptor from HID UPS, but 6 of them have several Types named by same Path value, where at least one of the names was used and other(s) were not used by the mapping defined in the selected NUT subdriver Legrand HID 0.2: UPS.PowerSummary.PresentStatus.ACPresent (Input), UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit (Input), UPS.PowerSummary.PresentStatus.Charging (Input), UPS.PowerSummary.PresentStatus.Discharging (Input), UPS.PowerSummary.RemainingCapacity (Input), UPS.PowerSummary.RunTimeToEmpty (Input)
+   6.022156	[D5:REDACTE] analyze_mapping_usage: 44 mapping entries are defined, and 16 were actually used from USB HID report, in the selected NUT subdriver Legrand HID 0.2
+   6.022159	[D1:REDACTE] upsdrv_initinfo: Optionally adjust some threshold values, if applicable and requested to...
+   6.022164	[D1:REDACTE] upsdrv_initinfo: Optionally enable instant commands related to shutdown, if applicable...
+   6.022169	[D5:REDACTE] send_to_all: ADDCMD load.off
+   6.022173	[D5:REDACTE] send_to_all: ADDCMD load.on
+   6.022178	[D5:REDACTE] send_to_all: ADDCMD shutdown.return
+   6.022181	[D5:REDACTE] send_to_all: ADDCMD shutdown.stayoff
+   6.022187	[D5:REDACTE] send_to_all: SETINFO driver.parameter.pollfreq "30"
+   6.022191	[D5:REDACTE] send_to_all: SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+   6.022195	[D5:REDACTE] send_to_all: ADDCMD shutdown.default
+   6.022199	[D5:REDACTE] send_to_all: SETINFO driver.state "init.updateinfo"
+   6.022202	[D1:REDACTE] upsdrv_updateinfo...
+   6.022204	[D1:REDACTE] Not using interrupt pipe...
+   6.022206	[D1:REDACTE] Quick update...
+   6.022211	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022214	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022217	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022219	[D5:REDACTE] Exponent = 0
+   6.022223	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   6.022226	[D5:REDACTE] hu_find_infoval: found online (value: 1)
+   6.022229	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.ACPresent' (Feature) was already set as handled
+   6.022233	[D5:REDACTE] process_boolean_info: online
+   6.022235	[D5:REDACTE] process_boolean_info: !offline
+   6.022239	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022241	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022244	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022246	[D5:REDACTE] Exponent = 0
+   6.022249	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   6.022253	[D5:REDACTE] hu_find_infoval: found !lowbatt (value: 0)
+   6.022255	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' (Feature) was already set as handled
+   6.022259	[D5:REDACTE] process_boolean_info: !lowbatt
+   6.022263	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022265	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022268	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022271	[D5:REDACTE] Exponent = 0
+   6.022274	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   6.022277	[D5:REDACTE] hu_find_infoval: found chrg (value: 1)
+   6.022280	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Charging' (Feature) was already set as handled
+   6.022283	[D5:REDACTE] process_boolean_info: chrg
+   6.022287	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022290	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022292	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022295	[D5:REDACTE] Exponent = 0
+   6.022298	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   6.022302	[D5:REDACTE] hu_find_infoval: found !dischrg (value: 0)
+   6.022305	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Discharging' (Feature) was already set as handled
+   6.022308	[D5:REDACTE] process_boolean_info: !dischrg
+   6.022320	[D5:REDACTE] send_to_all: SETINFO ups.status "OL CHRG"
+   6.022324	[D5:REDACTE] send_to_all: DATAOK
+   6.022327	[D5:REDACTE] send_to_all: SETINFO driver.state "init.quiet"
+   6.022382	Listening on socket /run/nut/usbhid-ups-REDACTE
+   6.022386	[D2:REDACTE] dstate_init: sock /run/nut/usbhid-ups-REDACTE open on fd 9
+   6.022390	[D5:REDACTE] send_to_all: SETINFO driver.parameter.pollinterval "2"
+   6.022394	[D5:REDACTE] send_to_all: SETINFO driver.parameter.synchronous "auto"
+   6.022398	[D5:REDACTE] send_to_all: SETINFO device.mfr "Legrand  "
+   6.022401	[D5:REDACTE] send_to_all: SETINFO device.model "Legrand UPS "
+   6.022405	[D5:REDACTE] send_to_all: SETINFO device.serial " "
+   6.022407	Running as foreground process, not saving a PID file
+   6.022411	[D5:REDACTE] send_to_all: SETINFO driver.flag.allow_killpower "0"
+   6.022415	[D5:REDACTE] send_to_all: SETFLAGS driver.flag.allow_killpower RW NUMBER
+   6.022418	[D5:REDACTE] send_to_all: ADDCMD driver.killpower
+   6.022421	[D5:REDACTE] send_to_all: ADDCMD driver.reload
+   6.022425	[D5:REDACTE] send_to_all: ADDCMD driver.reload-or-exit
+   6.022428	[D5:REDACTE] send_to_all: ADDCMD driver.reload-or-error
+   6.022431	[D5:REDACTE] send_to_all: SETINFO driver.state "quiet"
+   6.022433	[D1:REDACTE] Driver initialization completed, beginning regular infinite loop
+   6.022436	upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+   6.022440	[D1:REDACTE] On systems without service units, consider `export NUT_QUIET_INIT_UPSNOTIFY=true`
+   6.022447	[D5:REDACTE] send_to_all: SETINFO driver.state "updateinfo"
+   6.022450	[D1:REDACTE] upsdrv_updateinfo...
+   6.022452	[D1:REDACTE] Not using interrupt pipe...
+   6.022455	[D1:REDACTE] Quick update...
+   6.022459	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022462	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022465	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022467	[D5:REDACTE] Exponent = 0
+   6.022470	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   6.022474	[D5:REDACTE] hu_find_infoval: found online (value: 1)
+   6.022476	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.ACPresent' (Feature) was already set as handled
+   6.022480	[D5:REDACTE] process_boolean_info: online
+   6.022482	[D5:REDACTE] process_boolean_info: !offline
+   6.022485	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022488	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022490	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022493	[D5:REDACTE] Exponent = 0
+   6.022496	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   6.022500	[D5:REDACTE] hu_find_infoval: found !lowbatt (value: 0)
+   6.022502	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' (Feature) was already set as handled
+   6.022505	[D5:REDACTE] process_boolean_info: !lowbatt
+   6.022509	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022512	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022514	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022516	[D5:REDACTE] Exponent = 0
+   6.022519	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   6.022523	[D5:REDACTE] hu_find_infoval: found chrg (value: 1)
+   6.022526	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Charging' (Feature) was already set as handled
+   6.022529	[D5:REDACTE] process_boolean_info: chrg
+   6.022532	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   6.022535	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   6.022537	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   6.022540	[D5:REDACTE] Exponent = 0
+   6.022543	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   6.022545	[D5:REDACTE] hu_find_infoval: found !dischrg (value: 0)
+   6.022546	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Discharging' (Feature) was already set as handled
+   6.022549	[D5:REDACTE] process_boolean_info: !dischrg
+   6.022557	[D5:REDACTE] send_to_all: SETINFO driver.state "quiet"
+   6.607940	sock_connect: enabling asynchronous mode (auto)
+   6.607957	[D3:REDACTE] sock_connect: new connection on fd 10
+   6.607971	[D2:REDACTE] send_to_one: sending (got 28 from vsnprintf): SETINFO battery.charge "93"
+   6.607974	[D5:REDACTE] send_to_one: SETINFO battery.charge "93"
+   6.607980	[D2:REDACTE] send_to_one: sending (got 36 from vsnprintf): SETINFO battery.charge.warning "30"
+   6.607982	[D5:REDACTE] send_to_one: SETINFO battery.charge.warning "30"
+   6.607986	[D2:REDACTE] send_to_one: sending (got 31 from vsnprintf): SETINFO battery.runtime "2812"
+   6.607989	[D5:REDACTE] send_to_one: SETINFO battery.runtime "2812"
+   6.607993	[D2:REDACTE] send_to_one: sending (got 31 from vsnprintf): SETINFO battery.voltage "13.6"
+   6.607995	[D5:REDACTE] send_to_one: SETINFO battery.voltage "13.6"
+   6.607999	[D2:REDACTE] send_to_one: sending (got 37 from vsnprintf): SETINFO battery.voltage.nominal "12"
+   6.608001	[D5:REDACTE] send_to_one: SETINFO battery.voltage.nominal "12"
+   6.608005	[D2:REDACTE] send_to_one: sending (got 31 from vsnprintf): SETINFO device.mfr "Legrand  "
+   6.608008	[D5:REDACTE] send_to_one: SETINFO device.mfr "Legrand  "
+   6.608012	[D2:REDACTE] send_to_one: sending (got 36 from vsnprintf): SETINFO device.model "Legrand UPS "
+   6.608014	[D5:REDACTE] send_to_one: SETINFO device.model "Legrand UPS "
+   6.608018	[D2:REDACTE] send_to_one: sending (got 26 from vsnprintf): SETINFO device.serial " "
+   6.608020	[D5:REDACTE] send_to_one: SETINFO device.serial " "
+   6.608023	[D2:REDACTE] send_to_one: sending (got 26 from vsnprintf): SETINFO device.type "ups"
+   6.608026	[D5:REDACTE] send_to_one: SETINFO device.type "ups"
+   6.608030	[D2:REDACTE] send_to_one: sending (got 25 from vsnprintf): SETINFO driver.debug "5"
+   6.608032	[D5:REDACTE] send_to_one: SETINFO driver.debug "5"
+   6.608037	[D2:REDACTE] send_to_one: sending (got 32 from vsnprintf): SETFLAGS driver.debug RW NUMBER
+   6.608039	[D5:REDACTE] send_to_one: SETFLAGS driver.debug RW NUMBER
+   6.608044	[D2:REDACTE] send_to_one: sending (got 40 from vsnprintf): SETINFO driver.flag.allow_killpower "0"
+   6.608046	[D5:REDACTE] send_to_one: SETINFO driver.flag.allow_killpower "0"
+   6.608051	[D2:REDACTE] send_to_one: sending (got 47 from vsnprintf): SETFLAGS driver.flag.allow_killpower RW NUMBER
+   6.608053	[D5:REDACTE] send_to_one: SETFLAGS driver.flag.allow_killpower RW NUMBER
+   6.608056	[D2:REDACTE] send_to_one: sending (got 33 from vsnprintf): SETINFO driver.name "usbhid-ups"
+   6.608057	[D5:REDACTE] send_to_one: SETINFO driver.name "usbhid-ups"
+   6.608062	[D2:REDACTE] send_to_one: sending (got 65 from vsnprintf): SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+   6.608066	[D5:REDACTE] send_to_one: SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+   6.608069	[D2:REDACTE] send_to_one: sending (got 39 from vsnprintf): SETINFO driver.parameter.pollfreq "30"
+   6.608072	[D5:REDACTE] send_to_one: SETINFO driver.parameter.pollfreq "30"
+   6.608076	[D2:REDACTE] send_to_one: sending (got 42 from vsnprintf): SETINFO driver.parameter.pollinterval "2"
+   6.608078	[D5:REDACTE] send_to_one: SETINFO driver.parameter.pollinterval "2"
+   6.608082	[D2:REDACTE] send_to_one: sending (got 37 from vsnprintf): SETINFO driver.parameter.port "auto"
+   6.608084	[D5:REDACTE] send_to_one: SETINFO driver.parameter.port "auto"
+   6.608089	[D2:REDACTE] send_to_one: sending (got 44 from vsnprintf): SETINFO driver.parameter.synchronous "auto"
+   6.608090	[D5:REDACTE] send_to_one: SETINFO driver.parameter.synchronous "auto"
+   6.608094	[D2:REDACTE] send_to_one: sending (got 41 from vsnprintf): SETINFO driver.parameter.vendorid "1CB0"
+   6.608096	[D5:REDACTE] send_to_one: SETINFO driver.parameter.vendorid "1CB0"
+   6.608100	[D2:REDACTE] send_to_one: sending (got 29 from vsnprintf): SETINFO driver.state "quiet"
+   6.608102	[D5:REDACTE] send_to_one: SETINFO driver.state "quiet"
+   6.608107	[D2:REDACTE] send_to_one: sending (got 50 from vsnprintf): SETINFO driver.version "2.8.5.853-853+g28e3bf0bc"
+   6.608109	[D5:REDACTE] send_to_one: SETINFO driver.version "2.8.5.853-853+g28e3bf0bc"
+   6.608113	[D2:REDACTE] send_to_one: sending (got 46 from vsnprintf): SETINFO driver.version.data "Legrand HID 0.2"
+   6.608115	[D5:REDACTE] send_to_one: SETINFO driver.version.data "Legrand HID 0.2"
+   6.608130	[D2:REDACTE] send_to_one: sending (got 39 from vsnprintf): SETINFO driver.version.internal "0.72"
+   6.608132	[D5:REDACTE] send_to_one: SETINFO driver.version.internal "0.72"
+   6.608136	[D2:REDACTE] send_to_one: sending (got 61 from vsnprintf): SETINFO driver.version.usb "libusb-1.0.28 (API: 0x0100010A)"
+   6.608140	[D5:REDACTE] send_to_one: SETINFO driver.version.usb "libusb-1.0.28 (API: 0x0100010A)"
+   6.608145	[D2:REDACTE] send_to_one: sending (got 36 from vsnprintf): SETINFO input.transfer.high "240.0"
+   6.608147	[D5:REDACTE] send_to_one: SETINFO input.transfer.high "240.0"
+   6.608151	[D2:REDACTE] send_to_one: sending (got 33 from vsnprintf): SETINFO input.transfer.low "170"
+   6.608154	[D5:REDACTE] send_to_one: SETINFO input.transfer.low "170"
+   6.608158	[D2:REDACTE] send_to_one: sending (got 29 from vsnprintf): SETINFO input.voltage "67.0"
+   6.608160	[D5:REDACTE] send_to_one: SETINFO input.voltage "67.0"
+   6.608164	[D2:REDACTE] send_to_one: sending (got 36 from vsnprintf): SETINFO input.voltage.nominal "230"
+   6.608165	[D5:REDACTE] send_to_one: SETINFO input.voltage.nominal "230"
+   6.608169	[D2:REDACTE] send_to_one: sending (got 32 from vsnprintf): SETINFO output.voltage "1040.0"
+   6.608171	[D5:REDACTE] send_to_one: SETINFO output.voltage "1040.0"
+   6.608176	[D2:REDACTE] send_to_one: sending (got 32 from vsnprintf): SETINFO ups.delay.shutdown "20"
+   6.608177	[D5:REDACTE] send_to_one: SETINFO ups.delay.shutdown "20"
+   6.608181	[D2:REDACTE] send_to_one: sending (got 29 from vsnprintf): SETAUX ups.delay.shutdown 10
+   6.608182	[D5:REDACTE] send_to_one: SETAUX ups.delay.shutdown 10
+   6.608186	[D2:REDACTE] send_to_one: sending (got 38 from vsnprintf): SETFLAGS ups.delay.shutdown RW STRING
+   6.608188	[D5:REDACTE] send_to_one: SETFLAGS ups.delay.shutdown RW STRING
+   6.608191	[D2:REDACTE] send_to_one: sending (got 29 from vsnprintf): SETINFO ups.delay.start "30"
+   6.608192	[D5:REDACTE] send_to_one: SETINFO ups.delay.start "30"
+   6.608195	[D2:REDACTE] send_to_one: sending (got 26 from vsnprintf): SETAUX ups.delay.start 10
+   6.608197	[D5:REDACTE] send_to_one: SETAUX ups.delay.start 10
+   6.608200	[D2:REDACTE] send_to_one: sending (got 35 from vsnprintf): SETFLAGS ups.delay.start RW STRING
+   6.608201	[D5:REDACTE] send_to_one: SETFLAGS ups.delay.start RW STRING
+   6.608205	[D2:REDACTE] send_to_one: sending (got 21 from vsnprintf): SETINFO ups.load "0"
+   6.608206	[D5:REDACTE] send_to_one: SETINFO ups.load "0"
+   6.608209	[D2:REDACTE] send_to_one: sending (got 28 from vsnprintf): SETINFO ups.mfr "Legrand  "
+   6.608211	[D5:REDACTE] send_to_one: SETINFO ups.mfr "Legrand  "
+   6.608215	[D2:REDACTE] send_to_one: sending (got 33 from vsnprintf): SETINFO ups.model "Legrand UPS "
+   6.608217	[D5:REDACTE] send_to_one: SETINFO ups.model "Legrand UPS "
+   6.608220	[D2:REDACTE] send_to_one: sending (got 29 from vsnprintf): SETINFO ups.productid "0032"
+   6.608222	[D5:REDACTE] send_to_one: SETINFO ups.productid "0032"
+   6.608225	[D2:REDACTE] send_to_one: sending (got 36 from vsnprintf): SETINFO ups.realpower.nominal "800"
+   6.608226	[D5:REDACTE] send_to_one: SETINFO ups.realpower.nominal "800"
+   6.608230	[D2:REDACTE] send_to_one: sending (got 23 from vsnprintf): SETINFO ups.serial " "
+   6.608232	[D5:REDACTE] send_to_one: SETINFO ups.serial " "
+   6.608236	[D2:REDACTE] send_to_one: sending (got 29 from vsnprintf): SETINFO ups.status "OL CHRG"
+   6.608238	[D5:REDACTE] send_to_one: SETINFO ups.status "OL CHRG"
+   6.608242	[D2:REDACTE] send_to_one: sending (got 28 from vsnprintf): SETINFO ups.vendorid "1cb0"
+   6.608244	[D5:REDACTE] send_to_one: SETINFO ups.vendorid "1cb0"
+   6.608248	[D2:REDACTE] send_to_one: sending (got 22 from vsnprintf): ADDCMD beeper.disable
+   6.608249	[D5:REDACTE] send_to_one: ADDCMD beeper.disable
+   6.608253	[D2:REDACTE] send_to_one: sending (got 21 from vsnprintf): ADDCMD beeper.enable
+   6.608257	[D5:REDACTE] send_to_one: ADDCMD beeper.enable
+   6.608261	[D2:REDACTE] send_to_one: sending (got 24 from vsnprintf): ADDCMD driver.killpower
+   6.608264	[D5:REDACTE] send_to_one: ADDCMD driver.killpower
+   6.608267	[D2:REDACTE] send_to_one: sending (got 21 from vsnprintf): ADDCMD driver.reload
+   6.608269	[D5:REDACTE] send_to_one: ADDCMD driver.reload
+   6.608273	[D2:REDACTE] send_to_one: sending (got 30 from vsnprintf): ADDCMD driver.reload-or-error
+   6.608276	[D5:REDACTE] send_to_one: ADDCMD driver.reload-or-error
+   6.608280	[D2:REDACTE] send_to_one: sending (got 29 from vsnprintf): ADDCMD driver.reload-or-exit
+   6.608283	[D5:REDACTE] send_to_one: ADDCMD driver.reload-or-exit
+   6.608287	[D2:REDACTE] send_to_one: sending (got 16 from vsnprintf): ADDCMD load.off
+   6.608289	[D5:REDACTE] send_to_one: ADDCMD load.off
+   6.608292	[D2:REDACTE] send_to_one: sending (got 22 from vsnprintf): ADDCMD load.off.delay
+   6.608295	[D5:REDACTE] send_to_one: ADDCMD load.off.delay
+   6.608299	[D2:REDACTE] send_to_one: sending (got 15 from vsnprintf): ADDCMD load.on
+   6.608301	[D5:REDACTE] send_to_one: ADDCMD load.on
+   6.608305	[D2:REDACTE] send_to_one: sending (got 21 from vsnprintf): ADDCMD load.on.delay
+   6.608308	[D5:REDACTE] send_to_one: ADDCMD load.on.delay
+   6.608312	[D2:REDACTE] send_to_one: sending (got 24 from vsnprintf): ADDCMD shutdown.default
+   6.608313	[D5:REDACTE] send_to_one: ADDCMD shutdown.default
+   6.608317	[D2:REDACTE] send_to_one: sending (got 23 from vsnprintf): ADDCMD shutdown.return
+   6.608320	[D5:REDACTE] send_to_one: ADDCMD shutdown.return
+   6.608324	[D2:REDACTE] send_to_one: sending (got 24 from vsnprintf): ADDCMD shutdown.stayoff
+   6.608327	[D5:REDACTE] send_to_one: ADDCMD shutdown.stayoff
+   6.608331	[D2:REDACTE] send_to_one: sending (got 31 from vsnprintf): ADDCMD test.battery.start.deep
+   6.608332	[D5:REDACTE] send_to_one: ADDCMD test.battery.start.deep
+   6.608336	[D2:REDACTE] send_to_one: sending (got 32 from vsnprintf): ADDCMD test.battery.start.quick
+   6.608338	[D5:REDACTE] send_to_one: ADDCMD test.battery.start.quick
+   6.608342	[D2:REDACTE] send_to_one: sending (got 25 from vsnprintf): ADDCMD test.battery.stop
+   6.608345	[D5:REDACTE] send_to_one: ADDCMD test.battery.stop
+   6.608349	[D2:REDACTE] send_to_one: sending (got 7 from vsnprintf): DATAOK
+   6.608351	[D5:REDACTE] send_to_one: DATAOK
+   6.608355	[D2:REDACTE] send_to_one: sending (got 9 from vsnprintf): DUMPDONE
+   6.608357	[D5:REDACTE] send_to_one: DUMPDONE
+   6.608360	[D4:REDACTE] sock_arg: DUMPALL processing finished
+   8.023151	[D5:REDACTE] send_to_all: SETINFO driver.state "updateinfo"
+   8.023173	[D1:REDACTE] upsdrv_updateinfo...
+   8.023176	[D1:REDACTE] Not using interrupt pipe...
+   8.023178	[D1:REDACTE] Quick update...
+   8.023182	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00840002.008500d0
+   8.023185	[D4:REDACTE] Entering libusb_get_report
+   8.023354	[D3:REDACTE] Report[get]: (4 bytes) => 32 00 00 11
+   8.023360	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   8.023362	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   8.023364	[D5:REDACTE] Exponent = 0
+   8.023367	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   8.023371	[D5:REDACTE] hu_find_infoval: found online (value: 1)
+   8.023373	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.ACPresent' (Feature) was already set as handled
+   8.023376	[D5:REDACTE] process_boolean_info: online
+   8.023378	[D5:REDACTE] process_boolean_info: !offline
+   8.023381	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   8.023383	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   8.023385	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   8.023387	[D5:REDACTE] Exponent = 0
+   8.023389	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   8.023392	[D5:REDACTE] hu_find_infoval: found !lowbatt (value: 0)
+   8.023394	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' (Feature) was already set as handled
+   8.023396	[D5:REDACTE] process_boolean_info: !lowbatt
+   8.023399	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   8.023401	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   8.023402	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   8.023404	[D5:REDACTE] Exponent = 0
+   8.023406	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   8.023409	[D5:REDACTE] hu_find_infoval: found chrg (value: 1)
+   8.023411	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Charging' (Feature) was already set as handled
+   8.023413	[D5:REDACTE] process_boolean_info: chrg
+   8.023416	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+   8.023418	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+   8.023420	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+   8.023421	[D5:REDACTE] Exponent = 0
+   8.023423	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   8.023426	[D5:REDACTE] hu_find_infoval: found !dischrg (value: 0)
+   8.023428	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Discharging' (Feature) was already set as handled
+   8.023430	[D5:REDACTE] process_boolean_info: !dischrg
+   8.023439	[D5:REDACTE] send_to_all: SETINFO driver.state "quiet"
+  10.025157	[D5:REDACTE] send_to_all: SETINFO driver.state "updateinfo"
+  10.025182	[D1:REDACTE] upsdrv_updateinfo...
+  10.025185	[D1:REDACTE] Not using interrupt pipe...
+  10.025190	[D1:REDACTE] Quick update...
+  10.025196	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00840002.008500d0
+  10.025200	[D4:REDACTE] Entering libusb_get_report
+  10.025464	[D3:REDACTE] Report[get]: (4 bytes) => 32 00 00 11
+  10.025503	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  10.025508	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  10.025511	[D5:REDACTE] Exponent = 0
+  10.025515	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+  10.025520	[D5:REDACTE] hu_find_infoval: found online (value: 1)
+  10.025523	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.ACPresent' (Feature) was already set as handled
+  10.025528	[D5:REDACTE] process_boolean_info: online
+  10.025532	[D5:REDACTE] process_boolean_info: !offline
+  10.025537	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  10.025541	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  10.025544	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  10.025547	[D5:REDACTE] Exponent = 0
+  10.025550	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+  10.025553	[D5:REDACTE] hu_find_infoval: found !lowbatt (value: 0)
+  10.025557	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' (Feature) was already set as handled
+  10.025562	[D5:REDACTE] process_boolean_info: !lowbatt
+  10.025566	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  10.025570	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  10.025573	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  10.025575	[D5:REDACTE] Exponent = 0
+  10.025579	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+  10.025584	[D5:REDACTE] hu_find_infoval: found chrg (value: 1)
+  10.025587	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Charging' (Feature) was already set as handled
+  10.025590	[D5:REDACTE] process_boolean_info: chrg
+  10.025595	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  10.025598	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  10.025601	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  10.025604	[D5:REDACTE] Exponent = 0
+  10.025609	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+  10.025616	[D5:REDACTE] hu_find_infoval: found !dischrg (value: 0)
+  10.025619	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Discharging' (Feature) was already set as handled
+  10.025623	[D5:REDACTE] process_boolean_info: !dischrg
+  10.025643	[D5:REDACTE] send_to_all: SETINFO driver.state "quiet"
+  12.027147	[D5:REDACTE] send_to_all: SETINFO driver.state "updateinfo"
+  12.027167	[D1:REDACTE] upsdrv_updateinfo...
+  12.027169	[D1:REDACTE] Not using interrupt pipe...
+  12.027171	[D1:REDACTE] Quick update...
+  12.027174	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00840002.008500d0
+  12.027175	[D4:REDACTE] Entering libusb_get_report
+  12.027364	[D3:REDACTE] Report[get]: (4 bytes) => 32 00 00 11
+  12.027370	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  12.027373	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  12.027375	[D5:REDACTE] Exponent = 0
+  12.027378	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+  12.027381	[D5:REDACTE] hu_find_infoval: found online (value: 1)
+  12.027383	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.ACPresent' (Feature) was already set as handled
+  12.027386	[D5:REDACTE] process_boolean_info: online
+  12.027389	[D5:REDACTE] process_boolean_info: !offline
+  12.027392	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  12.027394	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  12.027396	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  12.027397	[D5:REDACTE] Exponent = 0
+  12.027400	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+  12.027403	[D5:REDACTE] hu_find_infoval: found !lowbatt (value: 0)
+  12.027405	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' (Feature) was already set as handled
+  12.027408	[D5:REDACTE] process_boolean_info: !lowbatt
+  12.027410	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  12.027412	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  12.027414	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  12.027415	[D5:REDACTE] Exponent = 0
+  12.027418	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+  12.027420	[D5:REDACTE] hu_find_infoval: found chrg (value: 1)
+  12.027422	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Charging' (Feature) was already set as handled
+  12.027425	[D5:REDACTE] process_boolean_info: chrg
+  12.027428	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  12.027430	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  12.027431	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  12.027433	[D5:REDACTE] Exponent = 0
+  12.027435	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+  12.027437	[D5:REDACTE] hu_find_infoval: found !dischrg (value: 0)
+  12.027439	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Discharging' (Feature) was already set as handled
+  12.027441	[D5:REDACTE] process_boolean_info: !dischrg
+  12.027449	[D5:REDACTE] send_to_all: SETINFO driver.state "quiet"
+  14.029144	[D5:REDACTE] send_to_all: SETINFO driver.state "updateinfo"
+  14.029163	[D1:REDACTE] upsdrv_updateinfo...
+  14.029165	[D1:REDACTE] Not using interrupt pipe...
+  14.029168	[D1:REDACTE] Quick update...
+  14.029173	[D5:REDACTE] refresh_report_buffer: investigating path: 00840004.00840024.00840002.008500d0
+  14.029177	[D4:REDACTE] Entering libusb_get_report
+  14.029350	[D3:REDACTE] Report[get]: (4 bytes) => 32 00 00 11
+  14.029358	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  14.029360	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  14.029362	[D5:REDACTE] Exponent = 0
+  14.029366	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+  14.029370	[D5:REDACTE] hu_find_infoval: found online (value: 1)
+  14.029371	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.ACPresent' (Feature) was already set as handled
+  14.029375	[D5:REDACTE] process_boolean_info: online
+  14.029377	[D5:REDACTE] process_boolean_info: !offline
+  14.029380	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  14.029382	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  14.029383	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  14.029385	[D5:REDACTE] Exponent = 0
+  14.029387	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+  14.029390	[D5:REDACTE] hu_find_infoval: found !lowbatt (value: 0)
+  14.029392	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit' (Feature) was already set as handled
+  14.029395	[D5:REDACTE] process_boolean_info: !lowbatt
+  14.029397	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  14.029399	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  14.029401	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  14.029403	[D5:REDACTE] Exponent = 0
+  14.029405	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+  14.029409	[D5:REDACTE] hu_find_infoval: found chrg (value: 1)
+  14.029411	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Charging' (Feature) was already set as handled
+  14.029415	[D5:REDACTE] process_boolean_info: chrg
+  14.029419	[D3:REDACTE] Report[buf]: (4 bytes) => 32 00 00 11
+  14.029422	[D5:REDACTE] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+  14.029425	[D5:REDACTE] Unit = 00000000, UnitExp = 0
+  14.029426	[D5:REDACTE] Exponent = 0
+  14.029429	[D2:REDACTE] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+  14.029433	[D5:REDACTE] hu_find_infoval: found !dischrg (value: 0)
+  14.029434	[D5:REDACTE] ups_infoval_set: report descriptor mapping for 'UPS.PowerSummary.PresentStatus.Discharging' (Feature) was already set as handled
+  14.029437	[D5:REDACTE] process_boolean_info: !dischrg
+  14.029448	[D5:REDACTE] send_to_all: SETINFO driver.state "quiet"
+  15.230025	sock_connect: enabling asynchronous mode (auto)
+  15.230036	[D3:REDACTE] sock_connect: new connection on fd 11
+  15.230051	[D1:REDACTE] sock_arg: socket 11 requested NOBROADCAST mode
+  15.230056	[D2:REDACTE] send_to_one: sending (got 5 from vsnprintf): PONG
+  15.230058	[D5:REDACTE] send_to_one: PONG
+  15.230152	[D3:REDACTE] sock_arg: TRACKING = REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+  15.230157	[D2:REDACTE] entering main_instcmd(driver.exit, (null)) for [REDACTE] on socket 11
+  15.230160	[D1:REDACTE] set_exit_flag: raising exit flag due to signal -2
+  15.230162	[D2:REDACTE] send_to_one: sending (got 48 from vsnprintf): TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX 0
+  15.230164	[D5:REDACTE] send_to_one: TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX 0
+  15.230172	Signal -2: exiting
+  15.230178	[D5:REDACTE] send_to_all: SETINFO driver.state "cleanup.upsdrv"
+  15.230187	[D1:REDACTE] upsdrv_cleanup...
+  15.230300	[D3:REDACTE] procname_cleanup: starting for: myProcName=[/usr/lib/nut/usbhid-ups] myProcBaseName=[usbhid-ups] proctag=[REDACTE] proctag_lib=[(null)]
+  15.230306	[D3:REDACTE] proctag_cleanup:  starting for: myProcName=[/usr/lib/nut/usbhid-ups] myProcBaseName=[usbhid-ups] proctag=[REDACTE] proctag_lib=[(null)]
+  15.230310	[D2:REDACTE] a usbhid-ups sub-process (REDACTE) is exiting now
+  15.230312	[D5] {:REDACTE}: proctag_cleanup:  finished for: myProcName=[/usr/lib/nut/usbhid-ups] myProcBaseName=[usbhid-ups] proctag=[REDACTE] proctag_lib=[(null)]
+  15.230315	[D5] {:REDACTE}: procname_cleanup: finished for: myProcName=[/usr/lib/nut/usbhid-ups] myProcBaseName=[usbhid-ups] proctag=[REDACTE] proctag_lib=[(null)]
+  15.230319	[D5] send_to_all: SETINFO driver.state "cleanup.exit"
+  15.230351	[D1] sock_close: starting...
+  15.230375	[D3] sock_disconnect: disconnecting socket 11
+  15.230384	[D5] sock_disconnect: finishing parsing context
+  15.230387	[D5] sock_disconnect: relinking the chain of connections
+  15.230389	[D5] sock_disconnect: freeing the conn object
+  15.230391	[D3] sock_disconnect: disconnecting socket 10
+  15.230401	[D5] sock_disconnect: finishing parsing context
+  15.230404	[D5] sock_disconnect: relinking the chain of connections
+  15.230406	[D5] sock_disconnect: freeing the conn object
+  15.230408	[D1] sock_close: finished
+  15.230418	[D1] exit_cleanup: finished, exiting

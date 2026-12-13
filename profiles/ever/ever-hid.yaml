@@ -1,0 +1,111 @@
+# EVER ECO PRO AVR CDS on 2e51:0000. Battery, output and status read on
+# the generic paths; the input and the three flows (input, battery,
+# output) sit in collections without the vendor index those paths expect.
+# Where a path repeats, the lowest report carrying it is read: the mains
+# Input.Voltage on 0x15 ahead of the battery-side copy on 0x1b, and the
+# input flow (0x02, 0x03) ahead of the battery (0x05) and output (0x07,
+# 0x08) flows. The input and output flows both hold 230 V and 50 Hz.
+# 2e51:ffff is handled as the same Ever HID line; 2e51 is Ever's own
+# vendor id.
+schema: 1
+profile_version: 1
+id: ever-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x2e51
+      pid: [0x0000, 0xffff]
+# Each list puts the Ever path first and keeps generic-pdc's paths after
+# it, so a standard layout reads as on generic-pdc. A read outside a
+# bound is no value; bounds are inclusive.
+variables:
+  # Whole volts, declared 0..300.
+  input.voltage:
+    from:
+      - UPS.PowerConverter.Input.Voltage
+      - UPS.Input.Voltage
+      - "UPS.PowerConverter.Input.[1].Voltage"
+    valid:
+      min: 0
+      max: 300
+  # 0.1 Hz steps, declared 0..65 Hz.
+  input.frequency:
+    from:
+      - UPS.PowerConverter.Input.Frequency
+      - UPS.Input.Frequency
+      - "UPS.PowerConverter.Input.[1].Frequency"
+    valid:
+      min: 0
+      max: 65
+  input.transfer.low:
+    from:
+      - UPS.PowerConverter.Input.LowVoltageTransfer
+      - UPS.Input.LowVoltageTransfer
+    valid:
+      min: 0
+      max: 300
+  input.transfer.high:
+    from:
+      - UPS.PowerConverter.Input.HighVoltageTransfer
+      - UPS.Input.HighVoltageTransfer
+    valid:
+      min: 0
+      max: 300
+  # If the input flow's 0x02 fails, the path falls to the battery flow
+  # (0x05, 24 V): the 100 V floor keeps that out of a mains nominal.
+  input.voltage.nominal:
+    from:
+      - UPS.Flow.ConfigVoltage
+      - UPS.Input.ConfigVoltage
+      - "UPS.Flow.[1].ConfigVoltage"
+    valid:
+      min: 100
+      max: 300
+    refresh: once
+  input.frequency.nominal:
+    from:
+      - UPS.Flow.ConfigFrequency
+      - UPS.Input.ConfigFrequency
+      - "UPS.Flow.[1].ConfigFrequency"
+    valid:
+      min: 40
+      max: 70
+    refresh: once
+  output.voltage.nominal:
+    from:
+      - UPS.Flow.ConfigVoltage
+      - UPS.Output.ConfigVoltage
+      - "UPS.Flow.[4].ConfigVoltage"
+    valid:
+      min: 100
+      max: 300
+    refresh: once
+  output.frequency.nominal:
+    from:
+      - UPS.Flow.ConfigFrequency
+      - UPS.Output.ConfigFrequency
+      - "UPS.Flow.[4].ConfigFrequency"
+    valid:
+      min: 40
+      max: 70
+    refresh: once
+  # 1000 VA and 650 W on the output flow, declared 0..5000 there. The
+  # bound leaves room for the larger units of the line.
+  ups.power.nominal:
+    from:
+      - UPS.Flow.ConfigApparentPower
+      - "UPS.Flow.[4].ConfigApparentPower"
+    valid:
+      min: 0
+      max: 30000
+    refresh: once
+  ups.realpower.nominal:
+    from:
+      - UPS.Flow.ConfigActivePower
+      - UPS.PowerConverter.ConfigActivePower
+      - "UPS.Flow.[4].ConfigActivePower"
+    valid:
+      min: 0
+      max: 30000
+    refresh: once

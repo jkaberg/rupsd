@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest an improvement to rupsd.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What problem are you trying to solve?
+      placeholder: Clear and concise problem description.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should be added or changed?
+      placeholder: Describe the proposed behaviour.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: User impact
+      description: Why this matters and who benefits.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds today, for example with hooks, or how NUT or apcupsd do it.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional logs, config or references.
