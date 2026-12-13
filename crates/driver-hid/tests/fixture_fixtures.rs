@@ -6,7 +6,6 @@ use rupsd_driver_hid::codec::{decode, encode_physical, insert_raw};
 use rupsd_driver_hid::descriptor::{ReportKind, parse};
 use rupsd_driver_hid::fixture::{ErrKind, FixtureErrorKind, HidFixture, MAX_TIMED};
 use rupsd_driver_hid::replay::{ReplayTransport, TransportError};
-use sha2::{Digest, Sha256};
 
 fn root(rel: &str) -> String {
     format!("{}/../../fixtures/{rel}", env!("CARGO_MANIFEST_DIR"))
@@ -158,7 +157,7 @@ fn ppc_replay_matches_nut_tree() {
     assert_eq!(f.strings["serial"], "000000000   ");
     assert_eq!(f.descriptor.len(), 495);
     assert_eq!(
-        format!("{:x}", Sha256::digest(&f.descriptor)),
+        rupsd_driver_hid::patch::descriptor_sha256(&f.descriptor),
         "2199a4b38981297669691b6f0ce1b662bbfb72bdbd0173329520d144b46db733"
     );
     assert!(fixture(PPC).contains("# synthetic: built from nut-debug3-excerpt.log"));
