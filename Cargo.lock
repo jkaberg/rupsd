@@ -727,7 +727,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "futures-core",
@@ -752,7 +752,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd-action-host"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "futures-core",
  "rupsd-model",
@@ -765,7 +765,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd-driver-hid"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "futures-core",
  "nusb",
@@ -783,7 +783,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd-model"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rupsd-types",
  "serde",
@@ -795,7 +795,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd-output-mqtt"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rumqttc",
  "rupsd-driver-hid",
@@ -813,7 +813,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd-output-nut"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rupsd-model",
  "rupsd-types",
@@ -826,7 +826,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd-policy"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "proptest",
  "rupsd-types",
@@ -834,7 +834,7 @@ dependencies = [
 
 [[package]]
 name = "rupsd-types"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "futures-core",
  "serde",
