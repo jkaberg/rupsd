@@ -17,5 +17,8 @@ ENV SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
 # An unprivileged default only. compose.yaml runs the container as the
 # host's rupsd user (RUPSD_UID:RUPSD_GID) with the host's state dir.
 USER 970:970
-HEALTHCHECK --interval=30s --timeout=5s --retries=3 CMD ["/rupsd", "status"]
+# Each check is an exec into the container: runc's setup alone costs about
+# 40 ms of CPU, several times what the daemon uses in 30 s. Every 5 min is
+# plenty for a status, and start-interval keeps startup checked every 5 s.
+HEALTHCHECK --interval=5m --timeout=5s --retries=3 --start-period=1m --start-interval=5s CMD ["/rupsd", "status"]
 ENTRYPOINT ["/rupsd", "daemon"]
