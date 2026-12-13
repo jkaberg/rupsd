@@ -124,11 +124,11 @@
     "manufacturer": "rupsd",
     "model": "rupsd daemon",
     "name": "rupsd rack1",
-    "sw_version": "0.1.0"
+    "sw_version": "0.1.1"
   },
   "o": {
     "name": "rupsd",
-    "sw_version": "0.1.0",
+    "sw_version": "0.1.1",
     "url": "https://github.com/jkaberg/rupsd"
   }
 }
