@@ -109,7 +109,7 @@ jobs:
             tar --numeric-owner -tvf image-$arch.tar > files-$arch.txt
             sh scripts/ci/check-image.sh < files-$arch.txt
           done
-      - uses: docker/login-action@v3
+      - uses: docker/login-action@v4
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
