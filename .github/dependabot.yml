@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # Pinned to the version in rust-toolchain.toml; bump both together.
+      - dependency-name: "dtolnay/rust-toolchain"
   - package-ecosystem: "cargo"
     directory: "/"
     schedule:
