@@ -14,7 +14,6 @@ use std::collections::BTreeMap;
 use futures_core::Stream;
 use rupsd_types::device::{DeviceKey, DiscoverEvent};
 use tokio::sync::{broadcast, mpsc};
-use tokio::time::{MissedTickBehavior, interval};
 
 use crate::nusb_transport::{NusbTransport, nusb_err, port_path, probe_descriptor};
 use crate::replay::TransportError;
@@ -33,6 +32,12 @@ pub trait UsbBus: Send + Sync + 'static {
     fn list(&self) -> impl Future<Output = Option<Vec<Listing>>> + Send;
     /// One `()` per hotplug event; the content is re-read with `list`.
     fn hotplug(&self) -> mpsc::Receiver<()>;
+    /// A cheap token that changes whenever a device comes or goes, so a
+    /// timed rescan can skip `list` while nothing moved. `None` when the
+    /// bus cannot tell: then every rescan lists.
+    fn generation(&self) -> Option<u64> {
+        None
+    }
     /// Open the CURRENT instance of the device on `port`: choose the
     /// interface ([`choose_interface`]), detach, claim and read the
     /// report descriptor. `timeout` bounds each transfer.
@@ -234,6 +239,32 @@ impl UsbBus for NusbBus {
         }
     }
 
+    /// The mtimes of `/dev/bus/usb` and its bus directories: device nodes
+    /// are made and removed there, which bumps them. A handful of `stat`s,
+    /// against a full sysfs walk for `list`.
+    fn generation(&self) -> Option<u64> {
+        use std::hash::{DefaultHasher, Hash, Hasher};
+        let root = std::path::Path::new("/dev/bus/usb");
+        let stamp = |m: &std::fs::Metadata| {
+            use std::os::unix::fs::MetadataExt;
+            (m.mtime(), m.mtime_nsec(), m.ino())
+        };
+        let mut sum = {
+            let mut h = DefaultHasher::new();
+            stamp(&std::fs::metadata(root).ok()?).hash(&mut h);
+            h.finish()
+        };
+        for e in std::fs::read_dir(root).ok()? {
+            let e = e.ok()?;
+            let mut h = DefaultHasher::new();
+            e.file_name().hash(&mut h);
+            stamp(&e.metadata().ok()?).hash(&mut h);
+            // Order-free: read_dir promises no order.
+            sum = sum.wrapping_add(h.finish());
+        }
+        Some(sum)
+    }
+
     fn hotplug(&self) -> mpsc::Receiver<()> {
         let (tx, rx) = mpsc::channel(16);
         if let Ok(mut watch) = nusb::watch_devices() {
@@ -271,6 +302,10 @@ impl Stream for Discovery {
     }
 }
 
+/// A timed rescan lists at least this often even when the bus
+/// generation did not move, in case a change kept the same stamps.
+const FULL_RESCAN: Duration = Duration::from_secs(60);
+
 /// Merge hotplug triggers with a rescan every `rescan`. `filter` says
 /// which VID:PIDs are UPSes. Must run inside a tokio runtime; dropping
 /// the stream stops it.
@@ -283,22 +318,33 @@ where
     tokio::spawn(async move {
         let mut hot = bus.hotplug();
         let mut hot_open = true;
-        let mut tick = interval(rescan);
-        tick.set_missed_tick_behavior(MissedTickBehavior::Delay);
+        let mut tick = crate::tick::Phased::new(rescan);
         let mut table: BTreeMap<DeviceKey, String> = BTreeMap::new();
+        // The generation the table was listed at; `None` forces a list.
+        let mut seen: Option<u64> = None;
+        let mut last_list = tokio::time::Instant::now();
         loop {
-            tokio::select! {
+            let timed = tokio::select! {
                 () = tx.closed() => return,
-                _ = tick.tick() => {}
+                _ = tick.tick() => true,
                 h = hot.recv(), if hot_open => {
                     if h.is_none() {
                         hot_open = false;
                     }
+                    false
                 }
+            };
+            // Read before listing: a change during the list shows next time.
+            let now_gen = bus.generation();
+            if timed && now_gen.is_some() && now_gen == seen && last_list.elapsed() < FULL_RESCAN {
+                continue;
             }
             let Some(listed) = bus.list().await else {
+                seen = None;
                 continue;
             };
+            seen = now_gen;
+            last_list = tokio::time::Instant::now();
             let now: BTreeMap<DeviceKey, String> = listed
                 .into_iter()
                 .filter_map(|l| {

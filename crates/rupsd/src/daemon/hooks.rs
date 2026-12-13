@@ -22,7 +22,6 @@ use rupsd_types::{
 use serde_json::{Value, json};
 use tokio::sync::{broadcast, mpsc, oneshot, watch};
 use tokio::task::JoinSet;
-use tokio::time::{MissedTickBehavior, interval};
 use tokio_util::sync::CancellationToken;
 
 use super::policy::RunnerMsg;
@@ -1226,8 +1225,7 @@ impl Scheduler {
     /// Until `cancel` fires; then every running hook is killed before this
     /// returns.
     pub async fn run(mut self, cancel: CancellationToken) {
-        let mut tick = interval(Duration::from_secs(1));
-        tick.set_missed_tick_behavior(MissedTickBehavior::Delay);
+        let mut tick = rupsd_driver_hid::tick::Phased::new(Duration::from_secs(1));
         self.start_check();
         self.publish_health();
         self.reconcile_countdown();

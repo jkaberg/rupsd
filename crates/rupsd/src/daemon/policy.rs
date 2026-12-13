@@ -13,7 +13,7 @@ use rupsd_types::{
     HealthState, PersistedSource, PersistedState, PolicyState, Power, Rfc3339, Scalar, Stage,
 };
 use tokio::sync::{mpsc, oneshot, watch};
-use tokio::time::{Instant, MissedTickBehavior, interval};
+use tokio::time::Instant;
 use tokio_util::sync::CancellationToken;
 
 use super::devices::DevMsg;
@@ -193,8 +193,7 @@ impl PolicyLoop {
         rt.self_test_tick();
         rt.set_state_health();
         rt.publish();
-        let mut tick = interval(Duration::from_secs(1));
-        tick.set_missed_tick_behavior(MissedTickBehavior::Delay);
+        let mut tick = rupsd_driver_hid::tick::Phased::new(Duration::from_secs(1));
         let notify_every = rt.l.host.watchdog_interval();
         let mut last_notify = Instant::now();
         let mut mqtt_health = rt.l.mqtt_health.take();

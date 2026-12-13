@@ -43,7 +43,7 @@ Keys of the `hid` driver (a device whose driver does not declare a key gets a lo
 | Key | Type | Default | Bounds | Layers | Meaning |
 |---|---|---|---|---|---|
 | `hid.claim_deadline` | duration | 2 s | 1 s-10 s | B P U | add event to first good read |
-| `hid.rescan` | duration | 1 s | 200 ms-5 s | B U | `list_devices` fallback period; must stay inside 13.7 s. Driver-wide: set under `drivers.hid.rescan` |
+| `hid.rescan` | duration | 1 s | 200 ms-5 s | B U | hotplug fallback period: each rescan compares the `/dev/bus/usb` stamps and lists the bus only when they moved (and once a minute regardless); must stay inside 13.7 s. Driver-wide: set under `drivers.hid.rescan` |
 | `hid.reset` | enum `auto`/`never` | `auto` | - | B P U | `never` forbids USB resets. |
 | `hid.reset_backoff` | duration | 30 s, doubling | 5 s-1 h | B P U | wait before the first reset, doubled per attempt |
 | `hid.reset_max_per_hour` | int | 3 | 0-12 | B P U | cap per sliding hour; 0 = no resets |

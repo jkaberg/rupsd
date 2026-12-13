@@ -30,5 +30,6 @@ pub mod replay;
 pub mod reset;
 pub mod sim;
 pub mod skip;
+pub mod tick;
 pub mod transport;
 pub mod write;
