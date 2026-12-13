@@ -1,0 +1,608 @@
+{
+  "cmps": {
+    "battery_charge": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_battery_charge",
+      "device_class": "battery",
+      "expire_after": 90,
+      "name": "Battery charge",
+      "p": "sensor",
+      "state_class": "measurement",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "unique_id": "rupsd_rack1_apc-1_battery_charge",
+      "unit_of_measurement": "%",
+      "value_template": "{{ value_json.get('battery.charge') }}"
+    },
+    "battery_charge_low": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_low_battery_setpoint",
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Low battery setpoint",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "unique_id": "rupsd_rack1_apc-1_battery_charge_low",
+      "unit_of_measurement": "%",
+      "value_template": "{{ value_json.get('battery.charge.low') }}"
+    },
+    "battery_charge_warning": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_warning_battery_setpoint",
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Warning battery setpoint",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "unique_id": "rupsd_rack1_apc-1_battery_charge_warning",
+      "unit_of_measurement": "%",
+      "value_template": "{{ value_json.get('battery.charge.warning') }}"
+    },
+    "battery_runtime": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_battery_runtime",
+      "device_class": "duration",
+      "expire_after": 90,
+      "name": "Battery runtime",
+      "p": "sensor",
+      "state_class": "measurement",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "suggested_unit_of_measurement": "min",
+      "unique_id": "rupsd_rack1_apc-1_battery_runtime",
+      "unit_of_measurement": "s",
+      "value_template": "{{ value_json.get('battery.runtime') }}"
+    },
+    "battery_runtime_low": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_low_battery_runtime",
+      "device_class": "duration",
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Low battery runtime",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "suggested_unit_of_measurement": "min",
+      "unique_id": "rupsd_rack1_apc-1_battery_runtime_low",
+      "unit_of_measurement": "s",
+      "value_template": "{{ value_json.get('battery.runtime.low') }}"
+    },
+    "battery_voltage": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_battery_voltage",
+      "device_class": "voltage",
+      "expire_after": 90,
+      "name": "Battery voltage",
+      "p": "sensor",
+      "state_class": "measurement",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 1,
+      "unique_id": "rupsd_rack1_apc-1_battery_voltage",
+      "unit_of_measurement": "V",
+      "value_template": "{{ value_json.get('battery.voltage') }}"
+    },
+    "battery_voltage_nominal": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_nominal_battery_voltage",
+      "device_class": "voltage",
+      "enabled_by_default": false,
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Nominal battery voltage",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 1,
+      "unique_id": "rupsd_rack1_apc-1_battery_voltage_nominal",
+      "unit_of_measurement": "V",
+      "value_template": "{{ value_json.get('battery.voltage.nominal') }}"
+    },
+    "comms_lost": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "binary_sensor.ups_apc_1_communication_lost",
+      "device_class": "problem",
+      "entity_category": "diagnostic",
+      "name": "Communication lost",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/policy",
+      "unique_id": "rupsd_rack1_apc-1_comms_lost",
+      "value_template": "{{ 'ON' if (value_json.sources | selectattr('name', 'eq', 'apc-1') | map(attribute='comms') | first | default('ok')) == 'lost' else 'OFF' }}"
+    },
+    "input_transfer_high": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_high_voltage_transfer",
+      "device_class": "voltage",
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "High voltage transfer",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "unique_id": "rupsd_rack1_apc-1_input_transfer_high",
+      "unit_of_measurement": "V",
+      "value_template": "{{ value_json.get('input.transfer.high') }}"
+    },
+    "input_transfer_low": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_low_voltage_transfer",
+      "device_class": "voltage",
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Low voltage transfer",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "unique_id": "rupsd_rack1_apc-1_input_transfer_low",
+      "unit_of_measurement": "V",
+      "value_template": "{{ value_json.get('input.transfer.low') }}"
+    },
+    "input_voltage": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_input_voltage",
+      "device_class": "voltage",
+      "expire_after": 90,
+      "name": "Input voltage",
+      "p": "sensor",
+      "state_class": "measurement",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 1,
+      "unique_id": "rupsd_rack1_apc-1_input_voltage",
+      "unit_of_measurement": "V",
+      "value_template": "{{ value_json.get('input.voltage') }}"
+    },
+    "input_voltage_nominal": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_nominal_input_voltage",
+      "device_class": "voltage",
+      "enabled_by_default": false,
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Nominal input voltage",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 1,
+      "unique_id": "rupsd_rack1_apc-1_input_voltage_nominal",
+      "unit_of_measurement": "V",
+      "value_template": "{{ value_json.get('input.voltage.nominal') }}"
+    },
+    "needs_intervention": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        }
+      ],
+      "default_entity_id": "binary_sensor.ups_apc_1_needs_intervention",
+      "device_class": "problem",
+      "entity_category": "diagnostic",
+      "name": "Needs intervention",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/meta",
+      "unique_id": "rupsd_rack1_apc-1_needs_intervention",
+      "value_template": "{{ 'ON' if value_json.lifecycle == 'needs_intervention' else 'OFF' }}"
+    },
+    "power_event": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "event.ups_apc_1_power_event",
+      "event_types": [
+        "on_battery",
+        "on_line",
+        "low_battery",
+        "comms_lost",
+        "comms_restored"
+      ],
+      "name": "Power event",
+      "p": "event",
+      "state_topic": "rupsd/rack1/apc-1/event",
+      "unique_id": "rupsd_rack1_apc-1_power_event",
+      "value_template": "{% if value_json.event in ['on_battery', 'on_line', 'low_battery', 'comms_lost', 'comms_restored'] %}{{ dict(value_json, event_type=value_json.event) | tojson }}{% endif %}"
+    },
+    "press_beeper_disable": {
+      "p": "button"
+    },
+    "press_beeper_enable": {
+      "p": "button"
+    },
+    "press_beeper_mute": {
+      "p": "button"
+    },
+    "press_test_battery_start_quick": {
+      "p": "button"
+    },
+    "press_test_battery_stop": {
+      "p": "button"
+    },
+    "status_charging": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_charging",
+      "device_class": "battery_charging",
+      "expire_after": 90,
+      "name": "Charging",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_charging",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('charging') else 'OFF' }}"
+    },
+    "status_discharging": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_discharging",
+      "enabled_by_default": false,
+      "expire_after": 90,
+      "icon": "mdi:battery-arrow-down",
+      "name": "Discharging",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_discharging",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('discharging') else 'OFF' }}"
+    },
+    "status_low_battery": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_low_battery",
+      "device_class": "battery",
+      "expire_after": 90,
+      "name": "Low battery",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_low_battery",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('low_battery') else 'OFF' }}"
+    },
+    "status_on_battery": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_on_battery",
+      "expire_after": 90,
+      "icon": "mdi:battery-alert",
+      "name": "On battery",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_on_battery",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('on_battery') else 'OFF' }}"
+    },
+    "status_on_line": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_mains_power",
+      "device_class": "power",
+      "enabled_by_default": false,
+      "expire_after": 90,
+      "name": "Mains power",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_on_line",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('on_line') else 'OFF' }}"
+    },
+    "status_overload": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_overload",
+      "device_class": "problem",
+      "expire_after": 90,
+      "name": "Overload",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_overload",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('overload') else 'OFF' }}"
+    },
+    "status_replace_battery": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_replace_battery",
+      "device_class": "problem",
+      "expire_after": 90,
+      "name": "Replace battery",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_replace_battery",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('replace_battery') else 'OFF' }}"
+    },
+    "status_shutdown_imminent": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "binary_sensor.ups_apc_1_shutdown_imminent",
+      "expire_after": 90,
+      "name": "Shutdown imminent",
+      "p": "binary_sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_status_shutdown_imminent",
+      "value_template": "{{ 'ON' if value_json.get('status', {}).get('shutdown_imminent') else 'OFF' }}"
+    },
+    "ups_beeper_status": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_beeper_status",
+      "device_class": "enum",
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Beeper",
+      "options": [
+        "Enabled",
+        "Disabled",
+        "Muted"
+      ],
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_ups_beeper_status",
+      "value_template": "{{ {'enabled': 'Enabled', 'disabled': 'Disabled', 'muted': 'Muted'}.get(value_json.get('ups.beeper.status')) }}"
+    },
+    "ups_load": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_load",
+      "expire_after": 90,
+      "icon": "mdi:gauge",
+      "name": "Load",
+      "p": "sensor",
+      "state_class": "measurement",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "unique_id": "rupsd_rack1_apc-1_ups_load",
+      "unit_of_measurement": "%",
+      "value_template": "{{ value_json.get('ups.load') }}"
+    },
+    "ups_realpower_nominal": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_nominal_real_power",
+      "device_class": "power",
+      "enabled_by_default": false,
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Nominal real power",
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "suggested_display_precision": 0,
+      "unique_id": "rupsd_rack1_apc-1_ups_realpower_nominal",
+      "unit_of_measurement": "W",
+      "value_template": "{{ value_json.get('ups.realpower.nominal') }}"
+    },
+    "ups_status": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_power_source",
+      "device_class": "enum",
+      "expire_after": 90,
+      "icon": "mdi:power-plug",
+      "name": "Power source",
+      "options": [
+        "Mains",
+        "Battery"
+      ],
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_ups_status",
+      "value_template": "{% set p = value_json.get('status', {}).get('power') %}{{ {'on_line': 'Mains', 'on_battery': 'Battery'}.get(p) }}"
+    },
+    "ups_test_result": {
+      "availability": [
+        {
+          "topic": "rupsd/rack1/availability"
+        },
+        {
+          "topic": "rupsd/rack1/apc-1/availability"
+        }
+      ],
+      "availability_mode": "all",
+      "default_entity_id": "sensor.ups_apc_1_self_test_result",
+      "device_class": "enum",
+      "entity_category": "diagnostic",
+      "expire_after": 90,
+      "name": "Self-test result",
+      "options": [
+        "Passed",
+        "Warning",
+        "Failed",
+        "Aborted",
+        "In progress",
+        "Not run",
+        "Scheduled"
+      ],
+      "p": "sensor",
+      "state_topic": "rupsd/rack1/apc-1/state",
+      "unique_id": "rupsd_rack1_apc-1_ups_test_result",
+      "value_template": "{{ {'passed': 'Passed', 'warning': 'Warning', 'failed': 'Failed', 'aborted': 'Aborted', 'in_progress': 'In progress', 'not_run': 'Not run', 'scheduled': 'Scheduled'}.get(value_json.get('ups.test.result')) }}"
+    }
+  },
+  "dev": {
+    "identifiers": [
+      "rupsd_rack1_apc-1"
+    ],
+    "manufacturer": "American Power Conversion",
+    "model": "Back-UPS XS 1500M FW:947.d7 .D USB FW:d7",
+    "model_id": "apc-hid",
+    "name": "Back-UPS XS 1500M FW:947.d7 .D USB FW:d7 (apc-1)",
+    "via_device": "rupsd_rack1"
+  },
+  "o": {
+    "name": "rupsd",
+    "sw_version": "0.1.0",
+    "url": "https://github.com/jkaberg/rupsd"
+  }
+}

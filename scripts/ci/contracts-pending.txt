@@ -1,0 +1,2 @@
+# Event names with no emitter wired in code yet: <name> # <reason>. The list only shrinks.
+action_done # reserved: no MVP action finishes (power_off ends the process; dry run is not an action)

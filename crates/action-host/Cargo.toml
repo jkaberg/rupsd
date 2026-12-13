@@ -1,0 +1,23 @@
+[package]
+name = "rupsd-action-host"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+rupsd-types.workspace = true
+rupsd-model.workspace = true
+zbus.workspace = true
+tokio = { workspace = true, features = ["process", "io-util"] }
+tracing.workspace = true
+rustix = { workspace = true, features = ["fs", "process"] }
+futures-core.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util", "process"] }
+
+[lints]
+workspace = true

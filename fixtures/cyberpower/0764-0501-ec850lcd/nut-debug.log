@@ -1,0 +1,1811 @@
+Apr 26 08:43:01 host rc.nut: Writing NUT configuration...
+Apr 26 08:43:03 host rc.nut: Updating permissions for NUT...
+Apr 26 08:43:03 host rc.nut: Checking if the NUT Runtime Statistics Module should be enabled...
+Apr 26 08:43:03 host rc.nut: Enabling the NUT Runtime Statistics Module...
+Apr 26 08:43:04 host rc.nut: Network UPS Tools upsdrvctl - UPS driver controller 2.8.3 release
+Apr 26 08:43:04 host rc.nut: Network UPS Tools 2.8.3 release - Generic HID driver 0.62
+Apr 26 08:43:04 host rc.nut: USB communication driver (libusb 1.0) 0.50
+Apr 26 08:43:04 host rc.nut:    0.000000#011[D1:REDACT] debug level is '6'
+Apr 26 08:43:04 host rc.nut:    0.000007#011[D5:REDACT] send_to_all: SETINFO driver.debug "6"
+Apr 26 08:43:04 host rc.nut:    0.000010#011[D5:REDACT] send_to_all: SETFLAGS driver.debug RW NUMBER
+Apr 26 08:43:04 host rc.nut:    0.000525#011[D1:REDACT] Succeeded to become_user(root): now UID=0 GID=0
+Apr 26 08:43:04 host rc.nut:    0.000538#011[D1:REDACT] Signalling UPS [ups]: driver.exit (quietly, no fuss if no driver is running or responding)
+Apr 26 08:43:04 host rc.nut:    0.000544#011Can't open /var/run/nut/usbhid-ups-ups: No such file or directory
+Apr 26 08:43:04 host rc.nut:    0.000546#011[D1:REDACT] Request for other driver to exit returned code -1
+Apr 26 08:43:04 host rc.nut:    0.000550#011[D1:REDACT] Socket dialog with the other driver instance (may be absent) failed: No such file or directory
+Apr 26 08:43:04 host rc.nut:    0.000553#011[D1:REDACT] PID file /var/run/nut/usbhid-ups-ups.pid not found; stat() returned -1: No such file or directory
+Apr 26 08:43:04 host rc.nut:    0.000565#011[D1:REDACT] Saving PID REDACT into /var/run/nut/usbhid-ups-ups.pid
+Apr 26 08:43:04 host rc.nut:    0.000577#011[D5:REDACT] send_to_all: SETINFO device.type "ups"
+Apr 26 08:43:04 host rc.nut:    0.000579#011[D5:REDACT] send_to_all: SETINFO driver.state "init.device"
+Apr 26 08:43:04 host rc.nut:    0.000580#011[D1:REDACT] upsdrv_initups (non-SHUT)...
+Apr 26 08:43:04 host rc.nut:    0.000581#011[D2:REDACT] Initializing an USB-connected UPS with library libusb-1.0.27 (API: 0x0100010A) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.50')
+Apr 26 08:43:04 host rc.nut:    0.001263#011[D2:REDACT] Checking device 1 of 8 (090C/1000)
+Apr 26 08:43:04 host rc.nut:    0.001576#011[D2:REDACT] - VendorID: 090c
+Apr 26 08:43:04 host rc.nut:    0.001578#011[D2:REDACT] - ProductID: 1000
+Apr 26 08:43:04 host rc.nut:    0.001579#011[D2:REDACT] - Manufacturer: Samsung
+Apr 26 08:43:04 host rc.nut:    0.001580#011[D2:REDACT] - Product: Flash Drive
+Apr 26 08:43:04 host rc.nut:    0.001580#011[D2:REDACT] - Serial Number: REDACTEDXXXXXXXX
+Apr 26 08:43:04 host rc.nut:    0.001581#011[D2:REDACT] - Bus: 002
+Apr 26 08:43:04 host rc.nut:    0.001582#011[D2:REDACT] - Bus Port: 003
+Apr 26 08:43:04 host rc.nut:    0.001583#011[D2:REDACT] - Device: 003
+Apr 26 08:43:04 host rc.nut:    0.001584#011[D2:REDACT] - Device release number: 1100
+Apr 26 08:43:04 host rc.nut:    0.001585#011[D2:REDACT] Trying to match device
+Apr 26 08:43:04 host rc.nut:    0.001586#011[D2:REDACT] match_function_subdriver (non-SHUT mode): matching a device...
+Apr 26 08:43:04 host rc.nut:    0.001592#011[D2:REDACT] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+Apr 26 08:43:04 host rc.nut:    0.001593#011[D2:REDACT] Device does not match - skipping
+Apr 26 08:43:04 host rc.nut:    0.001600#011[D2:REDACT] Checking device 2 of 8 (174C/3074)
+Apr 26 08:43:04 host rc.nut:    0.002167#011[D2:REDACT] - VendorID: 174c
+Apr 26 08:43:04 host rc.nut:    0.002168#011[D2:REDACT] - ProductID: 3074
+Apr 26 08:43:04 host rc.nut:    0.002169#011[D2:REDACT] - Manufacturer: Asmedia
+Apr 26 08:43:04 host rc.nut:    0.002169#011[D2:REDACT] - Product: ASM107x
+Apr 26 08:43:04 host rc.nut:    0.002170#011[D2:REDACT] - Serial Number: unknown
+Apr 26 08:43:04 host rc.nut:    0.002171#011[D2:REDACT] - Bus: 002
+Apr 26 08:43:04 host rc.nut:    0.002171#011[D2:REDACT] - Bus Port: 003
+Apr 26 08:43:04 host rc.nut:    0.002172#011[D2:REDACT] - Device: 002
+Apr 26 08:43:04 host rc.nut:    0.002173#011[D2:REDACT] - Device release number: 0200
+Apr 26 08:43:04 host rc.nut:    0.002174#011[D2:REDACT] Trying to match device
+Apr 26 08:43:04 host rc.nut:    0.002175#011[D2:REDACT] match_function_subdriver (non-SHUT mode): matching a device...
+Apr 26 08:43:04 host rc.nut:    0.002176#011[D2:REDACT] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+Apr 26 08:43:04 host rc.nut:    0.002177#011[D2:REDACT] Device does not match - skipping
+Apr 26 08:43:04 host rc.nut:    0.002179#011[D2:REDACT] Checking device 3 of 8 (1D6B/0003)
+Apr 26 08:43:04 host rc.nut:    0.002182#011[D1:REDACT] nut_libusb_open: invalid libusb bus number 0
+Apr 26 08:43:04 host rc.nut:    0.002269#011[D2:REDACT] - VendorID: 1d6b
+Apr 26 08:43:04 host rc.nut:    0.002270#011[D2:REDACT] - ProductID: 0003
+Apr 26 08:43:04 host rc.nut:    0.002271#011[D2:REDACT] - Manufacturer: Linux 6.6.78-Unraid xhci-hcd
+Apr 26 08:43:04 host rc.nut:    0.002272#011[D2:REDACT] - Product: xHCI Host Controller
+Apr 26 08:43:04 host rc.nut:    0.002272#011[D2:REDACT] - Serial Number: 0000:00:14.0
+Apr 26 08:43:04 host rc.nut:    0.002273#011[D2:REDACT] - Bus: 002
+Apr 26 08:43:04 host rc.nut:    0.002274#011[D2:REDACT] - Bus Port: unknown
+Apr 26 08:43:04 host rc.nut:    0.002274#011[D2:REDACT] - Device: 001
+Apr 26 08:43:04 host rc.nut:    0.002275#011[D2:REDACT] - Device release number: 0606
+Apr 26 08:43:04 host rc.nut:    0.002276#011[D2:REDACT] Trying to match device
+Apr 26 08:43:04 host rc.nut:    0.002276#011[D2:REDACT] match_function_subdriver (non-SHUT mode): matching a device...
+Apr 26 08:43:04 host rc.nut:    0.002277#011[D2:REDACT] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+Apr 26 08:43:04 host rc.nut:    0.002278#011[D2:REDACT] Device does not match - skipping
+Apr 26 08:43:04 host rc.nut:    0.002281#011[D2:REDACT] Checking device 4 of 8 (0764/0501)
+Apr 26 08:43:04 host rc.nut:    0.005137#011[D2:REDACT] - VendorID: 0764
+Apr 26 08:43:04 host rc.nut:    0.005146#011[D2:REDACT] - ProductID: 0501
+Apr 26 08:43:04 host rc.nut:    0.005151#011[D2:REDACT] - Manufacturer: CPS
+Apr 26 08:43:04 host rc.nut:    0.005157#011[D2:REDACT] - Product: EC850LCD
+Apr 26 08:43:04 host rc.nut:    0.005162#011[D2:REDACT] - Serial Number: unknown
+Apr 26 08:43:04 host rc.nut:    0.005162#011[D2:REDACT] - Bus: 001
+Apr 26 08:43:04 host rc.nut:    0.005163#011[D2:REDACT] - Bus Port: 003
+Apr 26 08:43:04 host rc.nut:    0.005164#011[D2:REDACT] - Device: 015
+Apr 26 08:43:04 host rc.nut:    0.005165#011[D2:REDACT] - Device release number: 0001
+Apr 26 08:43:04 host rc.nut:    0.005165#011[D2:REDACT] Trying to match device
+Apr 26 08:43:04 host rc.nut:    0.005166#011[D2:REDACT] match_function_subdriver (non-SHUT mode): matching a device...
+Apr 26 08:43:04 host rc.nut:    0.005168#011[D3:REDACT] match_function_regex: matching a device...
+Apr 26 08:43:04 host rc.nut:    0.005169#011[D2:REDACT] Device matches
+Apr 26 08:43:04 host rc.nut:    0.005170#011[D2:REDACT] Reading configuration descriptor 1 of 1
+Apr 26 08:43:04 host rc.nut:    0.005174#011[D3:REDACT] libusb_kernel_driver_active() returned 0: Success
+Apr 26 08:43:04 host rc.nut:    0.005185#011[D2:REDACT] Claimed interface 0 successfully
+Apr 26 08:43:04 host rc.nut:    0.005187#011[D3:REDACT] nut_libusb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+Apr 26 08:43:04 host rc.nut:    0.005974#011[D2:REDACT] Retrieved HID descriptor (expected 9, got 9)
+Apr 26 08:43:04 host rc.nut:    0.005978#011[D3:REDACT] HID descriptor, method 1: (9 bytes) => 09 21 10 01 21 01 22 f0 01
+Apr 26 08:43:04 host rc.nut:    0.005979#011[D3:REDACT] HID descriptor length (method 1) 496
+Apr 26 08:43:04 host rc.nut:    0.005981#011[D4:REDACT] i=0, extra[i]=09, extra[i+1]=21
+Apr 26 08:43:04 host rc.nut:    0.005982#011[D3:REDACT] HID descriptor, method 2: (9 bytes) => 09 21 10 01 21 01 22 f0 01
+Apr 26 08:43:04 host rc.nut:    0.005985#011[D3:REDACT] HID descriptor length (method 2) 496
+Apr 26 08:43:04 host rc.nut:    0.005986#011[D2:REDACT] HID descriptor length 496
+Apr 26 08:43:04 host rc.nut:    0.024128#011[D2:REDACT] Report Descriptor size = 496
+Apr 26 08:43:04 host rc.nut:    0.024137#011[D3:REDACT] Report Descriptor: (496 bytes) => 05 84 09 04 a1 01 09 24 a1 00 85 01 09 fe
+Apr 26 08:43:04 host rc.nut:    0.024139#011[D3:REDACT]  75 08 95 01 15 00 26 ff 00 b1 22 85 02 09 ff b1 22 85 29 06 01 ff 09 9e b1
+Apr 26 08:43:04 host rc.nut:    0.024142#011[D3:REDACT]  22 09 9e 81 23 75 08 26 ff 00 85 03 05 85 09 89 b1 22 85 04 09 8f b1 22 85
+Apr 26 08:43:04 host rc.nut:    0.024144#011[D3:REDACT]  05 09 8b b1 22 85 06 09 2c b1 22 85 07 75 08 95 06 25 64 09 83 09 8d 09 8e
+Apr 26 08:43:04 host rc.nut:    0.024146#011[D3:REDACT]  09 8c 09 29 09 67 b1 22 85 08 75 08 95 01 65 00 09 66 81 23 09 66 b1 a2 09
+Apr 26 08:43:04 host rc.nut:    0.024148#011[D3:REDACT]  68 75 10 27 ff ff 00 00 66 01 10 81 23 09 68 b1 a2 09 2a 26 58 02 81 23 09
+Apr 26 08:43:04 host rc.nut:    0.024150#011[D3:REDACT]  2a b1 a2 85 09 75 08 26 ff 00 05 84 09 40 67 21 d1 f0 00 55 06 b1 22 85 0a
+Apr 26 08:43:04 host rc.nut:    0.024152#011[D3:REDACT]  09 30 b1 a2 65 00 55 00 09 02 a1 02 85 0b 75 01 95 06 25 01 05 85 09 d0 09
+Apr 26 08:43:04 host rc.nut:    0.024155#011[D3:REDACT]  44 09 45 09 42 09 46 09 43 81 23 09 d0 09 44 09 45 09 42 09 46 09 43 b1 a2
+Apr 26 08:43:04 host rc.nut:    0.024157#011[D3:REDACT]  75 02 95 01 81 01 b1 01 c0 85 0c 05 84 09 5a 75 08 15 01 25 03 b1 a2 09 5a
+Apr 26 08:43:04 host rc.nut:    0.024159#011[D3:REDACT]  81 23 85 0d 09 fd 15 00 26 ff 00 b1 22 c0 05 84 09 1a a1 00 85 0e 05 84 09
+Apr 26 08:43:04 host rc.nut:    0.024162#011[D3:REDACT]  40 75 10 15 00 26 e6 00 67 21 d1 f0 00 55 07 b1 22 85 0f 09 30 b1 a2 09 30
+Apr 26 08:43:04 host rc.nut:    0.024164#011[D3:REDACT]  81 23 85 10 09 53 16 5b 00 26 64 00 b1 22 09 53 81 23 09 54 16 87 00 26 90
+Apr 26 08:43:04 host rc.nut:    0.024167#011[D3:REDACT]  00 b1 22 09 54 81 23 c0 09 1c a1 00 85 12 09 30 15 00 26 2c 01 b1 a2 65 00
+Apr 26 08:43:04 host rc.nut:    0.024169#011[D3:REDACT]  55 00 75 08 85 13 09 35 b1 a2 75 01 25 01 09 65 b1 a2 75 07 b1 01 75 08 85
+Apr 26 08:43:04 host rc.nut:    0.024172#011[D3:REDACT]  14 09 58 25 06 b1 a2 09 58 81 23 85 15 09 57 75 10 15 ff 26 ff 7f 35 c4 47
+Apr 26 08:43:04 host rc.nut:    0.024174#011[D3:REDACT]  c4 ff 1d 00 66 01 10 b1 a2 85 16 09 56 b1 a2 35 00 45 00 85 18 75 10 09 44
+Apr 26 08:43:04 host rc.nut:    0.024175#011[D3:REDACT]  26 c2 01 66 21 d1 55 07 b1 a2 65 00 55 00 15 00 06 01 ff 85 2a 75 01 25 01
+Apr 26 08:43:04 host rc.nut:    0.024177#011[D3:REDACT]  09 44 b1 22 09 44 81 23 75 07 b1 01 81 01 c0 06 01 ff 09 ba a1 02 65 00 55
+Apr 26 08:43:04 host rc.nut:    0.024178#011[D3:REDACT]  00 15 00 85 2b 75 10 27 ff ff 00 00 09 bb b1 22 75 08 26 ff 00 09 bc b1 22
+Apr 26 08:43:04 host rc.nut:    0.024179#011[D3:REDACT]  09 bd b2 a2 01 c0 c0
+Apr 26 08:43:04 host rc.nut:    0.024219#011Using subdriver: CyberPower HID 0.83
+Apr 26 08:43:04 host rc.nut:    0.024220#011[D3:REDACT] Attempting Report Descriptor fix for UPS: Vendor: 0764, Product: 0501
+Apr 26 08:43:04 host rc.nut:    0.024221#011[D4:REDACT] Original Report Descriptor: hvt input LogMin: 135 LogMax: 144
+Apr 26 08:43:04 host rc.nut:    0.024222#011[D4:REDACT] Original Report Descriptor: output LogMin: 0 LogMax: 300
+Apr 26 08:43:04 host rc.nut:    0.024227#011[D3:REDACT] SKIPPED Report Descriptor fix for UPS: Vendor: 0764, Product: 0501 (problematic conditions not matched)
+Apr 26 08:43:04 host rc.nut:    0.024228#011[D1:REDACT] 57 HID objects found
+Apr 26 08:43:04 host rc.nut:    0.024230#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.024657#011[D3:REDACT] Report[get]: (2 bytes) => 01 01
+Apr 26 08:43:04 host rc.nut:    0.024663#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.024664#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.024665#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.024667#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.024668#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.024669#011[D5:REDACT] hid_lookup_path: 008400fe -> iProduct
+Apr 26 08:43:04 host rc.nut:    0.024671#011[D1:REDACT] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.024672#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.025142#011[D3:REDACT] Report[get]: (2 bytes) => 02 02
+Apr 26 08:43:04 host rc.nut:    0.025148#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.025152#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.025155#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.025158#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.025159#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.025160#011[D5:REDACT] hid_lookup_path: 008400ff -> iSerialNumber
+Apr 26 08:43:04 host rc.nut:    0.025161#011[D1:REDACT] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 2
+Apr 26 08:43:04 host rc.nut:    0.025161#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.025580#011[D3:REDACT] Report[get]: (2 bytes) => 29 00
+Apr 26 08:43:04 host rc.nut:    0.025586#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.025590#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.025594#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.025597#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.025598#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.025599#011[D5:REDACT] hid_lookup_path: ff01009e -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.025600#011[D1:REDACT] Path: UPS.PowerSummary.ff01009e, Type: Feature, ReportID: 0x29, Offset: 0, Size: 8, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.025601#011[D3:REDACT] Report[buf]: (2 bytes) => 29 00
+Apr 26 08:43:04 host rc.nut:    0.025601#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.025602#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.025603#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.025603#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.025604#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.025605#011[D5:REDACT] hid_lookup_path: ff01009e -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.025605#011[D1:REDACT] Path: UPS.PowerSummary.ff01009e, Type: Input, ReportID: 0x29, Offset: 0, Size: 8, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.025606#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.026139#011[D3:REDACT] Report[get]: (2 bytes) => 03 04
+Apr 26 08:43:04 host rc.nut:    0.026145#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.026148#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.026151#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.026154#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.026158#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.026161#011[D5:REDACT] hid_lookup_path: 00850089 -> iDeviceChemistry
+Apr 26 08:43:04 host rc.nut:    0.026165#011[D1:REDACT] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 4
+Apr 26 08:43:04 host rc.nut:    0.026169#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.026577#011[D3:REDACT] Report[get]: (2 bytes) => 04 03
+Apr 26 08:43:04 host rc.nut:    0.026578#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.026579#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.026580#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.026580#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.026581#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.026582#011[D5:REDACT] hid_lookup_path: 0085008f -> iOEMInformation
+Apr 26 08:43:04 host rc.nut:    0.026582#011[D1:REDACT] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 3
+Apr 26 08:43:04 host rc.nut:    0.026583#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.027138#011[D3:REDACT] Report[get]: (2 bytes) => 05 01
+Apr 26 08:43:04 host rc.nut:    0.027144#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.027147#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.027150#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.027153#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.027157#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.027161#011[D5:REDACT] hid_lookup_path: 0085008b -> Rechargeable
+Apr 26 08:43:04 host rc.nut:    0.027167#011[D1:REDACT] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x05, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.027170#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.027592#011[D3:REDACT] Report[get]: (2 bytes) => 06 02
+Apr 26 08:43:04 host rc.nut:    0.027596#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.027596#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.027597#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.027598#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.027599#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.027599#011[D5:REDACT] hid_lookup_path: 0085002c -> CapacityMode
+Apr 26 08:43:04 host rc.nut:    0.027600#011[D1:REDACT] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 2
+Apr 26 08:43:04 host rc.nut:    0.027601#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.028166#011[D3:REDACT] Report[get]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.028171#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028175#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028178#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028181#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028185#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028189#011[D5:REDACT] hid_lookup_path: 00850083 -> DesignCapacity
+Apr 26 08:43:04 host rc.nut:    0.028196#011[D1:REDACT] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+Apr 26 08:43:04 host rc.nut:    0.028197#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.028197#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028198#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028199#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028199#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028200#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028201#011[D5:REDACT] hid_lookup_path: 0085008d -> CapacityGranularity1
+Apr 26 08:43:04 host rc.nut:    0.028202#011[D1:REDACT] Path: UPS.PowerSummary.CapacityGranularity1, Type: Feature, ReportID: 0x07, Offset: 8, Size: 8, Value: 5
+Apr 26 08:43:04 host rc.nut:    0.028203#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.028204#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028204#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028205#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028206#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028206#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028207#011[D5:REDACT] hid_lookup_path: 0085008e -> CapacityGranularity2
+Apr 26 08:43:04 host rc.nut:    0.028208#011[D1:REDACT] Path: UPS.PowerSummary.CapacityGranularity2, Type: Feature, ReportID: 0x07, Offset: 16, Size: 8, Value: 10
+Apr 26 08:43:04 host rc.nut:    0.028209#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.028210#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028211#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028211#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028212#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028213#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028213#011[D5:REDACT] hid_lookup_path: 0085008c -> WarningCapacityLimit
+Apr 26 08:43:04 host rc.nut:    0.028214#011[D1:REDACT] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+Apr 26 08:43:04 host rc.nut:    0.028215#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.028216#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028217#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028217#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028218#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028218#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028219#011[D5:REDACT] hid_lookup_path: 00850029 -> RemainingCapacityLimit
+Apr 26 08:43:04 host rc.nut:    0.028220#011[D1:REDACT] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+Apr 26 08:43:04 host rc.nut:    0.028221#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.028222#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028222#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028223#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028224#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028224#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028225#011[D5:REDACT] hid_lookup_path: 00850067 -> FullChargeCapacity
+Apr 26 08:43:04 host rc.nut:    0.028226#011[D1:REDACT] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+Apr 26 08:43:04 host rc.nut:    0.028227#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.028652#011[D3:REDACT] Report[get]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.028653#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028654#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028654#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028655#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028656#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028656#011[D5:REDACT] hid_lookup_path: 00850066 -> RemainingCapacity
+Apr 26 08:43:04 host rc.nut:    0.028658#011[D1:REDACT] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x08, Offset: 0, Size: 8, Value: 100
+Apr 26 08:43:04 host rc.nut:    0.028659#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.028660#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028661#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028661#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028662#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028663#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028663#011[D5:REDACT] hid_lookup_path: 00850066 -> RemainingCapacity
+Apr 26 08:43:04 host rc.nut:    0.028664#011[D1:REDACT] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x08, Offset: 0, Size: 8, Value: 100
+Apr 26 08:43:04 host rc.nut:    0.028665#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.028666#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028666#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028667#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028668#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028668#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028669#011[D5:REDACT] hid_lookup_path: 00850068 -> RunTimeToEmpty
+Apr 26 08:43:04 host rc.nut:    0.028670#011[D1:REDACT] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x08, Offset: 8, Size: 16, Value: 1800
+Apr 26 08:43:04 host rc.nut:    0.028671#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.028671#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028672#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028673#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028673#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028674#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028674#011[D5:REDACT] hid_lookup_path: 00850068 -> RunTimeToEmpty
+Apr 26 08:43:04 host rc.nut:    0.028675#011[D1:REDACT] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x08, Offset: 8, Size: 16, Value: 1800
+Apr 26 08:43:04 host rc.nut:    0.028676#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.028677#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028677#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028678#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028679#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028679#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028680#011[D5:REDACT] hid_lookup_path: 0085002a -> RemainingTimeLimit
+Apr 26 08:43:04 host rc.nut:    0.028681#011[D1:REDACT] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Input, ReportID: 0x08, Offset: 24, Size: 16, Value: 300
+Apr 26 08:43:04 host rc.nut:    0.028682#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.028682#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.028683#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.028684#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.028684#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.028685#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.028686#011[D5:REDACT] hid_lookup_path: 0085002a -> RemainingTimeLimit
+Apr 26 08:43:04 host rc.nut:    0.028686#011[D1:REDACT] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x08, Offset: 24, Size: 16, Value: 300
+Apr 26 08:43:04 host rc.nut:    0.028687#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.029142#011[D3:REDACT] Report[get]: (2 bytes) => 09 78
+Apr 26 08:43:04 host rc.nut:    0.029147#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.029152#011[D5:REDACT] Unit = 00f0d121, UnitExp = 6
+Apr 26 08:43:04 host rc.nut:    0.029156#011[D5:REDACT] Exponent = -1
+Apr 26 08:43:04 host rc.nut:    0.029161#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.029166#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.029167#011[D5:REDACT] hid_lookup_path: 00840040 -> ConfigVoltage
+Apr 26 08:43:04 host rc.nut:    0.029168#011[D1:REDACT] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x09, Offset: 0, Size: 8, Value: 12
+Apr 26 08:43:04 host rc.nut:    0.029169#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.029587#011[D3:REDACT] Report[get]: (2 bytes) => 0a 8f
+Apr 26 08:43:04 host rc.nut:    0.029593#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.029598#011[D5:REDACT] Unit = 00f0d121, UnitExp = 6
+Apr 26 08:43:04 host rc.nut:    0.029602#011[D5:REDACT] Exponent = -1
+Apr 26 08:43:04 host rc.nut:    0.029605#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.029606#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.029606#011[D5:REDACT] hid_lookup_path: 00840030 -> Voltage
+Apr 26 08:43:04 host rc.nut:    0.029608#011[D1:REDACT] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 8, Value: 14.3
+Apr 26 08:43:04 host rc.nut:    0.029608#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.030140#011[D3:REDACT] Report[get]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030147#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030150#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030153#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030157#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030160#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030163#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030167#011[D5:REDACT] hid_lookup_path: 008500d0 -> ACPresent
+Apr 26 08:43:04 host rc.nut:    0.030173#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.030178#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030181#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030184#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030187#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030190#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030193#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030197#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030200#011[D5:REDACT] hid_lookup_path: 00850044 -> Charging
+Apr 26 08:43:04 host rc.nut:    0.030204#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030211#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030214#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030214#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030215#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030216#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030216#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030217#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030218#011[D5:REDACT] hid_lookup_path: 00850045 -> Discharging
+Apr 26 08:43:04 host rc.nut:    0.030218#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030219#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030220#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030221#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030221#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030222#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030223#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030223#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030224#011[D5:REDACT] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+Apr 26 08:43:04 host rc.nut:    0.030225#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030226#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030226#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030227#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030228#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030228#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030229#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030230#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030230#011[D5:REDACT] hid_lookup_path: 00850046 -> FullyCharged
+Apr 26 08:43:04 host rc.nut:    0.030231#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Input, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.030232#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030233#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030233#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030234#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030235#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030235#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030236#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030237#011[D5:REDACT] hid_lookup_path: 00850043 -> RemainingTimeLimitExpired
+Apr 26 08:43:04 host rc.nut:    0.030237#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030238#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030239#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030240#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030240#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030241#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030241#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030242#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030243#011[D5:REDACT] hid_lookup_path: 008500d0 -> ACPresent
+Apr 26 08:43:04 host rc.nut:    0.030243#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.030244#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030245#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030246#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030247#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030247#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030248#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030249#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030249#011[D5:REDACT] hid_lookup_path: 00850044 -> Charging
+Apr 26 08:43:04 host rc.nut:    0.030250#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030251#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030252#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030252#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030253#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030253#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030254#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030255#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030255#011[D5:REDACT] hid_lookup_path: 00850045 -> Discharging
+Apr 26 08:43:04 host rc.nut:    0.030256#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030257#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030258#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030258#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030259#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030259#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030260#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030261#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030261#011[D5:REDACT] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+Apr 26 08:43:04 host rc.nut:    0.030262#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030263#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030264#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030264#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030265#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030265#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030266#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030267#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030267#011[D5:REDACT] hid_lookup_path: 00850046 -> FullyCharged
+Apr 26 08:43:04 host rc.nut:    0.030268#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.030269#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.030270#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.030270#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030271#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030272#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030272#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030273#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.030273#011[D5:REDACT] hid_lookup_path: 00850043 -> RemainingTimeLimitExpired
+Apr 26 08:43:04 host rc.nut:    0.030274#011[D1:REDACT] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.030275#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.030694#011[D3:REDACT] Report[get]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.030700#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.030704#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030707#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030711#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030711#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030712#011[D5:REDACT] hid_lookup_path: 0084005a -> AudibleAlarmControl
+Apr 26 08:43:04 host rc.nut:    0.030713#011[D1:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.030714#011[D3:REDACT] Report[buf]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.030714#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.030715#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.030716#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.030717#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.030717#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.030718#011[D5:REDACT] hid_lookup_path: 0084005a -> AudibleAlarmControl
+Apr 26 08:43:04 host rc.nut:    0.030719#011[D1:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Input, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.030719#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.031140#011[D3:REDACT] Report[get]: (2 bytes) => 0d 03
+Apr 26 08:43:04 host rc.nut:    0.031145#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.031149#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.031152#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.031156#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.031160#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.031160#011[D5:REDACT] hid_lookup_path: 008400fd -> iManufacturer
+Apr 26 08:43:04 host rc.nut:    0.031161#011[D1:REDACT] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 3
+Apr 26 08:43:04 host rc.nut:    0.031162#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.031587#011[D3:REDACT] Report[get]: (3 bytes) => 0e 78 00
+Apr 26 08:43:04 host rc.nut:    0.031593#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 230, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.031597#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.031601#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.031605#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.031608#011[D5:REDACT] hid_lookup_path: 0084001a -> Input
+Apr 26 08:43:04 host rc.nut:    0.031608#011[D5:REDACT] hid_lookup_path: 00840040 -> ConfigVoltage
+Apr 26 08:43:04 host rc.nut:    0.031609#011[D1:REDACT] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 16, Value: 120
+Apr 26 08:43:04 host rc.nut:    0.031610#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.032146#011[D3:REDACT] Report[get]: (3 bytes) => 0f 77 00
+Apr 26 08:43:04 host rc.nut:    0.032152#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 230, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.032155#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.032159#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.032162#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.032165#011[D5:REDACT] hid_lookup_path: 0084001a -> Input
+Apr 26 08:43:04 host rc.nut:    0.032169#011[D5:REDACT] hid_lookup_path: 00840030 -> Voltage
+Apr 26 08:43:04 host rc.nut:    0.032173#011[D1:REDACT] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 16, Value: 119
+Apr 26 08:43:04 host rc.nut:    0.032177#011[D3:REDACT] Report[buf]: (3 bytes) => 0f 77 00
+Apr 26 08:43:04 host rc.nut:    0.032181#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 230, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.032184#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.032187#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.032190#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.032194#011[D5:REDACT] hid_lookup_path: 0084001a -> Input
+Apr 26 08:43:04 host rc.nut:    0.032197#011[D5:REDACT] hid_lookup_path: 00840030 -> Voltage
+Apr 26 08:43:04 host rc.nut:    0.032201#011[D1:REDACT] Path: UPS.Input.Voltage, Type: Input, ReportID: 0x0f, Offset: 0, Size: 16, Value: 119
+Apr 26 08:43:04 host rc.nut:    0.032204#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.032642#011[D3:REDACT] Report[get]: (5 bytes) => 10 60 00 8c 00
+Apr 26 08:43:04 host rc.nut:    0.032647#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 91
+Apr 26 08:43:04 host rc.nut:    0.032648#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.032649#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.032651#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.032652#011[D5:REDACT] hid_lookup_path: 0084001a -> Input
+Apr 26 08:43:04 host rc.nut:    0.032653#011[D5:REDACT] hid_lookup_path: 00840053 -> LowVoltageTransfer
+Apr 26 08:43:04 host rc.nut:    0.032654#011[D1:REDACT] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 0, Size: 16, Value: 96
+Apr 26 08:43:04 host rc.nut:    0.032656#011[D3:REDACT] Report[buf]: (5 bytes) => 10 60 00 8c 00
+Apr 26 08:43:04 host rc.nut:    0.032657#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 91
+Apr 26 08:43:04 host rc.nut:    0.032657#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.032658#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.032658#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.032659#011[D5:REDACT] hid_lookup_path: 0084001a -> Input
+Apr 26 08:43:04 host rc.nut:    0.032660#011[D5:REDACT] hid_lookup_path: 00840053 -> LowVoltageTransfer
+Apr 26 08:43:04 host rc.nut:    0.032661#011[D1:REDACT] Path: UPS.Input.LowVoltageTransfer, Type: Input, ReportID: 0x10, Offset: 0, Size: 16, Value: 96
+Apr 26 08:43:04 host rc.nut:    0.032662#011[D3:REDACT] Report[buf]: (5 bytes) => 10 60 00 8c 00
+Apr 26 08:43:04 host rc.nut:    0.032662#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 144, LogMin = 135
+Apr 26 08:43:04 host rc.nut:    0.032663#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.032664#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.032664#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.032665#011[D5:REDACT] hid_lookup_path: 0084001a -> Input
+Apr 26 08:43:04 host rc.nut:    0.032666#011[D5:REDACT] hid_lookup_path: 00840054 -> HighVoltageTransfer
+Apr 26 08:43:04 host rc.nut:    0.032667#011[D1:REDACT] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 16, Size: 16, Value: 140
+Apr 26 08:43:04 host rc.nut:    0.032668#011[D3:REDACT] Report[buf]: (5 bytes) => 10 60 00 8c 00
+Apr 26 08:43:04 host rc.nut:    0.032668#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 144, LogMin = 135
+Apr 26 08:43:04 host rc.nut:    0.032669#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.032669#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.032670#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.032671#011[D5:REDACT] hid_lookup_path: 0084001a -> Input
+Apr 26 08:43:04 host rc.nut:    0.032671#011[D5:REDACT] hid_lookup_path: 00840054 -> HighVoltageTransfer
+Apr 26 08:43:04 host rc.nut:    0.032672#011[D1:REDACT] Path: UPS.Input.HighVoltageTransfer, Type: Input, ReportID: 0x10, Offset: 16, Size: 16, Value: 140
+Apr 26 08:43:04 host rc.nut:    0.032673#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.033153#011[D3:REDACT] Report[get]: (3 bytes) => 12 77 00
+Apr 26 08:43:04 host rc.nut:    0.033159#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.033163#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.033167#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.033171#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.033176#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.033180#011[D5:REDACT] hid_lookup_path: 00840030 -> Voltage
+Apr 26 08:43:04 host rc.nut:    0.033184#011[D1:REDACT] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x12, Offset: 0, Size: 16, Value: 119
+Apr 26 08:43:04 host rc.nut:    0.033184#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.033594#011[D3:REDACT] Report[get]: (3 bytes) => 13 11 00
+Apr 26 08:43:04 host rc.nut:    0.033595#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.033596#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.033596#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.033597#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.033598#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.033598#011[D5:REDACT] hid_lookup_path: 00840035 -> PercentLoad
+Apr 26 08:43:04 host rc.nut:    0.033599#011[D1:REDACT] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 17
+Apr 26 08:43:04 host rc.nut:    0.033600#011[D3:REDACT] Report[buf]: (3 bytes) => 13 11 00
+Apr 26 08:43:04 host rc.nut:    0.033601#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.033602#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.033602#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.033603#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.033604#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.033604#011[D5:REDACT] hid_lookup_path: 00840065 -> Overload
+Apr 26 08:43:04 host rc.nut:    0.033605#011[D1:REDACT] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x13, Offset: 8, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.033606#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.034139#011[D3:REDACT] Report[get]: (2 bytes) => 14 06
+Apr 26 08:43:04 host rc.nut:    0.034145#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.034148#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.034151#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.034154#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.034158#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.034162#011[D5:REDACT] hid_lookup_path: 00840058 -> Test
+Apr 26 08:43:04 host rc.nut:    0.034163#011[D1:REDACT] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 6
+Apr 26 08:43:04 host rc.nut:    0.034163#011[D3:REDACT] Report[buf]: (2 bytes) => 14 06
+Apr 26 08:43:04 host rc.nut:    0.034164#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.034165#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.034166#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.034166#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.034167#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.034168#011[D5:REDACT] hid_lookup_path: 00840058 -> Test
+Apr 26 08:43:04 host rc.nut:    0.034168#011[D1:REDACT] Path: UPS.Output.Test, Type: Input, ReportID: 0x14, Offset: 0, Size: 8, Value: 6
+Apr 26 08:43:04 host rc.nut:    0.034169#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.034580#011[D3:REDACT] Report[get]: (3 bytes) => 15 ff ff
+Apr 26 08:43:04 host rc.nut:    0.034581#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.034582#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.034583#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.034584#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.034584#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.034585#011[D5:REDACT] hid_lookup_path: 00840057 -> DelayBeforeShutdown
+Apr 26 08:43:04 host rc.nut:    0.034586#011[D1:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:04 host rc.nut:    0.034587#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.035148#011[D3:REDACT] Report[get]: (3 bytes) => 16 00 00
+Apr 26 08:43:04 host rc.nut:    0.035153#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.035158#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.035161#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.035164#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.035168#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.035171#011[D5:REDACT] hid_lookup_path: 00840056 -> DelayBeforeStartup
+Apr 26 08:43:04 host rc.nut:    0.035175#011[D1:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.035178#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.035598#011[D3:REDACT] Report[get]: (3 bytes) => 18 fe 01
+Apr 26 08:43:04 host rc.nut:    0.035600#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 450, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.035601#011[D5:REDACT] Unit = 0000d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.035602#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.035603#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.035604#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.035604#011[D5:REDACT] hid_lookup_path: 00840044 -> ConfigActivePower
+Apr 26 08:43:04 host rc.nut:    0.035606#011[D1:REDACT] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 450
+Apr 26 08:43:04 host rc.nut:    0.035606#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.036144#011[D3:REDACT] Report[get]: (2 bytes) => 2a 00
+Apr 26 08:43:04 host rc.nut:    0.036150#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.036154#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.036157#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.036160#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.036164#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.036167#011[D5:REDACT] hid_lookup_path: ff010044 -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036172#011[D1:REDACT] Path: UPS.Output.ff010044, Type: Feature, ReportID: 0x2a, Offset: 0, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.036176#011[D3:REDACT] Report[buf]: (2 bytes) => 2a 00
+Apr 26 08:43:04 host rc.nut:    0.036179#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.036182#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.036185#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.036189#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.036192#011[D5:REDACT] hid_lookup_path: 0084001c -> Output
+Apr 26 08:43:04 host rc.nut:    0.036195#011[D5:REDACT] hid_lookup_path: ff010044 -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036199#011[D1:REDACT] Path: UPS.Output.ff010044, Type: Input, ReportID: 0x2a, Offset: 0, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.036202#011[D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:04 host rc.nut:    0.036628#011[D3:REDACT] Report[get]: (5 bytes) => 2b 00 00 00 00
+Apr 26 08:43:04 host rc.nut:    0.036629#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.036630#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.036631#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.036631#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.036632#011[D5:REDACT] hid_lookup_path: ff0100ba -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036633#011[D5:REDACT] hid_lookup_path: ff0100bb -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036634#011[D1:REDACT] Path: UPS.ff0100ba.ff0100bb, Type: Feature, ReportID: 0x2b, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.036635#011[D3:REDACT] Report[buf]: (5 bytes) => 2b 00 00 00 00
+Apr 26 08:43:04 host rc.nut:    0.036635#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.036636#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.036637#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.036637#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.036638#011[D5:REDACT] hid_lookup_path: ff0100ba -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036639#011[D5:REDACT] hid_lookup_path: ff0100bc -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036640#011[D1:REDACT] Path: UPS.ff0100ba.ff0100bc, Type: Feature, ReportID: 0x2b, Offset: 16, Size: 8, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.036640#011[D3:REDACT] Report[buf]: (5 bytes) => 2b 00 00 00 00
+Apr 26 08:43:04 host rc.nut:    0.036641#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.036642#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.036642#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.036643#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.036644#011[D5:REDACT] hid_lookup_path: ff0100ba -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036644#011[D5:REDACT] hid_lookup_path: ff0100bd -> not found in lookup table
+Apr 26 08:43:04 host rc.nut:    0.036645#011[D1:REDACT] Path: UPS.ff0100ba.ff0100bd, Type: Feature, ReportID: 0x2b, Offset: 24, Size: 8, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.036649#011[D5:REDACT] send_to_all: SETINFO ups.mfr "CPS"
+Apr 26 08:43:04 host rc.nut:    0.036650#011[D5:REDACT] send_to_all: SETINFO ups.model "EC850LCD"
+Apr 26 08:43:04 host rc.nut:    0.036652#011[D5:REDACT] send_to_all: SETINFO ups.vendorid "0764"
+Apr 26 08:43:04 host rc.nut:    0.036653#011[D5:REDACT] send_to_all: SETINFO ups.productid "0501"
+Apr 26 08:43:04 host rc.nut:    0.036654#011[D2:REDACT] Report descriptor retrieved (Reportlen = 496)
+Apr 26 08:43:04 host rc.nut:    0.036655#011[D2:REDACT] Found HID device
+Apr 26 08:43:04 host rc.nut:    0.036656#011[D3:REDACT] Using default, detected or customized USB HID numbers: usb_config_index=0 usb_hid_rep_index=0 usb_hid_desc_index=0 usb_hid_ep_in=1 usb_hid_ep_out=1
+Apr 26 08:43:04 host rc.nut:    0.036658#011[D1:REDACT] Detected a UPS: CPS/EC850LCD
+Apr 26 08:43:04 host rc.nut:    0.036668#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.036669#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.036671#011[D5:REDACT] hid_lookup_usage: iDeviceChemistry -> 00850089
+Apr 26 08:43:04 host rc.nut:    0.036672#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.036680#011[D3:REDACT] Report[buf]: (2 bytes) => 03 04
+Apr 26 08:43:04 host rc.nut:    0.036681#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.036682#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.036682#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.036683#011[D2:REDACT] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 4
+Apr 26 08:43:04 host rc.nut:    0.038053#011[D5:REDACT] send_to_all: SETINFO battery.type "PbAcid"
+Apr 26 08:43:04 host rc.nut:    0.038054#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.038055#011[D5:REDACT] hid_lookup_usage: Battery -> 00840012
+Apr 26 08:43:04 host rc.nut:    0.038057#011[D5:REDACT] hid_lookup_usage: ManufacturerDate -> 00850085
+Apr 26 08:43:04 host rc.nut:    0.038057#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.038059#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Battery.ManufacturerDate'
+Apr 26 08:43:04 host rc.nut:    0.038061#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.038062#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.038063#011[D5:REDACT] hid_lookup_usage: iOEMInformation -> 0085008f
+Apr 26 08:43:04 host rc.nut:    0.038063#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.038064#011[D3:REDACT] Report[buf]: (2 bytes) => 04 03
+Apr 26 08:43:04 host rc.nut:    0.038065#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.038066#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.038066#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.038067#011[D2:REDACT] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 3
+Apr 26 08:43:04 host rc.nut:    0.039395#011[D5:REDACT] send_to_all: SETINFO battery.mfr.date "CPS"
+Apr 26 08:43:04 host rc.nut:    0.039397#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039398#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039400#011[D5:REDACT] hid_lookup_usage: WarningCapacityLimit -> 0085008c
+Apr 26 08:43:04 host rc.nut:    0.039401#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039404#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.039406#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039407#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039408#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039409#011[D2:REDACT] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+Apr 26 08:43:04 host rc.nut:    0.039412#011[D5:REDACT] send_to_all: SETINFO battery.charge.warning "20"
+Apr 26 08:43:04 host rc.nut:    0.039413#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039414#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039415#011[D5:REDACT] hid_lookup_usage: RemainingCapacityLimit -> 00850029
+Apr 26 08:43:04 host rc.nut:    0.039416#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039418#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.039419#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039420#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039421#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039422#011[D2:REDACT] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+Apr 26 08:43:04 host rc.nut:    0.039425#011[D5:REDACT] send_to_all: SETINFO battery.charge.low "10"
+Apr 26 08:43:04 host rc.nut:    0.039426#011[D5:REDACT] send_to_all: SETFLAGS battery.charge.low RW STRING
+Apr 26 08:43:04 host rc.nut:    0.039427#011[D5:REDACT] send_to_all: SETAUX battery.charge.low 10
+Apr 26 08:43:04 host rc.nut:    0.039428#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039429#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039431#011[D5:REDACT] hid_lookup_usage: RemainingCapacity -> 00850066
+Apr 26 08:43:04 host rc.nut:    0.039432#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039435#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.039436#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039437#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039438#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039440#011[D2:REDACT] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x08, Offset: 0, Size: 8, Value: 100
+Apr 26 08:43:04 host rc.nut:    0.039442#011[D5:REDACT] send_to_all: SETINFO battery.charge "100"
+Apr 26 08:43:04 host rc.nut:    0.039443#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039444#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039446#011[D5:REDACT] hid_lookup_usage: RunTimeToEmpty -> 00850068
+Apr 26 08:43:04 host rc.nut:    0.039447#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039448#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.039450#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039451#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039452#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039453#011[D2:REDACT] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x08, Offset: 8, Size: 16, Value: 1800
+Apr 26 08:43:04 host rc.nut:    0.039455#011[D5:REDACT] send_to_all: SETINFO battery.runtime "1800"
+Apr 26 08:43:04 host rc.nut:    0.039456#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039458#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039459#011[D5:REDACT] hid_lookup_usage: RemainingTimeLimit -> 0085002a
+Apr 26 08:43:04 host rc.nut:    0.039460#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039462#011[D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:04 host rc.nut:    0.039463#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039464#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039465#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039466#011[D2:REDACT] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x08, Offset: 24, Size: 16, Value: 300
+Apr 26 08:43:04 host rc.nut:    0.039468#011[D5:REDACT] send_to_all: SETINFO battery.runtime.low "300"
+Apr 26 08:43:04 host rc.nut:    0.039470#011[D5:REDACT] send_to_all: SETFLAGS battery.runtime.low RW STRING
+Apr 26 08:43:04 host rc.nut:    0.039471#011[D5:REDACT] send_to_all: SETAUX battery.runtime.low 10
+Apr 26 08:43:04 host rc.nut:    0.039472#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039473#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039474#011[D5:REDACT] hid_lookup_usage: ConfigVoltage -> 00840040
+Apr 26 08:43:04 host rc.nut:    0.039476#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039477#011[D3:REDACT] Report[buf]: (2 bytes) => 09 78
+Apr 26 08:43:04 host rc.nut:    0.039478#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039479#011[D5:REDACT] Unit = 00f0d121, UnitExp = 6
+Apr 26 08:43:04 host rc.nut:    0.039480#011[D5:REDACT] Exponent = -1
+Apr 26 08:43:04 host rc.nut:    0.039481#011[D2:REDACT] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x09, Offset: 0, Size: 8, Value: 12
+Apr 26 08:43:04 host rc.nut:    0.039482#011[D5:REDACT] send_to_all: SETINFO battery.voltage.nominal "12"
+Apr 26 08:43:04 host rc.nut:    0.039482#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039483#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039484#011[D5:REDACT] hid_lookup_usage: Voltage -> 00840030
+Apr 26 08:43:04 host rc.nut:    0.039485#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039485#011[D3:REDACT] Report[buf]: (2 bytes) => 0a 8f
+Apr 26 08:43:04 host rc.nut:    0.039486#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039487#011[D5:REDACT] Unit = 00f0d121, UnitExp = 6
+Apr 26 08:43:04 host rc.nut:    0.039487#011[D5:REDACT] Exponent = -1
+Apr 26 08:43:04 host rc.nut:    0.039488#011[D2:REDACT] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 8, Value: 14.3
+Apr 26 08:43:04 host rc.nut:    0.039491#011[D5:REDACT] cps_battvolt_fun: battery_scale = 1.000
+Apr 26 08:43:04 host rc.nut:    0.039493#011[D5:REDACT] send_to_all: SETINFO battery.voltage "14.3"
+Apr 26 08:43:04 host rc.nut:    0.039494#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039494#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039495#011[D5:REDACT] hid_lookup_usage: FullChargeCapacity -> 00850067
+Apr 26 08:43:04 host rc.nut:    0.039496#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039497#011[D3:REDACT] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+Apr 26 08:43:04 host rc.nut:    0.039498#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039498#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039499#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039500#011[D2:REDACT] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+Apr 26 08:43:04 host rc.nut:    0.039502#011[D5:REDACT] send_to_all: SETINFO battery.status "100%"
+Apr 26 08:43:04 host rc.nut:    0.039502#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039503#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039504#011[D5:REDACT] hid_lookup_usage: PercentLoad -> 00840035
+Apr 26 08:43:04 host rc.nut:    0.039504#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039506#011[D3:REDACT] Report[buf]: (3 bytes) => 13 11 00
+Apr 26 08:43:04 host rc.nut:    0.039506#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039507#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039507#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039508#011[D2:REDACT] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 17
+Apr 26 08:43:04 host rc.nut:    0.039509#011[D5:REDACT] send_to_all: SETINFO ups.load "17"
+Apr 26 08:43:04 host rc.nut:    0.039510#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039511#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039512#011[D5:REDACT] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+Apr 26 08:43:04 host rc.nut:    0.039512#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039513#011[D3:REDACT] Report[buf]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.039514#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.039515#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039515#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039516#011[D2:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039517#011[D5:REDACT] hu_find_infoval: found disabled (value: 1)
+Apr 26 08:43:04 host rc.nut:    0.039518#011[D5:REDACT] send_to_all: SETINFO ups.beeper.status "disabled"
+Apr 26 08:43:04 host rc.nut:    0.039519#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039520#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039521#011[D5:REDACT] hid_lookup_usage: Test -> 00840058
+Apr 26 08:43:04 host rc.nut:    0.039521#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039525#011[D3:REDACT] Report[buf]: (2 bytes) => 14 06
+Apr 26 08:43:04 host rc.nut:    0.039528#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039530#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039531#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039532#011[D2:REDACT] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 6
+Apr 26 08:43:04 host rc.nut:    0.039533#011[D5:REDACT] hu_find_infoval: found No test initiated (value: 6)
+Apr 26 08:43:04 host rc.nut:    0.039534#011[D5:REDACT] send_to_all: SETINFO ups.test.result "No test initiated"
+Apr 26 08:43:04 host rc.nut:    0.039535#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039536#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039537#011[D5:REDACT] hid_lookup_usage: ApparentPower -> 00840033
+Apr 26 08:43:04 host rc.nut:    0.039538#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039539#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ApparentPower'
+Apr 26 08:43:04 host rc.nut:    0.039539#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039540#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039541#011[D5:REDACT] hid_lookup_usage: ConfigApparentPower -> 00840043
+Apr 26 08:43:04 host rc.nut:    0.039542#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039542#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ConfigApparentPower'
+Apr 26 08:43:04 host rc.nut:    0.039543#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039544#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039544#011[D5:REDACT] hid_lookup_usage: ActivePower -> 00840034
+Apr 26 08:43:04 host rc.nut:    0.039545#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039546#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ActivePower'
+Apr 26 08:43:04 host rc.nut:    0.039546#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039547#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039548#011[D5:REDACT] hid_lookup_usage: ConfigActivePower -> 00840044
+Apr 26 08:43:04 host rc.nut:    0.039548#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039550#011[D3:REDACT] Report[buf]: (3 bytes) => 18 fe 01
+Apr 26 08:43:04 host rc.nut:    0.039550#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 450, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.039551#011[D5:REDACT] Unit = 0000d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.039552#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039552#011[D2:REDACT] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 450
+Apr 26 08:43:04 host rc.nut:    0.039553#011[D5:REDACT] send_to_all: SETINFO ups.realpower.nominal "450"
+Apr 26 08:43:04 host rc.nut:    0.039554#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039555#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039556#011[D5:REDACT] hid_lookup_usage: DelayBeforeStartup -> 00840056
+Apr 26 08:43:04 host rc.nut:    0.039556#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039558#011[D5:REDACT] send_to_all: SETINFO ups.delay.start "120"
+Apr 26 08:43:04 host rc.nut:    0.039558#011[D5:REDACT] send_to_all: SETFLAGS ups.delay.start RW STRING
+Apr 26 08:43:04 host rc.nut:    0.039559#011[D5:REDACT] send_to_all: SETAUX ups.delay.start 10
+Apr 26 08:43:04 host rc.nut:    0.039560#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039561#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039562#011[D5:REDACT] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+Apr 26 08:43:04 host rc.nut:    0.039562#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039563#011[D5:REDACT] send_to_all: SETINFO ups.delay.shutdown "60"
+Apr 26 08:43:04 host rc.nut:    0.039564#011[D5:REDACT] send_to_all: SETFLAGS ups.delay.shutdown RW STRING
+Apr 26 08:43:04 host rc.nut:    0.039565#011[D5:REDACT] send_to_all: SETAUX ups.delay.shutdown 10
+Apr 26 08:43:04 host rc.nut:    0.039566#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039566#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039567#011[D5:REDACT] hid_lookup_usage: DelayBeforeStartup -> 00840056
+Apr 26 08:43:04 host rc.nut:    0.039568#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039569#011[D3:REDACT] Report[buf]: (3 bytes) => 16 00 00
+Apr 26 08:43:04 host rc.nut:    0.039570#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.039570#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039571#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039572#011[D2:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.039573#011[D5:REDACT] send_to_all: SETINFO ups.timer.start "0"
+Apr 26 08:43:04 host rc.nut:    0.039574#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039574#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039575#011[D5:REDACT] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+Apr 26 08:43:04 host rc.nut:    0.039576#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039577#011[D3:REDACT] Report[buf]: (3 bytes) => 15 ff ff
+Apr 26 08:43:04 host rc.nut:    0.039578#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.039579#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039579#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039580#011[D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:04 host rc.nut:    0.039581#011[D5:REDACT] send_to_all: SETINFO ups.timer.shutdown "-60"
+Apr 26 08:43:04 host rc.nut:    0.039582#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039583#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039584#011[D5:REDACT] hid_lookup_usage: DelayBeforeReboot -> 00840055
+Apr 26 08:43:04 host rc.nut:    0.039584#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039585#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeReboot'
+Apr 26 08:43:04 host rc.nut:    0.039586#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039586#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039587#011[D5:REDACT] hid_lookup_usage: CPSFirmwareVersion -> ff0100d0
+Apr 26 08:43:04 host rc.nut:    0.039588#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039588#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.CPSFirmwareVersion'
+Apr 26 08:43:04 host rc.nut:    0.039589#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039590#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039591#011[D5:REDACT] hid_lookup_usage: Temperature -> 00840036
+Apr 26 08:43:04 host rc.nut:    0.039591#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039592#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Temperature'
+Apr 26 08:43:04 host rc.nut:    0.039593#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039593#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039594#011[D5:REDACT] hid_lookup_usage: PresentStatus -> 00840002
+Apr 26 08:43:04 host rc.nut:    0.039595#011[D5:REDACT] hid_lookup_usage: ACPresent -> 008500d0
+Apr 26 08:43:04 host rc.nut:    0.039596#011[D4:REDACT] string_to_path: depth = 4
+Apr 26 08:43:04 host rc.nut:    0.039597#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.039598#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039598#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039599#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039600#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039601#011[D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:04 host rc.nut:    0.039601#011[D5:REDACT] process_boolean_info: online
+Apr 26 08:43:04 host rc.nut:    0.039602#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039603#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039603#011[D5:REDACT] hid_lookup_usage: PresentStatus -> 00840002
+Apr 26 08:43:04 host rc.nut:    0.039604#011[D5:REDACT] hid_lookup_usage: Charging -> 00850044
+Apr 26 08:43:04 host rc.nut:    0.039605#011[D4:REDACT] string_to_path: depth = 4
+Apr 26 08:43:04 host rc.nut:    0.039606#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.039606#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039607#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039608#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039608#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.039609#011[D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.039610#011[D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:04 host rc.nut:    0.039611#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039612#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039612#011[D5:REDACT] hid_lookup_usage: PresentStatus -> 00840002
+Apr 26 08:43:04 host rc.nut:    0.039613#011[D5:REDACT] hid_lookup_usage: Discharging -> 00850045
+Apr 26 08:43:04 host rc.nut:    0.039614#011[D4:REDACT] string_to_path: depth = 4
+Apr 26 08:43:04 host rc.nut:    0.039615#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.039615#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039616#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039616#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039617#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.039618#011[D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.039619#011[D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:04 host rc.nut:    0.039619#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039620#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039621#011[D5:REDACT] hid_lookup_usage: PresentStatus -> 00840002
+Apr 26 08:43:04 host rc.nut:    0.039622#011[D5:REDACT] hid_lookup_usage: BelowRemainingCapacityLimit -> 00850042
+Apr 26 08:43:04 host rc.nut:    0.039623#011[D4:REDACT] string_to_path: depth = 4
+Apr 26 08:43:04 host rc.nut:    0.039624#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.039624#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039625#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039625#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039626#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.039627#011[D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.039628#011[D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:04 host rc.nut:    0.039628#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039629#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039630#011[D5:REDACT] hid_lookup_usage: PresentStatus -> 00840002
+Apr 26 08:43:04 host rc.nut:    0.039631#011[D5:REDACT] hid_lookup_usage: FullyCharged -> 00850046
+Apr 26 08:43:04 host rc.nut:    0.039632#011[D4:REDACT] string_to_path: depth = 4
+Apr 26 08:43:04 host rc.nut:    0.039633#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.039634#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039634#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039635#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039636#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039636#011[D5:REDACT] hu_find_infoval: found fullycharged (value: 1)
+Apr 26 08:43:04 host rc.nut:    0.039637#011[D5:REDACT] process_boolean_info: fullycharged
+Apr 26 08:43:04 host rc.nut:    0.039638#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039639#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039639#011[D5:REDACT] hid_lookup_usage: PresentStatus -> 00840002
+Apr 26 08:43:04 host rc.nut:    0.039640#011[D5:REDACT] hid_lookup_usage: RemainingTimeLimitExpired -> 00850043
+Apr 26 08:43:04 host rc.nut:    0.039641#011[D4:REDACT] string_to_path: depth = 4
+Apr 26 08:43:04 host rc.nut:    0.039642#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.039642#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039643#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039644#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039644#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.039645#011[D5:REDACT] hu_find_infoval: found !timelimitexp (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.039646#011[D5:REDACT] process_boolean_info: !timelimitexp
+Apr 26 08:43:04 host rc.nut:    0.039647#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039647#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039648#011[D5:REDACT] hid_lookup_usage: Boost -> 0084006e
+Apr 26 08:43:04 host rc.nut:    0.039649#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039649#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Boost'
+Apr 26 08:43:04 host rc.nut:    0.039650#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039651#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039652#011[D5:REDACT] hid_lookup_usage: Overload -> 00840065
+Apr 26 08:43:04 host rc.nut:    0.039652#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039653#011[D3:REDACT] Report[buf]: (3 bytes) => 13 11 00
+Apr 26 08:43:04 host rc.nut:    0.039654#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039654#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039655#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039656#011[D2:REDACT] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x13, Offset: 8, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.039656#011[D5:REDACT] hu_find_infoval: found !overload (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.039657#011[D5:REDACT] process_boolean_info: !overload
+Apr 26 08:43:04 host rc.nut:    0.039658#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039658#011[D5:REDACT] hid_lookup_usage: Input -> 0084001a
+Apr 26 08:43:04 host rc.nut:    0.039659#011[D5:REDACT] hid_lookup_usage: Frequency -> 00840032
+Apr 26 08:43:04 host rc.nut:    0.039660#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039660#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Input.Frequency'
+Apr 26 08:43:04 host rc.nut:    0.039661#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039662#011[D5:REDACT] hid_lookup_usage: Input -> 0084001a
+Apr 26 08:43:04 host rc.nut:    0.039663#011[D5:REDACT] hid_lookup_usage: ConfigVoltage -> 00840040
+Apr 26 08:43:04 host rc.nut:    0.039663#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039664#011[D3:REDACT] Report[buf]: (3 bytes) => 0e 78 00
+Apr 26 08:43:04 host rc.nut:    0.039665#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 230, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039666#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.039666#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039667#011[D2:REDACT] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 16, Value: 120
+Apr 26 08:43:04 host rc.nut:    0.039668#011[D5:REDACT] send_to_all: SETINFO input.voltage.nominal "120"
+Apr 26 08:43:04 host rc.nut:    0.039669#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039670#011[D5:REDACT] hid_lookup_usage: Input -> 0084001a
+Apr 26 08:43:04 host rc.nut:    0.039670#011[D5:REDACT] hid_lookup_usage: Voltage -> 00840030
+Apr 26 08:43:04 host rc.nut:    0.039671#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039672#011[D3:REDACT] Report[buf]: (3 bytes) => 0f 77 00
+Apr 26 08:43:04 host rc.nut:    0.039673#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 230, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039673#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.039674#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039675#011[D2:REDACT] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 16, Value: 119
+Apr 26 08:43:04 host rc.nut:    0.039676#011[D5:REDACT] send_to_all: SETINFO input.voltage "119.0"
+Apr 26 08:43:04 host rc.nut:    0.039677#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039678#011[D5:REDACT] hid_lookup_usage: Input -> 0084001a
+Apr 26 08:43:04 host rc.nut:    0.039678#011[D5:REDACT] hid_lookup_usage: LowVoltageTransfer -> 00840053
+Apr 26 08:43:04 host rc.nut:    0.039679#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039680#011[D3:REDACT] Report[buf]: (5 bytes) => 10 60 00 8c 00
+Apr 26 08:43:04 host rc.nut:    0.039681#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 91
+Apr 26 08:43:04 host rc.nut:    0.039681#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.039682#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039683#011[D2:REDACT] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 0, Size: 16, Value: 96
+Apr 26 08:43:04 host rc.nut:    0.039684#011[D5:REDACT] send_to_all: SETINFO input.transfer.low "96"
+Apr 26 08:43:04 host rc.nut:    0.039685#011[D5:REDACT] send_to_all: SETFLAGS input.transfer.low RW STRING
+Apr 26 08:43:04 host rc.nut:    0.039686#011[D5:REDACT] send_to_all: SETAUX input.transfer.low 10
+Apr 26 08:43:04 host rc.nut:    0.039686#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039687#011[D5:REDACT] hid_lookup_usage: Input -> 0084001a
+Apr 26 08:43:04 host rc.nut:    0.039688#011[D5:REDACT] hid_lookup_usage: HighVoltageTransfer -> 00840054
+Apr 26 08:43:04 host rc.nut:    0.039689#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039690#011[D3:REDACT] Report[buf]: (5 bytes) => 10 60 00 8c 00
+Apr 26 08:43:04 host rc.nut:    0.039690#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 144, LogMin = 135
+Apr 26 08:43:04 host rc.nut:    0.039691#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.039692#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039693#011[D2:REDACT] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 16, Size: 16, Value: 140
+Apr 26 08:43:04 host rc.nut:    0.039694#011[D5:REDACT] send_to_all: SETINFO input.transfer.high "140"
+Apr 26 08:43:04 host rc.nut:    0.039695#011[D5:REDACT] send_to_all: SETFLAGS input.transfer.high RW STRING
+Apr 26 08:43:04 host rc.nut:    0.039695#011[D5:REDACT] send_to_all: SETAUX input.transfer.high 10
+Apr 26 08:43:04 host rc.nut:    0.039696#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039697#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039697#011[D5:REDACT] hid_lookup_usage: LowVoltageTransfer -> 00840053
+Apr 26 08:43:04 host rc.nut:    0.039698#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039699#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.LowVoltageTransfer'
+Apr 26 08:43:04 host rc.nut:    0.039700#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039700#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039701#011[D5:REDACT] hid_lookup_usage: HighVoltageTransfer -> 00840054
+Apr 26 08:43:04 host rc.nut:    0.039702#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039702#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.HighVoltageTransfer'
+Apr 26 08:43:04 host rc.nut:    0.039703#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039704#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039704#011[D5:REDACT] hid_lookup_usage: CPSInputSensitivity -> ff010043
+Apr 26 08:43:04 host rc.nut:    0.039705#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039706#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.CPSInputSensitivity'
+Apr 26 08:43:04 host rc.nut:    0.039707#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039707#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039708#011[D5:REDACT] hid_lookup_usage: Frequency -> 00840032
+Apr 26 08:43:04 host rc.nut:    0.039709#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039709#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Frequency'
+Apr 26 08:43:04 host rc.nut:    0.039710#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039711#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039711#011[D5:REDACT] hid_lookup_usage: Voltage -> 00840030
+Apr 26 08:43:04 host rc.nut:    0.039712#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039713#011[D3:REDACT] Report[buf]: (3 bytes) => 12 77 00
+Apr 26 08:43:04 host rc.nut:    0.039714#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 300, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039715#011[D5:REDACT] Unit = 00f0d121, UnitExp = 7
+Apr 26 08:43:04 host rc.nut:    0.039715#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039716#011[D2:REDACT] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x12, Offset: 0, Size: 16, Value: 119
+Apr 26 08:43:04 host rc.nut:    0.039717#011[D5:REDACT] send_to_all: SETINFO output.voltage "119.0"
+Apr 26 08:43:04 host rc.nut:    0.039718#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039719#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039719#011[D5:REDACT] hid_lookup_usage: ConfigVoltage -> 00840040
+Apr 26 08:43:04 host rc.nut:    0.039720#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039721#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ConfigVoltage'
+Apr 26 08:43:04 host rc.nut:    0.039721#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039722#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039723#011[D5:REDACT] hid_lookup_usage: Test -> 00840058
+Apr 26 08:43:04 host rc.nut:    0.039724#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039725#011[D3:REDACT] Report[buf]: (2 bytes) => 14 06
+Apr 26 08:43:04 host rc.nut:    0.039725#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039726#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039726#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039727#011[D2:REDACT] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 6
+Apr 26 08:43:04 host rc.nut:    0.039728#011[D3:REDACT] Adding command 'test.battery.start.quick' using Path 'UPS.Output.Test'
+Apr 26 08:43:04 host rc.nut:    0.039729#011[D5:REDACT] send_to_all: ADDCMD test.battery.start.quick
+Apr 26 08:43:04 host rc.nut:    0.039729#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039730#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039731#011[D5:REDACT] hid_lookup_usage: Test -> 00840058
+Apr 26 08:43:04 host rc.nut:    0.039731#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039732#011[D3:REDACT] Report[buf]: (2 bytes) => 14 06
+Apr 26 08:43:04 host rc.nut:    0.039733#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039734#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039734#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039735#011[D2:REDACT] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 6
+Apr 26 08:43:04 host rc.nut:    0.039736#011[D3:REDACT] Adding command 'test.battery.start.deep' using Path 'UPS.Output.Test'
+Apr 26 08:43:04 host rc.nut:    0.039736#011[D5:REDACT] send_to_all: ADDCMD test.battery.start.deep
+Apr 26 08:43:04 host rc.nut:    0.039737#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039738#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039739#011[D5:REDACT] hid_lookup_usage: Test -> 00840058
+Apr 26 08:43:04 host rc.nut:    0.039739#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039740#011[D3:REDACT] Report[buf]: (2 bytes) => 14 06
+Apr 26 08:43:04 host rc.nut:    0.039741#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 6, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.039741#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039742#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039743#011[D2:REDACT] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 6
+Apr 26 08:43:04 host rc.nut:    0.039743#011[D3:REDACT] Adding command 'test.battery.stop' using Path 'UPS.Output.Test'
+Apr 26 08:43:04 host rc.nut:    0.039744#011[D5:REDACT] send_to_all: ADDCMD test.battery.stop
+Apr 26 08:43:04 host rc.nut:    0.039745#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039745#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039746#011[D5:REDACT] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+Apr 26 08:43:04 host rc.nut:    0.039747#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039748#011[D3:REDACT] Report[buf]: (3 bytes) => 15 ff ff
+Apr 26 08:43:04 host rc.nut:    0.039748#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.039749#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039750#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039751#011[D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:04 host rc.nut:    0.039751#011[D3:REDACT] Adding command 'load.off.delay' using Path 'UPS.Output.DelayBeforeShutdown'
+Apr 26 08:43:04 host rc.nut:    0.039752#011[D5:REDACT] send_to_all: ADDCMD load.off.delay
+Apr 26 08:43:04 host rc.nut:    0.039753#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039753#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039754#011[D5:REDACT] hid_lookup_usage: DelayBeforeStartup -> 00840056
+Apr 26 08:43:04 host rc.nut:    0.039755#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039756#011[D3:REDACT] Report[buf]: (3 bytes) => 16 00 00
+Apr 26 08:43:04 host rc.nut:    0.039756#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.039757#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039758#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039759#011[D2:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.039759#011[D3:REDACT] Adding command 'load.on.delay' using Path 'UPS.Output.DelayBeforeStartup'
+Apr 26 08:43:04 host rc.nut:    0.039760#011[D5:REDACT] send_to_all: ADDCMD load.on.delay
+Apr 26 08:43:04 host rc.nut:    0.039761#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039762#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039763#011[D5:REDACT] hid_lookup_usage: DelayBeforeShutdown -> 00840057
+Apr 26 08:43:04 host rc.nut:    0.039763#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039764#011[D3:REDACT] Report[buf]: (3 bytes) => 15 ff ff
+Apr 26 08:43:04 host rc.nut:    0.039765#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.039766#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039766#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039767#011[D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:04 host rc.nut:    0.039768#011[D3:REDACT] Adding command 'shutdown.stop' using Path 'UPS.Output.DelayBeforeShutdown'
+Apr 26 08:43:04 host rc.nut:    0.039768#011[D5:REDACT] send_to_all: ADDCMD shutdown.stop
+Apr 26 08:43:04 host rc.nut:    0.039769#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039770#011[D5:REDACT] hid_lookup_usage: Output -> 0084001c
+Apr 26 08:43:04 host rc.nut:    0.039771#011[D5:REDACT] hid_lookup_usage: DelayBeforeReboot -> 00840055
+Apr 26 08:43:04 host rc.nut:    0.039771#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039772#011[D4:REDACT] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeReboot'
+Apr 26 08:43:04 host rc.nut:    0.039773#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039773#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039774#011[D5:REDACT] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+Apr 26 08:43:04 host rc.nut:    0.039775#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039776#011[D3:REDACT] Report[buf]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.039776#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.039777#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039777#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039778#011[D2:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039779#011[D3:REDACT] Adding command 'beeper.on' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+Apr 26 08:43:04 host rc.nut:    0.039780#011[D5:REDACT] send_to_all: ADDCMD beeper.on
+Apr 26 08:43:04 host rc.nut:    0.039780#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039781#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039782#011[D5:REDACT] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+Apr 26 08:43:04 host rc.nut:    0.039782#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039783#011[D3:REDACT] Report[buf]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.039784#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.039785#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039785#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039786#011[D2:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039787#011[D3:REDACT] Adding command 'beeper.off' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+Apr 26 08:43:04 host rc.nut:    0.039787#011[D5:REDACT] send_to_all: ADDCMD beeper.off
+Apr 26 08:43:04 host rc.nut:    0.039788#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039789#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039789#011[D5:REDACT] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+Apr 26 08:43:04 host rc.nut:    0.039790#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039791#011[D3:REDACT] Report[buf]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.039792#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.039792#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039793#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039793#011[D2:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039794#011[D3:REDACT] Adding command 'beeper.enable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+Apr 26 08:43:04 host rc.nut:    0.039795#011[D5:REDACT] send_to_all: ADDCMD beeper.enable
+Apr 26 08:43:04 host rc.nut:    0.039795#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039796#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039797#011[D5:REDACT] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+Apr 26 08:43:04 host rc.nut:    0.039798#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039798#011[D3:REDACT] Report[buf]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.039799#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.039800#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039800#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039801#011[D2:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039802#011[D3:REDACT] Adding command 'beeper.disable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+Apr 26 08:43:04 host rc.nut:    0.039802#011[D5:REDACT] send_to_all: ADDCMD beeper.disable
+Apr 26 08:43:04 host rc.nut:    0.039803#011[D5:REDACT] hid_lookup_usage: UPS -> 00840004
+Apr 26 08:43:04 host rc.nut:    0.039804#011[D5:REDACT] hid_lookup_usage: PowerSummary -> 00840024
+Apr 26 08:43:04 host rc.nut:    0.039805#011[D5:REDACT] hid_lookup_usage: AudibleAlarmControl -> 0084005a
+Apr 26 08:43:04 host rc.nut:    0.039805#011[D4:REDACT] string_to_path: depth = 3
+Apr 26 08:43:04 host rc.nut:    0.039806#011[D3:REDACT] Report[buf]: (2 bytes) => 0c 01
+Apr 26 08:43:04 host rc.nut:    0.039807#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 3, LogMin = 1
+Apr 26 08:43:04 host rc.nut:    0.039808#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.039808#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.039809#011[D2:REDACT] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.039810#011[D3:REDACT] Adding command 'beeper.mute' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+Apr 26 08:43:04 host rc.nut:    0.039811#011[D5:REDACT] send_to_all: ADDCMD beeper.mute
+Apr 26 08:43:04 host rc.nut:    0.039812#011[D5:REDACT] send_to_all: ADDCMD load.off
+Apr 26 08:43:04 host rc.nut:    0.039814#011[D5:REDACT] send_to_all: ADDCMD load.on
+Apr 26 08:43:04 host rc.nut:    0.039815#011[D5:REDACT] send_to_all: ADDCMD shutdown.return
+Apr 26 08:43:04 host rc.nut:    0.039816#011[D5:REDACT] send_to_all: ADDCMD shutdown.stayoff
+Apr 26 08:43:04 host rc.nut:    0.039817#011[D5:REDACT] send_to_all: SETINFO driver.state "init.quiet"
+Apr 26 08:43:04 host rc.nut:    0.039819#011[D5:REDACT] send_to_all: SETINFO driver.version "2.8.3"
+Apr 26 08:43:04 host rc.nut:    0.039820#011[D5:REDACT] send_to_all: SETINFO driver.version.internal "0.62"
+Apr 26 08:43:04 host rc.nut:    0.039821#011[D5:REDACT] send_to_all: SETINFO driver.name "usbhid-ups"
+Apr 26 08:43:04 host rc.nut:    0.039821#011[D5:REDACT] send_to_all: SETINFO driver.state "init.info"
+Apr 26 08:43:04 host rc.nut:    0.039822#011[D1:REDACT] upsdrv_initinfo...
+Apr 26 08:43:04 host rc.nut:    0.039823#011[D5:REDACT] send_to_all: SETINFO driver.version.data "CyberPower HID 0.83"
+Apr 26 08:43:04 host rc.nut:    0.039824#011Defaulting 'pollfreq' to 12 for CPS devices
+Apr 26 08:43:04 host rc.nut:    0.039825#011[D5:REDACT] send_to_all: SETINFO driver.parameter.pollfreq "12"
+Apr 26 08:43:04 host rc.nut:    0.039826#011You may want to set 'pollonly' flag on CPS devices
+Apr 26 08:43:04 host rc.nut:    0.039827#011[D5:REDACT] send_to_all: SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+Apr 26 08:43:04 host rc.nut:    0.039828#011[D5:REDACT] send_to_all: ADDCMD shutdown.default
+Apr 26 08:43:04 host rc.nut:    0.039829#011[D5:REDACT] send_to_all: SETINFO driver.state "init.updateinfo"
+Apr 26 08:43:04 host rc.nut:    0.039830#011[D1:REDACT] upsdrv_updateinfo...
+Apr 26 08:43:04 host rc.nut:    0.062033#011[D3:REDACT] Report[int]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062053#011[D1:REDACT] Got 6 HID objects...
+Apr 26 08:43:04 host rc.nut:    0.062057#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062058#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062059#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062059#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062060#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.062061#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.062062#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.062062#011[D5:REDACT] hid_lookup_path: 008500d0 -> ACPresent
+Apr 26 08:43:04 host rc.nut:    0.062064#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.062066#011[D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:04 host rc.nut:    0.062067#011[D5:REDACT] process_boolean_info: online
+Apr 26 08:43:04 host rc.nut:    0.062068#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062069#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062069#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062070#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062070#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.062071#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.062072#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.062072#011[D5:REDACT] hid_lookup_path: 00850044 -> Charging
+Apr 26 08:43:04 host rc.nut:    0.062073#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062075#011[D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.062075#011[D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:04 host rc.nut:    0.062076#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062077#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062077#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062078#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062078#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.062079#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.062080#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.062080#011[D5:REDACT] hid_lookup_path: 00850045 -> Discharging
+Apr 26 08:43:04 host rc.nut:    0.062081#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062082#011[D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.062083#011[D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:04 host rc.nut:    0.062084#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062084#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062085#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062085#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062086#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.062087#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.062087#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.062088#011[D5:REDACT] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+Apr 26 08:43:04 host rc.nut:    0.062089#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062090#011[D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.062091#011[D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:04 host rc.nut:    0.062092#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062092#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062093#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062093#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062094#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.062095#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.062095#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.062096#011[D5:REDACT] hid_lookup_path: 00850046 -> FullyCharged
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: Startup successful
+Apr 26 08:43:04 host rc.nut:    0.062097#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Input, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.062098#011[D5:REDACT] hu_find_infoval: found fullycharged (value: 1)
+Apr 26 08:43:04 host rc.nut:    0.062099#011[D5:REDACT] process_boolean_info: fullycharged
+Apr 26 08:43:04 host rc.nut:    0.062099#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062100#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062101#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062101#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062102#011[D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:04 host rc.nut:    0.062102#011[D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:04 host rc.nut:    0.062103#011[D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:04 host rc.nut:    0.062105#011[D5:REDACT] hid_lookup_path: 00850043 -> RemainingTimeLimitExpired
+Apr 26 08:43:04 host rc.nut:    0.062105#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062107#011[D5:REDACT] hu_find_infoval: found !timelimitexp (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.062107#011[D5:REDACT] process_boolean_info: !timelimitexp
+Apr 26 08:43:04 host rc.nut:    0.062109#011[D1:REDACT] Quick update...
+Apr 26 08:43:04 host rc.nut:    0.062109#011[D3:REDACT] Report[buf]: (3 bytes) => 16 00 00
+Apr 26 08:43:04 host rc.nut:    0.062110#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.062111#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062112#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062113#011[D2:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062114#011[D3:REDACT] Report[buf]: (3 bytes) => 15 ff ff
+Apr 26 08:43:04 host rc.nut:    0.062118#011[D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:04 host rc.nut:    0.062119#011[D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062120#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062121#011[D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:04 host rc.nut:    0.062122#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062123#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062123#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062124#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062125#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:04 host rc.nut:    0.062126#011[D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:04 host rc.nut:    0.062126#011[D5:REDACT] process_boolean_info: online
+Apr 26 08:43:04 host rc.nut:    0.062127#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062128#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062129#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062129#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062130#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062131#011[D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.062131#011[D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:04 host rc.nut:    0.062132#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062133#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062133#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062134#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062135#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062135#011[D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.062136#011[D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:04 host rc.nut:    0.062137#011[D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:04 host rc.nut:    0.062137#011[D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:04 host rc.nut:    0.062138#011[D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:04 host rc.nut:    0.062138#011[D5:REDACT] Exponent = 0
+Apr 26 08:43:04 host rc.nut:    0.062139#011[D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:04 host rc.nut:    0.062140#011[D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:04 host rc.nut:    0.062141#011[D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:04 host rc.nut:    0.062144#011[D5:REDACT] send_to_all: SETINFO ups.status "OL"
+Apr 26 08:43:04 host rc.nut:    0.062145#011[D5:REDACT] send_to_all: DATAOK
+Apr 26 08:43:04 host rc.nut:    0.062146#011[D5:REDACT] send_to_all: SETINFO driver.state "init.quiet"
+Apr 26 08:43:04 host rc.nut:    0.062174#011Listening on socket /var/run/nut/usbhid-ups-ups
+Apr 26 08:43:04 host rc.nut:    0.062175#011[D2:REDACT] dstate_init: sock /var/run/nut/usbhid-ups-ups open on fd 13
+Apr 26 08:43:04 host rc.nut:    0.062176#011[D5:REDACT] send_to_all: SETINFO driver.parameter.pollinterval "2"
+Apr 26 08:43:04 host rc.nut:    0.062177#011[D5:REDACT] send_to_all: SETINFO driver.parameter.synchronous "auto"
+Apr 26 08:43:04 host rc.nut:    0.062178#011[D5:REDACT] send_to_all: SETINFO device.mfr "CPS"
+Apr 26 08:43:04 host rc.nut:    0.062179#011[D5:REDACT] send_to_all: SETINFO device.model "EC850LCD"
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D1:REDACT] Saving PID REDACT into /var/run/nut/usbhid-ups-ups.pid
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.flag.allow_killpower "0"
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETFLAGS driver.flag.allow_killpower RW NUMBER
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: ADDCMD driver.killpower
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: ADDCMD driver.reload
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: ADDCMD driver.reload-or-exit
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: ADDCMD driver.reload-or-error
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "quiet"
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D1:REDACT] Driver initialization completed, beginning regular infinite loop
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D1:REDACT] upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "updateinfo"
+Apr 26 08:43:04 REDAC usbhid-ups[REDACT]: [D1:REDACT] upsdrv_updateinfo...
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] nut_libusb_get_interrupt: Connection timed out
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D1:REDACT] Got 0 HID objects (1 times in a row, tolerance is -1)...
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D1:REDACT] Quick update...
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (3 bytes) => 16 00 00
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (3 bytes) => 15 ff ff
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: online
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "quiet"
+Apr 26 08:43:05 host rc.nut: Network UPS Tools upsd 2.8.3 release
+Apr 26 08:43:05 host rc.nut: listening on 0.0.0.0 port 3493
+Apr 26 08:43:05 REDAC upsd[REDACT]: listening on 0.0.0.0 port 3493
+Apr 26 08:43:05 REDAC upsd[REDACT]: Connected to UPS [ups]: usbhid-ups-ups
+Apr 26 08:43:05 host rc.nut: Connected to UPS [ups]: usbhid-ups-ups
+Apr 26 08:43:05 REDAC upsd[REDACT]: Found 1 UPS defined in ups.conf
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: sock_connect: enabling asynchronous mode (auto)
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D3:REDACT] sock_connect: new connection on fd 5
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] sock_arg: Driver on /var/run/nut/usbhid-ups-ups is now handling DUMPALL with 1 args
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.charge "100"
+Apr 26 08:43:05 host rc.nut: Found 1 UPS defined in ups.conf
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.charge "100"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): SETINFO battery.charge "100"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.charge.low "10"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.charge.low "10"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 32 bytes to socket 5 succeeded (ret=32): SETINFO battery.charge.low "10"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETAUX battery.charge.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETAUX battery.charge.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): SETAUX battery.charge.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS battery.charge.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS battery.charge.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 38 bytes to socket 5 succeeded (ret=38): SETFLAGS battery.charge.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.charge.warning "20"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.charge.warning "20"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 36 bytes to socket 5 succeeded (ret=36): SETINFO battery.charge.warning "20"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.mfr.date "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.mfr.date "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 31 bytes to socket 5 succeeded (ret=31): SETINFO battery.mfr.date "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.runtime "1800"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.runtime "1800"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 31 bytes to socket 5 succeeded (ret=31): SETINFO battery.runtime "1800"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.runtime.low "300"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.runtime.low "300"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 34 bytes to socket 5 succeeded (ret=34): SETINFO battery.runtime.low "300"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETAUX battery.runtime.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETAUX battery.runtime.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 30 bytes to socket 5 succeeded (ret=30): SETAUX battery.runtime.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS battery.runtime.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS battery.runtime.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 39 bytes to socket 5 succeeded (ret=39): SETFLAGS battery.runtime.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.status "100%"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.status "100%"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 30 bytes to socket 5 succeeded (ret=30): SETINFO battery.status "100%"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.type "PbAcid"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.type "PbAcid"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 30 bytes to socket 5 succeeded (ret=30): SETINFO battery.type "PbAcid"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.voltage "14.3"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.voltage "14.3"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 31 bytes to socket 5 succeeded (ret=31): SETINFO battery.voltage "14.3"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO battery.voltage.nominal "12"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO battery.voltage.nominal "12"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 37 bytes to socket 5 succeeded (ret=37): SETINFO battery.voltage.nominal "12"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO device.mfr "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO device.mfr "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 25 bytes to socket 5 succeeded (ret=25): SETINFO device.mfr "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO device.model "EC850LCD"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO device.model "EC850LCD"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 32 bytes to socket 5 succeeded (ret=32): SETINFO device.model "EC850LCD"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO device.type "ups"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO device.type "ups"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 26 bytes to socket 5 succeeded (ret=26): SETINFO device.type "ups"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.debug "6"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.debug "6"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 25 bytes to socket 5 succeeded (ret=25): SETINFO driver.debug "6"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS driver.debug RW NUMBER
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS driver.debug RW NUMBER
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 32 bytes to socket 5 succeeded (ret=32): SETFLAGS driver.debug RW NUMBER
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.flag.allow_killpower "0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.flag.allow_killpower "0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 40 bytes to socket 5 succeeded (ret=40): SETINFO driver.flag.allow_killpower "0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS driver.flag.allow_killpower RW NUMBER
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS driver.flag.allow_killpower RW NUMBER
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 47 bytes to socket 5 succeeded (ret=47): SETFLAGS driver.flag.allow_killpower RW NUMBER
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.name "usbhid-ups"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.name "usbhid-ups"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 33 bytes to socket 5 succeeded (ret=33): SETINFO driver.name "usbhid-ups"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 65 bytes to socket 5 succeeded (ret=65): SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.parameter.pollfreq "12"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.parameter.pollfreq "12"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 39 bytes to socket 5 succeeded (ret=39): SETINFO driver.parameter.pollfreq "12"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.parameter.pollinterval "2"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.parameter.pollinterval "2"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 42 bytes to socket 5 succeeded (ret=42): SETINFO driver.parameter.pollinterval "2"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.parameter.port "auto"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.parameter.port "auto"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 37 bytes to socket 5 succeeded (ret=37): SETINFO driver.parameter.port "auto"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.parameter.synchronous "auto"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.parameter.synchronous "auto"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 44 bytes to socket 5 succeeded (ret=44): SETINFO driver.parameter.synchronous "auto"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.state "quiet"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.state "quiet"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): SETINFO driver.state "quiet"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.version "2.8.3"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.version "2.8.3"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 31 bytes to socket 5 succeeded (ret=31): SETINFO driver.version "2.8.3"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.version.data "CyberPower HID 0.83"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.version.data "CyberPower HID 0.83"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 50 bytes to socket 5 succeeded (ret=50): SETINFO driver.version.data "CyberPower HID 0.83"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.version.internal "0.62"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.version.internal "0.62"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 39 bytes to socket 5 succeeded (ret=39): SETINFO driver.version.internal "0.62"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO driver.version.usb "libusb-1.0.27 (API: 0x0100010A)"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO driver.version.usb "libusb-1.0.27 (API: 0x0100010A)"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 61 bytes to socket 5 succeeded (ret=61): SETINFO driver.version.usb "libusb-1.0.27 (API: 0x0100010A)"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO input.transfer.high "140"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO input.transfer.high "140"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 34 bytes to socket 5 succeeded (ret=34): SETINFO input.transfer.high "140"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETAUX input.transfer.high 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETAUX input.transfer.high 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 30 bytes to socket 5 succeeded (ret=30): SETAUX input.transfer.high 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS input.transfer.high RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS input.transfer.high RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 39 bytes to socket 5 succeeded (ret=39): SETFLAGS input.transfer.high RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO input.transfer.low "96"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO input.transfer.low "96"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 32 bytes to socket 5 succeeded (ret=32): SETINFO input.transfer.low "96"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETAUX input.transfer.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETAUX input.transfer.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): SETAUX input.transfer.low 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS input.transfer.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS input.transfer.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 38 bytes to socket 5 succeeded (ret=38): SETFLAGS input.transfer.low RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO input.voltage "119.0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO input.voltage "119.0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 30 bytes to socket 5 succeeded (ret=30): SETINFO input.voltage "119.0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO input.voltage.nominal "120"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO input.voltage.nominal "120"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 36 bytes to socket 5 succeeded (ret=36): SETINFO input.voltage.nominal "120"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO output.voltage "119.0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO output.voltage "119.0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 31 bytes to socket 5 succeeded (ret=31): SETINFO output.voltage "119.0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.beeper.status "disabled"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.beeper.status "disabled"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 37 bytes to socket 5 succeeded (ret=37): SETINFO ups.beeper.status "disabled"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.delay.shutdown "60"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.delay.shutdown "60"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 32 bytes to socket 5 succeeded (ret=32): SETINFO ups.delay.shutdown "60"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETAUX ups.delay.shutdown 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETAUX ups.delay.shutdown 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): SETAUX ups.delay.shutdown 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS ups.delay.shutdown RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS ups.delay.shutdown RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 38 bytes to socket 5 succeeded (ret=38): SETFLAGS ups.delay.shutdown RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.delay.start "120"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.delay.start "120"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 30 bytes to socket 5 succeeded (ret=30): SETINFO ups.delay.start "120"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETAUX ups.delay.start 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETAUX ups.delay.start 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 26 bytes to socket 5 succeeded (ret=26): SETAUX ups.delay.start 10
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETFLAGS ups.delay.start RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETFLAGS ups.delay.start RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 35 bytes to socket 5 succeeded (ret=35): SETFLAGS ups.delay.start RW STRING
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.load "17"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.load "17"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 22 bytes to socket 5 succeeded (ret=22): SETINFO ups.load "17"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.mfr "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.mfr "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 22 bytes to socket 5 succeeded (ret=22): SETINFO ups.mfr "CPS"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.model "EC850LCD"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.model "EC850LCD"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): SETINFO ups.model "EC850LCD"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.productid "0501"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.productid "0501"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): SETINFO ups.productid "0501"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.realpower.nominal "450"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.realpower.nominal "450"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 36 bytes to socket 5 succeeded (ret=36): SETINFO ups.realpower.nominal "450"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.status "OL"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.status "OL"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 24 bytes to socket 5 succeeded (ret=24): SETINFO ups.status "OL"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.test.result "No test initiated"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.test.result "No test initiated"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 44 bytes to socket 5 succeeded (ret=44): SETINFO ups.test.result "No test initiated"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.timer.shutdown "-60"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.timer.shutdown "-60"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 33 bytes to socket 5 succeeded (ret=33): SETINFO ups.timer.shutdown "-60"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.timer.start "0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.timer.start "0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 28 bytes to socket 5 succeeded (ret=28): SETINFO ups.timer.start "0"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending SETINFO ups.vendorid "0764"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: SETINFO ups.vendorid "0764"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 28 bytes to socket 5 succeeded (ret=28): SETINFO ups.vendorid "0764"
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD beeper.disable
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD beeper.disable
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 22 bytes to socket 5 succeeded (ret=22): ADDCMD beeper.disable
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD beeper.enable
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD beeper.enable
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 21 bytes to socket 5 succeeded (ret=21): ADDCMD beeper.enable
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD beeper.mute
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD beeper.mute
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 19 bytes to socket 5 succeeded (ret=19): ADDCMD beeper.mute
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD beeper.off
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD beeper.off
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 18 bytes to socket 5 succeeded (ret=18): ADDCMD beeper.off
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD beeper.on
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD beeper.on
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 17 bytes to socket 5 succeeded (ret=17): ADDCMD beeper.on
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD driver.killpower
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD driver.killpower
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 24 bytes to socket 5 succeeded (ret=24): ADDCMD driver.killpower
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD driver.reload
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD driver.reload
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 21 bytes to socket 5 succeeded (ret=21): ADDCMD driver.reload
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD driver.reload-or-error
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD driver.reload-or-error
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 30 bytes to socket 5 succeeded (ret=30): ADDCMD driver.reload-or-error
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD driver.reload-or-exit
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD driver.reload-or-exit
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 29 bytes to socket 5 succeeded (ret=29): ADDCMD driver.reload-or-exit
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD load.off
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD load.off
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 16 bytes to socket 5 succeeded (ret=16): ADDCMD load.off
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD load.off.delay
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD load.off.delay
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 22 bytes to socket 5 succeeded (ret=22): ADDCMD load.off.delay
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD load.on
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD load.on
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 15 bytes to socket 5 succeeded (ret=15): ADDCMD load.on
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD load.on.delay
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD load.on.delay
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 21 bytes to socket 5 succeeded (ret=21): ADDCMD load.on.delay
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD shutdown.default
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD shutdown.default
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 24 bytes to socket 5 succeeded (ret=24): ADDCMD shutdown.default
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD shutdown.return
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD shutdown.return
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 23 bytes to socket 5 succeeded (ret=23): ADDCMD shutdown.return
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD shutdown.stayoff
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD shutdown.stayoff
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 24 bytes to socket 5 succeeded (ret=24): ADDCMD shutdown.stayoff
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD shutdown.stop
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD shutdown.stop
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 21 bytes to socket 5 succeeded (ret=21): ADDCMD shutdown.stop
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD test.battery.start.deep
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD test.battery.start.deep
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 31 bytes to socket 5 succeeded (ret=31): ADDCMD test.battery.start.deep
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD test.battery.start.quick
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD test.battery.start.quick
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 32 bytes to socket 5 succeeded (ret=32): ADDCMD test.battery.start.quick
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending ADDCMD test.battery.stop
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: ADDCMD test.battery.stop
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 25 bytes to socket 5 succeeded (ret=25): ADDCMD test.battery.stop
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending DATAOK
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: DATAOK
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 7 bytes to socket 5 succeeded (ret=7): DATAOK
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D2:REDACT] send_to_one: sending DUMPDONE
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_one: DUMPDONE
+Apr 26 08:43:05 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_one: write 9 bytes to socket 5 succeeded (ret=9): DUMPDONE
+Apr 26 08:43:05 REDAC upsd[REDACT]: Startup successful
+Apr 26 08:43:05 host rc.nut: Network UPS Tools upsmon 2.8.3 release
+Apr 26 08:43:05 host rc.nut: UPS: ups@127.0.0.1 (primary) (power value 1)
+Apr 26 08:43:05 host rc.nut: Using power down flag file /etc/nut/no_killpower
+Apr 26 08:43:05 REDAC upsmon[REDACT]: Startup successful
+Apr 26 08:43:05 REDAC upsmon[REDACT]: Warning: running as one big root process by request (upsmon -p)
+Apr 26 08:43:05 REDAC upsd[REDACT]: User REDAC@127.0.0.1 logged into UPS [ups]
+Apr 26 08:43:06 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "updateinfo"
+Apr 26 08:43:06 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_all: write 34 bytes to socket 5 succeeded (ret=34): SETINFO driver.state "updateinfo"
+Apr 26 08:43:06 REDAC usbhid-ups[REDACT]: [D1:REDACT] upsdrv_updateinfo...
+Apr 26 08:43:07 REDAC usbhid-ups[REDACT]: [D2:REDACT] nut_libusb_get_interrupt: Connection timed out
+Apr 26 08:43:07 REDAC usbhid-ups[REDACT]: [D1:REDACT] Got 0 HID objects (2 times in a row, tolerance is -1)...
+Apr 26 08:43:07 REDAC usbhid-ups[REDACT]: [D1:REDACT] Quick update...
+Apr 26 08:43:07 REDAC usbhid-ups[REDACT]: [D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[get]: (3 bytes) => 16 00 00
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[get]: (3 bytes) => 15 ff ff
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[get]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: online
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "quiet"
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_all: write 29 bytes to socket 5 succeeded (ret=29): SETINFO driver.state "quiet"
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "updateinfo"
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_all: write 34 bytes to socket 5 succeeded (ret=34): SETINFO driver.state "updateinfo"
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D1:REDACT] upsdrv_updateinfo...
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[int]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D1:REDACT] Got 3 HID objects...
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 100, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00850066 -> RemainingCapacity
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x08, Offset: 0, Size: 8, Value: 100
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 65535, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00850068 -> RunTimeToEmpty
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x08, Offset: 8, Size: 16, Value: 1800
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (6 bytes) => 08 64 08 07 2c 01
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 600, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 0085002a -> RemainingTimeLimit
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Input, ReportID: 0x08, Offset: 24, Size: 16, Value: 300
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D1:REDACT] Quick update...
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (3 bytes) => 16 00 00
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (3 bytes) => 15 ff ff
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: online
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "quiet"
+Apr 26 08:43:11 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_all: write 29 bytes to socket 5 succeeded (ret=29): SETINFO driver.state "quiet"
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "updateinfo"
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_all: write 34 bytes to socket 5 succeeded (ret=34): SETINFO driver.state "updateinfo"
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D1:REDACT] upsdrv_updateinfo...
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[int]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D1:REDACT] Got 6 HID objects...
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 008500d0 -> ACPresent
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: online
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00850044 -> Charging
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00850045 -> Discharging
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00850042 -> BelowRemainingCapacityLimit
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00850046 -> FullyCharged
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Input, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found fullycharged (value: 1)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: fullycharged
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840004 -> UPS
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840024 -> PowerSummary
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00840002 -> PresentStatus
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hid_lookup_path: 00850043 -> RemainingTimeLimitExpired
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !timelimitexp (value: 0)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !timelimitexp
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D1:REDACT] Quick update...
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[get]: (3 bytes) => 16 00 00
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D4:REDACT] Entering libusb_get_report
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[get]: (3 bytes) => 15 ff ff
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 1966020, PhyMin = -60, LogMax = 32767, LogMin = -1
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00001001, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found online (value: 1)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: online
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !chrg (value: 0)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !chrg
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !dischrg (value: 0)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !dischrg
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D3:REDACT] Report[buf]: (2 bytes) => 0b 11
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] PhyMax = 0, PhyMin = 0, LogMax = 1, LogMin = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Unit = 00000000, UnitExp = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] Exponent = 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D2:REDACT] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] hu_find_infoval: found !lowbatt (value: 0)
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] process_boolean_info: !lowbatt
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D5:REDACT] send_to_all: SETINFO driver.state "quiet"
+Apr 26 08:43:13 REDAC usbhid-ups[REDACT]: [D6:REDACT] send_to_all: write 29 bytes to socket 5 succeeded (ret=29): SETINFO driver.state "quiet"

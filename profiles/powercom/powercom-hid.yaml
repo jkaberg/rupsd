@@ -1,0 +1,54 @@
+# PowerCOM on 0d9f:0004 ("HID UPS Battery") with the 996-byte report
+# descriptor that the BNT-800AP, RPT-800AP and SMART KING PRO+
+# SPT-1000-II share. Matched by that descriptor's hash: a 966-byte layout
+# on the same VID:PID reads values that do not hold together and runs
+# generic-pdc. No item carries a unit or exponent; the values are whole
+# volts, hertz, percent, seconds and degrees Celsius.
+schema: 1
+profile_version: 1
+id: powercom-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x0d9f
+      pid: [0x0004]
+    # SHA-256 of the raw 996-byte report descriptor.
+    descriptor_sha256: "b9d627dec7cbc0bddd32c72e1b844b751d4b089abc5c97a5b7068a571f0601cd"
+variables:
+  # PowerSummary.Voltage repeats the output voltage (216 V on battery
+  # with input 0), and PowerSummary.ConfigVoltage and Battery.ConfigVoltage
+  # hold the 220 V mains rating. Battery.Voltage sends whole volts in its
+  # first byte and tenths in its second (0d 08 for 13.8 V), which no
+  # transform joins. Battery voltage and its nominal stay unmapped.
+  battery.voltage:
+    remove: true
+  battery.voltage.nominal:
+    remove: true
+  # Load in percent sits under Output.
+  ups.load:
+    from:
+      - UPS.Output.PercentLoad
+  # Degrees Celsius, not kelvin: 25 on the BNT and RPT units at rest.
+  ups.temperature:
+    from:
+      - UPS.PowerSummary.Temperature
+    valid:
+      min: 0
+      max: 60
+    transform: ~
+# AudibleAlarmControl reads 2 with the beeper on and 3 with it silenced,
+# but whether the firmware takes a write is not settled: no beeper
+# command. The battery test stays.
+commands:
+  beeper.enable:
+    remove: true
+  beeper.disable:
+    remove: true
+  beeper.mute:
+    remove: true
+# The status sits twice with the same bits: PowerSummary.PresentStatus on
+# report 0x0a (also sent on the interrupt pipe) and PresentStatus on 0x26.
+# The two agree on every run, on mains (ACPresent 1) and on battery
+# (ACPresent 0, Discharging 1). generic-pdc's status paths read 0x0a
+# first and fall back to 0x26, so the profile adds no status entries.

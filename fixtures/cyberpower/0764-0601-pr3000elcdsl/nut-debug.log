@@ -1,0 +1,512 @@
+Network UPS Tools upsdrvctl - UPS driver controller 2.8.4-0+g541c2ecf0 release
+   0.000000     [D1] upsdrvctl commanding all drivers (1 found): start
+   0.000017     [D1] Starting UPS: pr3000elcdsl
+   0.000026     [D1] WARNING: Requested a debugging level but not explicitly a backgrounding mode - driver may never try to fork away; however the upsdrvctl tool will fork it and not wait.
+   0.000030     [D2] 3 remaining attempts
+   0.000041     [D2] exec:  /lib/nut/usbhid-ups -DDD -a pr3000elcdsl
+   0.000137     [D2] Starting driver with debug but without explicit backgrounding: will not wait for it to fork and detach, continuing...
+   0.000154     WARNING: upsdrvctl was called directly on a system with systemd support.
+    Please consider using 'upsdrvsvcctl' instead, to avoid conflicts with
+    nut-driver service instances prepared by 'nut-driver-enumerator'!
+   0.000164     [D1] For more details see https://github.com/networkupstools/nut/wiki/nut%E2%80%90driver%E2%80%90enumerator-(NDE)
+   0.000171     [D1] To silence this warning export NUT_QUIET_INIT_NDE_WARNING with any value
+   0.000173     [D1] upsdrvctl: successfully finished
+   0.000181     [D1] Completed the job of upsdrvctl tool, cleaning up and exiting now
+   0.000185     [D1] Completed the job of upsdrvctl tool, clean-up finished, exiting now
+root@REDACTE:~# Network UPS Tools 2.8.4-0+g541c2ecf0 release - Generic HID driver 0.67
+USB communication driver (libusb 1.0) 0.50
+   0.000000     [D1] upsdrv_makevartable...
+   0.000032     [D1] Using USB implementation: libusb-1.0.26 (API: 0x01000109)
+   0.000135     [D3] do_global_args: var='pollinterval' val='5'
+   0.000145     [D1] testval_reloadable: setting 'pollinterval' exists and differs: new value '5' vs. '2'
+   0.000151     [D3] do_global_args: var='maxretry' val='3'
+   0.000155     [D3] do_global_args: var='shutdown_delay' val='120'
+   0.000161     [D3] main_arg: var='driver' val='usbhid-ups'
+   0.000168     [D3] main_arg: var='port' val='auto'
+   0.000173     [D3] main_arg: var='vendorid' val='0764'
+   0.000181     [D3] main_arg: var='productid' val='0601'
+   0.000186     [D3] main_arg: var='product' val='PR3000ELCDSL'
+   0.000190     [D3] main_arg: var='serial' val='REDACTEDXXXX'
+   0.000197     [D3] main_arg: var='vendor' val='CPS'
+   0.000201     [D3] main_arg: var='pollonly' val='enabled'
+   0.000211     [D1] Network UPS Tools version 2.8.4-0+g541c2ecf0 release, 64-bit build for x86_64, built with gcc (Debian 12.2.0-14+deb12u1) 12.2.0 and configured with flags: --prefix=/usr --includedir=/usr/include --mandir=/usr/share/man --infodir=/usr/share/info --sysconfdir=/etc/nut --localstatedir=/var --libexecdir=/usr/lib/nut --srcdir=. --enable-maintainer-mode --disable-silent-rules --libdir=/usr/lib/x86_64-linux-gnu --with-ssl --with-nss --with-cgi --with-dev --enable-static --with-statepath=/var/run/nut --with-altpidpath=/var/run/nut --with-drvpath=/lib/nut --with-cgipath=/usr/lib/cgi-bin/nut --with-htmlpath=/usr/share/nut/www --with-pidpath=/var/run/nut --datadir=/usr/share/nut --with-pkgconfig-dir=/usr/lib/x86_64-linux-gnu/pkgconfig --with-user=ups --with-group=nut --with-udev-dir=/lib/udev --with-systemdsystemunitdir=/lib/systemd/system
+   0.000220     [D1] debug level is '3'
+   0.000910     [D1] Succeeded to become_user(ups): now UID=999 GID=996
+   0.000925     [D1] Signalling UPS [pr3000elcdsl]: driver.exit (quietly, no fuss if no driver is running or responding)
+   1.001757     [D1] Request for other driver to exit returned code 0
+   1.001772     Duplicate driver instance detected (local Unix socket exists)! Asked the other driver nicely to self-terminate!
+                                                                               
+Broadcast message from root@REDACTE (somewhere) (Sun Sep 14 15:22:12 2025):    
+                                                                               
+Communications with UPS pr3000elcdsl@localhost lost                            
+                                                                               
+   6.002044     Can't open /var/run/nut/usbhid-ups-pr3000elcdsl: No such file or directory
+   6.002060     [D1] Subsequent request for other driver to exit returned code -1
+   6.002066     [D1] upsdrv_initups (non-SHUT)...
+   6.002069     [D2] Initializing an USB-connected UPS with library libusb-1.0.26 (API: 0x01000109) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.50')
+   6.004357     [D2] Checking device 1 of 6 (174C/3074)
+   6.014448     [D1] Failed to open device (174C/3074), skipping: No such device (it may have been disconnected)
+   6.014455     [D2] Checking device 2 of 6 (1D6B/0003)
+   6.024730     [D1] Failed to open device (1D6B/0003), skipping: No such device (it may have been disconnected)
+   6.024744     [D2] Checking device 3 of 6 (1A6E/089A)
+   6.035021     [D1] Failed to open device (1A6E/089A), skipping: No such device (it may have been disconnected)
+   6.035034     [D2] Checking device 4 of 6 (0764/0601)
+   6.035973     [D2] - VendorID: 0764
+   6.035979     [D2] - ProductID: 0601
+   6.035981     [D2] - Manufacturer: CPS
+   6.035983     [D2] - Product: PR3000ELCDSL
+   6.035984     [D2] - Serial Number: REDACTEDXXXX
+   6.035986     [D2] - Bus: 001
+   6.035987     [D2] - Bus Port: 005
+   6.035988     [D2] - Device: 005
+   6.035990     [D2] - Device release number: 0200
+   6.035991     [D2] Trying to match device
+   6.035994     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   6.035998     [D3] match_function_regex: matching a device...
+   6.036071     [D2] Device matches
+   6.036074     [D2] Reading configuration descriptor 1 of 1
+   6.036081     [D3] libusb_kernel_driver_active() returned 0: Success
+   6.036103     [D2] Claimed interface 0 successfully
+   6.036107     [D3] nut_libusb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+   6.036238     [D2] Retrieved HID descriptor (expected 9, got 9)
+   6.036244     [D3] HID descriptor, method 1: (9 bytes) => 09 21 10 01 21 01 22 b4 02
+   6.036247     [D3] HID descriptor length (method 1) 692
+   6.036250     [D3] HID descriptor, method 2: (9 bytes) => 09 21 10 01 21 01 22 b4 02
+   6.036255     [D3] HID descriptor length (method 2) 692
+   6.036258     [D2] HID descriptor length 692
+   6.037368     [D2] Report Descriptor size = 692
+   6.037375     [D3] Report Descriptor: (692 bytes) => 05 84 09 04 a1 01 09 24 a1 00 85 01 09 fe
+   6.037378     [D3]  75 08 95 01 15 00 26 ff 00 b1 23 85 02 09 ff b1 23 85 1b 06 01 ff 95 01 09
+   6.037382     [D3]  d0 b1 22 85 03 05 85 09 89 b1 23 85 04 09 8f b1 23 85 05 09 8b b1 23 85 06
+   6.037385     [D3]  09 2c b1 23 85 07 75 08 95 06 25 64 09 83 09 8d 09 8e 09 8c 09 29 09 67 b1
+   6.037388     [D3]  23 85 08 75 08 95 01 65 00 09 66 81 23 09 66 b1 a3 09 68 75 10 27 ff ff 00
+   6.037391     [D3]  00 66 01 10 81 23 09 68 b1 a3 09 2a 26 58 02 81 23 09 2a b1 a2 85 09 75 10
+   6.037395     [D3]  26 ff 00 05 84 09 40 67 21 d1 f0 00 55 06 b1 23 85 0a 09 30 b1 a3 09 02 a1
+   6.037398     [D3]  02 65 00 55 00 85 0b 75 01 95 06 25 01 05 85 09 d0 09 44 09 45 09 42 09 46
+   6.037401     [D3]  09 43 81 23 09 d0 09 44 09 45 09 42 09 46 09 43 b1 a3 75 02 95 01 81 01 b1
+   6.037405     [D3]  01 c0 85 0c 05 84 09 5a 75 08 15 01 25 03 b1 a2 09 5a 81 22 85 0d 09 fd 15
+   6.037409     [D3]  00 26 ff 00 b1 23 c0 05 84 09 1a a1 00 85 1c 09 32 75 08 15 00 25 46 66 01
+   6.037413     [D3]  f0 55 00 b1 a3 85 0e 05 84 09 40 75 08 67 21 d1 f0 00 55 07 b1 23 85 0f 75
+   6.037419     [D3]  10 09 30 b1 a3 c0 09 1c a1 00 85 10 09 53 16 c4 00 26 d0 00 b1 a2 09 53 81
+   6.037424     [D3]  23 09 54 16 f9 00 26 05 01 b1 a2 09 54 81 23 85 12 09 30 b1 a2 75 08 15 00
+   6.037428     [D3]  26 ff 00 65 00 55 00 85 13 09 35 b1 a3 85 14 09 58 25 06 b1 a2 09 58 81 22
+   6.037432     [D3]  85 15 09 57 75 10 15 ff 26 ff 7f 35 c4 47 c4 ff 1d 00 66 01 10 b1 a2 85 16
+   6.037436     [D3]  09 56 b1 a2 85 17 09 6e 75 01 15 00 25 01 35 00 45 00 65 00 b1 a3 09 6f b1
+   6.037441     [D3]  a3 09 65 b1 a3 75 05 b1 01 85 18 75 10 09 44 26 b8 0b 66 21 d1 55 07 b1 a3
+   6.037445     [D3]  85 1d 09 32 75 08 15 00 25 46 66 01 f0 55 00 b1 a3 85 1a 06 01 ff 65 00 55
+   6.037449     [D3]  00 75 08 15 00 25 02 09 43 b1 a2 09 43 81 23 c0 06 01 ff 09 1d a1 00 09 19
+   6.037458     [D3]  a1 02 85 25 09 20 65 00 55 00 15 00 25 01 95 01 75 01 b1 82 75 07 b1 03 85
+   6.037462     [D3]  2c 09 21 75 01 b1 83 09 21 81 03 75 07 b1 83 81 03 c0 09 1a a1 02 85 26 09
+   6.037467     [D3]  01 75 01 b1 82 75 07 b1 83 85 27 09 02 25 03 75 08 b1 03 c0 09 1b a1 02 85
+   6.037471     [D3]  28 09 16 65 00 55 00 15 00 25 3e 75 08 95 01 b1 83 09 16 81 03 09 18 26 ff
+   6.037476     [D3]  00 95 3e b2 83 01 09 18 82 03 01 85 29 09 15 15 01 25 3e 95 01 b1 02 09 15
+   6.037481     [D3]  91 02 09 17 15 00 26 ff 00 95 3e b2 02 01 09 17 92 02 01 85 2d 75 01 95 03
+   6.037486     [D3]  25 01 09 10 09 1e 09 1f b1 83 09 10 09 1e 09 1f 81 03 75 05 95 01 b1 83 81
+   6.037491     [D3]  03 85 2a 09 13 75 01 b1 82 75 07 b1 83 85 2b 09 14 75 01 b1 82 75 07 b1 83
+   6.037496     [D3]  c0 c0 c0
+   6.037579     Using subdriver: CyberPower HID 0.84
+   6.037584     [D3] Attempting Report Descriptor fix for UPS: Vendor: 0764, Product: 0601
+   6.037587     [D3] Fixing Report Descriptor: set Output Voltage LogMin = 0, LogMax = 511
+   6.037591     [D2] Report Descriptor Fixed
+   6.037594     [D1] 77 HID objects found
+   6.037692     [D3] Report[get]: (2 bytes) => 01 01
+   6.037700     [D1] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   6.037817     [D3] Report[get]: (2 bytes) => 02 02
+   6.037823     [D1] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 2
+   6.037963     [D3] Report[get]: (2 bytes) => 1b 05
+   6.037968     [D1] Path: UPS.PowerSummary.CPSFirmwareVersion, Type: Feature, ReportID: 0x1b, Offset: 0, Size: 8, Value: 5
+   6.038106     [D3] Report[get]: (2 bytes) => 03 04
+   6.038110     [D1] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 4
+   6.038205     [D3] Report[get]: (2 bytes) => 04 03
+   6.038209     [D1] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 3
+   6.038298     [D3] Report[get]: (2 bytes) => 05 01
+   6.038304     [D1] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x05, Offset: 0, Size: 8, Value: 1
+   6.038416     [D3] Report[get]: (2 bytes) => 06 02
+   6.038421     [D1] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x06, Offset: 0, Size: 8, Value: 2
+   6.038513     [D3] Report[get]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.038524     [D1] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x07, Offset: 0, Size: 8, Value: 100
+   6.038529     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.038534     [D1] Path: UPS.PowerSummary.CapacityGranularity1, Type: Feature, ReportID: 0x07, Offset: 8, Size: 8, Value: 5
+   6.038538     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.038543     [D1] Path: UPS.PowerSummary.CapacityGranularity2, Type: Feature, ReportID: 0x07, Offset: 16, Size: 8, Value: 10
+   6.038546     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.038551     [D1] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+   6.038554     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.038559     [D1] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+   6.038563     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.038567     [D1] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+   6.038663     [D3] Report[get]: (6 bytes) => 08 64 9e 16 2c 01
+   6.038671     [D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x08, Offset: 0, Size: 8, Value: 100
+   6.038675     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.038678     [D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x08, Offset: 0, Size: 8, Value: 100
+   6.038682     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.038687     [D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x08, Offset: 8, Size: 16, Value: 5790
+   6.038693     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.038697     [D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x08, Offset: 8, Size: 16, Value: 5790
+   6.038702     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.038706     [D1] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Input, ReportID: 0x08, Offset: 24, Size: 16, Value: 300
+   6.038709     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.038713     [D1] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x08, Offset: 24, Size: 16, Value: 300
+   6.038806     [D3] Report[get]: (3 bytes) => 09 e0 01
+   6.038812     [D1] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 22.4
+   6.038902     [D3] Report[get]: (3 bytes) => 0a e0 01
+   6.038907     [D1] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 16, Value: 22.4
+   6.039042     [D3] Report[get]: (2 bytes) => 0b 11
+   6.039047     [D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+   6.039050     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039054     [D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+   6.039057     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039061     [D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+   6.039064     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039068     [D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+   6.039071     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039075     [D1] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Input, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+   6.039078     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039081     [D1] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+   6.039084     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039087     [D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+   6.039090     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039096     [D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+   6.039100     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039104     [D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+   6.039107     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039110     [D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+   6.039115     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039119     [D1] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+   6.039124     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.039128     [D1] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+   6.039250     [D3] Report[get]: (2 bytes) => 0c 01
+   6.039255     [D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.039259     [D3] Report[buf]: (2 bytes) => 0c 01
+   6.039263     [D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Input, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.039358     [D3] Report[get]: (2 bytes) => 0d 03
+   6.039364     [D1] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 3
+   6.039453     [D3] Report[get]: (2 bytes) => 1c 32
+   6.039459     [D1] Path: UPS.Input.Frequency, Type: Feature, ReportID: 0x1c, Offset: 0, Size: 8, Value: 50
+   6.039549     [D3] Report[get]: (2 bytes) => 0e e6
+   6.039554     [D1] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 8, Value: 70
+   6.039666     [D3] Report[get]: (3 bytes) => 0f e1 00
+   6.039670     [D1] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 16, Value: 70
+   6.039759     [D3] Report[get]: (5 bytes) => 10 d0 00 f9 00
+   6.039764     [D1] Path: UPS.Output.LowVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 0, Size: 16, Value: 208
+   6.039768     [D3] Report[buf]: (5 bytes) => 10 d0 00 f9 00
+   6.039773     [D1] Path: UPS.Output.LowVoltageTransfer, Type: Input, ReportID: 0x10, Offset: 0, Size: 16, Value: 208
+   6.039776     [D3] Report[buf]: (5 bytes) => 10 d0 00 f9 00
+   6.039788     [D1] Path: UPS.Output.HighVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 16, Size: 16, Value: 249
+   6.039792     [D3] Report[buf]: (5 bytes) => 10 d0 00 f9 00
+   6.039799     [D1] Path: UPS.Output.HighVoltageTransfer, Type: Input, ReportID: 0x10, Offset: 16, Size: 16, Value: 249
+   6.039887     [D3] Report[get]: (3 bytes) => 12 e1 00
+   6.039892     [D1] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x12, Offset: 0, Size: 16, Value: 225
+   6.039983     [D3] Report[get]: (2 bytes) => 13 06
+   6.039987     [D1] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 6
+   6.040074     [D3] Report[get]: (2 bytes) => 14 01
+   6.040079     [D1] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 1
+   6.040083     [D3] Report[buf]: (2 bytes) => 14 01
+   6.040087     [D1] Path: UPS.Output.Test, Type: Input, ReportID: 0x14, Offset: 0, Size: 8, Value: 1
+   6.040205     [D3] Report[get]: (3 bytes) => 15 ff ff
+   6.040210     [D1] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+   6.040299     [D3] Report[get]: (3 bytes) => 16 ff ff
+   6.040304     [D1] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: -60
+   6.040388     [D3] Report[get]: (2 bytes) => 17 00
+   6.040393     [D1] Path: UPS.Output.Boost, Type: Feature, ReportID: 0x17, Offset: 0, Size: 1, Value: 0
+   6.040396     [D3] Report[buf]: (2 bytes) => 17 00
+   6.040400     [D1] Path: UPS.Output.Buck, Type: Feature, ReportID: 0x17, Offset: 1, Size: 1, Value: 0
+   6.040402     [D3] Report[buf]: (2 bytes) => 17 00
+   6.040405     [D1] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x17, Offset: 2, Size: 1, Value: 0
+   6.040494     [D3] Report[get]: (3 bytes) => 18 8c 0a
+   6.040499     [D1] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 2700
+   6.040607     [D3] Report[get]: (2 bytes) => 1d 32
+   6.040612     [D1] Path: UPS.Output.Frequency, Type: Feature, ReportID: 0x1d, Offset: 0, Size: 8, Value: 50
+   6.040698     [D3] Report[get]: (2 bytes) => 1a 00
+   6.040703     [D1] Path: UPS.Output.CPSInputSensitivity, Type: Feature, ReportID: 0x1a, Offset: 0, Size: 8, Value: 0
+   6.040706     [D3] Report[buf]: (2 bytes) => 1a 00
+   6.040710     [D1] Path: UPS.Output.CPSInputSensitivity, Type: Input, ReportID: 0x1a, Offset: 0, Size: 8, Value: 0
+   6.040799     [D3] Report[get]: (2 bytes) => 25 00
+   6.040805     [D1] Path: UPS.ff01001d.ff010019.ff010020, Type: Feature, ReportID: 0x25, Offset: 0, Size: 1, Value: 0
+   6.040915     [D3] Report[get]: (2 bytes) => 2c 00
+   6.040921     [D1] Path: UPS.ff01001d.ff010019.ff010021, Type: Feature, ReportID: 0x2c, Offset: 0, Size: 1, Value: 0
+   6.040924     [D3] Report[buf]: (2 bytes) => 2c 00
+   6.040928     [D1] Path: UPS.ff01001d.ff010019.ff010021, Type: Input, ReportID: 0x2c, Offset: 0, Size: 1, Value: 0
+   6.041016     [D3] Report[get]: (2 bytes) => 26 00
+   6.041022     [D1] Path: UPS.ff01001d.ff01001a.ff010001, Type: Feature, ReportID: 0x26, Offset: 0, Size: 1, Value: 0
+   6.041106     [D3] Report[get]: (2 bytes) => 27 01
+   6.041111     [D1] Path: UPS.ff01001d.ff01001a.ff010002, Type: Feature, ReportID: 0x27, Offset: 0, Size: 8, Value: 1
+   6.041283     [D3] Report[get]: (33 bytes) => 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041288     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041293     [D1] Path: UPS.ff01001d.ff01001b.ff010016, Type: Feature, ReportID: 0x28, Offset: 0, Size: 8, Value: 0
+   6.041297     [D3] Report[buf]: (33 bytes) => 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041302     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041306     [D1] Path: UPS.ff01001d.ff01001b.ff010016, Type: Input, ReportID: 0x28, Offset: 0, Size: 8, Value: 0
+   6.041311     [D3] Report[buf]: (33 bytes) => 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041317     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041321     [D1] Path: UPS.ff01001d.ff01001b.ff010018, Type: Feature, ReportID: 0x28, Offset: 8, Size: 8, Value: 0
+   6.041325     [D3] Report[buf]: (33 bytes) => 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041329     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041334     [D1] Path: UPS.ff01001d.ff01001b.ff010018, Type: Input, ReportID: 0x28, Offset: 8, Size: 8, Value: 0
+   6.041447     [D3] Report[get]: (33 bytes) => 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041452     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041457     [D1] Path: UPS.ff01001d.ff01001b.ff010015, Type: Feature, ReportID: 0x29, Offset: 0, Size: 8, Value: 1
+   6.041462     [D3] Report[buf]: (33 bytes) => 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041465     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041471     [D1] Path: UPS.ff01001d.ff01001b.ff010015, Type: Output, ReportID: 0x29, Offset: 0, Size: 8, Value: 1
+   6.041475     [D3] Report[buf]: (33 bytes) => 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041479     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041483     [D1] Path: UPS.ff01001d.ff01001b.ff010017, Type: Feature, ReportID: 0x29, Offset: 8, Size: 8, Value: 0
+   6.041515     [D3] Report[buf]: (33 bytes) => 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041520     [D3]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.041525     [D1] Path: UPS.ff01001d.ff01001b.ff010017, Type: Output, ReportID: 0x29, Offset: 8, Size: 8, Value: 0
+   6.041612     [D3] Report[get]: (2 bytes) => 2d 00
+   6.041618     [D1] Path: UPS.ff01001d.ff01001b.ff010010, Type: Feature, ReportID: 0x2d, Offset: 0, Size: 1, Value: 0
+   6.041621     [D3] Report[buf]: (2 bytes) => 2d 00
+   6.041626     [D1] Path: UPS.ff01001d.ff01001b.ff01001e, Type: Feature, ReportID: 0x2d, Offset: 1, Size: 1, Value: 0
+   6.041629     [D3] Report[buf]: (2 bytes) => 2d 00
+   6.041634     [D1] Path: UPS.ff01001d.ff01001b.ff01001f, Type: Feature, ReportID: 0x2d, Offset: 2, Size: 1, Value: 0
+   6.041637     [D3] Report[buf]: (2 bytes) => 2d 00
+   6.041640     [D1] Path: UPS.ff01001d.ff01001b.ff010010, Type: Input, ReportID: 0x2d, Offset: 0, Size: 1, Value: 0
+   6.041643     [D3] Report[buf]: (2 bytes) => 2d 00
+   6.041649     [D1] Path: UPS.ff01001d.ff01001b.ff01001e, Type: Input, ReportID: 0x2d, Offset: 1, Size: 1, Value: 0
+   6.041654     [D3] Report[buf]: (2 bytes) => 2d 00
+   6.041657     [D1] Path: UPS.ff01001d.ff01001b.ff01001f, Type: Input, ReportID: 0x2d, Offset: 2, Size: 1, Value: 0
+   6.041743     [D3] Report[get]: (2 bytes) => 2a 00
+   6.041749     [D1] Path: UPS.ff01001d.ff01001b.ff010013, Type: Feature, ReportID: 0x2a, Offset: 0, Size: 1, Value: 0
+   6.041868     [D3] Report[get]: (2 bytes) => 2b 00
+   6.041873     [D1] Path: UPS.ff01001d.ff01001b.ff010014, Type: Feature, ReportID: 0x2b, Offset: 0, Size: 1, Value: 0
+   6.041882     [D2] Report descriptor retrieved (Reportlen = 692)
+   6.041886     [D2] Found HID device
+   6.041888     [D3] Using default, detected or customized USB HID numbers: usb_config_index=0 usb_hid_rep_index=0 usb_hid_desc_index=0 usb_hid_ep_in=1 usb_hid_ep_out=1
+   6.041895     [D1] Detected a UPS: CPS/PR3000ELCDSL
+   6.041909     [D3] Report[buf]: (2 bytes) => 03 04
+   6.041914     [D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 4
+   6.042155     [D3] Report[buf]: (2 bytes) => 04 03
+   6.042160     [D2] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 3
+   6.042405     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.042409     [D2] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 24, Size: 8, Value: 20
+   6.042417     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.042419     [D2] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x07, Offset: 32, Size: 8, Value: 10
+   6.042427     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.042430     [D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x08, Offset: 0, Size: 8, Value: 100
+   6.042436     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.042439     [D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x08, Offset: 8, Size: 16, Value: 5790
+   6.042446     [D3] Report[buf]: (6 bytes) => 08 64 9e 16 2c 01
+   6.042450     [D2] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x08, Offset: 24, Size: 16, Value: 300
+   6.042457     [D3] Report[buf]: (3 bytes) => 09 e0 01
+   6.042460     [D2] Path: UPS.PowerSummary.ConfigVoltage, Type: Feature, ReportID: 0x09, Offset: 0, Size: 16, Value: 22.4
+   6.042465     [D3] Report[buf]: (3 bytes) => 0a e0 01
+   6.042477     [D2] Path: UPS.PowerSummary.Voltage, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 16, Value: 22.4
+   6.042484     [D3] Report[buf]: (7 bytes) => 07 64 05 0a 14 0a 64
+   6.042487     [D2] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x07, Offset: 40, Size: 8, Value: 100
+   6.042492     [D3] Report[buf]: (2 bytes) => 13 06
+   6.042495     [D2] Path: UPS.Output.PercentLoad, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 6
+   6.042499     [D3] Report[buf]: (2 bytes) => 0c 01
+   6.042502     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.042506     [D3] Report[buf]: (2 bytes) => 14 01
+   6.042509     [D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 1
+   6.042517     [D3] Report[buf]: (3 bytes) => 18 8c 0a
+   6.042520     [D2] Path: UPS.Output.ConfigActivePower, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 2700
+   6.042530     [D3] Report[buf]: (3 bytes) => 16 ff ff
+   6.042533     [D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: -60
+   6.042539     [D3] Report[buf]: (3 bytes) => 15 ff ff
+   6.042542     [D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+   6.042547     [D3] Report[buf]: (2 bytes) => 1b 05
+   6.042550     [D2] Path: UPS.PowerSummary.CPSFirmwareVersion, Type: Feature, ReportID: 0x1b, Offset: 0, Size: 8, Value: 5
+   6.042781     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.042786     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+   6.042792     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.042796     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+   6.042801     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.042806     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+   6.042812     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.042815     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+   6.042820     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.042825     [D2] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x0b, Offset: 4, Size: 1, Value: 1
+   6.042832     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.042836     [D2] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x0b, Offset: 5, Size: 1, Value: 0
+   6.042841     [D3] Report[buf]: (2 bytes) => 17 00
+   6.042844     [D2] Path: UPS.Output.Boost, Type: Feature, ReportID: 0x17, Offset: 0, Size: 1, Value: 0
+   6.042848     [D3] Report[buf]: (2 bytes) => 17 00
+   6.042852     [D2] Path: UPS.Output.Overload, Type: Feature, ReportID: 0x17, Offset: 2, Size: 1, Value: 0
+   6.042857     [D3] Report[buf]: (2 bytes) => 1c 32
+   6.042862     [D2] Path: UPS.Input.Frequency, Type: Feature, ReportID: 0x1c, Offset: 0, Size: 8, Value: 50
+   6.042867     [D3] Report[buf]: (2 bytes) => 0e e6
+   6.042871     [D2] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 8, Value: 70
+   6.042876     [D3] Report[buf]: (3 bytes) => 0f e1 00
+   6.042879     [D2] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 16, Value: 70
+   6.042889     [D3] Report[buf]: (5 bytes) => 10 d0 00 f9 00
+   6.042894     [D2] Path: UPS.Output.LowVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 0, Size: 16, Value: 208
+   6.042902     [D3] Report[buf]: (5 bytes) => 10 d0 00 f9 00
+   6.042905     [D2] Path: UPS.Output.HighVoltageTransfer, Type: Feature, ReportID: 0x10, Offset: 16, Size: 16, Value: 249
+   6.042911     [D3] Report[buf]: (2 bytes) => 1a 00
+   6.042914     [D2] Path: UPS.Output.CPSInputSensitivity, Type: Feature, ReportID: 0x1a, Offset: 0, Size: 8, Value: 0
+   6.042923     [D3] Report[buf]: (2 bytes) => 1d 32
+   6.042938     [D2] Path: UPS.Output.Frequency, Type: Feature, ReportID: 0x1d, Offset: 0, Size: 8, Value: 50
+   6.042944     [D3] Report[buf]: (3 bytes) => 12 e1 00
+   6.042948     [D2] Path: UPS.Output.Voltage, Type: Feature, ReportID: 0x12, Offset: 0, Size: 16, Value: 225
+   6.042955     [D3] Report[buf]: (2 bytes) => 14 01
+   6.042960     [D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 1
+   6.042963     [D3] Adding command 'test.battery.start.quick' using Path 'UPS.Output.Test'
+   6.042968     [D3] Report[buf]: (2 bytes) => 14 01
+   6.042971     [D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 1
+   6.042974     [D3] Adding command 'test.battery.start.deep' using Path 'UPS.Output.Test'
+   6.042978     [D3] Report[buf]: (2 bytes) => 14 01
+   6.042981     [D2] Path: UPS.Output.Test, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 1
+   6.042984     [D3] Adding command 'test.battery.stop' using Path 'UPS.Output.Test'
+   6.042989     [D3] Report[buf]: (3 bytes) => 15 ff ff
+   6.042993     [D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+   6.042996     [D3] Adding command 'load.off.delay' using Path 'UPS.Output.DelayBeforeShutdown'
+   6.043001     [D3] Report[buf]: (3 bytes) => 16 ff ff
+   6.043005     [D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: -60
+   6.043008     [D3] Adding command 'load.on.delay' using Path 'UPS.Output.DelayBeforeStartup'
+   6.043012     [D3] Report[buf]: (3 bytes) => 15 ff ff
+   6.043015     [D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+   6.043018     [D3] Adding command 'shutdown.stop' using Path 'UPS.Output.DelayBeforeShutdown'
+   6.043024     [D3] Report[buf]: (2 bytes) => 0c 01
+   6.043027     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.043029     [D3] Adding command 'beeper.on' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   6.043036     [D3] Report[buf]: (2 bytes) => 0c 01
+   6.043039     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.043041     [D3] Adding command 'beeper.off' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   6.043046     [D3] Report[buf]: (2 bytes) => 0c 01
+   6.043050     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.043053     [D3] Adding command 'beeper.enable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   6.043057     [D3] Report[buf]: (2 bytes) => 0c 01
+   6.043062     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.043064     [D3] Adding command 'beeper.disable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   6.043069     [D3] Report[buf]: (2 bytes) => 0c 01
+   6.043074     [D2] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 1
+   6.043077     [D3] Adding command 'beeper.mute' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   6.043087     [D1] upsdrv_initinfo...
+   6.043093     Defaulting 'pollfreq' to 12 for CPS devices
+   6.043099     [D1] upsdrv_updateinfo...
+   6.043102     [D1] Not using interrupt pipe...
+   6.043105     [D1] Quick update...
+   6.043108     [D3] Report[buf]: (3 bytes) => 16 ff ff
+   6.043111     [D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: -60
+   6.043115     [D3] Report[buf]: (3 bytes) => 15 ff ff
+   6.043120     [D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+   6.043125     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043129     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+   6.043132     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043134     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+   6.043137     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043140     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+   6.043144     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043149     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+   6.043209     Listening on socket /var/run/nut/usbhid-ups-pr3000elcdsl
+   6.043214     [D2] dstate_init: sock /var/run/nut/usbhid-ups-pr3000elcdsl open on fd 9
+   6.043222     Running as foreground process, not saving a PID file
+   6.043228     [D1] Driver initialization completed, beginning regular infinite loop
+   6.043231     upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+   6.043234     [D1] On systems without service units, consider `export NUT_QUIET_INIT_UPSNOTIFY=true`
+   6.043237     [D1] upsdrv_updateinfo...
+   6.043239     [D1] Not using interrupt pipe...
+   6.043241     [D1] Quick update...
+   6.043244     [D3] Report[buf]: (3 bytes) => 16 ff ff
+   6.043250     [D2] Path: UPS.Output.DelayBeforeStartup, Type: Feature, ReportID: 0x16, Offset: 0, Size: 16, Value: -60
+   6.043256     [D3] Report[buf]: (3 bytes) => 15 ff ff
+   6.043258     [D2] Path: UPS.Output.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -60
+   6.043262     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043265     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 1, Value: 1
+   6.043270     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043281     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x0b, Offset: 1, Size: 1, Value: 0
+   6.043284     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043287     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x0b, Offset: 2, Size: 1, Value: 0
+   6.043290     [D3] Report[buf]: (2 bytes) => 0b 11
+   6.043292     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x0b, Offset: 3, Size: 1, Value: 0
+   7.948512     sock_connect: enabling asynchronous mode (auto)
+   7.948526     [D3] sock_connect: new connection on fd 10
+   7.948546     [D2] send_to_one: sending SETINFO battery.charge "100"
+   7.948554     [D2] send_to_one: sending SETINFO battery.charge.low "10"
+   7.948560     [D2] send_to_one: sending SETAUX battery.charge.low 10
+   7.948566     [D2] send_to_one: sending SETFLAGS battery.charge.low RW STRING
+   7.948570     [D2] send_to_one: sending SETINFO battery.charge.warning "20"
+   7.948577     [D2] send_to_one: sending SETINFO battery.mfr.date "CPS"
+   7.948582     [D2] send_to_one: sending SETINFO battery.runtime "5790"
+   7.948587     [D2] send_to_one: sending SETINFO battery.runtime.low "300"
+   7.948591     [D2] send_to_one: sending SETAUX battery.runtime.low 10
+   7.948595     [D2] send_to_one: sending SETFLAGS battery.runtime.low RW STRING
+   7.948600     [D2] send_to_one: sending SETINFO battery.status "100%"
+   7.948604     [D2] send_to_one: sending SETINFO battery.type "PbAcid"
+   7.948609     [D2] send_to_one: sending SETINFO battery.voltage "22.4"
+   7.948612     [D2] send_to_one: sending SETINFO battery.voltage.nominal "22"
+   7.948617     [D2] send_to_one: sending SETINFO device.mfr "CPS"
+   7.948620     [D2] send_to_one: sending SETINFO device.model "PR3000ELCDSL"
+   7.948624     [D2] send_to_one: sending SETINFO device.serial "REDACTEDXXXX"
+   7.948629     [D2] send_to_one: sending SETINFO device.type "ups"
+   7.948636     [D2] send_to_one: sending SETINFO driver.debug "3"
+   7.948640     [D2] send_to_one: sending SETFLAGS driver.debug RW NUMBER
+   7.948644     [D2] send_to_one: sending SETINFO driver.flag.allow_killpower "0"
+   7.948648     [D2] send_to_one: sending SETFLAGS driver.flag.allow_killpower RW NUMBER
+   7.948652     [D2] send_to_one: sending SETINFO driver.name "usbhid-ups"
+   7.948659     [D2] send_to_one: sending SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+   7.948663     [D2] send_to_one: sending SETINFO driver.parameter.pollfreq "12"
+   7.948669     [D2] send_to_one: sending SETINFO driver.parameter.pollinterval "5"
+   7.948675     [D2] send_to_one: sending SETINFO driver.parameter.pollonly "enabled"
+   7.948679     [D2] send_to_one: sending SETINFO driver.parameter.port "auto"
+   7.948683     [D2] send_to_one: sending SETINFO driver.parameter.product "PR3000ELCDSL"
+   7.948687     [D2] send_to_one: sending SETINFO driver.parameter.productid "0601"
+   7.948692     [D2] send_to_one: sending SETINFO driver.parameter.serial "REDACTEDXXXX"
+   7.948696     [D2] send_to_one: sending SETINFO driver.parameter.synchronous "auto"
+   7.948701     [D2] send_to_one: sending SETINFO driver.parameter.vendor "CPS"
+   7.948705     [D2] send_to_one: sending SETINFO driver.parameter.vendorid "0764"
+   7.948709     [D2] send_to_one: sending SETINFO driver.state "quiet"
+   7.948714     [D2] send_to_one: sending SETINFO driver.version "2.8.4-0+g541c2ecf0"
+   7.948717     [D2] send_to_one: sending SETINFO driver.version.data "CyberPower HID 0.84"
+   7.948721     [D2] send_to_one: sending SETINFO driver.version.internal "0.67"
+   7.948724     [D2] send_to_one: sending SETINFO driver.version.usb "libusb-1.0.26 (API: 0x01000109)"
+   7.948729     [D2] send_to_one: sending SETINFO input.frequency "50.0"
+   7.948733     [D2] send_to_one: sending SETINFO input.sensitivity "low"
+   7.948737     [D2] send_to_one: sending ADDENUM input.sensitivity "low"
+   7.948741     [D2] send_to_one: sending ADDENUM input.sensitivity "normal"
+   7.948786     [D2] send_to_one: sending ADDENUM input.sensitivity "high"
+   7.948791     [D2] send_to_one: sending SETFLAGS input.sensitivity RW STRING
+   7.948794     [D2] send_to_one: sending SETINFO input.transfer.high "249"
+   7.948798     [D2] send_to_one: sending SETAUX input.transfer.high 10
+   7.948803     [D2] send_to_one: sending SETFLAGS input.transfer.high RW STRING
+   7.948815     [D2] send_to_one: sending SETINFO input.transfer.low "208"
+   7.948820     [D2] send_to_one: sending SETAUX input.transfer.low 10
+   7.948824     [D2] send_to_one: sending SETFLAGS input.transfer.low RW STRING
+   7.948827     [D2] send_to_one: sending SETINFO input.voltage "70.0"
+   7.948834     [D2] send_to_one: sending SETINFO input.voltage.nominal "70"
+   7.948841     [D2] send_to_one: sending SETINFO output.frequency "50.0"
+   7.948844     [D2] send_to_one: sending SETINFO output.voltage "225.0"
+   7.948851     [D2] send_to_one: sending SETINFO ups.beeper.status "disabled"
+   7.948855     [D2] send_to_one: sending SETINFO ups.delay.shutdown "60"
+   7.948859     [D2] send_to_one: sending SETAUX ups.delay.shutdown 10
+   7.948864     [D2] send_to_one: sending SETFLAGS ups.delay.shutdown RW STRING
+   7.948869     [D2] send_to_one: sending SETINFO ups.delay.start "120"
+   7.948873     [D2] send_to_one: sending SETAUX ups.delay.start 10
+   7.948877     [D2] send_to_one: sending SETFLAGS ups.delay.start RW STRING
+   7.948881     [D2] send_to_one: sending SETINFO ups.firmware "CR01403CA"
+   7.948887     [D2] send_to_one: sending SETINFO ups.load "6"
+   7.948891     [D2] send_to_one: sending SETINFO ups.mfr "CPS"
+   7.948897     [D2] send_to_one: sending SETINFO ups.model "PR3000ELCDSL"
+   7.948901     [D2] send_to_one: sending SETINFO ups.productid "0601"
+   7.948906     [D2] send_to_one: sending SETINFO ups.realpower.nominal "2700"
+   7.948910     [D2] send_to_one: sending SETINFO ups.serial "REDACTEDXXXX"
+   7.948916     [D2] send_to_one: sending SETINFO ups.status "OL"
+   7.948920     [D2] send_to_one: sending SETINFO ups.test.result "Done and passed"
+   7.948925     [D2] send_to_one: sending SETINFO ups.timer.shutdown "-60"
+   7.948929     [D2] send_to_one: sending SETINFO ups.timer.start "-60"
+   7.948933     [D2] send_to_one: sending SETINFO ups.vendorid "0764"
+   7.948938     [D2] send_to_one: sending ADDCMD beeper.disable
+   7.948944     [D2] send_to_one: sending ADDCMD beeper.enable
+   7.948948     [D2] send_to_one: sending ADDCMD beeper.mute
+   7.948953     [D2] send_to_one: sending ADDCMD beeper.off
+   7.948957     [D2] send_to_one: sending ADDCMD beeper.on
+   7.948960     [D2] send_to_one: sending ADDCMD driver.killpower
+   7.948964     [D2] send_to_one: sending ADDCMD driver.reload
+   7.948968     [D2] send_to_one: sending ADDCMD driver.reload-or-error
+   7.948972     [D2] send_to_one: sending ADDCMD driver.reload-or-exit
+   7.948976     [D2] send_to_one: sending ADDCMD load.off
+   7.948980     [D2] send_to_one: sending ADDCMD load.off.delay
+   7.948985     [D2] send_to_one: sending ADDCMD load.on
+   7.948989     [D2] send_to_one: sending ADDCMD load.on.delay
+   7.948993     [D2] send_to_one: sending ADDCMD shutdown.default
+   7.949001     [D2] send_to_one: sending ADDCMD shutdown.return
+   7.949006     [D2] send_to_one: sending ADDCMD shutdown.stayoff
+   7.949011     [D2] send_to_one: sending ADDCMD shutdown.stop
+   7.949016     [D2] send_to_one: sending ADDCMD test.battery.start.deep
+   7.949021     [D2] send_to_one: sending ADDCMD test.battery.start.quick
+   7.949026     [D2] send_to_one: sending ADDCMD test.battery.stop
+   7.949030     [D2] send_to_one: sending DATAOK
+   7.949035     [D2] send_to_one: sending DUMPDONE

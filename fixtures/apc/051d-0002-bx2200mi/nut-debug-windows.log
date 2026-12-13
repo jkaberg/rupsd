@@ -1,0 +1,1286 @@
+PS REDACTED> .\bin\usbhid-ups.exe -a apc2200 -DDDD
+   0.000004     [D3] setproctag: starting first tagging as 'usbhid-ups'...
+   0.000153     [D3] getprocname: try to parse the name from WIN32 process info
+   0.000196     [D1] getprocname: determined process name for PID REDACTED: REDACTED\bin\usbhid-ups.exe
+Network UPS Tools 2.8.5 release using a dynamic libnutprivate* - Generic HID driver 0.71
+USB communication driver (libusb 1.0) 0.53
+   0.000290     [D1:usbhid-ups] upsdrv_makevartable...
+   0.000364     [D1:usbhid-ups] Using USB implementation: libusb-1.0.28 (API: 0x0100010A)
+   0.001136     [D3:usbhid-ups] do_global_args: var='maxretry' val='3'
+   0.001438     [D3:usbhid-ups] main_arg: var='driver' val='usbhid-ups'
+   0.001472     [D3:usbhid-ups] main_arg: var='port' val='auto'
+   0.001506     [D3:usbhid-ups] main_arg: var='vendorid' val='051D'
+   0.001557     [D3:usbhid-ups] main_arg: var='serial' val='REDACTEDXXXX'
+   0.001606     [D3:usbhid-ups] main_arg: var='winhid' val='<null>'
+   0.001644     [D3:usbhid-ups] main_arg: var='desc' val='APC Back-UPS BX2200MI'
+   0.001706     [D1] Network UPS Tools version 2.8.5 release using a dynamic libnutprivate*, 64-bit build for x86_64, built with gcc (Rev8, Built by MSYS2 project) 15.2.0 and configured with flags: --enable-Wcolor --enable-configure-debug --enable-warnings --enable-Werror --enable-keep_nut_report_feature --with-all=auto --with-cgi=auto --with-serial=auto --with-dev=auto --with-nut_monitor=auto --with-pynut=auto --disable-force-nut-version-header --enable-check-NIT --enable-maintainer-mode --with-docs=no --enable-docs-man-for-progs-built-only=no PKG_CONFIG_PATH=/mingw64/lib/pkgconfig:/mingw64/share/pkgconfig:../lib/pkgconfig;../share/pkgconfig --with-modbus+usb=yes --disable-silent-rules --enable-docs-changelog=no --with-unmapped-data-points --enable-shared-private-libs --with-nss --with-debuginfo=auto CC=/mingw64/lib/ccache/bin/gcc CXX=/mingw64/lib/ccache/bin/g++ CPP='gcc -E'
+   0.001833     [D1:apc2200] debug level is '4'
+   0.001873     [D1:apc2200] Can not become_user(<null>): not implemented on this platform
+   0.001935     [D1:apc2200] Signalling UPS [apc2200]: driver.exit (quietly, no fuss if no driver is running or responding)
+   0.002405     WaitNamedPipe (\\.\pipe\usbhid-ups-apc2200): 2: No error [Le fichier spÚcifiÚ est introuvable. ]
+   0.002508     [D1:apc2200] Request for other driver to exit returned code -1
+   0.002724     [D1:apc2200] Socket dialog with the other driver instance (may be absent) failed: No error [Le fichier spÚcifiÚ est introuvable. ]
+   0.002950     [D1:apc2200] upsdrv_initups (non-SHUT)...
+   0.003131     Using experimental winhid backend: USB communication driver (Windows HID API) 0.11
+   0.003331     [D2:apc2200] Initializing an USB-connected UPS with backend Windows HID API (NUT subdriver name='USB communication driver (Windows HID API)' ver='0.11')
+   0.012767     [D2:apc2200] match_function_subdriver (non-SHUT mode): matching a device...
+   0.012864     [D3:apc2200] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x051D:0x0002
+   0.013161     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0463:0x0001 (custom init handler is NOT available)
+   0.013377     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.013591     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0463:0xFFFF (custom init handler is NOT available)
+   0.013805     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.014014     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x047C:0xFFFF (custom init handler is NOT available)
+   0.014225     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.014431     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0592:0x0004 (custom init handler is NOT available)
+   0.014640     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.014846     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE5 (custom init handler is NOT available)
+   0.015055     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.015260     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE6 (custom init handler is NOT available)
+   0.015469     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.015673     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE7 (custom init handler is NOT available)
+   0.015881     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.016086     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE8 (custom init handler is NOT available)
+   0.016294     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.016498     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x2B2D:0xFFFF (custom init handler is NOT available)
+   0.016706     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.016910     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   0.017118     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.017323     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x04B3:0x0001 (custom init handler is NOT available)
+   0.017532     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.017737     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x09D6:0x0001 (custom init handler is NOT available)
+   0.017946     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.018153     [D3:apc2200] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x051D:0x0002
+   0.018362     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0000 (custom init handler is NOT available)
+   0.018567     [D4:apc2200] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.018772     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0002 (custom init handler is available)
+   0.018980     [D4:apc2200] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.019185     [D4:apc2200] is_usb_device_supported: call the custom init handler
+   0.019405     [D4:apc2200] is_usb_device_supported: SUPPORTED: known vendor and product IDs
+   0.019642     [D3:apc2200] match_function_regex: matching a device...
+   0.019865     [D2:apc2200] match_function_regex: failed match of Serial: REDACTEDXXXX
+   0.025373     [D2:apc2200] match_function_subdriver (non-SHUT mode): matching a device...
+   0.025544     [D3:apc2200] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x051D:0x0002
+   0.025770     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0463:0x0001 (custom init handler is NOT available)
+   0.025981     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.026189     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0463:0xFFFF (custom init handler is NOT available)
+   0.026400     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.026606     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x047C:0xFFFF (custom init handler is NOT available)
+   0.026817     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.027024     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0592:0x0004 (custom init handler is NOT available)
+   0.027234     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.027441     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE5 (custom init handler is NOT available)
+   0.027651     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.027858     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE6 (custom init handler is NOT available)
+   0.028067     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.028273     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE7 (custom init handler is NOT available)
+   0.028485     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.028693     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE8 (custom init handler is NOT available)
+   0.028903     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.029110     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x2B2D:0xFFFF (custom init handler is NOT available)
+   0.029320     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.029526     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   0.029736     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.029942     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x04B3:0x0001 (custom init handler is NOT available)
+   0.030152     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.030359     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x09D6:0x0001 (custom init handler is NOT available)
+   0.030569     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.030775     [D3:apc2200] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x051D:0x0002
+   0.030986     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0000 (custom init handler is NOT available)
+   0.031194     [D4:apc2200] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.031400     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0002 (custom init handler is available)
+   0.031610     [D4:apc2200] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.031816     [D4:apc2200] is_usb_device_supported: call the custom init handler
+   0.032024     [D4:apc2200] is_usb_device_supported: SUPPORTED: known vendor and product IDs
+   0.032232     [D3:apc2200] match_function_regex: matching a device...
+   0.032466     [D3:apc2200] winhid_collect_caps_and_optional_descriptor: HidP report lengths Input=8 Output=0 Feature=8
+   0.032652     [D3:apc2200] winhid_collect_caps_and_optional_descriptor: collected 9/9 link collection nodes
+   0.032881     [D3:apc2200] winhid_debug_dump_feature_caps_summary: Feature caps summary: RID=0x01(V=1,B=0) RID=0x02(V=1,B=0) RID=0x03(V=1,B=0) RID=0x04(V=1,B=0) RID=0x05(V=1,B=0) RID=0x0a(V=1,B=0) RID=0x0b(V=1,B=0) RID=0x0c(V=1,B=0) RID=0x0d(V=1,B=0) RID=0x0e(V=1,B=0) RID=0x0f(V=1,B=0) RID=0x11(V=1,B=0) RID=0x13(V=1,B=0) RID=0x14(V=1,B=0) RID=0x15(V=1,B=0) RID=0x16(V=0,B=9) RID=0x17(V=1,B=0) RID=0x18(V=1,B=0) RID=0x20(V=1,B=0) RID=0x21(V=1,B=0) RID=0x22(V=1,B=0) RID=0x23(V=1,B=0) RID=0x24(V=1,B=0) RID=0x25(V=1,B=0) RID=0x26(V=1,B=0) RID=0x30(V=1,B=0) RID=0x31(V=1,B=0) RID=0x32(V=1,B=0) RID=0x33(V=1,B=0) RID=0x35(V=1,B=0) RID=0x36(V=1,B=0) RID=0x40(V=1,B=0) RID=0x50(V=1,B=0) RID=0x52(V=1,B=0) RID=0x78(V=1,B=0) RID=0x7a(V=0,B=7) RID=0x7b(V=1,B=0) RID=0x7c(V=1,B=0) RID=0x7d(V=1,B=0) RID=0x7e(V=1,B=0) RID=0x7f(V=1,B=0) RID=0xe3(V=1,B=0)
+   0.033303     [D3:apc2200] winhid_debug_dump_feature_value_caps: Feature ValueCaps count=40
+   0.033510     [D3:apc2200] Feature ValueCaps[0]: ReportID=0x01 BitField=34 DataIndex=0 UsagePage=0x0084 Usage=0x00fe
+   0.033719     [D3:apc2200] Feature ValueCaps[1]: ReportID=0x02 BitField=34 DataIndex=1 UsagePage=0x0084 Usage=0x00ff
+   0.033928     [D3:apc2200] Feature ValueCaps[2]: ReportID=0x03 BitField=34 DataIndex=2 UsagePage=0x0085 Usage=0x0089
+   0.034137     [D3:apc2200] Feature ValueCaps[3]: ReportID=0x04 BitField=34 DataIndex=3 UsagePage=0x0085 Usage=0x008f
+   0.034346     [D3:apc2200] Feature ValueCaps[4]: ReportID=0x05 BitField=34 DataIndex=4 UsagePage=0x0085 Usage=0x008b
+   0.034555     [D3:apc2200] Feature ValueCaps[5]: ReportID=0x0a BitField=34 DataIndex=5 UsagePage=0x0084 Usage=0x00fd
+   0.034763     [D3:apc2200] Feature ValueCaps[6]: ReportID=0x0b BitField=3 DataIndex=6 UsagePage=0x0085 Usage=0x002c
+   0.034972     [D3:apc2200] Feature ValueCaps[7]: ReportID=0x0c BitField=162 DataIndex=7 UsagePage=0x0085 Usage=0x0066
+   0.035181     [D3:apc2200] Feature ValueCaps[8]: ReportID=0x0d BitField=34 DataIndex=8 UsagePage=0x0085 Usage=0x0083
+   0.035394     [D3:apc2200] Feature ValueCaps[9]: ReportID=0x0e BitField=34 DataIndex=9 UsagePage=0x0085 Usage=0x0067
+   0.035603     [D3:apc2200] Feature ValueCaps[10]: ReportID=0x0f BitField=162 DataIndex=10 UsagePage=0x0085 Usage=0x0068
+   0.035813     [D3:apc2200] Feature ValueCaps[11]: ReportID=0x11 BitField=162 DataIndex=11 UsagePage=0x0085 Usage=0x0029
+   0.036021     [D3:apc2200] Feature ValueCaps[12]: ReportID=0x13 BitField=162 DataIndex=12 UsagePage=0x0085 Usage=0x00d0
+   0.036229     [D3:apc2200] Feature ValueCaps[13]: ReportID=0x14 BitField=162 DataIndex=13 UsagePage=0x0085 Usage=0x0042
+   0.036438     [D3:apc2200] Feature ValueCaps[14]: ReportID=0x15 BitField=162 DataIndex=14 UsagePage=0x0084 Usage=0x0057
+   0.036646     [D3:apc2200] Feature ValueCaps[15]: ReportID=0x17 BitField=162 DataIndex=15 UsagePage=0x0085 Usage=0x002a
+   0.036854     [D3:apc2200] Feature ValueCaps[16]: ReportID=0x18 BitField=162 DataIndex=16 UsagePage=0x0084 Usage=0x005a
+   0.037062     [D3:apc2200] Feature ValueCaps[17]: ReportID=0x20 BitField=162 DataIndex=26 UsagePage=0x0085 Usage=0x0085
+   0.037270     [D3:apc2200] Feature ValueCaps[18]: ReportID=0x21 BitField=162 DataIndex=27 UsagePage=0x0084 Usage=0x0058
+   0.037479     [D3:apc2200] Feature ValueCaps[19]: ReportID=0x22 BitField=162 DataIndex=28 UsagePage=0x0085 Usage=0x0066
+   0.037687     [D3:apc2200] Feature ValueCaps[20]: ReportID=0x23 BitField=162 DataIndex=29 UsagePage=0x0085 Usage=0x0068
+   0.037895     [D3:apc2200] Feature ValueCaps[21]: ReportID=0x24 BitField=162 DataIndex=30 UsagePage=0x0085 Usage=0x002a
+   0.038103     [D3:apc2200] Feature ValueCaps[22]: ReportID=0x25 BitField=34 DataIndex=31 UsagePage=0x0084 Usage=0x0040
+   0.038311     [D3:apc2200] Feature ValueCaps[23]: ReportID=0x26 BitField=162 DataIndex=32 UsagePage=0x0084 Usage=0x0030
+   0.038519     [D3:apc2200] Feature ValueCaps[24]: ReportID=0x30 BitField=34 DataIndex=33 UsagePage=0x0084 Usage=0x0040
+   0.038727     [D3:apc2200] Feature ValueCaps[25]: ReportID=0x31 BitField=162 DataIndex=34 UsagePage=0x0084 Usage=0x0030
+   0.038935     [D3:apc2200] Feature ValueCaps[26]: ReportID=0x32 BitField=162 DataIndex=35 UsagePage=0x0084 Usage=0x0053
+   0.039144     [D3:apc2200] Feature ValueCaps[27]: ReportID=0x33 BitField=162 DataIndex=36 UsagePage=0x0084 Usage=0x0054
+   0.041485     [D3:apc2200] Feature ValueCaps[28]: ReportID=0x35 BitField=162 DataIndex=37 UsagePage=0xff86 Usage=0x0061
+   0.041808     [D3:apc2200] Feature ValueCaps[29]: ReportID=0x36 BitField=162 DataIndex=38 UsagePage=0xff86 Usage=0x0052
+   0.042025     [D3:apc2200] Feature ValueCaps[30]: ReportID=0x40 BitField=162 DataIndex=39 UsagePage=0xff86 Usage=0x007c
+   0.042237     [D3:apc2200] Feature ValueCaps[31]: ReportID=0x50 BitField=162 DataIndex=40 UsagePage=0x0084 Usage=0x0035
+   0.042448     [D3:apc2200] Feature ValueCaps[32]: ReportID=0x52 BitField=162 DataIndex=41 UsagePage=0x0084 Usage=0x0044
+   0.042658     [D3:apc2200] Feature ValueCaps[33]: ReportID=0x7f BitField=34 DataIndex=42 UsagePage=0x0084 Usage=0x00fe
+   0.042865     [D3:apc2200] Feature ValueCaps[34]: ReportID=0x7e BitField=34 DataIndex=43 UsagePage=0xff86 Usage=0x0042
+   0.043074     [D3:apc2200] Feature ValueCaps[35]: ReportID=0x7d BitField=34 DataIndex=44 UsagePage=0x0084 Usage=0x00ff
+   0.043281     [D3:apc2200] Feature ValueCaps[36]: ReportID=0x7c BitField=34 DataIndex=45 UsagePage=0x0084 Usage=0x00fd
+   0.043490     [D3:apc2200] Feature ValueCaps[37]: ReportID=0x7b BitField=162 DataIndex=46 UsagePage=0x0085 Usage=0x0085
+   0.043698     [D3:apc2200] Feature ValueCaps[38]: ReportID=0x78 BitField=162 DataIndex=54 UsagePage=0x0084 Usage=0x005a
+   0.043907     [D3:apc2200] Feature ValueCaps[39]: ReportID=0xe3 BitField=130 DataIndex=55 UsagePage=0xffff Usage=0x00ef
+   0.044115     [D3:apc2200] winhid_debug_dump_feature_button_caps: Feature ButtonCaps count=16
+   0.044324     [D3:apc2200] Feature ButtonCaps[0]: ReportID=0x16 BitField=162 DataIndex=17 UsagePage=0x0085 Usage=0x0044
+   0.044533     [D3:apc2200] Feature ButtonCaps[1]: ReportID=0x16 BitField=162 DataIndex=18 UsagePage=0x0085 Usage=0x0045
+   0.044740     [D3:apc2200] Feature ButtonCaps[2]: ReportID=0x16 BitField=162 DataIndex=19 UsagePage=0x0085 Usage=0x00d0
+   0.044947     [D3:apc2200] Feature ButtonCaps[3]: ReportID=0x16 BitField=162 DataIndex=20 UsagePage=0x0085 Usage=0x00d1
+   0.045155     [D3:apc2200] Feature ButtonCaps[4]: ReportID=0x16 BitField=162 DataIndex=21 UsagePage=0x0084 Usage=0x0069
+   0.045363     [D3:apc2200] Feature ButtonCaps[5]: ReportID=0x16 BitField=162 DataIndex=22 UsagePage=0x0085 Usage=0x0043
+   0.045575     [D3:apc2200] Feature ButtonCaps[6]: ReportID=0x16 BitField=162 DataIndex=23 UsagePage=0x0085 Usage=0x004b
+   0.045823     [D3:apc2200] Feature ButtonCaps[7]: ReportID=0x16 BitField=162 DataIndex=24 UsagePage=0x0084 Usage=0x0065
+   0.046035     [D3:apc2200] Feature ButtonCaps[8]: ReportID=0x16 BitField=162 DataIndex=25 UsagePage=0x0085 Usage=0x00db
+   0.046255     [D3:apc2200] Feature ButtonCaps[9]: ReportID=0x7a BitField=162 DataIndex=47 UsagePage=0x0085 Usage=0x0044
+   0.046517     [D3:apc2200] Feature ButtonCaps[10]: ReportID=0x7a BitField=162 DataIndex=48 UsagePage=0x0085 Usage=0x0045
+   0.046765     [D3:apc2200] Feature ButtonCaps[11]: ReportID=0x7a BitField=162 DataIndex=49 UsagePage=0x0085 Usage=0x00d0
+   0.046980     [D3:apc2200] Feature ButtonCaps[12]: ReportID=0x7a BitField=162 DataIndex=50 UsagePage=0x0085 Usage=0x00d1
+   0.047190     [D3:apc2200] Feature ButtonCaps[13]: ReportID=0x7a BitField=162 DataIndex=51 UsagePage=0x0085 Usage=0x004b
+   0.047399     [D3:apc2200] Feature ButtonCaps[14]: ReportID=0x7a BitField=162 DataIndex=52 UsagePage=0x0085 Usage=0x00db
+   0.047607     [D3:apc2200] Feature ButtonCaps[15]: ReportID=0x7a BitField=162 DataIndex=53 UsagePage=0x0084 Usage=0x0065
+   0.047830     [D3:apc2200] winhid_emit_ordered_caps: reordered 2 contiguous cap run(s) to preserve usage declaration order
+   0.048039     [D3:apc2200] winhid_emit_ordered_caps: reordered 3 contiguous cap run(s) to preserve usage declaration order
+   0.048240     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x01 payload_bits=8 payload_bytes=1
+   0.048448     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x02 payload_bits=8 payload_bytes=1
+   0.048657     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x03 payload_bits=8 payload_bytes=1
+   0.048867     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x04 payload_bits=8 payload_bytes=1
+   0.049076     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x05 payload_bits=8 payload_bytes=1
+   0.049285     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x0a payload_bits=8 payload_bytes=1
+   0.049494     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x0b payload_bits=8 payload_bytes=1
+   0.049702     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x0c payload_bits=8 payload_bytes=1
+   0.049912     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x0d payload_bits=8 payload_bytes=1
+   0.050145     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x0e payload_bits=8 payload_bytes=1
+   0.050405     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x0f payload_bits=16 payload_bytes=2
+   0.050676     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x11 payload_bits=8 payload_bytes=1
+   0.050946     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x13 payload_bits=8 payload_bytes=1
+   0.051170     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x14 payload_bits=8 payload_bytes=1
+   0.051410     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x15 payload_bits=16 payload_bytes=2
+   0.051631     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x16 payload_bits=9 payload_bytes=2
+   0.051847     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x17 payload_bits=16 payload_bytes=2
+   0.052105     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x18 payload_bits=8 payload_bytes=1
+   0.052320     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x20 payload_bits=16 payload_bytes=2
+   0.052528     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x21 payload_bits=8 payload_bytes=1
+   0.052737     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x22 payload_bits=8 payload_bytes=1
+   0.052945     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x23 payload_bits=16 payload_bytes=2
+   0.053153     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x24 payload_bits=16 payload_bytes=2
+   0.053360     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x25 payload_bits=16 payload_bytes=2
+   0.053566     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x26 payload_bits=16 payload_bytes=2
+   0.053774     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x30 payload_bits=8 payload_bytes=1
+   0.053980     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x31 payload_bits=16 payload_bytes=2
+   0.054188     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x32 payload_bits=16 payload_bytes=2
+   0.054395     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x33 payload_bits=16 payload_bytes=2
+   0.054603     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x35 payload_bits=8 payload_bytes=1
+   0.054811     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x36 payload_bits=8 payload_bytes=1
+   0.056947     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x40 payload_bits=8 payload_bytes=1
+   0.057162     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x50 payload_bits=8 payload_bytes=1
+   0.057370     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x52 payload_bits=16 payload_bytes=2
+   0.057577     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x78 payload_bits=8 payload_bytes=1
+   0.057806     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x7a payload_bits=7 payload_bytes=1
+   0.057995     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x7b payload_bits=16 payload_bytes=2
+   0.058205     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x7c payload_bits=8 payload_bytes=1
+   0.058415     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x7d payload_bits=8 payload_bytes=1
+   0.058624     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x7e payload_bits=8 payload_bytes=1
+   0.058833     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0x7f payload_bits=8 payload_bytes=1
+   0.059042     [D3:apc2200] winhid_emit_ordered_caps: synthesized Feature RID=0xe3 payload_bits=56 payload_bytes=7
+   0.059255     [D2:apc2200] Report Descriptor size = 2390
+   0.059458     [D3:apc2200] Report Descriptor: (2390 bytes) => 05 84 09 04 a1 01 85 0c 05 84 09 24 a1
+   0.059670     [D3:apc2200]  00 05 85 09 66 15 00 25 ff 35 00 45 00 55 00 65 00 75 08 95 01 81 02 c0 85
+   0.059880     [D3:apc2200]  13 05 84 09 24 a1 00 05 85 09 d0 15 00 25 01 35 00 45 00 55 00 66 01 10 75
+   0.060090     [D3:apc2200]  08 95 01 81 02 c0 85 14 05 84 09 24 a1 00 05 85 09 42 15 00 25 01 35 00 45
+   0.060299     [D3:apc2200]  00 55 00 66 01 10 75 08 95 01 81 02 c0 85 16 05 84 09 24 a1 00 05 84 09 02
+   0.060508     [D3:apc2200]  a1 02 05 85 09 d1 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 81 02 c0
+   0.060716     [D3:apc2200]  c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 85 09 d0 15 00 25 01 35 00 45 00
+   0.060925     [D3:apc2200]  55 00 65 00 75 01 95 01 81 02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05
+   0.061134     [D3:apc2200]  85 09 45 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 81 02 c0 c0 05 84
+   0.061343     [D3:apc2200]  09 24 a1 00 05 84 09 02 a1 02 05 85 09 44 15 00 25 01 35 00 45 00 55 00 65
+   0.061552     [D3:apc2200]  00 75 01 95 01 81 02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 84 09 69
+   0.061760     [D3:apc2200]  15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 81 02 c0 c0 05 84 09 24 a1
+   0.061968     [D3:apc2200]  00 05 84 09 02 a1 02 05 85 09 4b 15 00 25 01 35 00 45 00 55 00 65 00 75 01
+   0.062177     [D3:apc2200]  95 01 81 02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 85 09 43 15 00 25
+   0.062385     [D3:apc2200]  01 35 00 45 00 55 00 65 00 75 01 95 01 81 02 c0 c0 05 84 09 24 a1 00 05 84
+   0.062593     [D3:apc2200]  09 02 a1 02 05 84 09 65 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 81
+   0.062801     [D3:apc2200]  02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 85 09 db 15 00 25 01 35 00
+   0.063010     [D3:apc2200]  45 00 55 00 65 00 75 01 95 01 81 02 c0 c0 85 20 05 84 09 12 a1 00 05 85 09
+   0.063218     [D3:apc2200]  85 15 00 27 ff ff 00 00 35 00 45 00 55 00 65 00 75 10 95 01 81 02 c0 85 21
+   0.063427     [D3:apc2200]  05 84 09 12 a1 00 05 84 09 58 15 00 25 06 35 00 45 00 55 00 65 00 75 08 95
+   0.063635     [D3:apc2200]  01 81 02 c0 85 e3 06 ff ff 09 ff a1 02 06 ff ff 09 ef 15 00 26 ff 00 35 00
+   0.063843     [D3:apc2200]  45 00 55 00 65 00 75 08 95 07 81 02 c0 85 01 05 84 09 24 a1 00 05 84 09 fe
+   0.064052     [D3:apc2200]  15 00 26 ff 00 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85 02 05 84 09
+   0.064259     [D3:apc2200]  24 a1 00 05 84 09 ff 15 00 26 ff 00 35 00 45 00 55 00 65 00 75 08 95 01 b1
+   0.064468     [D3:apc2200]  02 c0 85 03 05 84 09 24 a1 00 05 85 09 89 15 00 26 ff 00 35 00 45 00 55 00
+   0.064676     [D3:apc2200]  65 00 75 08 95 01 b1 02 c0 85 04 05 84 09 24 a1 00 05 85 09 8f 15 00 26 ff
+   0.064885     [D3:apc2200]  00 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85 05 05 84 09 24 a1 00 05
+   0.065093     [D3:apc2200]  85 09 8b 15 00 26 ff 00 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85 0a
+   0.065302     [D3:apc2200]  05 84 09 24 a1 00 05 84 09 fd 15 00 26 ff 00 35 00 45 00 55 00 65 00 75 08
+   0.065511     [D3:apc2200]  95 01 b1 02 c0 85 0b 05 84 09 24 a1 00 05 85 09 2c 15 00 26 ff 00 35 00 45
+   0.065720     [D3:apc2200]  00 55 00 65 00 75 08 95 01 b1 02 c0 85 0c 05 84 09 24 a1 00 05 85 09 66 15
+   0.065929     [D3:apc2200]  00 25 ff 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85 0d 05 84 09 24 a1
+   0.066137     [D3:apc2200]  00 05 85 09 83 15 00 25 64 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85
+   0.066346     [D3:apc2200]  0e 05 84 09 24 a1 00 05 85 09 67 15 00 25 64 35 00 45 00 55 00 65 00 75 08
+   0.066555     [D3:apc2200]  95 01 b1 02 c0 85 0f 05 84 09 24 a1 00 05 85 09 68 15 00 27 ff ff 00 00 35
+   0.066764     [D3:apc2200]  00 45 00 55 00 66 01 10 75 10 95 01 b1 02 c0 85 11 05 84 09 24 a1 00 05 85
+   0.066973     [D3:apc2200]  09 29 15 01 27 ff ff 00 00 35 00 45 00 55 00 66 01 10 75 08 95 01 b1 02 c0
+   0.067181     [D3:apc2200]  85 13 05 84 09 24 a1 00 05 85 09 d0 15 00 25 01 35 00 45 00 55 00 66 01 10
+   0.067391     [D3:apc2200]  75 08 95 01 b1 02 c0 85 14 05 84 09 24 a1 00 05 85 09 42 15 00 25 01 35 00
+   0.067599     [D3:apc2200]  45 00 55 00 66 01 10 75 08 95 01 b1 02 c0 85 15 05 84 09 24 a1 00 05 84 09
+   0.067808     [D3:apc2200]  57 15 ff 26 ff 7f 35 00 45 00 55 00 66 01 10 75 10 95 01 b1 02 c0 85 16 05
+   0.068017     [D3:apc2200]  84 09 24 a1 00 05 84 09 02 a1 02 05 85 09 d1 15 00 25 01 35 00 45 00 55 00
+   0.068225     [D3:apc2200]  65 00 75 01 95 01 b1 02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 85 09
+   0.068433     [D3:apc2200]  d0 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 b1 02 c0 c0 05 84 09 24
+   0.068642     [D3:apc2200]  a1 00 05 84 09 02 a1 02 05 85 09 45 15 00 25 01 35 00 45 00 55 00 65 00 75
+   0.068851     [D3:apc2200]  01 95 01 b1 02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 85 09 44 15 00
+   0.069059     [D3:apc2200]  25 01 35 00 45 00 55 00 65 00 75 01 95 01 b1 02 c0 c0 05 84 09 24 a1 00 05
+   0.069267     [D3:apc2200]  84 09 02 a1 02 05 84 09 69 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01
+   0.069476     [D3:apc2200]  b1 02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 85 09 4b 15 00 25 01 35
+   0.069684     [D3:apc2200]  00 45 00 55 00 65 00 75 01 95 01 b1 02 c0 c0 05 84 09 24 a1 00 05 84 09 02
+   0.069893     [D3:apc2200]  a1 02 05 85 09 43 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 b1 02 c0
+   0.070101     [D3:apc2200]  c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05 84 09 65 15 00 25 01 35 00 45 00
+   0.070309     [D3:apc2200]  55 00 65 00 75 01 95 01 b1 02 c0 c0 05 84 09 24 a1 00 05 84 09 02 a1 02 05
+   0.070517     [D3:apc2200]  85 09 db 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 b1 02 c0 c0 85 17
+   0.072927     [D3:apc2200]  05 84 09 24 a1 00 05 85 09 2a 15 ff 27 ff ff 00 00 35 00 45 00 55 00 66 01
+   0.073230     [D3:apc2200]  10 75 10 95 01 b1 02 c0 85 18 05 84 09 24 a1 00 05 84 09 5a 15 01 25 03 35
+   0.073457     [D3:apc2200]  00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85 20 05 84 09 12 a1 00 05 85 09
+   0.073667     [D3:apc2200]  85 15 00 27 ff ff 00 00 35 00 45 00 55 00 65 00 75 10 95 01 b1 02 c0 85 21
+   0.073877     [D3:apc2200]  05 84 09 12 a1 00 05 84 09 58 15 00 25 06 35 00 45 00 55 00 65 00 75 08 95
+   0.074086     [D3:apc2200]  01 b1 02 c0 85 22 05 84 09 12 a1 00 05 85 09 66 15 00 25 ff 35 00 45 00 55
+   0.074293     [D3:apc2200]  00 65 00 75 08 95 01 b1 02 c0 85 23 05 84 09 12 a1 00 05 85 09 68 15 00 27
+   0.074501     [D3:apc2200]  ff ff 00 00 35 00 45 00 55 00 66 01 10 75 10 95 01 b1 02 c0 85 24 05 84 09
+   0.074707     [D3:apc2200]  12 a1 00 05 85 09 2a 15 00 27 ff ff 00 00 35 00 45 00 55 00 66 01 10 75 10
+   0.074916     [D3:apc2200]  95 01 b1 02 c0 85 25 05 84 09 12 a1 00 05 84 09 40 15 00 27 ff ff 00 00 35
+   0.075123     [D3:apc2200]  00 45 00 55 05 67 21 d1 f0 00 75 10 95 01 b1 02 c0 85 26 05 84 09 12 a1 00
+   0.075331     [D3:apc2200]  05 84 09 30 15 00 27 ff ff 00 00 35 00 45 00 55 05 67 21 d1 f0 00 75 10 95
+   0.075542     [D3:apc2200]  01 b1 02 c0 85 30 05 84 09 1a a1 00 05 84 09 40 15 00 26 ff 00 35 00 45 00
+   0.075794     [D3:apc2200]  55 07 67 21 d1 f0 00 75 08 95 01 b1 02 c0 85 31 05 84 09 1a a1 00 05 84 09
+   0.076039     [D3:apc2200]  30 15 00 26 ff 00 35 00 45 00 55 07 67 21 d1 f0 00 75 10 95 01 b1 02 c0 85
+   0.076256     [D3:apc2200]  32 05 84 09 1a a1 00 05 84 09 53 16 8c 00 26 96 00 35 00 45 00 55 07 67 21
+   0.076468     [D3:apc2200]  d1 f0 00 75 10 95 01 b1 02 c0 85 33 05 84 09 1a a1 00 05 84 09 54 16 22 01
+   0.076675     [D3:apc2200]  26 2c 01 35 00 45 00 55 07 67 21 d1 f0 00 75 10 95 01 b1 02 c0 85 35 05 84
+   0.076881     [D3:apc2200]  09 1a a1 00 06 86 ff 09 61 15 00 25 02 35 00 45 00 55 07 67 21 d1 f0 00 75
+   0.077109     [D3:apc2200]  08 95 01 b1 02 c0 85 36 05 84 09 1a a1 00 06 86 ff 09 52 15 00 25 0d 35 00
+   0.077342     [D3:apc2200]  45 00 55 07 67 21 d1 f0 00 75 08 95 01 b1 02 c0 85 40 06 86 ff 09 05 a1 00
+   0.077616     [D3:apc2200]  06 86 ff 09 7c 15 00 25 ff 35 00 45 00 55 07 67 21 d1 f0 00 75 08 95 01 b1
+   0.077836     [D3:apc2200]  02 c0 85 50 05 84 09 16 a1 00 05 84 09 35 15 00 25 64 35 00 45 00 55 00 65
+   0.078043     [D3:apc2200]  00 75 08 95 01 b1 02 c0 85 52 05 84 09 16 a1 00 05 84 09 44 15 00 27 ff ff
+   0.078251     [D3:apc2200]  00 00 35 00 45 00 55 07 66 21 d1 75 10 95 01 b1 02 c0 85 78 05 84 09 04 a1
+   0.078459     [D3:apc2200]  00 05 84 09 5a 15 01 25 03 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85
+   0.078677     [D3:apc2200]  7a 05 84 09 02 a1 02 05 85 09 db 15 00 25 01 35 00 45 00 55 00 65 00 75 01
+   0.078903     [D3:apc2200]  95 01 b1 02 c0 05 84 09 02 a1 02 05 85 09 4b 15 00 25 01 35 00 45 00 55 00
+   0.079116     [D3:apc2200]  65 00 75 01 95 01 b1 02 c0 05 84 09 02 a1 02 05 85 09 d1 15 00 25 01 35 00
+   0.079323     [D3:apc2200]  45 00 55 00 65 00 75 01 95 01 b1 02 c0 05 84 09 02 a1 02 05 85 09 d0 15 00
+   0.079531     [D3:apc2200]  25 01 35 00 45 00 55 00 65 00 75 01 95 01 b1 02 c0 05 84 09 02 a1 02 05 85
+   0.079739     [D3:apc2200]  09 45 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 b1 02 c0 05 84 09 02
+   0.079948     [D3:apc2200]  a1 02 05 85 09 44 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95 01 b1 02 c0
+   0.080156     [D3:apc2200]  05 84 09 02 a1 02 05 84 09 65 15 00 25 01 35 00 45 00 55 00 65 00 75 01 95
+   0.080363     [D3:apc2200]  01 b1 02 c0 85 7b 05 84 09 04 a1 00 05 85 09 85 15 00 27 ff ff 00 00 35 00
+   0.080571     [D3:apc2200]  45 00 55 00 65 00 75 10 95 01 b1 02 c0 85 7c 05 84 09 04 a1 00 05 84 09 fd
+   0.080779     [D3:apc2200]  15 00 26 ff 00 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85 7d 05 84 09
+   0.080987     [D3:apc2200]  04 a1 00 05 84 09 ff 15 00 26 ff 00 35 00 45 00 55 00 65 00 75 08 95 01 b1
+   0.081195     [D3:apc2200]  02 c0 85 7e 05 84 09 04 a1 00 06 86 ff 09 42 15 00 26 ff 00 35 00 45 00 55
+   0.081402     [D3:apc2200]  00 65 00 75 08 95 01 b1 02 c0 85 7f 05 84 09 04 a1 00 05 84 09 fe 15 00 26
+   0.081609     [D3:apc2200]  ff 00 35 00 45 00 55 00 65 00 75 08 95 01 b1 02 c0 85 e3 06 ff ff 09 ff a1
+   0.081818     [D3:apc2200]  02 06 ff ff 09 ef 15 00 26 ff 00 35 00 45 00 55 00 65 00 75 08 95 07 b1 02
+   0.082023     [D3:apc2200]  c0 c0
+   0.082257     HIDParse: LogMax is less than LogMin. Vendor HID report descriptor may be incorrect; interpreting LogMax -1 as 255 in ReportID: 0x0c
+   0.082443     HIDParse: LogMax is less than LogMin. Vendor HID report descriptor may be incorrect; interpreting LogMax -1 as 255 in ReportID: 0x0c
+   0.082651     HIDParse: LogMax is less than LogMin. Vendor HID report descriptor may be incorrect; interpreting LogMax -1 as 255 in ReportID: 0x22
+   0.082856     HIDParse: LogMax is less than LogMin. Vendor HID report descriptor may be incorrect; interpreting LogMax -1 as 255 in ReportID: 0x40
+   0.083073     [D2:apc2200] winhid_canonicalize_parsed_report_desc: winhid parser fixups changed=7 inserted=7 repaged=0 alias_added=0 alias_id_nodes=0 alias_flattened=0 skipped_insert=0 alias_dups=0 alias_oom=0
+   0.083285     [D3:apc2200] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x051D:0x0002
+   0.083480     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0463:0x0001 (custom init handler is NOT available)
+   0.083687     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.083892     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0463:0xFFFF (custom init handler is NOT available)
+   0.084100     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.084306     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x047C:0xFFFF (custom init handler is NOT available)
+   0.084515     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.084720     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x0592:0x0004 (custom init handler is NOT available)
+   0.084928     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.085133     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE5 (custom init handler is NOT available)
+   0.085341     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.085547     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE6 (custom init handler is NOT available)
+   0.085755     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.085962     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE7 (custom init handler is NOT available)
+   0.086179     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.088073     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x03F0:0x1FE8 (custom init handler is NOT available)
+   0.088287     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.088493     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x2B2D:0xFFFF (custom init handler is NOT available)
+   0.088703     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.088909     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x06DA:0xFFFF (custom init handler is NOT available)
+   0.089119     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.089325     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x04B3:0x0001 (custom init handler is NOT available)
+   0.089534     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.089741     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x09D6:0x0001 (custom init handler is NOT available)
+   0.089951     [D4:apc2200] is_usb_device_supported: NOT_SUPPORTED: vendor ID mismatch
+   0.090158     [D3:apc2200] is_usb_device_supported: checking if this driver can support USB device VID:PID 0x051D:0x0002
+   0.090368     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0000 (custom init handler is NOT available)
+   0.090576     [D4:apc2200] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.090784     [D4:apc2200] is_usb_device_supported: checking table entry for VID:PID 0x051D:0x0002 (custom init handler is available)
+   0.090994     [D4:apc2200] is_usb_device_supported: POSSIBLY_SUPPORTED: known vendor ID at least
+   0.091200     [D4:apc2200] is_usb_device_supported: call the custom init handler
+   0.091408     [D4:apc2200] is_usb_device_supported: SUPPORTED: known vendor and product IDs
+   0.091615     Using subdriver: APC HID 0.101
+   0.091821     [D3:apc2200] Attempting Report Descriptor fix for UPS: Vendor: 051d, Product: 0002
+   0.092029     [D4:apc2200] Report Descriptor: highVoltageTransfer LogMin: 290 LogMax: 300
+   0.092236     [D4:apc2200] Report Descriptor: voltage LogMin: 0 LogMax: 255
+   0.092444     [D3:apc2200] Fixing Report Descriptor. Set voltage LogMin = 0, LogMax = 600
+   0.092650     [D4:apc2200] Report Descriptor: configVoltage LogMin: 0 LogMax: 255
+   0.092858     [D3:apc2200] Fixing Report Descriptor. Set configVoltage LogMin = 0, LogMax = 255
+   0.093064     [D2:apc2200] Report Descriptor Fixed
+   0.093272     [D1:apc2200] callback: calling HIDDumpTree(); in case of problems with device data please note that a wrong subdriver could have been chosen above; consider testing others with an explicit driver option
+   0.093484     [D1:apc2200] 71 HID objects found
+   0.093687     [D3:apc2200] nut_winhid_get_report: ReportID=0x0c ReportSize=2 query_size=8 feature_len=8
+   0.095129     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x0c from 8 to 2 bytes to match synthesized descriptor
+   0.095177     [D3:apc2200] Report[get]: (2 bytes) => 0c 64
+   0.095391     [D1:apc2200] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+   0.095591     [D3:apc2200] nut_winhid_get_report: ReportID=0x13 ReportSize=2 query_size=8 feature_len=8
+   0.096371     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x13 from 8 to 2 bytes to match synthesized descriptor
+   0.096417     [D3:apc2200] Report[get]: (2 bytes) => 13 01
+   0.096624     [D1:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Input, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   0.096830     [D3:apc2200] nut_winhid_get_report: ReportID=0x14 ReportSize=2 query_size=8 feature_len=8
+   0.098248     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x14 from 8 to 2 bytes to match synthesized descriptor
+   0.098301     [D3:apc2200] Report[get]: (2 bytes) => 14 00
+   0.098514     [D1:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   0.098724     [D3:apc2200] nut_winhid_get_report: ReportID=0x16 ReportSize=3 query_size=8 feature_len=8
+   0.100246     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x16 from 8 to 3 bytes to match synthesized descriptor
+   0.100293     [D3:apc2200] Report[get]: (3 bytes) => 16 0c 00
+   0.100500     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Input, ReportID: 0x16, Offset: 0, Size: 1, Value: 0
+   0.100708     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.100913     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   0.101120     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.101326     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   0.101534     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.101739     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   0.104237     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.104514     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Input, ReportID: 0x16, Offset: 4, Size: 1, Value: 0
+   0.104724     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.104931     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Input, ReportID: 0x16, Offset: 5, Size: 1, Value: 0
+   0.105140     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.105345     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x16, Offset: 6, Size: 1, Value: 0
+   0.105554     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.105759     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Input, ReportID: 0x16, Offset: 7, Size: 1, Value: 0
+   0.105967     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.106173     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.VoltageNotRegulated, Type: Input, ReportID: 0x16, Offset: 8, Size: 1, Value: 0
+   0.106382     [D3:apc2200] nut_winhid_get_report: ReportID=0x20 ReportSize=3 query_size=8 feature_len=8
+   0.107257     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x20 from 8 to 3 bytes to match synthesized descriptor
+   0.107313     [D3:apc2200] Report[get]: (3 bytes) => 20 21 2a
+   0.107549     [D1:apc2200] Path: UPS.Battery.ManufacturerDate, Type: Input, ReportID: 0x20, Offset: 0, Size: 16, Value: 10785
+   0.107763     [D3:apc2200] nut_winhid_get_report: ReportID=0x21 ReportSize=2 query_size=8 feature_len=8
+   0.108498     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x21 from 8 to 2 bytes to match synthesized descriptor
+   0.108547     [D3:apc2200] Report[get]: (2 bytes) => 21 01
+   0.108753     [D1:apc2200] Path: UPS.Battery.Test, Type: Input, ReportID: 0x21, Offset: 0, Size: 8, Value: 1
+   0.108959     [D3:apc2200] nut_winhid_get_report: ReportID=0xe3 ReportSize=8 query_size=8 feature_len=8
+   0.109624     [D3:apc2200] Report[get]: (8 bytes) => e3 00 00 00 00 00 00 00
+   0.109672     [D1:apc2200] Path: UPS.ffff00ff.ffff00ef, Type: Input, ReportID: 0xe3, Offset: 0, Size: 8, Value: 0
+   0.109879     [D3:apc2200] nut_winhid_get_report: ReportID=0x01 ReportSize=2 query_size=8 feature_len=8
+   0.110621     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x01 from 8 to 2 bytes to match synthesized descriptor
+   0.110670     [D3:apc2200] Report[get]: (2 bytes) => 01 02
+   0.110875     [D1:apc2200] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 2
+   0.111082     [D3:apc2200] nut_winhid_get_report: ReportID=0x02 ReportSize=2 query_size=8 feature_len=8
+   0.111747     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x02 from 8 to 2 bytes to match synthesized descriptor
+   0.111795     [D3:apc2200] Report[get]: (2 bytes) => 02 03
+   0.112002     [D1:apc2200] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 3
+   0.112208     [D3:apc2200] nut_winhid_get_report: ReportID=0x03 ReportSize=2 query_size=8 feature_len=8
+   0.112871     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x03 from 8 to 2 bytes to match synthesized descriptor
+   0.112919     [D3:apc2200] Report[get]: (2 bytes) => 03 04
+   0.113125     [D1:apc2200] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 4
+   0.113332     [D3:apc2200] nut_winhid_get_report: ReportID=0x04 ReportSize=2 query_size=8 feature_len=8
+   0.114266     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x04 from 8 to 2 bytes to match synthesized descriptor
+   0.114333     [D3:apc2200] Report[get]: (2 bytes) => 04 01
+   0.114647     [D1:apc2200] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 1
+   0.114907     [D3:apc2200] nut_winhid_get_report: ReportID=0x05 ReportSize=2 query_size=8 feature_len=8
+   0.115622     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x05 from 8 to 2 bytes to match synthesized descriptor
+   0.115681     [D3:apc2200] Report[get]: (2 bytes) => 05 01
+   0.115896     [D1:apc2200] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x05, Offset: 0, Size: 8, Value: 1
+   0.116107     [D3:apc2200] nut_winhid_get_report: ReportID=0x0a ReportSize=2 query_size=8 feature_len=8
+   0.116872     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x0a from 8 to 2 bytes to match synthesized descriptor
+   0.116919     [D3:apc2200] Report[get]: (2 bytes) => 0a 01
+   0.117125     [D1:apc2200] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x0a, Offset: 0, Size: 8, Value: 1
+   0.117336     [D3:apc2200] nut_winhid_get_report: ReportID=0x0b ReportSize=2 query_size=8 feature_len=8
+   0.119749     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x0b from 8 to 2 bytes to match synthesized descriptor
+   0.119802     [D3:apc2200] Report[get]: (2 bytes) => 0b 02
+   0.120035     [D1:apc2200] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x0b, Offset: 0, Size: 8, Value: 2
+   0.120250     [D3:apc2200] Report[buf]: (2 bytes) => 0c 64
+   0.120458     [D1:apc2200] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+   0.120666     [D3:apc2200] nut_winhid_get_report: ReportID=0x0d ReportSize=2 query_size=8 feature_len=8
+   0.121498     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x0d from 8 to 2 bytes to match synthesized descriptor
+   0.121550     [D3:apc2200] Report[get]: (2 bytes) => 0d 64
+   0.121773     [D1:apc2200] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 100
+   0.121983     [D3:apc2200] nut_winhid_get_report: ReportID=0x0e ReportSize=2 query_size=8 feature_len=8
+   0.122748     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x0e from 8 to 2 bytes to match synthesized descriptor
+   0.122799     [D3:apc2200] Report[get]: (2 bytes) => 0e 64
+   0.123021     [D1:apc2200] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 8, Value: 100
+   0.123232     [D3:apc2200] nut_winhid_get_report: ReportID=0x0f ReportSize=3 query_size=8 feature_len=8
+   0.124623     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x0f from 8 to 3 bytes to match synthesized descriptor
+   0.124673     [D3:apc2200] Report[get]: (3 bytes) => 0f c0 06
+   0.124894     [D1:apc2200] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 16, Value: 1728
+   0.125104     [D3:apc2200] nut_winhid_get_report: ReportID=0x11 ReportSize=2 query_size=8 feature_len=8
+   0.125748     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x11 from 8 to 2 bytes to match synthesized descriptor
+   0.125798     [D3:apc2200] Report[get]: (2 bytes) => 11 5f
+   0.126016     [D1:apc2200] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 95
+   0.126227     [D3:apc2200] Report[buf]: (2 bytes) => 13 01
+   0.126433     [D1:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   0.126641     [D3:apc2200] Report[buf]: (2 bytes) => 14 00
+   0.126847     [D1:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   0.127055     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+   0.127747     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+   0.127798     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+   0.128016     [D1:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   0.128226     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.128433     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Feature, ReportID: 0x16, Offset: 0, Size: 1, Value: 0
+   0.128642     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.128848     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   0.129057     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.129262     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   0.129472     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.129678     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   0.129886     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.130092     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Feature, ReportID: 0x16, Offset: 4, Size: 1, Value: 0
+   0.130300     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.130506     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x16, Offset: 5, Size: 1, Value: 0
+   0.130715     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.130920     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x16, Offset: 6, Size: 1, Value: 0
+   0.131129     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.131334     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x16, Offset: 7, Size: 1, Value: 0
+   0.131542     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.131750     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.VoltageNotRegulated, Type: Feature, ReportID: 0x16, Offset: 8, Size: 1, Value: 0
+   0.131959     [D3:apc2200] nut_winhid_get_report: ReportID=0x17 ReportSize=3 query_size=8 feature_len=8
+   0.132622     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x17 from 8 to 3 bytes to match synthesized descriptor
+   0.132673     [D3:apc2200] Report[get]: (3 bytes) => 17 78 00
+   0.132891     [D1:apc2200] Path: UPS.PowerSummary.RemainingTimeLimit, Type: Feature, ReportID: 0x17, Offset: 0, Size: 16, Value: 120
+   0.135390     [D3:apc2200] nut_winhid_get_report: ReportID=0x18 ReportSize=2 query_size=8 feature_len=8
+   0.136258     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x18 from 8 to 2 bytes to match synthesized descriptor
+   0.136318     [D3:apc2200] Report[get]: (2 bytes) => 18 02
+   0.136549     [D1:apc2200] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x18, Offset: 0, Size: 8, Value: 2
+   0.136762     [D3:apc2200] Report[buf]: (3 bytes) => 20 21 2a
+   0.136970     [D1:apc2200] Path: UPS.Battery.ManufacturerDate, Type: Feature, ReportID: 0x20, Offset: 0, Size: 16, Value: 10785
+   0.137177     [D3:apc2200] Report[buf]: (2 bytes) => 21 01
+   0.137383     [D1:apc2200] Path: UPS.Battery.Test, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 1
+   0.137591     [D3:apc2200] nut_winhid_get_report: ReportID=0x22 ReportSize=2 query_size=8 feature_len=8
+   0.139124     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x22 from 8 to 2 bytes to match synthesized descriptor
+   0.139177     [D3:apc2200] Report[get]: (2 bytes) => 22 64
+   0.139433     [D1:apc2200] Path: UPS.Battery.RemainingCapacity, Type: Feature, ReportID: 0x22, Offset: 0, Size: 8, Value: 100
+   0.139648     [D3:apc2200] nut_winhid_get_report: ReportID=0x23 ReportSize=3 query_size=8 feature_len=8
+   0.141253     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x23 from 8 to 3 bytes to match synthesized descriptor
+   0.141311     [D3:apc2200] Report[get]: (3 bytes) => 23 c0 06
+   0.141543     [D1:apc2200] Path: UPS.Battery.RunTimeToEmpty, Type: Feature, ReportID: 0x23, Offset: 0, Size: 16, Value: 1728
+   0.141778     [D3:apc2200] nut_winhid_get_report: ReportID=0x24 ReportSize=3 query_size=8 feature_len=8
+   0.142499     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x24 from 8 to 3 bytes to match synthesized descriptor
+   0.142549     [D3:apc2200] Report[get]: (3 bytes) => 24 78 00
+   0.142758     [D1:apc2200] Path: UPS.Battery.RemainingTimeLimit, Type: Feature, ReportID: 0x24, Offset: 0, Size: 16, Value: 120
+   0.142965     [D3:apc2200] nut_winhid_get_report: ReportID=0x25 ReportSize=3 query_size=8 feature_len=8
+   0.143631     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x25 from 8 to 3 bytes to match synthesized descriptor
+   0.143711     [D3:apc2200] Report[get]: (3 bytes) => 25 60 09
+   0.143957     [D1:apc2200] Path: UPS.Battery.ConfigVoltage, Type: Feature, ReportID: 0x25, Offset: 0, Size: 16, Value: 24
+   0.144232     [D3:apc2200] nut_winhid_get_report: ReportID=0x26 ReportSize=3 query_size=8 feature_len=8
+   0.145124     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x26 from 8 to 3 bytes to match synthesized descriptor
+   0.145177     [D3:apc2200] Report[get]: (3 bytes) => 26 a0 0a
+   0.145395     [D1:apc2200] Path: UPS.Battery.Voltage, Type: Feature, ReportID: 0x26, Offset: 0, Size: 16, Value: 27.2
+   0.145608     [D3:apc2200] nut_winhid_get_report: ReportID=0x30 ReportSize=2 query_size=8 feature_len=8
+   0.146372     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x30 from 8 to 2 bytes to match synthesized descriptor
+   0.146419     [D3:apc2200] Report[get]: (2 bytes) => 30 e6
+   0.146626     [D1:apc2200] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x30, Offset: 0, Size: 8, Value: 230
+   0.146834     [D3:apc2200] nut_winhid_get_report: ReportID=0x31 ReportSize=3 query_size=8 feature_len=8
+   0.147496     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x31 from 8 to 3 bytes to match synthesized descriptor
+   0.147542     [D3:apc2200] Report[get]: (3 bytes) => 31 e6 00
+   0.147747     [D1:apc2200] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x31, Offset: 0, Size: 16, Value: 230
+   0.147954     [D3:apc2200] nut_winhid_get_report: ReportID=0x32 ReportSize=3 query_size=8 feature_len=8
+   0.148623     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x32 from 8 to 3 bytes to match synthesized descriptor
+   0.150544     [D3:apc2200] Report[get]: (3 bytes) => 32 91 00
+   0.150763     [D1:apc2200] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x32, Offset: 0, Size: 16, Value: 145
+   0.150976     [D3:apc2200] nut_winhid_get_report: ReportID=0x33 ReportSize=3 query_size=8 feature_len=8
+   0.151623     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x33 from 8 to 3 bytes to match synthesized descriptor
+   0.151676     [D3:apc2200] Report[get]: (3 bytes) => 33 27 01
+   0.151909     [D1:apc2200] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x33, Offset: 0, Size: 16, Value: 295
+   0.152128     [D3:apc2200] nut_winhid_get_report: ReportID=0x35 ReportSize=2 query_size=8 feature_len=8
+   0.152748     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x35 from 8 to 2 bytes to match synthesized descriptor
+   0.152800     [D3:apc2200] Report[get]: (2 bytes) => 35 01
+   0.153023     [D1:apc2200] Path: UPS.Input.APCSensitivity, Type: Feature, ReportID: 0x35, Offset: 0, Size: 8, Value: 1
+   0.153234     [D3:apc2200] nut_winhid_get_report: ReportID=0x36 ReportSize=2 query_size=8 feature_len=8
+   0.154498     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x36 from 8 to 2 bytes to match synthesized descriptor
+   0.154549     [D3:apc2200] Report[get]: (2 bytes) => 36 0d
+   0.154769     [D1:apc2200] Path: UPS.Input.APCLineFailCause, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 13
+   0.154980     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+   0.155623     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+   0.155673     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+   0.155891     [D1:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   0.156104     [D3:apc2200] nut_winhid_get_report: ReportID=0x50 ReportSize=2 query_size=8 feature_len=8
+   0.156748     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x50 from 8 to 2 bytes to match synthesized descriptor
+   0.156797     [D3:apc2200] Report[get]: (2 bytes) => 50 11
+   0.157018     [D1:apc2200] Path: UPS.PowerConverter.PercentLoad, Type: Feature, ReportID: 0x50, Offset: 0, Size: 8, Value: 17
+   0.157229     [D3:apc2200] nut_winhid_get_report: ReportID=0x52 ReportSize=3 query_size=8 feature_len=8
+   0.157873     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x52 from 8 to 3 bytes to match synthesized descriptor
+   0.157923     [D3:apc2200] Report[get]: (3 bytes) => 52 b0 04
+   0.158141     [D1:apc2200] Path: UPS.PowerConverter.ConfigActivePower, Type: Feature, ReportID: 0x52, Offset: 0, Size: 16, Value: 1200
+   0.158353     [D3:apc2200] nut_winhid_get_report: ReportID=0x78 ReportSize=2 query_size=8 feature_len=8
+   0.159248     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x78 from 8 to 2 bytes to match synthesized descriptor
+   0.159297     [D3:apc2200] Report[get]: (2 bytes) => 78 02
+   0.159514     [D1:apc2200] Path: UPS.UPS.AudibleAlarmControl, Type: Feature, ReportID: 0x78, Offset: 0, Size: 8, Value: 2
+   0.159725     [D3:apc2200] nut_winhid_get_report: ReportID=0x7a ReportSize=2 query_size=8 feature_len=8
+   0.161247     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x7a from 8 to 2 bytes to match synthesized descriptor
+   0.161297     [D3:apc2200] Report[get]: (2 bytes) => 7a 0c
+   0.161515     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.VoltageNotRegulated, Type: Feature, ReportID: 0x7a, Offset: 0, Size: 1, Value: 0
+   0.161726     [D3:apc2200] Report[buf]: (2 bytes) => 7a 0c
+   0.161932     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x7a, Offset: 1, Size: 1, Value: 0
+   0.162141     [D3:apc2200] Report[buf]: (2 bytes) => 7a 0c
+   0.162346     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Feature, ReportID: 0x7a, Offset: 2, Size: 1, Value: 1
+   0.162554     [D3:apc2200] Report[buf]: (2 bytes) => 7a 0c
+   0.162760     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x7a, Offset: 3, Size: 1, Value: 1
+   0.162969     [D3:apc2200] Report[buf]: (2 bytes) => 7a 0c
+   0.163175     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x7a, Offset: 4, Size: 1, Value: 0
+   0.163383     [D3:apc2200] Report[buf]: (2 bytes) => 7a 0c
+   0.163588     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x7a, Offset: 5, Size: 1, Value: 0
+   0.163796     [D3:apc2200] Report[buf]: (2 bytes) => 7a 0c
+   0.164002     [D1:apc2200] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x7a, Offset: 6, Size: 1, Value: 0
+   0.164211     [D3:apc2200] nut_winhid_get_report: ReportID=0x7b ReportSize=3 query_size=8 feature_len=8
+   0.167137     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x7b from 8 to 3 bytes to match synthesized descriptor
+   0.167203     [D3:apc2200] Report[get]: (3 bytes) => 7b 13 5b
+   0.167432     [D1:apc2200] Path: UPS.UPS.ManufacturerDate, Type: Feature, ReportID: 0x7b, Offset: 0, Size: 16, Value: 23315
+   0.167650     [D3:apc2200] nut_winhid_get_report: ReportID=0x7c ReportSize=2 query_size=8 feature_len=8
+   0.168500     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x7c from 8 to 2 bytes to match synthesized descriptor
+   0.168552     [D3:apc2200] Report[get]: (2 bytes) => 7c 01
+   0.168761     [D1:apc2200] Path: UPS.UPS.iManufacturer, Type: Feature, ReportID: 0x7c, Offset: 0, Size: 8, Value: 1
+   0.168969     [D3:apc2200] nut_winhid_get_report: ReportID=0x7d ReportSize=2 query_size=8 feature_len=8
+   0.169621     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x7d from 8 to 2 bytes to match synthesized descriptor
+   0.169670     [D3:apc2200] Report[get]: (2 bytes) => 7d 03
+   0.169877     [D1:apc2200] Path: UPS.UPS.iSerialNumber, Type: Feature, ReportID: 0x7d, Offset: 0, Size: 8, Value: 3
+   0.170084     [D3:apc2200] nut_winhid_get_report: ReportID=0x7e ReportSize=2 query_size=8 feature_len=8
+   0.170746     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x7e from 8 to 2 bytes to match synthesized descriptor
+   0.170795     [D3:apc2200] Report[get]: (2 bytes) => 7e 07
+   0.171000     [D1:apc2200] Path: UPS.UPS.APC_UPS_FirmwareRevision, Type: Feature, ReportID: 0x7e, Offset: 0, Size: 8, Value: 7
+   0.171206     [D3:apc2200] nut_winhid_get_report: ReportID=0x7f ReportSize=2 query_size=8 feature_len=8
+   0.171871     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x7f from 8 to 2 bytes to match synthesized descriptor
+   0.171919     [D3:apc2200] Report[get]: (2 bytes) => 7f 05
+   0.172125     [D1:apc2200] Path: UPS.UPS.iProduct, Type: Feature, ReportID: 0x7f, Offset: 0, Size: 8, Value: 5
+   0.172331     [D3:apc2200] Report[buf]: (8 bytes) => e3 00 00 00 00 00 00 00
+   0.172537     [D1:apc2200] Path: UPS.ffff00ff.ffff00ef, Type: Feature, ReportID: 0xe3, Offset: 0, Size: 8, Value: 0
+   0.172760     [D2:apc2200] nut_winhid_open: accepted HID device '\\?\hid#vid_051d&pid_0002#REDACTEDXXXXXXXX#{4d1e55b2-f16f-11cf-88cb-001111000030}' (051d/0002)
+   0.174107     [D1:apc2200] Detected a UPS: American Power Conversion/Back-UPS BX2200MI
+   0.174170     Defaulting lbrb_log_delay_sec=3 for American Power Conversion model Back-UPS BX2200MI; consider also setting the lbrb_log_delay_without_calibrating and/or onlinedischarge_calibration and/or onlinedischarge_log_throttle_sec flag(s) in your configuration
+   0.174406     [D1:apc2200] upsdrv_initups: finished
+   0.174619     [D1:apc2200] upsdrv_initinfo...
+   0.174819     [D1:apc2200] upsdrv_initinfo: Performing an initial UPS data walk with subdriver APC HID 0.101...
+   0.175032     [D4:apc2200] string_to_path: depth = 3
+   0.175238     [D3:apc2200] Report[buf]: (2 bytes) => 0c 64
+   0.175444     [D2:apc2200] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+   0.175657     [D4:apc2200] string_to_path: depth = 3
+   0.175861     [D3:apc2200] Report[buf]: (2 bytes) => 11 5f
+   0.176089     [D2:apc2200] Path: UPS.PowerSummary.RemainingCapacityLimit, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 95
+   0.176321     [D4:apc2200] string_to_path: depth = 3
+   0.176575     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.WarningCapacityLimit'
+   0.176878     [D4:apc2200] string_to_path: depth = 3
+   0.177137     [D3:apc2200] Report[buf]: (3 bytes) => 23 c0 06
+   0.177347     [D2:apc2200] Path: UPS.Battery.RunTimeToEmpty, Type: Feature, ReportID: 0x23, Offset: 0, Size: 16, Value: 1728
+   0.177571     [D4:apc2200] string_to_path: depth = 3
+   0.177774     [D4:apc2200] string_to_path: depth = 3
+   0.177980     [D3:apc2200] Report[buf]: (3 bytes) => 24 78 00
+   0.178183     [D2:apc2200] Path: UPS.Battery.RemainingTimeLimit, Type: Feature, ReportID: 0x24, Offset: 0, Size: 16, Value: 120
+   0.178398     [D4:apc2200] string_to_path: depth = 3
+   0.178596     [D4:apc2200] string_to_path: depth = 3
+   0.178801     [D3:apc2200] Report[buf]: (3 bytes) => 26 a0 0a
+   0.179006     [D2:apc2200] Path: UPS.Battery.Voltage, Type: Feature, ReportID: 0x26, Offset: 0, Size: 16, Value: 27.2
+   0.179218     [D4:apc2200] string_to_path: depth = 3
+   0.179420     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Voltage'
+   0.179634     [D4:apc2200] string_to_path: depth = 3
+   0.179838     [D3:apc2200] Report[buf]: (3 bytes) => 25 60 09
+   0.181828     [D2:apc2200] Path: UPS.Battery.ConfigVoltage, Type: Feature, ReportID: 0x25, Offset: 0, Size: 16, Value: 24
+   0.182082     [D4:apc2200] string_to_path: depth = 3
+   0.182290     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.ConfigVoltage'
+   0.182503     [D4:apc2200] string_to_path: depth = 3
+   0.182709     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Battery.Temperature'
+   0.182917     [D4:apc2200] string_to_path: depth = 3
+   0.183119     [D3:apc2200] Report[buf]: (2 bytes) => 03 04
+   0.183322     [D2:apc2200] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 4
+   0.184512     [D4:apc2200] string_to_path: depth = 3
+   0.184554     [D3:apc2200] Report[buf]: (3 bytes) => 20 21 2a
+   0.184758     [D2:apc2200] Path: UPS.Battery.ManufacturerDate, Type: Feature, ReportID: 0x20, Offset: 0, Size: 16, Value: 10785
+   0.184968     [D4:apc2200] string_to_path: depth = 3
+   0.185166     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.APCBattReplaceDate'
+   0.185372     [D4:apc2200] string_to_path: depth = 3
+   0.185573     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Battery.APCBattReplaceDate'
+   0.185779     [D4:apc2200] string_to_path: depth = 3
+   0.185981     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.PercentLoad'
+   0.186186     [D4:apc2200] string_to_path: depth = 3
+   0.186389     [D3:apc2200] Report[buf]: (2 bytes) => 50 11
+   0.186590     [D2:apc2200] Path: UPS.PowerConverter.PercentLoad, Type: Feature, ReportID: 0x50, Offset: 0, Size: 8, Value: 17
+   0.186800     [D4:apc2200] string_to_path: depth = 3
+   0.186998     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeStartup'
+   0.187205     [D4:apc2200] string_to_path: depth = 3
+   0.187409     [D4:apc2200] string_to_path: depth = 3
+   0.187606     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeStartup'
+   0.187818     [D4:apc2200] string_to_path: depth = 3
+   0.188022     [D3:apc2200] Report[buf]: (3 bytes) => 15 ff ff
+   0.188221     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   0.188429     [D4:apc2200] string_to_path: depth = 3
+   0.188627     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeReboot'
+   0.188832     [D4:apc2200] string_to_path: depth = 3
+   0.189032     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeStartup'
+   0.189238     [D4:apc2200] string_to_path: depth = 3
+   0.189439     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeShutdown'
+   0.189645     [D4:apc2200] string_to_path: depth = 3
+   0.189846     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeStartup'
+   0.190051     [D4:apc2200] string_to_path: depth = 3
+   0.190252     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeShutdown'
+   0.190457     [D4:apc2200] string_to_path: depth = 3
+   0.190659     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeReboot'
+   0.190863     [D4:apc2200] string_to_path: depth = 3
+   0.191064     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCGeneralCollection.APCDelayBeforeStartup'
+   0.191270     [D4:apc2200] string_to_path: depth = 3
+   0.191470     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCGeneralCollection.APCDelayBeforeShutdown'
+   0.191677     [D4:apc2200] string_to_path: depth = 3
+   0.191876     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCGeneralCollection.APCDelayBeforeStartup'
+   0.192082     [D4:apc2200] string_to_path: depth = 3
+   0.192282     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCGeneralCollection.APCDelayBeforeShutdown'
+   0.192487     [D4:apc2200] string_to_path: depth = 3
+   0.192688     [D3:apc2200] Report[buf]: (2 bytes) => 40 00
+   0.192889     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   0.193102     [D4:apc2200] string_to_path: depth = 3
+   0.193300     [D3:apc2200] Report[buf]: (2 bytes) => 21 01
+   0.193504     [D2:apc2200] Path: UPS.Battery.Test, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 1
+   0.193711     [D4:apc2200] string_to_path: depth = 3
+   0.193910     [D3:apc2200] Report[buf]: (2 bytes) => 18 02
+   0.194113     [D2:apc2200] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x18, Offset: 0, Size: 8, Value: 2
+   0.194320     [D4:apc2200] string_to_path: depth = 2
+   0.194518     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.ManufacturerDate'
+   0.194723     [D4:apc2200] string_to_path: depth = 3
+   0.194923     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.ManufacturerDate'
+   0.195129     [D4:apc2200] string_to_path: depth = 3
+   0.195329     [D3:apc2200] Report[buf]: (3 bytes) => 52 b0 04
+   0.195545     [D2:apc2200] Path: UPS.PowerConverter.ConfigActivePower, Type: Feature, ReportID: 0x52, Offset: 0, Size: 16, Value: 1200
+   0.198215     [D4:apc2200] string_to_path: depth = 3
+   0.198512     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ConfigActivePower'
+   0.198745     [D4:apc2200] string_to_path: depth = 4
+   0.198958     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.199168     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   0.199382     [D4:apc2200] string_to_path: depth = 4
+   0.199586     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.199793     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   0.200005     [D4:apc2200] string_to_path: depth = 4
+   0.200209     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.200416     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   0.200627     [D4:apc2200] string_to_path: depth = 4
+   0.200830     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.201037     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Feature, ReportID: 0x16, Offset: 4, Size: 1, Value: 0
+   0.201248     [D4:apc2200] string_to_path: depth = 4
+   0.201449     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit'
+   0.201660     [D4:apc2200] string_to_path: depth = 4
+   0.201864     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.202070     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Feature, ReportID: 0x16, Offset: 7, Size: 1, Value: 0
+   0.202281     [D4:apc2200] string_to_path: depth = 4
+   0.202484     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.202690     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x16, Offset: 5, Size: 1, Value: 0
+   0.202902     [D4:apc2200] string_to_path: depth = 4
+   0.203104     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.203322     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Feature, ReportID: 0x16, Offset: 6, Size: 1, Value: 0
+   0.203582     [D4:apc2200] string_to_path: depth = 4
+   0.203784     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.203999     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Feature, ReportID: 0x16, Offset: 0, Size: 1, Value: 0
+   0.204212     [D4:apc2200] string_to_path: depth = 3
+   0.204429     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Charging'
+   0.204643     [D4:apc2200] string_to_path: depth = 3
+   0.204860     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.Discharging'
+   0.205079     [D4:apc2200] string_to_path: depth = 3
+   0.205287     [D3:apc2200] Report[buf]: (2 bytes) => 13 01
+   0.205495     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   0.205705     [D4:apc2200] string_to_path: depth = 3
+   0.205907     [D3:apc2200] Report[buf]: (2 bytes) => 14 00
+   0.206114     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   0.206325     [D4:apc2200] string_to_path: depth = 3
+   0.206528     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.ShutdownImminent'
+   0.206738     [D4:apc2200] string_to_path: depth = 3
+   0.206943     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.APCStatusFlag'
+   0.207214     [D4:apc2200] string_to_path: depth = 3
+   0.207582     [D3:apc2200] Report[buf]: (2 bytes) => 36 0d
+   0.207856     [D2:apc2200] Path: UPS.Input.APCLineFailCause, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 13
+   0.208137     [D3:apc2200] hu_find_infoval: no matching INFO_* value for this HID value (13)
+   0.208369     [D4:apc2200] string_to_path: depth = 3
+   0.208598     [D3:apc2200] Report[buf]: (2 bytes) => 36 0d
+   0.208821     [D2:apc2200] Path: UPS.Input.APCLineFailCause, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 13
+   0.209037     [D3:apc2200] hu_find_infoval: no matching INFO_* value for this HID value (13)
+   0.209249     [D4:apc2200] string_to_path: depth = 3
+   0.209457     [D3:apc2200] Report[buf]: (3 bytes) => 31 e6 00
+   0.209666     [D2:apc2200] Path: UPS.Input.Voltage, Type: Feature, ReportID: 0x31, Offset: 0, Size: 16, Value: 230
+   0.209885     [D4:apc2200] string_to_path: depth = 3
+   0.210088     [D3:apc2200] Report[buf]: (2 bytes) => 30 e6
+   0.210295     [D2:apc2200] Path: UPS.Input.ConfigVoltage, Type: Feature, ReportID: 0x30, Offset: 0, Size: 8, Value: 230
+   0.210508     [D4:apc2200] string_to_path: depth = 3
+   0.210709     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.LowVoltageTransfer'
+   0.210919     [D4:apc2200] string_to_path: depth = 3
+   0.211123     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.HighVoltageTransfer'
+   0.213256     [D4:apc2200] string_to_path: depth = 3
+   0.213491     [D3:apc2200] Report[buf]: (3 bytes) => 32 91 00
+   0.213704     [D2:apc2200] Path: UPS.Input.LowVoltageTransfer, Type: Feature, ReportID: 0x32, Offset: 0, Size: 16, Value: 145
+   0.213922     [D4:apc2200] string_to_path: depth = 3
+   0.214124     [D3:apc2200] Report[buf]: (3 bytes) => 33 27 01
+   0.214333     [D2:apc2200] Path: UPS.Input.HighVoltageTransfer, Type: Feature, ReportID: 0x33, Offset: 0, Size: 16, Value: 295
+   0.214549     [D4:apc2200] string_to_path: depth = 3
+   0.214752     [D3:apc2200] Report[buf]: (2 bytes) => 35 01
+   0.214960     [D2:apc2200] Path: UPS.Input.APCSensitivity, Type: Feature, ReportID: 0x35, Offset: 0, Size: 8, Value: 1
+   0.215173     [D4:apc2200] string_to_path: depth = 3
+   0.215414     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Voltage'
+   0.215626     [D4:apc2200] string_to_path: depth = 3
+   0.215831     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.ConfigVoltage'
+   0.216040     [D4:apc2200] string_to_path: depth = 3
+   0.216246     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Current'
+   0.216455     [D4:apc2200] string_to_path: depth = 3
+   0.216661     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.Frequency'
+   0.216870     [D4:apc2200] string_to_path: depth = 4
+   0.217075     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCEnvironment.APCProbe1.Temperature'
+   0.217286     [D4:apc2200] string_to_path: depth = 4
+   0.217489     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCEnvironment.APCProbe1.Humidity'
+   0.217700     [D4:apc2200] string_to_path: depth = 4
+   0.217904     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Test'
+   0.218113     [D4:apc2200] string_to_path: depth = 3
+   0.218319     [D3:apc2200] Report[buf]: (2 bytes) => 21 01
+   0.218525     [D2:apc2200] Path: UPS.Battery.Test, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 1
+   0.218732     [D3:apc2200] Adding command 'test.battery.start.quick' using Path 'UPS.Battery.Test'
+   0.218941     [D4:apc2200] string_to_path: depth = 4
+   0.219146     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Test'
+   0.219354     [D4:apc2200] string_to_path: depth = 3
+   0.219559     [D3:apc2200] Report[buf]: (2 bytes) => 21 01
+   0.219765     [D2:apc2200] Path: UPS.Battery.Test, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 1
+   0.219972     [D3:apc2200] Adding command 'test.battery.start.deep' using Path 'UPS.Battery.Test'
+   0.220181     [D4:apc2200] string_to_path: depth = 4
+   0.220385     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.BatterySystem.Battery.Test'
+   0.220594     [D4:apc2200] string_to_path: depth = 3
+   0.220800     [D3:apc2200] Report[buf]: (2 bytes) => 21 01
+   0.221007     [D2:apc2200] Path: UPS.Battery.Test, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 1
+   0.221214     [D3:apc2200] Adding command 'test.battery.stop' using Path 'UPS.Battery.Test'
+   0.221423     [D4:apc2200] string_to_path: depth = 2
+   0.221628     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCPanelTest'
+   0.221836     [D4:apc2200] string_to_path: depth = 2
+   0.222042     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCPanelTest'
+   0.222251     [D4:apc2200] string_to_path: depth = 3
+   0.222456     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.APCPanelTest'
+   0.222665     [D4:apc2200] string_to_path: depth = 3
+   0.222871     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.APCPanelTest'
+   0.223080     [D4:apc2200] string_to_path: depth = 3
+   0.223286     [D3:apc2200] Report[buf]: (3 bytes) => 15 ff ff
+   0.223492     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   0.223700     [D3:apc2200] Adding command 'load.off.delay' using Path 'UPS.PowerSummary.DelayBeforeShutdown'
+   0.223909     [D4:apc2200] string_to_path: depth = 3
+   0.224114     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeStartup'
+   0.224323     [D4:apc2200] string_to_path: depth = 3
+   0.224527     [D3:apc2200] Report[buf]: (3 bytes) => 15 ff ff
+   0.224733     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   0.224944     [D3:apc2200] Adding command 'shutdown.stop' using Path 'UPS.PowerSummary.DelayBeforeShutdown'
+   0.225153     [D4:apc2200] string_to_path: depth = 3
+   0.225357     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.PowerSummary.DelayBeforeReboot'
+   0.225567     [D4:apc2200] string_to_path: depth = 3
+   0.225771     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeShutdown'
+   0.225979     [D4:apc2200] string_to_path: depth = 3
+   0.226185     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeStartup'
+   0.226395     [D4:apc2200] string_to_path: depth = 3
+   0.226600     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeShutdown'
+   0.228921     [D4:apc2200] string_to_path: depth = 3
+   0.229211     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.DelayBeforeReboot'
+   0.229423     [D4:apc2200] string_to_path: depth = 3
+   0.229629     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCGeneralCollection.APCDelayBeforeShutdown'
+   0.229837     [D4:apc2200] string_to_path: depth = 3
+   0.230038     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCGeneralCollection.APCDelayBeforeStartup'
+   0.230245     [D4:apc2200] string_to_path: depth = 3
+   0.230445     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.APCGeneralCollection.APCDelayBeforeShutdown'
+   0.230650     [D4:apc2200] string_to_path: depth = 3
+   0.230854     [D3:apc2200] Report[buf]: (2 bytes) => 40 00
+   0.231055     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   0.231258     [D3:apc2200] Adding command 'shutdown.reboot' using Path 'UPS.APCGeneralCollection.APCDelayBeforeReboot'
+   0.231464     [D4:apc2200] string_to_path: depth = 3
+   0.231663     [D4:apc2200] HIDGetItemData: FindObject_with_Path() failed to locate 'UPS.Output.APCDelayBeforeReboot'
+   0.231868     [D4:apc2200] string_to_path: depth = 3
+   0.232070     [D3:apc2200] Report[buf]: (2 bytes) => 18 02
+   0.232273     [D2:apc2200] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x18, Offset: 0, Size: 8, Value: 2
+   0.232475     [D3:apc2200] Adding command 'beeper.on' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.232680     [D4:apc2200] string_to_path: depth = 3
+   0.232880     [D3:apc2200] Report[buf]: (2 bytes) => 18 02
+   0.233082     [D2:apc2200] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x18, Offset: 0, Size: 8, Value: 2
+   0.233285     [D3:apc2200] Adding command 'beeper.off' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.233489     [D4:apc2200] string_to_path: depth = 3
+   0.233699     [D3:apc2200] Report[buf]: (2 bytes) => 18 02
+   0.233896     [D2:apc2200] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x18, Offset: 0, Size: 8, Value: 2
+   0.234099     [D3:apc2200] Adding command 'beeper.enable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.234304     [D4:apc2200] string_to_path: depth = 3
+   0.234504     [D3:apc2200] Report[buf]: (2 bytes) => 18 02
+   0.234705     [D2:apc2200] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x18, Offset: 0, Size: 8, Value: 2
+   0.234909     [D3:apc2200] Adding command 'beeper.disable' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.235114     [D4:apc2200] string_to_path: depth = 3
+   0.235316     [D3:apc2200] Report[buf]: (2 bytes) => 18 02
+   0.235517     [D2:apc2200] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x18, Offset: 0, Size: 8, Value: 2
+   0.235721     [D3:apc2200] Adding command 'beeper.mute' using Path 'UPS.PowerSummary.AudibleAlarmControl'
+   0.235926     [D1:apc2200] analyze_mapping_usage: checking if the subdriver code (mappings) consults all data points from the device report
+   0.236232     [D1:apc2200] analyze_mapping_usage: 71 items are present in the report descriptor from HID UPS, but 23 of them were completely not used by name via the mapping defined in the selected NUT subdriver APC HID 0.101: UPS.PowerSummary.PresentStatus.VoltageNotRegulated (Input), UPS.ffff00ff.ffff00ef (Input), UPS.PowerSummary.iProduct (Feature), UPS.PowerSummary.iSerialNumber (Feature), UPS.PowerSummary.iOEMInformation (Feature), UPS.PowerSummary.Rechargeable (Feature), UPS.PowerSummary.iManufacturer (Feature), UPS.PowerSummary.CapacityMode (Feature), UPS.PowerSummary.DesignCapacity (Feature), UPS.PowerSummary.FullChargeCapacity (Feature), UPS.PowerSummary.RunTimeToEmpty (Feature), UPS.PowerSummary.PresentStatus.VoltageNotRegulated (Feature), UPS.PowerSummary.RemainingTimeLimit (Feature), UPS.Battery.RemainingCapacity (Feature), UPS.Input.APCLineFailCause (Feature), UPS.UPS.AudibleAlarmControl (Feature), UPS.PowerSummary.PresentStatus.VoltageNotRegulated (Feature), UPS.UPS.ManufacturerDate (Feature), UPS.UPS.iManufacturer (Feature), UPS.UPS.iSerialNumber (Feature), UPS.UPS.APC_UPS_FirmwareRevision (Feature), UPS.UPS.iProduct (Feature), UPS.ffff00ff.ffff00ef (Feature)
+   0.236801     [D1:apc2200] analyze_mapping_usage: 71 items are present in the report descriptor from HID UPS, but 19 of them have several Types named by same Path value, where at least one of the names was used and other(s) were not used by the mapping defined in the selected NUT subdriver APC HID 0.101: UPS.PowerSummary.RemainingCapacity (Input), UPS.PowerSummary.ACPresent (Input), UPS.PowerSummary.BelowRemainingCapacityLimit (Input), UPS.PowerSummary.PresentStatus.BatteryPresent (Input), UPS.PowerSummary.PresentStatus.ACPresent (Input), UPS.PowerSummary.PresentStatus.Discharging (Input), UPS.PowerSummary.PresentStatus.Charging (Input), UPS.PowerSummary.PresentStatus.ShutdownImminent (Input), UPS.PowerSummary.PresentStatus.NeedReplacement (Input), UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired (Input), UPS.PowerSummary.PresentStatus.Overload (Input), UPS.Battery.ManufacturerDate (Input), UPS.Battery.Test (Input), UPS.PowerSummary.PresentStatus.NeedReplacement (Feature), UPS.PowerSummary.PresentStatus.BatteryPresent (Feature), UPS.PowerSummary.PresentStatus.ACPresent (Feature), UPS.PowerSummary.PresentStatus.Discharging (Feature), UPS.PowerSummary.PresentStatus.Charging (Feature), UPS.PowerSummary.PresentStatus.Overload (Feature)
+   0.237466     [D1:apc2200] upsdrv_initinfo: Optionally adjust some threshold values, if applicable and requested to...
+   0.237683     [D1:apc2200] upsdrv_initinfo: Optionally enable instant commands related to shutdown, if applicable...
+   0.237897     [D2:apc2200] find_nut_info: unknown info type: load.on.delay
+   0.238109     [D2:apc2200] find_nut_info: unknown info type: load.on.delay
+   0.238328     [D1:apc2200] upsdrv_updateinfo...
+   0.239506     [D2:apc2200] file_report_buffer: expected 2 bytes, but got 512 instead
+   0.239563     [D3:apc2200] Report[err]: (512 bytes) => 0c 64 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.239782     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.240003     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.240247     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.240468     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.240680     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.240890     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.241099     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.241309     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.241516     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.241725     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.241933     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.242140     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.242349     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.244290     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.244501     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.244709     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.244916     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.245123     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.245329     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.245536     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.245741     [D1:apc2200] Got 1 HID objects...
+   0.245944     [D3:apc2200] Report[buf]: (2 bytes) => 0c 64
+   0.246154     [D2:apc2200] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+   0.246361     [D1:apc2200] Quick update...
+   0.246560     [D3:apc2200] Report[buf]: (3 bytes) => 15 ff ff
+   0.246767     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   0.246976     [D3:apc2200] Report[buf]: (2 bytes) => 40 00
+   0.247177     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   0.247387     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.247589     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   0.247797     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.247999     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   0.248207     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.248410     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   0.248618     [D3:apc2200] Report[buf]: (2 bytes) => 13 01
+   0.248822     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   0.249029     [D3:apc2200] Report[buf]: (2 bytes) => 14 00
+   0.249233     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   0.249527     Listening on named pipe \\.\pipe\usbhid-ups-apc2200
+   0.249645     [D2:apc2200] dstate_init: sock \\.\pipe\usbhid-ups-apc2200 open on handle 0000000000000108
+   0.249860     Running as foreground process, not saving a PID file
+   0.250060     [D1:apc2200] main.c:3238::drv_main() : this method was not fully ported for WIN32: driver.reload* instant commands
+   0.250267     [D1:apc2200] Driver initialization completed, beginning regular infinite loop
+   0.250471     upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+   0.250681     [D1:apc2200] On systems without service units, consider `export NUT_QUIET_INIT_UPSNOTIFY=true`
+   0.250905     [D1:apc2200] upsdrv_updateinfo...
+   0.251623     [D2:apc2200] file_report_buffer: expected 2 bytes, but got 512 instead
+   0.251670     [D3:apc2200] Report[err]: (512 bytes) => 13 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.251876     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.252082     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.252289     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.252496     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.252703     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.252910     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.253116     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.253323     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.253529     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.253736     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.253942     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.254149     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.254355     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.254562     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.254768     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.254975     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.255182     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.255388     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.255595     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.255802     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0.256005     [D1:apc2200] Got 1 HID objects...
+   0.256209     [D3:apc2200] Report[buf]: (2 bytes) => 13 01
+   0.256415     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Input, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   0.256622     [D1:apc2200] Quick update...
+   0.256825     [D3:apc2200] Report[buf]: (3 bytes) => 15 ff ff
+   0.257030     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   0.257240     [D3:apc2200] Report[buf]: (2 bytes) => 40 00
+   0.257441     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   0.257651     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.257853     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   0.260468     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.260745     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   0.260995     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   0.261202     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   0.261414     [D3:apc2200] Report[buf]: (2 bytes) => 13 01
+   0.261619     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   0.261829     [D3:apc2200] Report[buf]: (2 bytes) => 14 00
+   0.262034     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   2.258156     [D1:apc2200] upsdrv_updateinfo...
+   2.259384     [D2:apc2200] file_report_buffer: expected 2 bytes, but got 512 instead
+   2.259456     [D3:apc2200] Report[err]: (512 bytes) => 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.259691     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.259921     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.260135     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.260345     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.260564     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.260802     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.261013     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.261231     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.261456     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.261726     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.261989     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.262250     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.262461     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.262670     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.262879     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.263091     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.263341     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.263560     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.263780     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.264018     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   2.264281     [D1:apc2200] Got 1 HID objects...
+   2.264549     [D3:apc2200] Report[buf]: (2 bytes) => 14 00
+   2.264760     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   2.264972     [D1:apc2200] Quick update...
+   2.265173     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+   2.265876     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+   2.265928     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+   2.266137     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   2.266347     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+   2.267264     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+   2.267321     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+   2.267540     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   2.267767     [D3:apc2200] nut_winhid_get_report: ReportID=0x16 ReportSize=3 query_size=8 feature_len=8
+   2.269246     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x16 from 8 to 3 bytes to match synthesized descriptor
+   2.269309     [D3:apc2200] Report[get]: (3 bytes) => 16 0c 00
+   2.269535     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   2.269744     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   2.269967     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   2.270231     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   2.270480     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   2.270693     [D3:apc2200] nut_winhid_get_report: ReportID=0x13 ReportSize=2 query_size=8 feature_len=8
+   2.271372     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x13 from 8 to 2 bytes to match synthesized descriptor
+   2.271424     [D3:apc2200] Report[get]: (2 bytes) => 13 01
+   2.271634     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   2.271839     [D3:apc2200] Report[buf]: (2 bytes) => 14 00
+   2.272038     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   4.258454     [D1:apc2200] upsdrv_updateinfo...
+   4.259374     [D2:apc2200] file_report_buffer: expected 3 bytes, but got 512 instead
+   4.259572     [D3:apc2200] Report[err]: (512 bytes) => 20 21 2a 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.259815     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.260033     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.260248     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.260460     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.260671     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.260882     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.261091     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.261299     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.261507     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.261714     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.261921     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.262128     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.262335     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.262543     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.262750     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.262956     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.263164     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.263371     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.263579     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.263784     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   4.263988     [D1:apc2200] Got 1 HID objects...
+   4.264220     [D3:apc2200] Report[buf]: (3 bytes) => 20 21 2a
+   4.264464     [D2:apc2200] Path: UPS.Battery.ManufacturerDate, Type: Input, ReportID: 0x20, Offset: 0, Size: 16, Value: 10785
+   4.264682     [D1:apc2200] Quick update...
+   4.264879     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+   4.265615     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+   4.265664     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+   4.265868     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   4.266080     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+   4.266739     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+   4.266785     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+   4.266989     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   4.267200     [D3:apc2200] nut_winhid_get_report: ReportID=0x16 ReportSize=3 query_size=8 feature_len=8
+   4.268614     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x16 from 8 to 3 bytes to match synthesized descriptor
+   4.268660     [D3:apc2200] Report[get]: (3 bytes) => 16 0c 00
+   4.268864     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   4.269073     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   4.269276     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   4.269484     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   4.269686     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   4.269894     [D3:apc2200] nut_winhid_get_report: ReportID=0x13 ReportSize=2 query_size=8 feature_len=8
+   4.270617     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x13 from 8 to 2 bytes to match synthesized descriptor
+   4.270670     [D3:apc2200] Report[get]: (2 bytes) => 13 01
+   4.270893     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   4.271109     [D3:apc2200] nut_winhid_get_report: ReportID=0x14 ReportSize=2 query_size=8 feature_len=8
+   4.272366     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x14 from 8 to 2 bytes to match synthesized descriptor
+   4.272418     [D3:apc2200] Report[get]: (2 bytes) => 14 00
+   4.272636     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   6.258265     [D1:apc2200] upsdrv_updateinfo...
+   6.258877     [D2:apc2200] file_report_buffer: expected 2 bytes, but got 512 instead
+   6.259353     [D3:apc2200] Report[err]: (512 bytes) => 21 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.259575     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.259814     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.260031     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.260243     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.260454     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.260664     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.260871     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.261079     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.261286     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.261493     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.261702     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.261910     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.262116     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.262323     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.262530     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.262737     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.262943     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.263149     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.263356     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.263562     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   6.263767     [D1:apc2200] Got 1 HID objects...
+   6.263970     [D3:apc2200] Report[buf]: (2 bytes) => 21 01
+   6.264180     [D2:apc2200] Path: UPS.Battery.Test, Type: Input, ReportID: 0x21, Offset: 0, Size: 8, Value: 1
+   6.264386     [D1:apc2200] Quick update...
+   6.264585     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+   6.265362     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+   6.265411     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+   6.265614     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   6.265825     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+   6.266485     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+   6.266532     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+   6.266736     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   6.266946     [D3:apc2200] nut_winhid_get_report: ReportID=0x16 ReportSize=3 query_size=8 feature_len=8
+   6.268360     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x16 from 8 to 3 bytes to match synthesized descriptor
+   6.268407     [D3:apc2200] Report[get]: (3 bytes) => 16 0c 00
+   6.268610     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   6.268819     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   6.269021     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   6.269230     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   6.269433     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   6.269641     [D3:apc2200] nut_winhid_get_report: ReportID=0x13 ReportSize=2 query_size=8 feature_len=8
+   6.270360     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x13 from 8 to 2 bytes to match synthesized descriptor
+   6.270407     [D3:apc2200] Report[get]: (2 bytes) => 13 01
+   6.270610     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   6.270818     [D3:apc2200] nut_winhid_get_report: ReportID=0x14 ReportSize=2 query_size=8 feature_len=8
+   6.272237     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x14 from 8 to 2 bytes to match synthesized descriptor
+   6.272291     [D3:apc2200] Report[get]: (2 bytes) => 14 00
+   6.272514     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+   8.258266     [D1:apc2200] upsdrv_updateinfo...
+   8.258872     [D2:apc2200] file_report_buffer: expected 8 bytes, but got 512 instead
+   8.259356     [D3:apc2200] Report[err]: (512 bytes) => e3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.259599     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.259816     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.260029     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.260242     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.260451     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.260660     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.260869     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.261076     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.261284     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.261492     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.261700     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.261908     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.262115     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.262323     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.262530     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.262738     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.262945     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.263152     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.263359     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.263567     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   8.263772     [D1:apc2200] Got 1 HID objects...
+   8.263977     [D3:apc2200] Report[buf]: (8 bytes) => e3 00 00 00 00 00 00 00
+   8.264188     [D2:apc2200] Path: UPS.ffff00ff.ffff00ef, Type: Input, ReportID: 0xe3, Offset: 0, Size: 8, Value: 0
+   8.264393     [D3:apc2200] NUT doesn't use this HID object
+   8.264599     [D1:apc2200] Quick update...
+   8.264804     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+   8.265482     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+   8.265530     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+   8.265735     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+   8.265947     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+   8.266607     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+   8.266654     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+   8.266858     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+   8.267068     [D3:apc2200] nut_winhid_get_report: ReportID=0x16 ReportSize=3 query_size=8 feature_len=8
+   8.268482     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x16 from 8 to 3 bytes to match synthesized descriptor
+   8.268529     [D3:apc2200] Report[get]: (3 bytes) => 16 0c 00
+   8.268732     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+   8.268941     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   8.269144     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+   8.269353     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+   8.269556     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+   8.269765     [D3:apc2200] nut_winhid_get_report: ReportID=0x13 ReportSize=2 query_size=8 feature_len=8
+   8.270481     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x13 from 8 to 2 bytes to match synthesized descriptor
+   8.270528     [D3:apc2200] Report[get]: (2 bytes) => 13 01
+   8.270731     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+   8.270938     [D3:apc2200] nut_winhid_get_report: ReportID=0x14 ReportSize=2 query_size=8 feature_len=8
+   8.272231     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x14 from 8 to 2 bytes to match synthesized descriptor
+   8.272277     [D3:apc2200] Report[get]: (2 bytes) => 14 00
+   8.272481     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+  10.258254     [D1:apc2200] upsdrv_updateinfo...
+  10.259500     [D2:apc2200] file_report_buffer: expected 3 bytes, but got 512 instead
+  10.259591     [D3:apc2200] Report[err]: (512 bytes) => 16 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.259888     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.260171     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.260480     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.260707     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.260930     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.261144     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.261354     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.261566     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.261775     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.261983     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.262190     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.262397     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.262605     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.262812     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.263020     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.263227     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.263434     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.263641     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.263848     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.264055     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  10.264260     [D1:apc2200] Got 9 HID objects...
+  10.264464     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.264675     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.BatteryPresent, Type: Input, ReportID: 0x16, Offset: 0, Size: 1, Value: 0
+  10.264895     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.265287     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+  10.265507     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.265722     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+  10.265931     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.266135     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+  10.266344     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.266548     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Input, ReportID: 0x16, Offset: 4, Size: 1, Value: 0
+  10.266757     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.266962     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Input, ReportID: 0x16, Offset: 5, Size: 1, Value: 0
+  10.267170     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.267375     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.RemainingTimeLimitExpired, Type: Input, ReportID: 0x16, Offset: 6, Size: 1, Value: 0
+  10.267583     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.267786     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Overload, Type: Input, ReportID: 0x16, Offset: 7, Size: 1, Value: 0
+  10.267994     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.268199     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.VoltageNotRegulated, Type: Input, ReportID: 0x16, Offset: 8, Size: 1, Value: 0
+  10.268407     [D3:apc2200] NUT doesn't use this HID object
+  10.268611     [D1:apc2200] Quick update...
+  10.268815     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+  10.269481     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+  10.269529     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+  10.269734     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+  10.269946     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+  10.270604     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+  10.270650     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+  10.270854     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+  10.271064     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.271267     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+  10.271477     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.271681     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+  10.271890     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  10.272094     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+  10.272302     [D3:apc2200] nut_winhid_get_report: ReportID=0x13 ReportSize=2 query_size=8 feature_len=8
+  10.273103     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x13 from 8 to 2 bytes to match synthesized descriptor
+  10.273149     [D3:apc2200] Report[get]: (2 bytes) => 13 01
+  10.273353     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+  10.273560     [D3:apc2200] nut_winhid_get_report: ReportID=0x14 ReportSize=2 query_size=8 feature_len=8
+  10.276604     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x14 from 8 to 2 bytes to match synthesized descriptor
+  10.276655     [D3:apc2200] Report[get]: (2 bytes) => 14 00
+  10.276866     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+  12.258237     [D1:apc2200] upsdrv_updateinfo...
+  12.259369     [D2:apc2200] file_report_buffer: expected 2 bytes, but got 512 instead
+  12.259431     [D3:apc2200] Report[err]: (512 bytes) => 0c 64 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.259672     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.259888     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.260102     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.260314     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.260525     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.260734     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.260941     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.261150     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.261357     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.261565     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.261772     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.261979     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.262187     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.262394     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.262601     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.262808     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.263015     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.263223     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.263430     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.263637     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  12.263842     [D1:apc2200] Got 1 HID objects...
+  12.264047     [D3:apc2200] Report[buf]: (2 bytes) => 0c 64
+  12.264258     [D2:apc2200] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x0c, Offset: 0, Size: 8, Value: 100
+  12.264466     [D1:apc2200] Quick update...
+  12.264665     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+  12.265350     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+  12.265399     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+  12.265604     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+  12.265814     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+  12.266474     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+  12.266521     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+  12.266725     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+  12.266936     [D3:apc2200] nut_winhid_get_report: ReportID=0x16 ReportSize=3 query_size=8 feature_len=8
+  12.268349     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x16 from 8 to 3 bytes to match synthesized descriptor
+  12.268396     [D3:apc2200] Report[get]: (3 bytes) => 16 0c 00
+  12.268601     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+  12.268810     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  12.269014     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+  12.269222     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  12.269426     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+  12.269635     [D3:apc2200] nut_winhid_get_report: ReportID=0x13 ReportSize=2 query_size=8 feature_len=8
+  12.270350     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x13 from 8 to 2 bytes to match synthesized descriptor
+  12.270396     [D3:apc2200] Report[get]: (2 bytes) => 13 01
+  12.270601     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+  12.270808     [D3:apc2200] nut_winhid_get_report: ReportID=0x14 ReportSize=2 query_size=8 feature_len=8
+  12.272227     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x14 from 8 to 2 bytes to match synthesized descriptor
+  12.272283     [D3:apc2200] Report[get]: (2 bytes) => 14 00
+  12.272511     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0
+  14.258271     [D1:apc2200] upsdrv_updateinfo...
+  14.258861     [D2:apc2200] file_report_buffer: expected 2 bytes, but got 512 instead
+  14.259335     [D3:apc2200] Report[err]: (512 bytes) => 13 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.259576     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.259792     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.260004     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.260216     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.260425     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.260633     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.260840     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.261047     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.261254     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.261461     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.261666     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.261872     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.262078     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.262284     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.262490     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.262697     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.262903     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.263109     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.263314     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.263519     [D3:apc2200]  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  14.263723     [D1:apc2200] Got 1 HID objects...
+  14.263927     [D3:apc2200] Report[buf]: (2 bytes) => 13 01
+  14.264137     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Input, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+  14.264341     [D1:apc2200] Quick update...
+  14.264542     [D3:apc2200] nut_winhid_get_report: ReportID=0x15 ReportSize=3 query_size=8 feature_len=8
+  14.265347     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x15 from 8 to 3 bytes to match synthesized descriptor
+  14.265395     [D3:apc2200] Report[get]: (3 bytes) => 15 ff ff
+  14.265598     [D2:apc2200] Path: UPS.PowerSummary.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: -1
+  14.265809     [D3:apc2200] nut_winhid_get_report: ReportID=0x40 ReportSize=2 query_size=8 feature_len=8
+  14.266471     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x40 from 8 to 2 bytes to match synthesized descriptor
+  14.266518     [D3:apc2200] Report[get]: (2 bytes) => 40 00
+  14.266721     [D2:apc2200] Path: UPS.APCGeneralCollection.APCDelayBeforeReboot, Type: Feature, ReportID: 0x40, Offset: 0, Size: 8, Value: 0
+  14.266930     [D3:apc2200] nut_winhid_get_report: ReportID=0x16 ReportSize=3 query_size=8 feature_len=8
+  14.268346     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x16 from 8 to 3 bytes to match synthesized descriptor
+  14.268393     [D3:apc2200] Report[get]: (3 bytes) => 16 0c 00
+  14.268597     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x16, Offset: 1, Size: 1, Value: 0
+  14.268805     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  14.269007     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x16, Offset: 2, Size: 1, Value: 1
+  14.269215     [D3:apc2200] Report[buf]: (3 bytes) => 16 0c 00
+  14.269416     [D2:apc2200] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x16, Offset: 3, Size: 1, Value: 1
+  14.269623     [D3:apc2200] Report[buf]: (2 bytes) => 13 01
+  14.269825     [D2:apc2200] Path: UPS.PowerSummary.ACPresent, Type: Feature, ReportID: 0x13, Offset: 0, Size: 8, Value: 1
+  14.270031     [D3:apc2200] nut_winhid_get_report: ReportID=0x14 ReportSize=2 query_size=8 feature_len=8
+  14.271221     [D3:apc2200] nut_winhid_get_report: truncating ReportID=0x14 from 8 to 2 bytes to match synthesized descriptor
+  14.271267     [D3:apc2200] Report[get]: (2 bytes) => 14 00
+  14.271470     [D2:apc2200] Path: UPS.PowerSummary.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x14, Offset: 0, Size: 8, Value: 0

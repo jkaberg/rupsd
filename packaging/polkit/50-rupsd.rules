@@ -1,0 +1,12 @@
+// Install as /etc/polkit-1/rules.d/50-rupsd.rules.
+// Lets the rupsd user power the host off through logind, and nothing else
+// (no reboot, no suspend). The default for a user without a session is
+// auth_admin_keep, which logind refuses for a daemon.
+polkit.addRule(function(action, subject) {
+    if (subject.user == "rupsd" &&
+        (action.id == "org.freedesktop.login1.power-off" ||
+         action.id == "org.freedesktop.login1.power-off-multiple-sessions" ||
+         action.id == "org.freedesktop.login1.power-off-ignore-inhibit")) {
+        return polkit.Result.YES;
+    }
+});

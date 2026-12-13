@@ -1,0 +1,321 @@
+# Belkin HID units on 050d (F6C universal and tower series, Regulator
+# PRO). The firmware keeps its values on a vendor page (0x86) laid out
+# like the power-device page: UPS.0086:0026 holds the nameplate and
+# transfer points, 0086:0027 the test and beeper controls, 0086:0029
+# the UPS type, 0086:002a the input and output measurements, 0086:0010
+# the battery and 0086:0028 two status words. generic-pdc finds none of
+# them. On some models (F6C800-UNV) the standard PowerSummary fields
+# beside them hold other figures (capacity 0 at 75 % charge, battery
+# voltage 2 on a 24 V pack), so every list reads the vendor path first
+# and generic-pdc's paths after it.
+schema: 1
+profile_version: 1
+id: belkin-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x050d
+      # 0551 (F6C550-AVR) has its own profile.
+      pid:
+        - 0x0375
+        - 0x0750
+        - 0x0751
+        - 0x0900
+        - 0x0910
+        - 0x0912
+        - 0x0980
+        - 0x0f51
+        - 0x1100
+# Bounds are inclusive and apply to the read before any scale: the
+# vendor voltages and frequencies are sent in tenths, so 0..4800 is
+# 0..480 V and 0..1000 is 0..100 Hz. A standard path after a vendor one
+# reads whole units and passes the same bound.
+variables:
+  # Percent.
+  battery.charge:
+    from:
+      - UPS.0086:0010.0086:0039
+      - UPS.PowerSummary.RemainingCapacity
+      - UPS.Battery.RemainingCapacity
+    valid:
+      min: 0
+      max: 100
+  # PowerSummary.RunTimeToEmpty holds a fixed figure per model (120 or
+  # 210) at any charge and load: not an estimate.
+  battery.runtime:
+    remove: true
+  # Tenths of a volt: 261 on a 24 V pack is 26.1 V.
+  battery.voltage:
+    from:
+      - path: UPS.0086:0010.0086:0030
+        transform:
+          - scale: 0.1
+      - UPS.PowerSummary.Voltage
+      - UPS.Battery.Voltage
+    valid:
+      min: 0
+      max: 600
+  # Whole volts: 12 or 24.
+  battery.voltage.nominal:
+    from:
+      - UPS.0086:0026.0086:0044
+      - UPS.PowerSummary.ConfigVoltage
+      - UPS.Battery.ConfigVoltage
+    valid:
+      min: 0
+      max: 60
+    refresh: once
+  input.voltage:
+    from:
+      - path: UPS.0086:002a.0086:001a.0086:0030
+        transform:
+          - scale: 0.1
+      - UPS.Input.Voltage
+      - "UPS.PowerConverter.Input.[1].Voltage"
+    valid:
+      min: 0
+      max: 4800
+  input.voltage.nominal:
+    from:
+      - UPS.0086:0026.0086:0040
+      - UPS.Input.ConfigVoltage
+      - "UPS.Flow.[1].ConfigVoltage"
+    valid:
+      min: 0
+      max: 480
+    refresh: once
+  input.frequency:
+    from:
+      - path: UPS.0086:002a.0086:001a.0086:0032
+        transform:
+          - scale: 0.1
+      - UPS.Input.Frequency
+      - "UPS.PowerConverter.Input.[1].Frequency"
+    valid:
+      min: 0
+      max: 1000
+  input.frequency.nominal:
+    from:
+      - UPS.0086:0026.0086:0042
+      - UPS.Input.ConfigFrequency
+      - "UPS.Flow.[1].ConfigFrequency"
+    valid:
+      min: 0
+      max: 100
+    refresh: once
+  # Transfer points in whole volts.
+  input.transfer.low:
+    from:
+      - UPS.0086:0026.0086:0053
+      - UPS.Input.LowVoltageTransfer
+    valid:
+      min: 0
+      max: 480
+  input.transfer.high:
+    from:
+      - UPS.0086:0026.0086:0054
+      - UPS.Input.HighVoltageTransfer
+    valid:
+      min: 0
+      max: 480
+  output.voltage:
+    from:
+      - path: UPS.0086:002a.0086:001c.0086:0030
+        transform:
+          - scale: 0.1
+      - UPS.Output.Voltage
+      - UPS.PowerConverter.Output.Voltage
+    valid:
+      min: 0
+      max: 4800
+  output.frequency:
+    from:
+      - path: UPS.0086:002a.0086:001c.0086:0032
+        transform:
+          - scale: 0.1
+      - UPS.Output.Frequency
+      - UPS.PowerConverter.Output.Frequency
+    valid:
+      min: 0
+      max: 1000
+  ups.load:
+    from:
+      - UPS.0086:002a.0086:001c.0086:0035
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+    valid:
+      min: 0
+      max: 200
+  # Apparent power, VA.
+  ups.power.nominal:
+    from:
+      - UPS.0086:0026.0086:0043
+      - "UPS.Flow.[4].ConfigApparentPower"
+    valid:
+      min: 0
+      max: 100000
+    refresh: once
+  # Low nibble: 0 online, 1 offline, 2 line-interactive. The high nibble
+  # is the firmware revision.
+  ups.type:
+    from:
+      - UPS.0086:0029.0086:007c
+    transform:
+      - bits:
+          mask: 15
+      - enum:
+          0: online
+          1: offline
+          2: line_interactive
+    refresh: once
+  # 1 disabled, 2 enabled, 3 muted.
+  ups.beeper.status:
+    from:
+      - UPS.0086:0027.0086:005a
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    transform:
+      - enum:
+          1: disabled
+          2: enabled
+          3: muted
+  # The vendor control reads 0 when no test has run; 1 to 5 mean what
+  # the standard codes mean, and the standard Test usage adds 6 (none)
+  # and 7 (scheduled).
+  ups.test.result:
+    from:
+      - UPS.0086:0027.0086:0058
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    transform:
+      - enum:
+          0: not_run
+          1: passed
+          2: warning
+          3: failed
+          4: aborted
+          5: in_progress
+          6: not_run
+          7: scheduled
+commands:
+  beeper.enable:
+    write:
+      - UPS.0086:0027.0086:005a
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 2
+  beeper.disable:
+    write:
+      - UPS.0086:0027.0086:005a
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 1
+  # A muted beeper with no alarm sounding may read back enabled (2).
+  beeper.mute:
+    write:
+      - UPS.0086:0027.0086:005a
+      - UPS.PowerSummary.AudibleAlarmControl
+      - UPS.AudibleAlarmControl
+    value: 3
+    readback: [3, 2]
+  # The test control takes 1 for a quick test and 3 to abort, and reads
+  # back a result: 5 running, 1 passed, 2 warning, 3 error, 4 aborted,
+  # 0 none (6 on the standard Test usage).
+  test.battery.start.quick:
+    write:
+      - UPS.0086:0027.0086:0058
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    value: 1
+  test.battery.stop:
+    write:
+      - UPS.0086:0027.0086:0058
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+    value: 3
+    readback: [4, 0, 6, 1, 2, 3]
+# Two vendor status words. 0086:0021 (power): bit 0 set while the mains
+# has failed, bit 4 overload, bit 7 a UPS fault. 0086:0022 (battery):
+# bit 2 low, bit 4 charging, bit 5 discharging, bit 7 replace. On mains
+# a unit reads
+# 0xc000 or 0x8000 and 0x10 (charging). The standard bits some units
+# also carry directly under UPS.PowerSummary come after them. Low
+# battery comes from the vendor word: the PowerSummary low-capacity bit
+# outside PresentStatus is not read.
+status:
+  on_line:
+    from:
+      - path: UPS.0086:0028.0086:0021
+        transform:
+          - bits:
+              bit: 0
+          - invert
+      - UPS.PowerSummary.PresentStatus.ACPresent
+      - UPS.PresentStatus.ACPresent
+      - UPS.PowerSummary.ACPresent
+  on_battery:
+    from:
+      - path: UPS.0086:0028.0086:0021
+        transform:
+          - bits:
+              bit: 0
+      - path: UPS.PowerSummary.PresentStatus.ACPresent
+        transform:
+          - invert
+      - path: UPS.PresentStatus.ACPresent
+        transform:
+          - invert
+      - path: UPS.PowerSummary.ACPresent
+        transform:
+          - invert
+  overload:
+    from:
+      - path: UPS.0086:0028.0086:0021
+        transform:
+          - bits:
+              bit: 4
+      - UPS.PowerSummary.PresentStatus.Overload
+      - UPS.PresentStatus.Overload
+  low_battery:
+    from:
+      - path: UPS.0086:0028.0086:0022
+        transform:
+          - bits:
+              bit: 2
+      - UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+      - UPS.PresentStatus.BelowRemainingCapacityLimit
+  charging:
+    from:
+      - path: UPS.0086:0028.0086:0022
+        transform:
+          - bits:
+              bit: 4
+      - UPS.PowerSummary.PresentStatus.Charging
+      - UPS.PresentStatus.Charging
+      - UPS.PowerSummary.Charging
+  discharging:
+    from:
+      - path: UPS.0086:0028.0086:0022
+        transform:
+          - bits:
+              bit: 5
+      - UPS.PowerSummary.PresentStatus.Discharging
+      - UPS.PresentStatus.Discharging
+      - UPS.PowerSummary.Discharging
+  replace_battery:
+    from:
+      - path: UPS.0086:0028.0086:0022
+        transform:
+          - bits:
+              bit: 7
+      - UPS.PowerSummary.PresentStatus.NeedReplacement
+      - UPS.PresentStatus.NeedReplacement
+  internal_failure:
+    from:
+      - path: UPS.0086:0028.0086:0021
+        transform:
+          - bits:
+              bit: 7
+      - UPS.PowerSummary.PresentStatus.InternalFailure
+      - UPS.PresentStatus.InternalFailure

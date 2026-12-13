@@ -1,0 +1,424 @@
+USB communication driver (libusb 0.1) 0.50
+   0.000001     [D1] upsdrv_makevartable...
+   0.000226     [D1] Using USB implementation: libusb-0.1 (or compat)
+   0.000429     [D3] do_global_args: var='max-retries' val='3'
+   0.000495     [D3] main_arg: var='driver' val='usbhid-ups'
+   0.000550     [D3] main_arg: var='port' val='auto'
+   0.000655     [D3] main_arg: var='usb_hid_rep_index' val='1'
+   0.000721     [D3] main_arg: var='usb_hid_desc_index' val='1'
+   0.000771     [D1] Network UPS Tools version 2.8.4.263-263+g8144f600f (development iteration after 2.8.4), 64-bit build for x86_64, built with gcc (Debian 14.2.0-19) 14.2.0 and configured with flags: --prefix=/opt/nut --sysconfdir=/etc/nut --localstatedir=/var --with-user=nut --with-group=nut --with-usb --with-snmp --with-nut-scanner --with-systemdsystemunitdir=/lib/systemd/system --with-systemdsystempresetdir=/usr/lib/systemd/system-preset --with-systemdshutdowndir=/lib/systemd/system-shutdown --with-systemdtmpfilesdir=/usr/lib/tmpfiles.d
+   0.000901     [D1] debug level is '3'
+   0.006646     [D1] Succeeded to become_user(nut): now UID=101 GID=103
+   0.006763     [D1] Signalling UPS [ups]: driver.exit (quietly, no fuss if no driver is running or responding)
+   0.006842     Can't open /var/state/ups/usbhid-ups-ups: No such file or directory
+   0.006883     [D1] Request for other driver to exit returned code -1
+   0.006917     [D1] Socket dialog with the other driver instance (may be absent) failed: No such file or directory
+   0.006968     [D1] upsdrv_initups (non-SHUT)...
+   0.007011     [D2] Initializing an USB-connected UPS with library libusb-0.1 (or compat) (NUT subdriver name='USB communication driver (libusb 0.1)' ver='0.50')
+   0.207645     [D3] usb_busses=0x56044e479f10
+   0.207689     [D2] Checking device (1D6B/0003) (003/001)
+   0.207811     [D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   0.258019     [D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   0.308193     [D1] nut_libusb_open: get Manufacturer string failed
+   0.308243     [D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   0.358414     [D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   0.408587     [D1] nut_libusb_open: get Product string failed
+   0.408645     [D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   0.458816     [D1] nut_usb_get_string_descriptor: string descriptor 0 request failed, retrying...
+   0.508984     [D1] nut_libusb_open: get Serial Number string failed
+   0.509024     [D2] - VendorID: 1d6b
+   0.509050     [D2] - ProductID: 0003
+   0.509081     [D2] - Manufacturer: unknown
+   0.509111     [D2] - Product: unknown
+   0.509144     [D2] - Serial Number: unknown
+   0.509175     [D2] - Bus: 003
+   0.509217     [D2] - Device: 001
+   0.509254     [D2] - Device release number: 0612
+   0.509283     [D2] Trying to match device
+   0.509320     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.509403     [D2] match_function_subdriver (non-SHUT mode): failed to match a subdriver to vendor and/or product ID
+   0.509431     [D2] Device does not match - skipping
+   0.509717     [D2] Checking device (10AF/0002) (002/003)
+   0.536655     [D2] - VendorID: 10af
+   0.536696     [D2] - ProductID: 0002
+   0.536721     [D2] - Manufacturer: Vertiv Co.
+   0.536752     [D2] - Product: Vertiv Edge LI
+   0.536786     [D2] - Serial Number: REDACTED
+   0.536825     [D2] - Bus: 002
+   0.536869     [D2] - Device: 003
+   0.536899     [D2] - Device release number: 0200
+   0.536925     [D2] Trying to match device
+   0.536958     [D2] match_function_subdriver (non-SHUT mode): matching a device...
+   0.536992     [D3] match_function_regex: matching a device...
+   0.537027     [D2] Device matches
+   0.537163     [D3] nut_libusb_set_altinterface: skipped usb_set_altinterface(udev, 0)
+   0.540660     [D2] Retrieved HID descriptor (expected 9, got 9)
+   0.540713     [D3] HID descriptor, method 1: (9 bytes) => 09 21 11 01 00 01 22 96 02
+   0.540759     [D3] HID descriptor length (method 1) 662
+   0.540811     [D3] HID descriptor, method 2: (9 bytes) => 09 21 11 01 00 01 22 96 02
+   0.540844     [D3] HID descriptor length (method 2) 662
+   0.540880     [D2] HID descriptor length 662
+   0.625667     [D2] Report Descriptor size = 662
+   0.625719     [D3] Report Descriptor: (662 bytes) => 05 84 09 04 a1 01 09 24 a1 02 85 28 09 fe
+   0.625777     [D3]  79 01 75 08 95 01 15 00 26 ff 00 b1 03 85 29 09 ff 79 02 b1 03 85 2b 09 fd
+   0.625832     [D3]  79 03 b1 03 09 1a a1 02 85 30 09 40 67 21 d1 f0 00 55 07 b1 83 c0 85 11 09
+   0.625886     [D3]  5a 75 08 15 01 25 03 65 00 55 00 b1 82 09 02 a1 02 85 32 75 01 95 07 15 00
+   0.625936     [D3]  25 01 81 03 b1 03 09 62 95 01 b1 a2 09 62 81 a2 b1 01 81 01 09 69 b1 a2 09
+   0.625995     [D3]  69 81 a2 95 06 b1 01 81 01 05 85 09 d0 95 01 81 a2 09 d0 b1 a2 81 01 b1 01
+   0.626044     [D3]  95 06 09 42 09 46 09 44 09 45 09 47 09 4b 81 a2 09 42 09 46 09 44 09 45 09
+   0.626105     [D3]  47 09 4b b1 a2 c0 85 2a 09 89 79 04 75 08 95 01 15 00 26 ff 00 b1 03 85 62
+   0.626161     [D3]  09 8f 79 03 b1 03 85 33 09 2c b1 03 85 34 09 66 81 a2 09 66 b1 a2 85 37 09
+   0.626224     [D3]  67 b1 03 85 36 09 83 b1 03 85 38 09 8c b1 a2 85 2c 09 8b b1 03 85 35 09 68
+   0.626282     [D3]  75 10 27 ff ff 00 00 66 01 10 55 00 81 a2 09 68 b1 a2 c0 05 84 09 10 a1 02
+   0.626335     [D3]  09 12 a1 02 85 04 09 40 67 21 d1 f0 00 55 07 b1 02 85 20 09 30 67 21 d1 f0
+   0.626388     [D3]  00 55 01 b1 a2 09 02 a1 02 85 23 75 01 95 02 15 00 25 01 65 00 55 00 b1 01
+   0.626445     [D3]  95 06 05 85 09 42 09 46 09 44 09 45 09 47 09 4b b1 82 c0 85 21 09 66 75 08
+   0.626497     [D3]  95 01 25 64 b1 a2 85 10 05 84 09 58 25 06 b1 82 c0 c0 09 1e a1 00 85 01 09
+   0.626552     [D3]  40 26 ff 00 67 21 d1 f0 00 55 07 b1 03 85 02 09 42 66 01 f0 55 00 b1 03 85
+   0.626640     [D3]  03 09 43 75 10 27 ff ff 00 00 66 21 d1 55 07 b1 03 c0 09 16 a1 00 09 1a a1
+   0.626701     [D3]  02 85 18 09 30 67 21 d1 f0 00 55 01 b1 82 85 19 09 32 66 01 f0 55 01 b1 82
+   0.626756     [D3]  c0 09 1c a1 02 85 1b 09 30 67 21 d1 f0 00 55 01 b1 82 85 1c 09 32 66 01 f0
+   0.626807     [D3]  55 01 b1 82 c0 09 02 a1 02 85 22 75 01 95 03 15 00 25 01 65 00 55 00 09 63
+   0.626867     [D3]  09 6f 09 6e b1 82 95 01 b1 03 09 65 b1 82 09 6d b1 03 09 67 09 62 95 02 b1
+   0.626924     [D3]  82 95 06 b1 03 95 01 09 72 b1 82 b1 01 c0 c0 09 18 a1 02 09 20 a1 02 85 15
+   0.626975     [D3]  09 57 75 10 95 01 27 ff ff 00 00 66 01 10 55 00 b1 82 05 84 85 17 09 55 15
+   0.627027     [D3]  00 27 ff ff 00 00 35 00 45 00 b1 82 85 1e 09 35 75 08 26 ff 00 65 00 b1 82
+   0.627084     [D3]  06 ff ff 85 51 09 91 65 00 b1 82 c0 c0 06 ff ff 09 fe a1 02 75 08 95 01 15
+   0.627134     [D3]  00 26 ff 00 85 0d 09 75 b1 03 85 0e 09 76 b1 03 85 0f 09 7c b1 82 85 43 09
+   0.627187     [D3]  9c 75 08 26 ff 00 b1 82 85 6c 09 7d 75 10 27 ff ff 00 00 b1 03 c0 c0
+   0.627746     Using subdriver: Belkin/Liebert HID 0.22
+   0.627790     [D1] callback: calling HIDDumpTree(); in case of problems with device data please note that a wrong subdriver could have been chosen above; consider testing others with an explicit driver option
+   0.627849     [D1] 68 HID objects found
+   0.630669     [D3] Report[get]: (2 bytes) => 28 02
+   0.630730     [D1] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x28, Offset: 0, Size: 8, Value: 2
+   0.633664     [D3] Report[get]: (2 bytes) => 29 03
+   0.633719     [D1] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x29, Offset: 0, Size: 8, Value: 3
+   0.636666     [D3] Report[get]: (2 bytes) => 2b 01
+   0.636719     [D1] Path: UPS.PowerSummary.iManufacturer, Type: Feature, ReportID: 0x2b, Offset: 0, Size: 8, Value: 1
+   0.639657     [D3] Report[get]: (2 bytes) => 30 f0
+   0.639721     [D1] Path: UPS.PowerSummary.Input.ConfigVoltage, Type: Feature, ReportID: 0x30, Offset: 0, Size: 8, Value: 240
+   0.642668     [D3] Report[get]: (2 bytes) => 11 02
+   0.642721     [D1] Path: UPS.PowerSummary.AudibleAlarmControl, Type: Feature, ReportID: 0x11, Offset: 0, Size: 8, Value: 2
+   0.645669     [D3] Report[get]: (4 bytes) => 32 00 00 19
+   0.645723     [D1] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x32, Offset: 7, Size: 1, Value: 0
+   0.645786     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.645832     [D1] Path: UPS.PowerSummary.PresentStatus.InternalFailure, Type: Input, ReportID: 0x32, Offset: 7, Size: 1, Value: 0
+   0.645886     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.645934     [D1] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Feature, ReportID: 0x32, Offset: 9, Size: 1, Value: 0
+   0.645984     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646037     [D1] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Input, ReportID: 0x32, Offset: 9, Size: 1, Value: 0
+   0.646079     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646120     [D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Input, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   0.646150     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646186     [D1] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   0.646222     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646270     [D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Input, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   0.646326     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646370     [D1] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Input, ReportID: 0x32, Offset: 19, Size: 1, Value: 1
+   0.646403     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646460     [D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Input, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   0.646501     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646550     [D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Input, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   0.646581     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646638     [D1] Path: UPS.PowerSummary.PresentStatus.FullyDischarged, Type: Input, ReportID: 0x32, Offset: 22, Size: 1, Value: 0
+   0.646704     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646747     [D1] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Input, ReportID: 0x32, Offset: 23, Size: 1, Value: 0
+   0.646802     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646846     [D1] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   0.646899     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.646949     [D1] Path: UPS.PowerSummary.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x32, Offset: 19, Size: 1, Value: 1
+   0.646998     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.647043     [D1] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   0.647096     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.647148     [D1] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   0.647187     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.647241     [D1] Path: UPS.PowerSummary.PresentStatus.FullyDischarged, Type: Feature, ReportID: 0x32, Offset: 22, Size: 1, Value: 0
+   0.647290     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.647335     [D1] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x32, Offset: 23, Size: 1, Value: 0
+   0.649661     [D3] Report[get]: (2 bytes) => 2a 06
+   0.649715     [D1] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x2a, Offset: 0, Size: 8, Value: 6
+   0.652665     [D3] Report[get]: (2 bytes) => 62 01
+   0.652720     [D1] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x62, Offset: 0, Size: 8, Value: 1
+   0.655663     [D3] Report[get]: (2 bytes) => 33 02
+   0.655719     [D1] Path: UPS.PowerSummary.CapacityMode, Type: Feature, ReportID: 0x33, Offset: 0, Size: 8, Value: 2
+   0.658665     [D3] Report[get]: (2 bytes) => 34 64
+   0.658722     [D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Input, ReportID: 0x34, Offset: 0, Size: 8, Value: 100
+   0.658773     [D3] Report[buf]: (2 bytes) => 34 64
+   0.658822     [D1] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x34, Offset: 0, Size: 8, Value: 100
+   0.661662     [D3] Report[get]: (2 bytes) => 37 64
+   0.661717     [D1] Path: UPS.PowerSummary.FullChargeCapacity, Type: Feature, ReportID: 0x37, Offset: 0, Size: 8, Value: 100
+   0.664664     [D3] Report[get]: (2 bytes) => 36 64
+   0.664721     [D1] Path: UPS.PowerSummary.DesignCapacity, Type: Feature, ReportID: 0x36, Offset: 0, Size: 8, Value: 100
+   0.667661     [D3] Report[get]: (2 bytes) => 38 14
+   0.667715     [D1] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x38, Offset: 0, Size: 8, Value: 20
+   0.671667     [D3] Report[get]: (2 bytes) => 2c 01
+   0.671720     [D1] Path: UPS.PowerSummary.Rechargeable, Type: Feature, ReportID: 0x2c, Offset: 0, Size: 8, Value: 1
+   0.674667     [D3] Report[get]: (3 bytes) => 35 1c 11
+   0.674725     [D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Input, ReportID: 0x35, Offset: 0, Size: 16, Value: 4380
+   0.674764     [D3] Report[buf]: (3 bytes) => 35 1c 11
+   0.674809     [D1] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x35, Offset: 0, Size: 16, Value: 4380
+   0.677665     [D3] Report[get]: (3 bytes) => 04 30 00
+   0.677722     [D1] Path: UPS.BatterySystem.Battery.ConfigVoltage, Type: Feature, ReportID: 0x04, Offset: 0, Size: 16, Value: 48
+   0.680667     [D3] Report[get]: (3 bytes) => 20 0c 02
+   0.680726     [D1] Path: UPS.BatterySystem.Battery.Voltage, Type: Feature, ReportID: 0x20, Offset: 0, Size: 16, Value: 0.000524
+   0.683666     [D3] Report[get]: (2 bytes) => 23 18
+   0.683727     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x23, Offset: 2, Size: 1, Value: 0
+   0.683781     [D3] Report[buf]: (2 bytes) => 23 18
+   0.683828     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.FullyCharged, Type: Feature, ReportID: 0x23, Offset: 3, Size: 1, Value: 1
+   0.683882     [D3] Report[buf]: (2 bytes) => 23 18
+   0.683930     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.Charging, Type: Feature, ReportID: 0x23, Offset: 4, Size: 1, Value: 1
+   0.683976     [D3] Report[buf]: (2 bytes) => 23 18
+   0.684022     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.Discharging, Type: Feature, ReportID: 0x23, Offset: 5, Size: 1, Value: 0
+   0.684060     [D3] Report[buf]: (2 bytes) => 23 18
+   0.684106     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.FullyDischarged, Type: Feature, ReportID: 0x23, Offset: 6, Size: 1, Value: 0
+   0.684153     [D3] Report[buf]: (2 bytes) => 23 18
+   0.684201     [D1] Path: UPS.BatterySystem.Battery.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x23, Offset: 7, Size: 1, Value: 0
+   0.686664     [D3] Report[get]: (2 bytes) => 21 64
+   0.686721     [D1] Path: UPS.BatterySystem.Battery.RemainingCapacity, Type: Feature, ReportID: 0x21, Offset: 0, Size: 8, Value: 100
+   0.689666     [D3] Report[get]: (2 bytes) => 10 06
+   0.689718     [D1] Path: UPS.BatterySystem.Battery.Test, Type: Feature, ReportID: 0x10, Offset: 0, Size: 8, Value: 6
+   0.692670     [D3] Report[get]: (2 bytes) => 01 f0
+   0.692725     [D1] Path: UPS.Flow.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 240
+   0.695670     [D3] Report[get]: (2 bytes) => 02 32
+   0.695727     [D1] Path: UPS.Flow.ConfigFrequency, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 50
+   0.698669     [D3] Report[get]: (3 bytes) => 03 dc 05
+   0.698725     [D1] Path: UPS.Flow.ConfigApparentPower, Type: Feature, ReportID: 0x03, Offset: 0, Size: 16, Value: 1500
+   0.701663     [D3] Report[get]: (3 bytes) => 18 38 09
+   0.701724     [D1] Path: UPS.PowerConverter.Input.Voltage, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 0.00236
+   0.704666     [D3] Report[get]: (3 bytes) => 19 f4 01
+   0.704722     [D1] Path: UPS.PowerConverter.Input.Frequency, Type: Feature, ReportID: 0x19, Offset: 0, Size: 16, Value: 5000
+   0.707665     [D3] Report[get]: (3 bytes) => 1b 37 09
+   0.707722     [D1] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x1b, Offset: 0, Size: 16, Value: 0.002359
+   0.710666     [D3] Report[get]: (3 bytes) => 1c f4 01
+   0.710722     [D1] Path: UPS.PowerConverter.Output.Frequency, Type: Feature, ReportID: 0x1c, Offset: 0, Size: 16, Value: 5000
+   0.713668     [D3] Report[get]: (3 bytes) => 22 20 00
+   0.713721     [D1] Path: UPS.PowerConverter.PresentStatus.VoltageOutOfRange, Type: Feature, ReportID: 0x22, Offset: 0, Size: 1, Value: 0
+   0.713784     [D3] Report[buf]: (3 bytes) => 22 20 00
+   0.713829     [D1] Path: UPS.PowerConverter.PresentStatus.Buck, Type: Feature, ReportID: 0x22, Offset: 1, Size: 1, Value: 0
+   0.713872     [D3] Report[buf]: (3 bytes) => 22 20 00
+   0.713921     [D1] Path: UPS.PowerConverter.PresentStatus.Boost, Type: Feature, ReportID: 0x22, Offset: 2, Size: 1, Value: 0
+   0.713952     [D3] Report[buf]: (3 bytes) => 22 20 00
+   0.713996     [D1] Path: UPS.PowerConverter.PresentStatus.Overload, Type: Feature, ReportID: 0x22, Offset: 4, Size: 1, Value: 0
+   0.714034     [D3] Report[buf]: (3 bytes) => 22 20 00
+   0.714072     [D1] Path: UPS.PowerConverter.PresentStatus.Used, Type: Feature, ReportID: 0x22, Offset: 5, Size: 1, Value: 1
+   0.714113     [D3] Report[buf]: (3 bytes) => 22 20 00
+   0.714175     [D1] Path: UPS.PowerConverter.PresentStatus.OverTemperature, Type: Feature, ReportID: 0x22, Offset: 6, Size: 1, Value: 0
+   0.714225     [D3] Report[buf]: (3 bytes) => 22 20 00
+   0.714266     [D1] Path: UPS.PowerConverter.PresentStatus.InternalFailure, Type: Feature, ReportID: 0x22, Offset: 7, Size: 1, Value: 0
+   0.714313     [D3] Report[buf]: (3 bytes) => 22 20 00
+   0.714355     [D1] Path: UPS.PowerConverter.PresentStatus.AwaitingPower, Type: Feature, ReportID: 0x22, Offset: 14, Size: 1, Value: 0
+   0.716660     [D3] Report[get]: (3 bytes) => 15 ff ff
+   0.716718     [D1] Path: UPS.OutletSystem.Outlet.DelayBeforeShutdown, Type: Feature, ReportID: 0x15, Offset: 0, Size: 16, Value: 65535
+   0.719659     [D3] Report[get]: (3 bytes) => 17 ff ff
+   0.719714     [D1] Path: UPS.OutletSystem.Outlet.DelayBeforeReboot, Type: Feature, ReportID: 0x17, Offset: 0, Size: 16, Value: 65535
+   0.722047     [D2] nut_libusb_get_report: error sending control message: Value too large for defined data type
+   0.722094     [D1] Can't retrieve Report 1e: Success
+   0.722144     [D1] Path: UPS.OutletSystem.Outlet.PercentLoad, Type: Feature, ReportID: 0x1e, Offset: 0, Size: 8
+   0.724657     [D3] Report[get]: (2 bytes) => 51 00
+   0.724718     [D1] Path: UPS.OutletSystem.Outlet.ffff0091, Type: Feature, ReportID: 0x51, Offset: 0, Size: 8, Value: 0
+   0.727668     [D3] Report[get]: (2 bytes) => 0d 07
+   0.727728     [D1] Path: UPS.ffff00fe.ffff0075, Type: Feature, ReportID: 0x0d, Offset: 0, Size: 8, Value: 7
+   0.730667     [D3] Report[get]: (2 bytes) => 0e 07
+   0.730722     [D1] Path: UPS.ffff00fe.ffff0076, Type: Feature, ReportID: 0x0e, Offset: 0, Size: 8, Value: 7
+   0.733660     [D3] Report[get]: (2 bytes) => 0f 12
+   0.733721     [D1] Path: UPS.ffff00fe.ffff007c, Type: Feature, ReportID: 0x0f, Offset: 0, Size: 8, Value: 18
+   0.736663     [D3] Report[get]: (2 bytes) => 43 01
+   0.736718     [D1] Path: UPS.ffff00fe.ffff009c, Type: Feature, ReportID: 0x43, Offset: 0, Size: 8, Value: 1
+   0.739665     [D3] Report[get]: (3 bytes) => 6c 01 80
+   0.739725     [D1] Path: UPS.ffff00fe.ffff007d, Type: Feature, ReportID: 0x6c, Offset: 0, Size: 16, Value: 32769
+   0.739804     [D2] Report descriptor retrieved (Reportlen = 662)
+   0.739839     [D2] Found HID device
+   0.739868     [D3] Using default, detected or customized USB HID numbers: usb_config_index=0 usb_hid_rep_index=1 usb_hid_desc_index=1 usb_hid_ep_in=1 usb_hid_ep_out=1
+   0.739943     [D1] Detected a UPS: Vertiv Co./Vertiv Edge LI
+   0.739997     [D1] upsdrv_initups: Performing an initial UPS data walk with subdriver Belkin/Liebert HID 0.22...
+   0.740192     [D3] Report[buf]: (2 bytes) => 38 14
+   0.740241     [D2] Path: UPS.PowerSummary.WarningCapacityLimit, Type: Feature, ReportID: 0x38, Offset: 0, Size: 8, Value: 20
+   0.740348     [D3] Report[buf]: (3 bytes) => 35 1c 11
+   0.740394     [D2] Path: UPS.PowerSummary.RunTimeToEmpty, Type: Feature, ReportID: 0x35, Offset: 0, Size: 16, Value: 4380
+   0.740477     [D3] Report[buf]: (2 bytes) => 2a 06
+   0.740525     [D2] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x2a, Offset: 0, Size: 8, Value: 6
+   0.748060     [D3] Report[buf]: (2 bytes) => 34 64
+   0.748110     [D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x34, Offset: 0, Size: 8, Value: 100
+   0.748341     [D3] Report[buf]: (2 bytes) => 01 f0
+   0.748390     [D2] Path: UPS.Flow.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 240
+   0.748509     [D3] Report[buf]: (3 bytes) => 19 f4 01
+   0.748578     [D2] Path: UPS.PowerConverter.Input.Frequency, Type: Feature, ReportID: 0x19, Offset: 0, Size: 16, Value: 5000
+   0.748665     [D3] Report[buf]: (3 bytes) => 18 38 09
+   0.748714     [D2] Path: UPS.PowerConverter.Input.Voltage, Type: Feature, ReportID: 0x18, Offset: 0, Size: 16, Value: 0.00236
+   0.748762     [D2] Input/OutputVoltage = 0.00236 -> assuming correction factor = 100000
+   0.748843     [D3] Report[buf]: (2 bytes) => 01 f0
+   0.748892     [D2] Path: UPS.Flow.ConfigVoltage, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 240
+   0.748997     [D3] Report[buf]: (3 bytes) => 1c f4 01
+   0.749039     [D2] Path: UPS.PowerConverter.Output.Frequency, Type: Feature, ReportID: 0x1c, Offset: 0, Size: 16, Value: 5000
+   0.749114     [D3] Report[buf]: (3 bytes) => 1b 37 09
+   0.749163     [D2] Path: UPS.PowerConverter.Output.Voltage, Type: Feature, ReportID: 0x1b, Offset: 0, Size: 16, Value: 0.002359
+   0.749216     [D2] Input/OutputVoltage = 0.002359 -> assuming correction factor = 100000
+   0.751003     [D2] nut_libusb_get_report: error sending control message: Value too large for defined data type
+   0.751051     [D1] Can't retrieve Report 1e: Success
+   0.751126     [D3] Report[buf]: (3 bytes) => 20 0c 02
+   0.751177     [D2] Path: UPS.BatterySystem.Battery.Voltage, Type: Feature, ReportID: 0x20, Offset: 0, Size: 16, Value: 0.000524
+   0.751240     [D2] Input/OutputVoltage = 0.000524 -> assuming correction factor = 100000
+   0.751329     [D3] Report[buf]: (3 bytes) => 04 30 00
+   0.751383     [D2] Path: UPS.BatterySystem.Battery.ConfigVoltage, Type: Feature, ReportID: 0x04, Offset: 0, Size: 16, Value: 48
+   0.751561     [D3] Report[buf]: (3 bytes) => 03 dc 05
+   0.751621     [D2] Path: UPS.Flow.ConfigApparentPower, Type: Feature, ReportID: 0x03, Offset: 0, Size: 16, Value: 1500
+   0.751852     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.751905     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   0.751987     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.752036     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   0.752124     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.752180     [D2] Path: UPS.PowerSummary.PresentStatus.ShutdownImminent, Type: Feature, ReportID: 0x32, Offset: 9, Size: 1, Value: 0
+   0.752267     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.752320     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   0.752406     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.752464     [D2] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x32, Offset: 23, Size: 1, Value: 0
+   0.752557     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.752592     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   0.752956     [D1] analyze_mapping_usage: checking if the subdriver code (mappings) consults all data points from the device report
+   0.753328     [D1] analyze_mapping_usage: buffer overflowed, trying to re-allocate as 2048
+   0.753580     [D1] analyze_mapping_usage: buffer overflowed, trying to re-allocate as 3072
+WARNING: vupslog: vsnprintf needed more than 1024 bytes: 2320 (0 => Success), extending to 3344
+   0.753777     [D1] analyze_mapping_usage: 68 items are present in the report descriptor from HID UPS, but 42 of them were completely not used by name via the mapping defined in the selected NUT subdriver Belkin/Liebert HID 0.22: UPS.PowerSummary.iProduct (Feature), UPS.PowerSummary.iSerialNumber (Feature), UPS.PowerSummary.iManufacturer (Feature), UPS.PowerSummary.Input.ConfigVoltage (Feature), UPS.PowerSummary.AudibleAlarmControl (Feature), UPS.PowerSummary.PresentStatus.InternalFailure (Feature), UPS.PowerSummary.PresentStatus.InternalFailure (Input), UPS.PowerSummary.PresentStatus.FullyCharged (Input), UPS.PowerSummary.PresentStatus.FullyDischarged (Input), UPS.PowerSummary.PresentStatus.FullyCharged (Feature), UPS.PowerSummary.PresentStatus.FullyDischarged (Feature), UPS.PowerSummary.iOEMInformation (Feature), UPS.PowerSummary.CapacityMode (Feature), UPS.PowerSummary.FullChargeCapacity (Feature), UPS.PowerSummary.DesignCapacity (Feature), UPS.PowerSummary.Rechargeable (Feature), UPS.BatterySystem.Battery.PresentStatus.BelowRemainingCapacityLimit (Feature), UPS.BatterySystem.Battery.PresentStatus.FullyCharged (Feature), UPS.BatterySystem.Battery.PresentStatus.Charging (Feature), UPS.BatterySystem.Battery.PresentStatus.Discharging (Feature), UPS.BatterySystem.Battery.PresentStatus.FullyDischarged (Feature), UPS.BatterySystem.Battery.PresentStatus.NeedReplacement (Feature), UPS.BatterySystem.Battery.RemainingCapacity (Feature), UPS.BatterySystem.Battery.Test (Feature), UPS.Flow.ConfigFrequency (Feature), UPS.PowerConverter.PresentStatus.VoltageOutOfRange (Feature), UPS.PowerConverter.PresentStatus.Buck (Feature), UPS.PowerConverter.PresentStatus.Boost (Feature), UPS.PowerConverter.PresentStatus.Overload (Feature), UPS.PowerConverter.PresentStatus.Used (Feature), UPS.PowerConverter.PresentStatus.OverTemperature (Feature), UPS.PowerConverter.PresentStatus.InternalFailure (Feature), UPS.PowerConverter.PresentStatus.AwaitingPower (Feature), UPS.OutletSystem.Outlet.DelayBeforeShutdown (Feature), UPS.OutletSystem.Outlet.DelayBeforeReboot (Feature), UPS.OutletSystem.Outlet.PercentLoad (Feature), UPS.OutletSystem.Outlet.ffff0091 (Feature), UPS.ffff00fe.ffff0075 (Feature), UPS.ffff00fe.ffff0076 (Feature), UPS.ffff00fe.ffff007c (Feature), UPS.ffff00fe.ffff009c (Feature), UPS.ffff00fe.ffff007d (Feature)
+   0.754252     [D1] analyze_mapping_usage: 68 items are present in the report descriptor from HID UPS, but 8 of them have several Types named by same Path value, where at least one of the names was used and other(s) were not used by the mapping defined in the selected NUT subdriver Belkin/Liebert HID 0.22: UPS.PowerSummary.PresentStatus.ShutdownImminent (Input), UPS.PowerSummary.PresentStatus.ACPresent (Input), UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit (Input), UPS.PowerSummary.PresentStatus.Charging (Input), UPS.PowerSummary.PresentStatus.Discharging (Input), UPS.PowerSummary.PresentStatus.NeedReplacement (Input), UPS.PowerSummary.RemainingCapacity (Input), UPS.PowerSummary.RunTimeToEmpty (Input)
+   0.754397     [D1] upsdrv_initups: Optionally adjust some threshold values, if applicable and requested to...
+   0.754450     [D1] upsdrv_initups: Optionally enable instant commands related to shutdown, if applicable...
+   0.754489     [D2] find_nut_info: unknown info type: load.off.delay
+   0.754540     [D2] find_nut_info: unknown info type: load.on.delay
+   0.754597     [D2] find_nut_info: unknown info type: load.off.delay
+   0.754637     [D1] upsdrv_initups: finished
+   0.754711     [D1] upsdrv_initinfo...
+   0.754781     [D1] upsdrv_updateinfo...
+   0.777981     nut_libusb_get_interrupt: error sending control message: Value too large for defined data type
+   0.778030     [D1] Got 0 HID objects (1 times in a row, tolerance is -1)...
+   0.778084     [D1] Quick update...
+   0.778139     [D3] Report[buf]: (2 bytes) => 34 64
+   0.778189     [D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x34, Offset: 0, Size: 8, Value: 100
+   0.778247     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.778290     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   0.778328     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.778368     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   0.778414     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.778461     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   0.778509     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.778556     [D2] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x32, Offset: 23, Size: 1, Value: 0
+   0.778603     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.778652     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   0.779162     Listening on socket /var/state/ups/usbhid-ups-ups
+   0.779205     [D2] dstate_init: sock /var/state/ups/usbhid-ups-ups open on fd 5
+   0.779298     Running as foreground process, not saving a PID file
+   0.779363     [D1] Driver initialization completed, beginning regular infinite loop
+   0.779401     upsnotify: failed to notify about state NOTIFY_STATE_READY_WITH_PID: no notification tech defined, will not spam more about it
+   0.779515     [D1] On systems without service units, consider `export NUT_QUIET_INIT_UPSNOTIFY=true`
+   0.779557     [D1] upsdrv_updateinfo...
+   0.801967     nut_libusb_get_interrupt: error sending control message: Value too large for defined data type
+   0.802010     [D1] Got 0 HID objects (2 times in a row, tolerance is -1)...
+   0.802038     [D1] Quick update...
+   0.802074     [D3] Report[buf]: (2 bytes) => 34 64
+   0.802124     [D2] Path: UPS.PowerSummary.RemainingCapacity, Type: Feature, ReportID: 0x34, Offset: 0, Size: 8, Value: 100
+   0.802188     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.802227     [D2] Path: UPS.PowerSummary.PresentStatus.Discharging, Type: Feature, ReportID: 0x32, Offset: 21, Size: 1, Value: 0
+   0.802270     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.802309     [D2] Path: UPS.PowerSummary.PresentStatus.Charging, Type: Feature, ReportID: 0x32, Offset: 20, Size: 1, Value: 1
+   0.802352     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.802394     [D2] Path: UPS.PowerSummary.PresentStatus.ACPresent, Type: Feature, ReportID: 0x32, Offset: 16, Size: 1, Value: 1
+   0.802432     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.802477     [D2] Path: UPS.PowerSummary.PresentStatus.NeedReplacement, Type: Feature, ReportID: 0x32, Offset: 23, Size: 1, Value: 0
+   0.802542     [D3] Report[buf]: (4 bytes) => 32 00 00 19
+   0.802584     [D2] Path: UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit, Type: Feature, ReportID: 0x32, Offset: 18, Size: 1, Value: 0
+   2.663794     sock_connect: enabling asynchronous mode (auto)
+   2.663878     [D3] sock_connect: new connection on fd 6
+   2.663992     [D2] send_to_one: sending SETINFO battery.capacity "1500"
+   2.664075     [D2] send_to_one: sending SETINFO battery.charge "100"
+   2.664139     [D2] send_to_one: sending SETINFO battery.charge.warning "20"
+   2.664192     [D2] send_to_one: sending SETINFO battery.runtime "4380"
+   2.664240     [D2] send_to_one: sending SETINFO battery.type "PbAc"
+   2.664302     [D2] send_to_one: sending SETINFO battery.voltage "52.4"
+   2.664357     [D2] send_to_one: sending SETINFO battery.voltage.nominal "48"
+   2.664428     [D2] send_to_one: sending SETINFO device.mfr "Vertiv Co."
+   2.664498     [D2] send_to_one: sending SETINFO device.model "Vertiv Edge LI"
+   2.664563     [D2] send_to_one: sending SETINFO device.serial "REDACTED"
+   2.664629     [D2] send_to_one: sending SETINFO device.type "ups"
+   2.664695     [D2] send_to_one: sending SETINFO driver.debug "3"
+   2.664745     [D2] send_to_one: sending SETFLAGS driver.debug RW NUMBER
+   2.664808     [D2] send_to_one: sending SETINFO driver.flag.allow_killpower "0"
+   2.664869     [D2] send_to_one: sending SETFLAGS driver.flag.allow_killpower RW NUMBER
+   2.664923     [D2] send_to_one: sending SETINFO driver.name "usbhid-ups"
+   2.665177     [D2] send_to_one: sending SETINFO driver.parameter.interrupt_pipe_no_events_tolerance "-1"
+   2.665238     [D2] send_to_one: sending SETINFO driver.parameter.pollfreq "30"
+   2.665284     [D2] send_to_one: sending SETINFO driver.parameter.pollinterval "2"
+   2.665328     [D2] send_to_one: sending SETINFO driver.parameter.port "auto"
+   2.665374     [D2] send_to_one: sending SETINFO driver.parameter.synchronous "auto"
+   2.665424     [D2] send_to_one: sending SETINFO driver.parameter.usb_hid_desc_index "1"
+   2.665471     [D2] send_to_one: sending SETINFO driver.parameter.usb_hid_rep_index "1"
+   2.665515     [D2] send_to_one: sending SETINFO driver.state "quiet"
+   2.665559     [D2] send_to_one: sending SETINFO driver.version "2.8.4.263-263+g8144f600f"
+   2.665603     [D2] send_to_one: sending SETINFO driver.version.data "Belkin/Liebert HID 0.22"
+   2.665648     [D2] send_to_one: sending SETINFO driver.version.internal "0.69"
+   2.665694     [D2] send_to_one: sending SETINFO driver.version.usb "libusb-0.1 (or compat)"
+   2.665741     [D2] send_to_one: sending SETINFO input.frequency "50.0"
+   2.665784     [D2] send_to_one: sending SETINFO input.voltage "236.0"
+   2.665829     [D2] send_to_one: sending SETINFO input.voltage.nominal "240"
+   2.665875     [D2] send_to_one: sending SETINFO output.frequency "50.0"
+   2.665919     [D2] send_to_one: sending SETINFO output.voltage "235.9"
+   2.665962     [D2] send_to_one: sending SETINFO output.voltage.nominal "240"
+   2.666006     [D2] send_to_one: sending SETINFO ups.mfr "Vertiv Co."
+   2.666052     [D2] send_to_one: sending SETINFO ups.model "Vertiv Edge LI"
+   2.666098     [D2] send_to_one: sending SETINFO ups.productid "0002"
+   2.666146     [D2] send_to_one: sending SETINFO ups.serial "REDACTED"
+   2.666190     [D2] send_to_one: sending SETINFO ups.status "OL CHRG"
+   2.666233     [D2] send_to_one: sending SETINFO ups.vendorid "10af"
+   2.666278     [D2] send_to_one: sending ADDCMD driver.killpower
+   2.666323     [D2] send_to_one: sending ADDCMD driver.reload
+   2.666369     [D2] send_to_one: sending ADDCMD driver.reload-or-error
+   2.666418     [D2] send_to_one: sending ADDCMD driver.reload-or-exit
+   2.666463     [D2] send_to_one: sending ADDCMD shutdown.default
+   2.666507     [D2] send_to_one: sending DATAOK
+   2.666582     [D2] send_to_one: sending DUMPDONE
+   2.779772     [D1] upsdrv_updateinfo...
+   2.802020     nut_libusb_get_interrupt: error sending control message: Value too large for defined data type
+   2.802065     [D1] Got 0 HID objects (3 times in a row, tolerance is -1)...
+   2.802104     [D1] Quick update...
+   2.805069     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   2.805116     [D1] Can't retrieve Report 34: Success
+   2.808018     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   2.808066     [D1] Can't retrieve Report 32: Success
+   2.811034     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   2.811086     [D1] Can't retrieve Report 32: Success
+   2.814027     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   2.814075     [D1] Can't retrieve Report 32: Success
+   2.817020     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   2.817066     [D1] Can't retrieve Report 32: Success
+   2.820032     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   2.820081     [D1] Can't retrieve Report 32: Success
+   4.781838     [D1] upsdrv_updateinfo...
+   4.802023     nut_libusb_get_interrupt: error sending control message: Protocol error
+   4.802072     [D1] Got 0 HID objects (4 times in a row, tolerance is -1)...
+   4.802112     [D1] Quick update...
+   4.805094     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   4.805142     [D1] Can't retrieve Report 34: Success
+   4.808051     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   4.808098     [D1] Can't retrieve Report 32: Success
+   4.811060     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   4.811112     [D1] Can't retrieve Report 32: Success
+   4.814062     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   4.814108     [D1] Can't retrieve Report 32: Success
+   4.817055     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   4.817101     [D1] Can't retrieve Report 32: Success
+   4.820069     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   4.820116     [D1] Can't retrieve Report 32: Success
+   6.783867     [D1] upsdrv_updateinfo...
+   6.802068     nut_libusb_get_interrupt: error sending control message: Protocol error
+   6.802113     [D1] Got 0 HID objects (5 times in a row, tolerance is -1)...
+   6.802150     [D1] Quick update...
+   6.805109     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   6.805157     [D1] Can't retrieve Report 34: Success
+   6.808093     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   6.808140     [D1] Can't retrieve Report 32: Success
+   6.811092     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   6.811140     [D1] Can't retrieve Report 32: Success
+   6.814103     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   6.814151     [D1] Can't retrieve Report 32: Success
+   6.817086     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   6.817135     [D1] Can't retrieve Report 32: Success
+   6.820104     [D2] nut_libusb_get_report: error sending control message: Protocol error
+   6.820149     [D1] Can't retrieve Report 32: Success

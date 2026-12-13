@@ -1,0 +1,247 @@
+   0.000000	[D5] send_to_all: SETINFO driver.state "init.starting"
+Network UPS Tools 2.8.3.523-523+g8916ac8d1 (development iteration after 2.8.3) - Generic HID driver 0.65
+USB communication driver (libusb 1.0) 0.50
+   0.000072	[D1] upsdrv_makevartable...
+   0.000091	[D5] send_to_all: SETINFO driver.version.usb "libusb-1.0.26 (API: 0x01000109)"
+   0.000111	[D1] Using USB implementation: libusb-1.0.26 (API: 0x01000109)
+   0.000140	[D5] do_upsconf_args: confupsname=(null), var=pollinterval, val=1
+   0.000145	[D5] do_upsconf_args: call do_global_args()
+   0.000149	[D3] do_global_args: var='pollinterval' val='1'
+   0.000156	[D6] testval_reloadable: var=pollinterval, oldval=2, newval=1, reloadable=1, reload_flag=0
+   0.000160	[D1] testval_reloadable: setting 'pollinterval' exists and differs: new value '1' vs. '2'
+   0.000163	[D6] testval_reloadable: verdict for (re)loading var=pollinterval value: 1
+   0.000167	[D5] do_upsconf_args: confupsname=(null), var=maxretry, val=3
+   0.000169	[D5] do_upsconf_args: call do_global_args()
+   0.000173	[D3] do_global_args: var='maxretry' val='3'
+   0.000180	[D5] do_upsconf_args: confupsname=nutdevusb1, var=driver, val=usbhid-ups
+   0.000183	[D5] do_upsconf_args: call main_arg()
+   0.000190	[D3] main_arg: var='driver' val='usbhid-ups'
+   0.000193	[D5] do_upsconf_args: not a main_arg()
+   0.000196	[D5] do_upsconf_args: this is a 'driver' setting, may we proceed?
+   0.000199	[D6] testval_reloadable: var=driver, oldval=usbhid-ups, newval=usbhid-ups, reloadable=0, reload_flag=0
+   0.000203	[D6] testval_reloadable: verdict for (re)loading var=driver value: -1
+   0.000206	[D5] do_upsconf_args: 'driver' setting already applied with this value
+   0.000210	[D5] do_upsconf_args: confupsname=nutdevusb1, var=port, val=auto
+   0.000213	[D5] do_upsconf_args: call main_arg()
+   0.000216	[D3] main_arg: var='port' val='auto'
+   0.000220	[D6] testinfo_reloadable: var=port, infoname=driver.parameter.port, newval=auto, reloadable=0, reload_flag=0
+   0.000223	[D6] testinfo_reloadable: verdict for (re)loading var=port value: 1
+   0.000227	[D5] send_to_all: SETINFO driver.parameter.port "auto"
+   0.000232	[D5] do_upsconf_args: confupsname=nutdevusb1, var=desc, val=UPS for modem, router and switches in office
+   0.000235	[D5] do_upsconf_args: call main_arg()
+   0.000240	[D3] main_arg: var='desc' val='UPS for modem, router and switches in office'
+   0.000244	[D5] do_upsconf_args: confupsname=nutdevusb1, var=vendorid, val=0764
+   0.000248	[D5] do_upsconf_args: call main_arg()
+   0.000250	[D3] main_arg: var='vendorid' val='0764'
+   0.000253	[D5] do_upsconf_args: not a main_arg()
+   0.000256	[D5] do_upsconf_args: process as value
+   0.000259	[D6] testvar_reloadable: searching for var=vendorid, vartype=2, reload_flag=0
+   0.000263	[D6] testvar_reloadable: found var=vendorid, val='(null)' => '0764', vartype=2 => 2, found=0, reloadable=0, reload_flag=0
+   0.000266	[D6] testvar_reloadable: verdict for (re)loading var=vendorid value: 1
+   0.000271	[D5] send_to_all: SETINFO driver.parameter.vendorid "0764"
+   0.000275	[D5] do_upsconf_args: confupsname=nutdevusb1, var=productid, val=0501
+   0.000277	[D5] do_upsconf_args: call main_arg()
+   0.000280	[D3] main_arg: var='productid' val='0501'
+   0.000284	[D5] do_upsconf_args: not a main_arg()
+   0.000287	[D5] do_upsconf_args: process as value
+   0.000290	[D6] testvar_reloadable: searching for var=productid, vartype=2, reload_flag=0
+   0.000294	[D6] testvar_reloadable: found var=productid, val='(null)' => '0501', vartype=2 => 2, found=0, reloadable=0, reload_flag=0
+   0.000297	[D6] testvar_reloadable: verdict for (re)loading var=productid value: 1
+   0.000301	[D5] send_to_all: SETINFO driver.parameter.productid "0501"
+   0.000305	[D5] do_upsconf_args: confupsname=nutdevusb1, var=vendor, val=CPS
+   0.000308	[D5] do_upsconf_args: call main_arg()
+   0.000311	[D3] main_arg: var='vendor' val='CPS'
+   0.000314	[D5] do_upsconf_args: not a main_arg()
+   0.000317	[D5] do_upsconf_args: process as value
+   0.000320	[D6] testvar_reloadable: searching for var=vendor, vartype=2, reload_flag=0
+   0.000323	[D6] testvar_reloadable: found var=vendor, val='(null)' => 'CPS', vartype=2 => 2, found=0, reloadable=0, reload_flag=0
+   0.000326	[D6] testvar_reloadable: verdict for (re)loading var=vendor value: 1
+   0.000330	[D5] send_to_all: SETINFO driver.parameter.vendor "CPS"
+   0.000339	[D1] Network UPS Tools version 2.8.3.523-523+g8916ac8d1 (development iteration after 2.8.3), 64-bit build for x86_64, built with gcc (Debian 12.2.0-14+deb12u1) 12.2.0 and configured with flags: --prefix=/usr --includedir=/usr/include --mandir=/usr/share/man --infodir=/usr/share/info --sysconfdir=/etc/nut --localstatedir=/var --libexecdir=/usr/lib/nut --srcdir=. --enable-maintainer-mode --disable-silent-rules --libdir=/usr/lib/x86_64-linux-gnu --with-ssl --with-nss --with-cgi --with-dev --enable-static --with-statepath=/var/run/nut --with-altpidpath=/var/run/nut --with-drvpath=/lib/nut --with-cgipath=/usr/lib/cgi-bin/nut --with-htmlpath=/usr/share/nut/www --with-pidpath=/var/run/nut --datadir=/usr/share/nut --with-pkgconfig-dir=/usr/lib/x86_64-linux-gnu/pkgconfig --with-user=nut --with-group=nut --with-udev-dir=/lib/udev --with-systemdsystemunitdir=/lib/systemd/system --with-usb
+   0.000348	[D1] debug level is '6'
+   0.000352	[D5] send_to_all: SETINFO driver.debug "6"
+   0.000355	[D5] send_to_all: SETFLAGS driver.debug RW NUMBER
+   0.001102	[D1] Succeeded to become_user(nut): now UID=110 GID=117
+   0.001117	[D1] Signalling UPS [nutdevusb1]: driver.exit (quietly, no fuss if no driver is running or responding)
+   0.001143	[D5] upsdrvquery_write: write to driver socket: NOBROADCAST
+
+   0.001150	[D5] upsdrvquery_write: write to driver socket: PING
+
+   0.001155	[D5] upsdrvquery_prepare: waiting for a while to flush server messages
+   0.001158	[D5] upsdrvquery_read_timeout: tv={sec=3, usec=000000}
+   0.642289	[D5] upsdrvquery_read_timeout: received 5 bytes from driver socket: PONG
+
+   0.642308	[D5] upsdrvquery_prepare: got expected PONG
+   0.642313	[D5] upsdrvquery_prepare: ready for tracked commands
+   0.642321	[D5] upsdrvquery_write: write to driver socket: INSTCMD driver.exit TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+   0.642332	[D5] upsdrvquery_request: will wait up to 15.000000 sec for response to INSTCMD driver.exit
+
+   0.642339	[D5] upsdrvquery_read_timeout: tv={sec=15, usec=000000}
+   0.642367	[D5] upsdrvquery_read_timeout: received 48 bytes from driver socket: TRACKING REDACTEDXXXXXXXXXXXXXXXXXXXXXXXXXXXX 0
+
+   0.642389	[D5] upsdrvquery_request: parsed out command status: 0
+   0.642394	[D5] upsdrvquery_write: write to driver socket: BROADCAST 1
+
+   0.642400	[D5] upsdrvquery_restore_broadcast: restored broadcast for connection on socket [4]
+   0.642404	[D5] upsdrvquery_close: closing driver socket, try to say goodbye
+   0.642407	[D5] upsdrvquery_write: write to driver socket: LOGOUT
+
+   0.642411	[D5] upsdrvquery_close: okay
+   1.642592	[D1] Request for other driver to exit returned code 0
+   1.642613	Duplicate driver instance detected (local Unix socket exists)! Asked the other driver nicely to self-terminate!
+   6.642979	Can't open /var/run/nut/usbhid-ups-nutdevusb1: No such file or directory
+   6.643004	[D1] Subsequent request for other driver to exit returned code -1
+   6.643012	[D5] send_to_all: SETINFO device.type "ups"
+   6.643016	[D5] send_to_all: SETINFO driver.state "init.device"
+   6.643019	[D1] upsdrv_initups (non-SHUT)...
+   6.643023	[D2] Initializing an USB-connected UPS with library libusb-1.0.26 (API: 0x01000109) (NUT subdriver name='USB communication driver (libusb 1.0)' ver='0.50')
+   6.646406	[D2] Checking device 1 of 6 (2109/8110)
+   6.646439	[D1] Failed to open device (2109/8110), skipping: Access denied (insufficient permissions)
+   6.646459	[D2] Checking device 2 of 6 (1D6B/0003)
+   6.646469	[D1] Failed to open device (1D6B/0003), skipping: Access denied (insufficient permissions)
+   6.646473	[D2] Checking device 3 of 6 (8087/0026)
+   6.646480	[D1] Failed to open device (8087/0026), skipping: Access denied (insufficient permissions)
+   6.646484	[D2] Checking device 4 of 6 (0764/0501)
+   6.652735	[D2] - VendorID: 0764
+   6.652743	[D2] - ProductID: 0501
+   6.652745	[D2] - Manufacturer: CPS
+   6.652747	[D2] - Product:  CP 1500C
+   6.652749	[D2] - Serial Number: unknown
+   6.652751	[D2] - Bus: 001
+   6.652754	[D2] - Bus Port: 004
+   6.652755	[D2] - Device: 005
+   6.652758	[D2] - Device release number: 0001
+   6.652760	[D2] Trying to match device
+   6.652764	[D2] match_function_subdriver (non-SHUT mode): matching a device...
+   6.652770	[D3] match_function_regex: matching a device...
+   6.652812	[D2] Device matches
+   6.652816	[D2] Reading configuration descriptor 1 of 1
+   6.652825	[D3] libusb_kernel_driver_active() returned 0: Success
+   6.652844	[D2] Claimed interface 0 successfully
+   6.652849	[D3] nut_libusb_set_altinterface: skipped libusb_set_interface_alt_setting(udev, 0, 0)
+   6.654324	[D2] Retrieved HID descriptor (expected 9, got 9)
+   6.654331	[D3] HID descriptor, method 1: (9 bytes) => 09 21 10 01 21 01 22 83 01
+   6.654336	[D3] HID descriptor length (method 1) 387
+   6.654339	[D4] i=0, extra[i]=09, extra[i+1]=21
+   6.654356	[D3] HID descriptor, method 2: (9 bytes) => 09 21 10 01 21 01 22 83 01
+   6.654360	[D3] HID descriptor length (method 2) 387
+   6.654363	[D2] HID descriptor length 387
+   6.679671	[D2] Report Descriptor size = 387
+   6.679698	[D3] Report Descriptor: (387 bytes) => 05 84 09 04 a1 01 09 24 a1 00 85 01 09 fe
+   6.679703	[D3]  75 08 95 01 15 00 26 ff 00 b1 22 85 02 09 ff b1 22 85 03 05 85 09 89 b1 22
+   6.679708	[D3]  85 04 09 8f b1 22 85 05 09 8b b1 22 85 06 09 2c b1 22 85 07 75 08 95 06 25
+   6.679712	[D3]  78 09 83 09 8d 09 8e 09 8c 09 29 09 67 b1 22 85 08 75 08 95 01 65 00 09 66
+   6.679717	[D3]  81 a2 09 66 b1 a2 09 68 75 10 27 ff ff 00 00 66 01 10 81 a2 09 68 b1 a2 09
+   6.679724	[D3]  2a 26 58 02 81 a2 09 2a b1 a2 85 09 75 08 26 ff 00 05 84 09 40 67 21 d1 f0
+   6.679744	[D3]  00 55 06 b1 22 85 0a 09 30 b1 a2 65 00 55 00 09 02 a1 02 85 0b 75 01 95 06
+   6.679750	[D3]  25 01 05 85 09 d0 09 44 09 45 09 42 09 46 09 43 81 a2 09 d0 09 44 09 45 09
+   6.679756	[D3]  42 09 46 09 43 b1 a2 75 02 95 01 81 01 b1 01 c0 85 0c 05 84 09 5a 75 08 15
+   6.679762	[D3]  01 25 03 b1 a2 85 0d 09 fd 15 00 26 ff 00 b1 22 c0 05 84 09 1a a1 00 85 0e
+   6.679768	[D3]  05 84 09 40 75 08 67 21 d1 f0 00 55 07 b1 22 85 0f 09 30 b1 a2 85 10 09 53
+   6.679774	[D3]  15 5a 25 5a b1 22 09 54 16 8c 00 26 8c 00 b1 22 c0 09 1c a1 00 85 12 09 30
+   6.679779	[D3]  15 00 26 ff 00 b1 a2 65 00 55 00 85 13 09 35 b1 a2 85 14 09 58 25 06 b1 a2
+   6.679785	[D3]  85 15 09 57 75 10 15 ff 26 ff 7f 35 c4 47 c4 ff 1d 00 66 01 10 b1 a2 85 16
+   6.679791	[D3]  09 56 b1 a2 85 17 09 6e 75 01 15 00 25 01 35 00 45 00 65 00 b1 a2 09 65 b1
+   6.679796	[D3]  a2 75 06 b1 01 85 18 75 10 09 44 26 c2 01 66 21 d1 55 07 b1 a2 c0 c0
+   6.679886	Using subdriver: CyberPower HID 0.84
+   6.679898	[D3] Attempting Report Descriptor fix for UPS: Vendor: 0764, Product: 0501
+   6.679902	[D4] Original Report Descriptor: hvt input LogMin: 140 LogMax: 140
+   6.679904	[D4] Original Report Descriptor: output LogMin: 0 LogMax: 255
+   6.679908	[D4] Original Report Descriptor: ConfigActivePower LogMin: 0 LogMax: 450
+   6.679912	[D3] Fixing Report Descriptor: set ConfigActivePower LogMax = 2048
+   6.679937	[D2] Report Descriptor Fixed
+   6.679943	[D1] 46 HID objects found
+   6.679952	[D4] Entering libusb_get_report
+   6.681025	[D3] Report[get]: (2 bytes) => 01 01
+   6.681039	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.681044	[D5] Unit = 00000000, UnitExp = 0
+   6.681048	[D5] Exponent = 0
+   6.681066	[D5] hid_lookup_path: 00840004 -> UPS
+   6.681069	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.681073	[D5] hid_lookup_path: 008400fe -> iProduct
+   6.681076	[D1] Path: UPS.PowerSummary.iProduct, Type: Feature, ReportID: 0x01, Offset: 0, Size: 8, Value: 1
+   6.681080	[D4] Entering libusb_get_report
+   6.682197	[D3] Report[get]: (2 bytes) => 02 02
+   6.682211	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.682214	[D5] Unit = 00000000, UnitExp = 0
+   6.682217	[D5] Exponent = 0
+   6.682233	[D5] hid_lookup_path: 00840004 -> UPS
+   6.682236	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.682239	[D5] hid_lookup_path: 008400ff -> iSerialNumber
+   6.682242	[D1] Path: UPS.PowerSummary.iSerialNumber, Type: Feature, ReportID: 0x02, Offset: 0, Size: 8, Value: 2
+   6.682247	[D4] Entering libusb_get_report
+   6.683289	[D3] Report[get]: (2 bytes) => 03 04
+   6.683294	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.683297	[D5] Unit = 00000000, UnitExp = 0
+   6.683299	[D5] Exponent = 0
+   6.683301	[D5] hid_lookup_path: 00840004 -> UPS
+   6.683303	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.683306	[D5] hid_lookup_path: 00850089 -> iDeviceChemistry
+   6.683323	[D1] Path: UPS.PowerSummary.iDeviceChemistry, Type: Feature, ReportID: 0x03, Offset: 0, Size: 8, Value: 4
+   6.683325	[D4] Entering libusb_get_report
+   6.684307	[D3] Report[get]: (2 bytes) => 04 03
+   6.684312	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.684314	[D5] Unit = 00000000, UnitExp = 0
+   6.684317	[D5] Exponent = 0
+   6.684319	[D5] hid_lookup_path: 00840004 -> UPS
+   6.684321	[D5] hid_lookup_path: 00840024 -> PowerSummary
+   6.684323	[D5] hid_lookup_path: 0085008f -> iOEMInformation
+   6.684326	[D1] Path: UPS.PowerSummary.iOEMInformation, Type: Feature, ReportID: 0x04, Offset: 0, Size: 8, Value: 3
+   6.684329	[D4] Entering libusb_get_report
+   6.685596	[D3] Report[get]: (2 bytes) => 05 01
+   6.685601	[D5] PhyMax = 0, PhyMin = 0, LogMax = 255, LogMin = 0
+   6.685603	[D5] Unit = 00000000, UnitExp = 0
+
+ <trimmed to save on characters...>
+
+battery.charge: 100
+battery.charge.low: 10
+battery.charge.warning: 20
+battery.mfr.date: CPS
+battery.runtime: 4848
+battery.runtime.low: 300
+battery.status: 100%
+battery.type: PbAcid
+battery.voltage: 13.7
+battery.voltage.nominal: 12
+device.mfr: CPS
+device.model:  CP 1500C
+device.type: ups
+driver.debug: 6
+driver.flag.allow_killpower: 0
+driver.name: usbhid-ups
+driver.parameter.interrupt_pipe_no_events_tolerance: -1
+driver.parameter.pollfreq: 12
+driver.parameter.pollinterval: 1
+driver.parameter.port: auto
+driver.parameter.productid: 0501
+driver.parameter.synchronous: auto
+driver.parameter.vendor: CPS
+driver.parameter.vendorid: 0764
+driver.state: dumping
+driver.version: 2.8.3.523-523+g8916ac8d1
+driver.version.data: CyberPower HID 0.84
+driver.version.internal: 0.65
+driver.version.usb: libusb-1.0.26 (API: 0x01000109)
+input.transfer.high: 140
+input.transfer.low: 90
+input.voltage: 118.0
+input.voltage.nominal: 120
+output.voltage: 118.0
+ups.beeper.status: enabled
+ups.delay.shutdown: 60
+ups.delay.start: 120
+ups.load: 0
+ups.mfr: CPS
+ups.model:  CP 1500C
+ups.productid: 0501
+ups.realpower.nominal: 900
+ups.status: OL
+ups.test.result: Done and passed
+ups.timer.shutdown: -60
+ups.timer.start: 0
+ups.vendorid: 0764
+   6.735147	[D5] send_to_all: SETINFO driver.state "cleanup.upsdrv"
+   6.735151	[D1] upsdrv_cleanup...
+   6.735308	[D5] send_to_all: SETINFO driver.state "cleanup.exit"

@@ -1,0 +1,72 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/types",
+    "crates/model",
+    "crates/policy",
+    "crates/driver-hid",
+    "crates/action-host",
+    "crates/output-mqtt",
+    "crates/output-nut",
+    "crates/rupsd",
+]
+exclude = ["fuzz"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/jkaberg/rupsd"
+publish = false
+
+[workspace.dependencies]
+# Internal crates.
+rupsd-types = { path = "crates/types" }
+rupsd-model = { path = "crates/model" }
+rupsd-policy = { path = "crates/policy" }
+rupsd-driver-hid = { path = "crates/driver-hid" }
+rupsd-action-host = { path = "crates/action-host" }
+rupsd-output-mqtt = { path = "crates/output-mqtt" }
+rupsd-output-nut = { path = "crates/output-nut" }
+
+# External crates, versions pinned here.
+nusb = { version = "0.2.9", features = ["tokio"] }
+rumqttc = { version = "0.25.1", default-features = false, features = ["use-rustls-no-provider"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-pemfile = "2"
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+zbus = { version = "6.6.0", default-features = false, features = ["tokio"] }
+serde = { version = "1.0.230", features = ["derive", "rc"] }
+serde_json = "1"
+sha2 = "0.10"
+futures-core = "0.3"
+serde_path_to_error = "0.1.20"
+serde-saphyr = "3.0.0"
+tokio = { version = "1", features = ["rt", "macros", "sync", "time"] }
+tokio-util = "0.7"
+tracing = "0.1"
+thiserror = "2"
+anyhow = "1"
+rustix = { version = "1", features = ["time"] }
+tracing-journald = "0.3"
+tracing-subscriber = { version = "0.3", features = ["json", "env-filter"] }
+proptest = "1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+strip = true

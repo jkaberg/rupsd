@@ -1,0 +1,46 @@
+# WalleCube Smart UPS W150, a 12 V DC UPS on 04d8:d005. The vendor id is
+# a chip maker's and shared by many products, so the match also needs the
+# unit's strings and its 285-byte descriptor. One Feature report (0x02)
+# carries the measurements and the status bits under UPS.PowerSummary.
+# Battery voltage, charge, runtime and the AC, charging and discharging
+# bits read as generic-pdc reads them.
+# - The input and output voltages sit under PowerSummary.Input and
+#   PowerSummary.Output, where generic-pdc does not look. They are sent
+#   in millivolts (12184 for 12.18 V) but declared with exponent 5 on the
+#   volt unit, which reads 121.84 V. Exponent 4 gives millivolts.
+# - The currents beside them are left out: the output current reads low
+#   while the battery charges, and the battery current is a signed value
+#   declared unsigned.
+# - Temperature is a raw thermistor count that needs a lookup table; it
+#   falls outside the temperature bounds and has no value.
+schema: 1
+profile_version: 1
+id: wallecube-w150
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x04d8
+      pid: [0xd005]
+    # SHA-256 of the raw 285-byte report descriptor.
+    descriptor_sha256: "592825018aaa910483dc5368dc4653eaaf142ff4374657ebfc9f0a4dc4c3b5a7"
+    strings:
+      manufacturer: WalleCube
+      product: Smart UPS W150
+hid:
+  descriptor_patches:
+    - path: UPS.PowerSummary.Input.Voltage
+      report: 0x02
+      set:
+        unit_exponent: 4
+    - path: UPS.PowerSummary.Output.Voltage
+      report: 0x02
+      set:
+        unit_exponent: 4
+variables:
+  input.voltage:
+    from:
+      - UPS.PowerSummary.Input.Voltage
+  output.voltage:
+    from:
+      - UPS.PowerSummary.Output.Voltage

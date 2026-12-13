@@ -1,0 +1,65 @@
+# Ugreen US2000 DC UPS on 2b89:ffff, matched with the manufacturer
+# string so a device from another maker on the same ids runs generic-pdc.
+# The polled reports carry little: the charge, a runtime estimate, the
+# output voltage and one live status bit, on mains. The other values are
+# fixed bytes the firmware sends whatever the unit is doing, and have no
+# value here.
+# - Load always reads 1. Input voltage reads 1 on the US2000 and is
+#   kept, since other models on these ids send a real figure there.
+# - RemainingCapacityLimit always reads 20 and nothing happens at that
+#   charge; Flow.[4].ConfigVoltage always reads 0.
+# - Runtime is the charge times nine seconds on battery and 65535 on
+#   mains, where it has no estimate.
+# - Of the status bits only ACPresent changes. Low battery, charging,
+#   discharging, overload, shutdown imminent, replace battery and
+#   internal failure are never set, so they stay unknown, and low
+#   battery comes from the charge and runtime thresholds.
+# - Reports 0xdd, 0xfe and 0xff are declared but stall when requested;
+#   they hold a nominal power and frequency and a vendor field.
+# - The battery test report returns no data, so a test command can never
+#   be read back.
+schema: 1
+profile_version: 1
+id: ugreen-us2000
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x2b89
+      pid: [0xffff]
+    strings:
+      manufacturer: UGREEN
+hid:
+  skip_reports: [0xdd, 0xfe, 0xff]
+variables:
+  ups.load:
+    remove: true
+  battery.charge.low:
+    remove: true
+  output.voltage.nominal:
+    remove: true
+  battery.runtime:
+    from:
+      - path: UPS.PowerSummary.RunTimeToEmpty
+        invalid:
+          raw: [65535]
+commands:
+  test.battery.start.quick:
+    remove: true
+  test.battery.stop:
+    remove: true
+status:
+  low_battery:
+    remove: true
+  charging:
+    remove: true
+  discharging:
+    remove: true
+  overload:
+    remove: true
+  shutdown_imminent:
+    remove: true
+  replace_battery:
+    remove: true
+  internal_failure:
+    remove: true

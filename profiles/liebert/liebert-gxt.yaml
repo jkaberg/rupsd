@@ -1,0 +1,33 @@
+# Liebert GXT4 (10af:0000) and GXT3 (10af:0008). The battery voltage and
+# its nominal share report 0x05 as two 16-bit fields in plain volts, but
+# the descriptor declares logical maximum 1 on both, so 54 V reads as out
+# of range and is dropped. The warning limit on report 0x04 is declared
+# the same way. The patches widen the logical (and the copied physical)
+# range; no unit or exponent is declared, so the raw value is the volts.
+# The status bits sit directly under UPS.PowerSummary (the family maps
+# them). The layout has no input, output, load or runtime fields.
+schema: 1
+profile_version: 1
+id: liebert-gxt
+extends: liebert-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x10af
+      pid: [0x0000, 0x0008]
+hid:
+  descriptor_patches:
+    - path: UPS.PowerSummary.Voltage
+      report: 0x05
+      set:
+        logical_max: 65535
+    - path: UPS.PowerSummary.ConfigVoltage
+      report: 0x05
+      set:
+        logical_max: 65535
+    # A percentage: 20 on the units seen.
+    - path: UPS.PowerSummary.WarningCapacityLimit
+      report: 0x04
+      set:
+        logical_max: 100

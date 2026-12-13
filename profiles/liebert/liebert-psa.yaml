@@ -1,0 +1,51 @@
+# Liebert PowerSure PSA (10af:0001, the firmware with the standard HID
+# power-device paths). Its volts arrive in tenths (272 is 27.2 V) with a
+# unit exponent that reads them as millionths, the nominal battery volts
+# arrive whole (24) under the same exponent, and the input frequency
+# arrives in tenths of a hertz declared as hertz (500 is 50.0 Hz). The
+# patches set the exponents the values need: 6 on the tenths of a volt
+# (the volt unit carries 10^7), 7 on whole volts, -1 on the hertz.
+# RunTimeToEmpty is 16 bits wide but inherits logical maximum 100, so
+# 800 s reads as out of range; its range is widened.
+# An older firmware also answers on 0001 with a different layout, so the
+# match also needs both strings.
+schema: 1
+profile_version: 1
+id: liebert-psa
+extends: liebert-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x10af
+      pid: [0x0001]
+    strings:
+      manufacturer: "Emerson Network Power"
+      product: "LiebertPSA"
+hid:
+  descriptor_patches:
+    - path: UPS.PowerSummary.Voltage
+      report: 0x1d
+      set:
+        unit_exponent: 6
+    - path: UPS.PowerSummary.ConfigVoltage
+      report: 0x1f
+      set:
+        unit_exponent: 7
+    - path: UPS.Input.Voltage
+      report: 0x20
+      set:
+        unit_exponent: 6
+    - path: UPS.Output.Voltage
+      report: 0x2b
+      set:
+        unit_exponent: 6
+    - path: UPS.Input.Frequency
+      report: 0x38
+      set:
+        unit_exponent: -1
+    # Seconds, no unit declared.
+    - path: UPS.PowerSummary.RunTimeToEmpty
+      report: 0x37
+      set:
+        logical_max: 65535

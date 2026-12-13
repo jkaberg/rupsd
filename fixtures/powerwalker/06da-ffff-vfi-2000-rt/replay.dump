@@ -1,0 +1,249 @@
+rupsd-dump v1
+driver hid
+# imported from a NUT usbhid-ups debug log, see SOURCE.md
+usb 06da:ffff
+bcdDevice 0x0106
+strings {"manufacturer":"PPC","product":"HID UPS"}
+DESC 1662 bytes
+05 84 09 04 a1 01 09 10 a1 00 09 12 a1 00 09 13 85 20 75 08 95 01 15 00 26 ff 00 65 00 55 00 b1 03 06 ff ff 09 90 85 21 b1 82 05 84 09 02 a1 02 09 60 85 27 75 08 26 ff 00 65 00 b1 83 09 60 81 83 06 ff ff 09 74 b1 83 09 74 81 83 c0 05 84 09 58 85 24 b1 82 06 ff ff 09 e3 85 e3 b1 82 09 45 85 25 75 20 27 ff ff ff 7f 66 01 10 b1 82 c0 05 84 09 11 85 20 75 08 26 ff 00 65 00 b1 03 09 14 a1 00 09 15 b1 03 06 ff ff 09 94 85 26 b1 83 05 84 09 02 a1 02 06 ff ff 09 79 85 27 b1 83 09 79 81 83 05 84 09 62 b1 83 09 62 81 83 09 6d b1 83 09 6d 81 83 c0 c0 c0 05 84 09 1e a1 81 09 42 85 14 66 01 f0 b1 83 09 40 85 15 67 21 d1 f0 00 55 07 b1 83 09 1f 85 0b 65 00 55 00 b1 03 c0 09 1e a1 84 09 44 85 74 75 10 27 ff ff 00 00 66 21 d1 55 07 b1 83 09 43 66 21 d1 b1 83 09 42 85 36 75 08 26 ff 00 66 01 f0 55 00 b1 82 09 45 85 16 65 00 b1 83 09 40 85 72 67 21 d1 f0 00 55 07 b1 82 09 1f 85 0b 65 00 55 00 b1 03 c0 09 18 a1 00 09 20 a1 81 09 1f 85 80 b1 03 09 21 b1 03 09 02 a1 02 09 6c 85 81 b1 03 c0 c0 09 20 a1 82 09 57 85 8d 75 20 15 ff 27 ff ff ff 7f 66 01 10 b1 82 09 56 85 90 b1 82 09 1f 85 80 75 08 15 00 26 ff 00 65 00 b1 03 09 21 b1 03 09 02 a1 02 09 6c 85 81 b1 03 09 6b 85 82 b1 83 09 6b 81 83 c0 06 ff ff 09 5d 85 87 75 20 27 ff ff ff 7f 66 01 10 b1 82 09 5e 85 8a b1 82 c0 05 84 09 20 a1 83 09 57 85 8e 15 ff b1 82 09 56 85 91 b1 82 09 1f 85 80 75 08 15 00 26 ff 00 65 00 b1 03 09 21 b1 03 09 02 a1 02 09 6c 85 81 b1 03 09 6b 85 82 b1 83 09 6b 81 83 c0 06 ff ff 09 5d 85 88 75 20 27 ff ff ff 7f 66 01 10 b1 82 09 5e 85 8b b1 82 c0 06 ff ff 09 c0 85 c0 75 08 26 ff 00 65 00 b1 82 05 84 09 19 85 80 b1 03 c0 09 16 a1 00 06 ff ff 09 41 85 4a b1 03 09 42 85 4c b1 83 09 4f 85 4b b1 82 05 84 09 1a a1 81 06 ff ff 09 43 85 73 b1 82 09 94 85 c1 b1 82 05 84 09 1f 85 30 b1 03 09 32 85 31 75 10 27 ff ff 00 00 66 01 f0 55 0f b1 83 09 1b 85 30 75 08 26 ff 00 65 00 55 00 b1 03 09 02 a1 02 09 64 85 32 b1 83 09 64 81 83 09 63 b1 83 09 63 81 83 06 ff ff 09 78 b1 83 09 78 81 83 c0 05 84 09 30 85 31 75 10 27 ff ff 00 00 67 21 d1 f0 00 55 07 b1 83 c0 05 84 09 1a a1 82 06 ff ff 09 72 85 51 75 08 26 ff 00 65 00 b1 82 05 84 09 1f 85 2f 75 08 26 ff 00 65 00 55 00 b1 03 05 84 09 32 85 37 75 10 27 ff ff 00 00 66 01 f0 55 0f b1 83 09 1b 85 2f 75 08 26 ff 00 65 00 55 00 b1 03 06 ff ff 09 54 85 34 b1 82 05 84 09 02 a1 02 09 64 85 38 b1 83 09 64 81 83 09 61 b1 83 09 61 81 83 09 65 b1 83 09 65 81 83 05 84 09 6d b1 83 09 6d 81 83 09 63 b1 83 09 63 81 83 c0 09 6c 85 2d b1 82 09 30 85 37 75 10 27 ff ff 00 00 67 21 d1 f0 00 55 07 b1 83 c0 05 84 09 1a a1 83 06 ff ff 09 46 85 39 75 08 26 ff 00 65 00 55 00 b1 82 05 84 09 1f 85 30 b1 03 09 1b b1 03 09 02 a1 02 09 6d 85 3b b1 83 09 6d 81 83 c0 06 ff ff 09 47 85 3a b1 82 c0 05 84 09 1a a1 85 09 1f 85 30 b1 03 09 1b b1 03 09 02 a1 02 09 6d 85 3c b1 83 09 6d 81 83 c0 09 6c 85 3f b1 82 c0 09 14 a1 00 09 15 85 40 b1 03 05 84 09 02 a1 02 09 6d 85 41 b1 83 09 6d 81 83 06 ff ff 09 74 85 3e b1 83 09 74 81 83 09 75 b1 83 09 75 81 83 c0 c0 05 84 09 1c a1 00 09 34 85 42 75 10 27 ff ff 00 00 66 21 d1 55 07 b1 83 09 33 66 21 d1 b1 83 09 1f 85 40 75 08 26 ff 00 65 00 55 00 b1 03 05 84 09 32 85 42 75 10 27 ff ff 00 00 66 01 f0 55 0f b1 83 06 ff ff 09 f8 85 f8 75 10 27 ff ff 00 00 66 01 f0 55 0f b1 82 09 f9 85 f9 b1 82 09 fb 85 fb 75 08 26 ff 00 65 00 55 00 b1 82 09 fc 85 fc b1 82 06 ff ff 09 58 85 46 75 10 27 ff ff 00 00 67 21 d1 f0 00 55 07 b1 82 09 57 85 45 b1 82 06 ff ff 09 5b 85 68 75 08 15 00 26 ff 00 65 00 55 00 b1 82 09 5a 85 69 b1 82 05 84 09 54 85 48 75 10 27 ff ff 00 00 67 21 d1 f0 00 55 07 b1 82 05 84 09 53 85 47 b1 82 09 1d 85 40 75 08 26 ff 00 65 00 55 00 b1 03 05 84 09 02 a1 02 06 ff ff 09 4a 85 49 65 00 b1 83 09 4a 81 83 c0 05 84 09 30 85 42 75 10 27 ff ff 00 00 67 21 d1 f0 00 55 07 b1 83 c0 09 17 85 40 75 08 26 ff 00 65 00 55 00 b1 03 c0 09 24 a1 00 09 5a 85 13 b1 82 05 85 09 8d 85 0c b1 03 09 2c b1 03 05 84 09 40 85 0d 67 21 d1 f0 00 55 07 b1 03 06 ff ff 09 95 85 0b 65 00 55 00 b1 03 05 84 09 57 85 09 75 20 15 ff 27 ff ff ff 7f 66 01 10 b1 82 09 56 85 0a b1 82 05 85 09 83 85 0c 75 08 15 00 26 ff 00 65 00 b1 03 05 84 09 1f 85 0b 65 00 b1 03 05 85 09 67 85 0c 65 00 b1 03 09 89 85 10 65 00 b1 03 05 84 09 fd b1 03 06 ff ff 09 f0 b1 03 05 84 09 fe b1 03 05 84 09 ff b1 03 06 ff ff 09 f1 b1 03 09 f2 b1 03 09 e2 85 e2 b1 83 05 84 09 35 85 07 65 00 b1 83 09 25 85 0b 65 00 b1 03 06 ff ff 09 94 85 e1 65 00 b1 83 05 84 09 02 a1 02 05 85 09 d0 85 01 b1 83 09 d0 81 83 09 42 b1 83 09 42 81 83 09 44 b1 83 09 44 81 83 09 45 85 01 b1 83 09 45 81 83 06 ff ff 85 03 09 77 b1 83 09 77 81 83 05 84 09 61 85 01 b1 83 09 61 81 83 09 62 85 02 b1 83 09 62 81 83 05 85 09 4b b1 83 09 4b 81 83 05 84 09 65 b1 83 09 65 81 83 09 67 85 03 b1 83 09 67 81 83 c0 05 85 09 66 85 06 65 00 b1 83 09 66 81 83 05 85 09 68 85 06 75 20 27 ff ff ff 7f 66 01 10 b1 83 09 68 81 83 05 84 09 36 85 07 75 10 27 ff ff 00 00 67 01 00 01 00 55 0f b1 83 09 30 67 21 d1 f0 00 55 06 b1 83 c0 06 ff ff 09 10 a1 81 09 ff 85 ff 75 08 95 01 15 00 26 ff 00 65 00 55 00 b1 82 c0 c0
+FEAT 01: 01 01 00 01 00 01
+FEAT 02: 02 00 00 00
+FEAT 03: 03 00 00
+FEAT 06: 06 63 7b 2c 00 00
+FEAT 07: 07 00 94 0b 2b 02
+FEAT 09: 09 ff ff ff ff
+FEAT 0a: 0a ff ff ff ff
+FEAT 0b: 0b 01 04 00 04 01
+FEAT 0c: 0c 01 02 64 64
+FEAT 0d: 0d 30
+FEAT 10: 10 05 01 03 02 04 06 08
+FEAT 13: 13 02
+FEAT 14: 14 32
+FEAT 15: 15 e6
+FEAT 16: 16 66
+FEAT 20: 20 01 01 01
+FEAT 21: 21 00
+FEAT 24: 24 06
+FEAT 25: 25 00 ea 24 00
+FEAT 26: 26 03
+FEAT 27: 27 01 00 01 00 01
+FEAT 2d: 2d 01
+FEAT 2f: 2f 01 02
+FEAT 30: 30 01 01 03 03 01 05
+FEAT 31: 31 f4 01 ed 00
+FEAT 32: 32 00 00 00
+FEAT 34: 34 01
+FEAT 36: 36 32
+FEAT 37: 37 f4 01 ee 00
+FEAT 38: 38 00 01 00 00 00
+FEAT 39: 39 00
+FEAT 3a: 3a 01
+FEAT 3b: 3b 00
+FEAT 3c: 3c 00
+FEAT 3e: 3e 00 00
+FEAT 3f: 3f 00
+FEAT 40: 40 01 04 01 01
+FEAT 41: 41 01
+FEAT 42: 42 00 00 23 00 f4 01 dc 00
+FEAT 45: 45 b8 00
+FEAT 46: 46 08 01
+FEAT 47: 47 78 00
+FEAT 48: 48 14 01
+FEAT 49: 49 00
+FEAT 4a: 4a 02
+FEAT 4b: 4b 00
+FEAT 4c: 4c 01
+FEAT 51: 51 00
+FEAT 68: 68 05
+FEAT 69: 69 05
+FEAT 72: 72 dc
+FEAT 73: 73 01
+FEAT 74: 74 08 07 d0 07
+FEAT 80: 80 04 00 04 01 04 02 01
+FEAT 81: 81 00 01 01
+FEAT 82: 82 01 01
+FEAT 87: 87 ff ff ff ff
+FEAT 88: 88 ff ff ff ff
+FEAT 8a: 8a 03 00 00 00
+FEAT 8b: 8b 06 00 00 00
+FEAT 8d: 8d ff ff ff ff
+FEAT 8e: 8e ff ff ff ff
+FEAT 90: 90 ff ff ff ff
+FEAT 91: 91 ff ff ff ff
+FEAT c0: c0 02
+FEAT c1: c1 00
+FEAT e1: e1 03
+FEAT e2: e2 13
+FEAT e3: e3 00
+FEAT f8: f8 26 02
+FEAT f9: f9 c2 01
+FEAT fb: fb 05
+FEAT fc: fc 05
+FEAT ff: ff 00
+NUT Input 01 0 8 1 UPS.PowerSummary.PresentStatus.ACPresent
+NUT Input 01 8 8 0 UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+NUT Input 01 16 8 1 UPS.PowerSummary.PresentStatus.Charging
+NUT Input 01 24 8 0 UPS.PowerSummary.PresentStatus.Discharging
+NUT Input 01 32 8 1 UPS.PowerSummary.PresentStatus.Good
+NUT Feature 01 0 8 1 UPS.PowerSummary.PresentStatus.ACPresent
+NUT Feature 01 8 8 0 UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+NUT Feature 01 16 8 1 UPS.PowerSummary.PresentStatus.Charging
+NUT Feature 01 24 8 0 UPS.PowerSummary.PresentStatus.Discharging
+NUT Feature 01 32 8 1 UPS.PowerSummary.PresentStatus.Good
+NUT Input 02 0 8 0 UPS.PowerSummary.PresentStatus.InternalFailure
+NUT Input 02 8 8 0 UPS.PowerSummary.PresentStatus.NeedReplacement
+NUT Input 02 16 8 0 UPS.PowerSummary.PresentStatus.Overload
+NUT Feature 02 0 8 0 UPS.PowerSummary.PresentStatus.InternalFailure
+NUT Feature 02 8 8 0 UPS.PowerSummary.PresentStatus.NeedReplacement
+NUT Feature 02 16 8 0 UPS.PowerSummary.PresentStatus.Overload
+NUT Input 03 0 8 0 UPS.PowerSummary.PresentStatus.FanFailure
+NUT Input 03 8 8 0 UPS.PowerSummary.PresentStatus.OverTemperature
+NUT Feature 03 0 8 0 UPS.PowerSummary.PresentStatus.FanFailure
+NUT Feature 03 8 8 0 UPS.PowerSummary.PresentStatus.OverTemperature
+NUT Input 06 0 8 99 UPS.PowerSummary.RemainingCapacity
+NUT Input 06 8 32 11387 UPS.PowerSummary.RunTimeToEmpty
+NUT Feature 06 0 8 99 UPS.PowerSummary.RemainingCapacity
+NUT Feature 06 8 32 11387 UPS.PowerSummary.RunTimeToEmpty
+NUT Feature 07 0 8 0 UPS.PowerSummary.PercentLoad
+NUT Feature 07 8 16 296.4 UPS.PowerSummary.Temperature
+NUT Feature 07 24 16 55.5 UPS.PowerSummary.Voltage
+NUT Feature 09 0 32 0 UPS.PowerSummary.DelayBeforeShutdown
+NUT Feature 0a 0 32 0 UPS.PowerSummary.DelayBeforeStartup
+NUT Feature 0b 0 8 1 UPS.Flow.[1].FlowID
+NUT Feature 0b 8 8 4 UPS.Flow.[4].FlowID
+NUT Feature 0b 16 8 0 UPS.PowerSummary.Country
+NUT Feature 0b 24 8 4 UPS.PowerSummary.FlowID
+NUT Feature 0b 32 8 1 UPS.PowerSummary.PowerSummaryID
+NUT Feature 0c 0 8 1 UPS.PowerSummary.CapacityGranularity1
+NUT Feature 0c 8 8 2 UPS.PowerSummary.CapacityMode
+NUT Feature 0c 16 8 100 UPS.PowerSummary.DesignCapacity
+NUT Feature 0c 24 8 100 UPS.PowerSummary.FullChargeCapacity
+NUT Feature 0d 0 8 48 UPS.PowerSummary.ConfigVoltage
+NUT Feature 10 0 8 5 UPS.PowerSummary.iDeviceChemistry
+NUT Feature 10 8 8 1 UPS.PowerSummary.iManufacturer
+NUT Feature 10 16 8 3 UPS.PowerSummary.iModel
+NUT Feature 10 24 8 2 UPS.PowerSummary.iProduct
+NUT Feature 10 32 8 4 UPS.PowerSummary.iSerialNumber
+NUT Feature 10 40 8 6 UPS.PowerSummary.iVersion
+NUT Feature 10 48 8 8 UPS.PowerSummary.iTechnicalLevel
+NUT Feature 13 0 8 2 UPS.PowerSummary.AudibleAlarmControl
+NUT Feature 14 0 8 50 UPS.Flow.[1].ConfigFrequency
+NUT Feature 15 0 8 230 UPS.Flow.[1].ConfigVoltage
+NUT Feature 16 0 8 102 UPS.Flow.[4].ConfigPercentLoad
+NUT Feature 20 0 8 1 UPS.BatterySystem.Battery.BatteryID
+NUT Feature 20 8 8 1 UPS.BatterySystem.BatterySystemID
+NUT Feature 20 16 8 1 UPS.BatterySystem.Charger.ChargerID
+NUT Feature 21 0 8 0 UPS.BatterySystem.Battery.Count
+NUT Feature 24 0 8 6 UPS.BatterySystem.Battery.Test
+NUT Feature 25 0 32 2.4192e+06 UPS.BatterySystem.Battery.TestPeriod
+NUT Feature 26 0 8 3 UPS.BatterySystem.Charger.Mode
+NUT Input 27 0 8 1 UPS.BatterySystem.Battery.PresentStatus.Present
+NUT Input 27 8 8 0 UPS.BatterySystem.Battery.PresentStatus.VoltageTooHigh
+NUT Input 27 16 8 1 UPS.BatterySystem.Charger.PresentStatus.Floating
+NUT Input 27 24 8 0 UPS.BatterySystem.Charger.PresentStatus.InternalFailure
+NUT Input 27 32 8 1 UPS.BatterySystem.Charger.PresentStatus.Used
+NUT Feature 27 0 8 1 UPS.BatterySystem.Battery.PresentStatus.Present
+NUT Feature 27 8 8 0 UPS.BatterySystem.Battery.PresentStatus.VoltageTooHigh
+NUT Feature 27 16 8 1 UPS.BatterySystem.Charger.PresentStatus.Floating
+NUT Feature 27 24 8 0 UPS.BatterySystem.Charger.PresentStatus.InternalFailure
+NUT Feature 27 32 8 1 UPS.BatterySystem.Charger.PresentStatus.Used
+NUT Feature 2d 0 8 1 UPS.PowerConverter.Input.[2].Switchable
+NUT Feature 2f 0 8 1 UPS.PowerConverter.Input.[2].FlowID
+NUT Feature 2f 8 8 2 UPS.PowerConverter.Input.[2].InputID
+NUT Feature 30 0 8 1 UPS.PowerConverter.Input.[1].FlowID
+NUT Feature 30 8 8 1 UPS.PowerConverter.Input.[1].InputID
+NUT Feature 30 16 8 3 UPS.PowerConverter.Input.[3].FlowID
+NUT Feature 30 24 8 3 UPS.PowerConverter.Input.[3].InputID
+NUT Feature 30 32 8 1 UPS.PowerConverter.Input.[5].FlowID
+NUT Feature 30 40 8 5 UPS.PowerConverter.Input.[5].InputID
+NUT Feature 31 0 16 50 UPS.PowerConverter.Input.[1].Frequency
+NUT Feature 31 16 16 237 UPS.PowerConverter.Input.[1].Voltage
+NUT Input 32 0 8 0 UPS.PowerConverter.Input.[1].PresentStatus.FrequencyOutOfRange
+NUT Input 32 8 8 0 UPS.PowerConverter.Input.[1].PresentStatus.VoltageOutOfRange
+NUT Input 32 16 8 0 UPS.PowerConverter.Input.[1].PresentStatus.WiringFault
+NUT Feature 32 0 8 0 UPS.PowerConverter.Input.[1].PresentStatus.FrequencyOutOfRange
+NUT Feature 32 8 8 0 UPS.PowerConverter.Input.[1].PresentStatus.VoltageOutOfRange
+NUT Feature 32 16 8 0 UPS.PowerConverter.Input.[1].PresentStatus.WiringFault
+NUT Feature 34 0 8 1 UPS.PowerConverter.Input.[2].OverloadTransferEnable
+NUT Feature 36 0 8 50 UPS.Flow.[4].ConfigFrequency
+NUT Feature 37 0 16 50 UPS.PowerConverter.Input.[2].Frequency
+NUT Feature 37 16 16 238 UPS.PowerConverter.Input.[2].Voltage
+NUT Input 38 0 8 0 UPS.PowerConverter.Input.[2].PresentStatus.FrequencyOutOfRange
+NUT Input 38 8 8 1 UPS.PowerConverter.Input.[2].PresentStatus.Good
+NUT Input 38 16 8 0 UPS.PowerConverter.Input.[2].PresentStatus.Overload
+NUT Input 38 24 8 0 UPS.PowerConverter.Input.[2].PresentStatus.Used
+NUT Input 38 32 8 0 UPS.PowerConverter.Input.[2].PresentStatus.VoltageOutOfRange
+NUT Feature 38 0 8 0 UPS.PowerConverter.Input.[2].PresentStatus.FrequencyOutOfRange
+NUT Feature 38 8 8 1 UPS.PowerConverter.Input.[2].PresentStatus.Good
+NUT Feature 38 16 8 0 UPS.PowerConverter.Input.[2].PresentStatus.Overload
+NUT Feature 38 24 8 0 UPS.PowerConverter.Input.[2].PresentStatus.Used
+NUT Feature 38 32 8 0 UPS.PowerConverter.Input.[2].PresentStatus.VoltageOutOfRange
+NUT Feature 39 0 8 0 UPS.PowerConverter.Input.[3].EnergySaving
+NUT Feature 3a 0 8 1 UPS.PowerConverter.Input.[3].StartOnBattery
+NUT Input 3b 0 8 0 UPS.PowerConverter.Input.[3].PresentStatus.Used
+NUT Feature 3b 0 8 0 UPS.PowerConverter.Input.[3].PresentStatus.Used
+NUT Input 3c 0 8 0 UPS.PowerConverter.Input.[5].PresentStatus.Used
+NUT Feature 3c 0 8 0 UPS.PowerConverter.Input.[5].PresentStatus.Used
+NUT Input 3e 0 8 0 UPS.PowerConverter.Charger.PresentStatus.VoltageTooHigh
+NUT Input 3e 8 8 0 UPS.PowerConverter.Charger.PresentStatus.VoltageTooLow
+NUT Feature 3e 0 8 0 UPS.PowerConverter.Charger.PresentStatus.VoltageTooHigh
+NUT Feature 3e 8 8 0 UPS.PowerConverter.Charger.PresentStatus.VoltageTooLow
+NUT Feature 3f 0 8 0 UPS.PowerConverter.Input.[5].Switchable
+NUT Feature 40 0 8 1 UPS.PowerConverter.Charger.ChargerID
+NUT Feature 40 8 8 4 UPS.PowerConverter.Output.FlowID
+NUT Feature 40 16 8 1 UPS.PowerConverter.Output.OutputID
+NUT Feature 40 24 8 1 UPS.PowerConverter.PowerConverterID
+NUT Input 41 0 8 1 UPS.PowerConverter.Charger.PresentStatus.Used
+NUT Feature 41 0 8 1 UPS.PowerConverter.Charger.PresentStatus.Used
+NUT Feature 42 0 16 0 UPS.PowerConverter.Output.ActivePower
+NUT Feature 42 16 16 35 UPS.PowerConverter.Output.ApparentPower
+NUT Feature 42 32 16 50 UPS.PowerConverter.Output.Frequency
+NUT Feature 42 48 16 220 UPS.PowerConverter.Output.Voltage
+NUT Feature 45 0 16 184 UPS.PowerConverter.Output.LowVoltageBypassTransfer
+NUT Feature 46 0 16 264 UPS.PowerConverter.Output.HighVoltageBypassTransfer
+NUT Feature 47 0 16 120 UPS.PowerConverter.Output.LowVoltageTransfer
+NUT Feature 48 0 16 276 UPS.PowerConverter.Output.HighVoltageTransfer
+NUT Input 49 0 8 0 UPS.PowerConverter.Output.PresentStatus.ShortCircuit
+NUT Feature 49 0 8 0 UPS.PowerConverter.Output.PresentStatus.ShortCircuit
+NUT Feature 4a 0 8 2 UPS.PowerConverter.ConverterType
+NUT Feature 4b 0 8 0 UPS.PowerConverter.FrequencyConverterModeSetting
+NUT Feature 4c 0 8 1 UPS.PowerConverter.FrequencyConverterMode
+NUT Feature 51 0 8 0 UPS.PowerConverter.Input.[2].ControlStandby
+NUT Feature 68 0 8 5 UPS.PowerConverter.Output.HighVoltageEcoTransfer
+NUT Feature 69 0 8 5 UPS.PowerConverter.Output.LowVoltageEcoTransfer
+NUT Feature 72 0 8 220 UPS.Flow.[4].ConfigVoltage
+NUT Feature 73 0 8 1 UPS.PowerConverter.Input.[1].AutomaticRestart
+NUT Feature 74 0 16 1800 UPS.Flow.[4].ConfigActivePower
+NUT Feature 74 16 16 2000 UPS.Flow.[4].ConfigApparentPower
+NUT Feature 80 0 8 4 UPS.OutletSystem.Outlet.[1].FlowID
+NUT Feature 80 8 8 0 UPS.OutletSystem.Outlet.[1].OutletID
+NUT Feature 80 16 8 4 UPS.OutletSystem.Outlet.[2].FlowID
+NUT Feature 80 24 8 1 UPS.OutletSystem.Outlet.[2].OutletID
+NUT Feature 80 32 8 4 UPS.OutletSystem.Outlet.[3].FlowID
+NUT Feature 80 40 8 2 UPS.OutletSystem.Outlet.[3].OutletID
+NUT Feature 80 48 8 1 UPS.OutletSystem.OutletSystemID
+NUT Feature 81 0 8 0 UPS.OutletSystem.Outlet.[1].PresentStatus.Switchable
+NUT Feature 81 8 8 1 UPS.OutletSystem.Outlet.[2].PresentStatus.Switchable
+NUT Feature 81 16 8 1 UPS.OutletSystem.Outlet.[3].PresentStatus.Switchable
+NUT Input 82 0 8 1 UPS.OutletSystem.Outlet.[2].PresentStatus.SwitchOn/Off
+NUT Input 82 8 8 1 UPS.OutletSystem.Outlet.[3].PresentStatus.SwitchOn/Off
+NUT Feature 82 0 8 1 UPS.OutletSystem.Outlet.[2].PresentStatus.SwitchOn/Off
+NUT Feature 82 8 8 1 UPS.OutletSystem.Outlet.[3].PresentStatus.SwitchOn/Off
+NUT Feature 87 0 32 2.14748e+09 UPS.OutletSystem.Outlet.[2].ShutdownTimer
+NUT Feature 88 0 32 2.14748e+09 UPS.OutletSystem.Outlet.[3].ShutdownTimer
+NUT Feature 8a 0 32 3 UPS.OutletSystem.Outlet.[2].StartupTimer
+NUT Feature 8b 0 32 6 UPS.OutletSystem.Outlet.[3].StartupTimer
+NUT Feature 8d 0 32 0 UPS.OutletSystem.Outlet.[2].DelayBeforeShutdown
+NUT Feature 8e 0 32 0 UPS.OutletSystem.Outlet.[3].DelayBeforeShutdown
+NUT Feature 90 0 32 0 UPS.OutletSystem.Outlet.[2].DelayBeforeStartup
+NUT Feature 91 0 32 0 UPS.OutletSystem.Outlet.[3].DelayBeforeStartup
+NUT Feature c0 0 8 2 UPS.OutletSystem.ffff00c0
+NUT Feature c1 0 8 0 UPS.PowerConverter.Input.[1].Mode
+NUT Feature e1 0 8 3 UPS.PowerSummary.Mode
+NUT Feature e2 0 8 19 UPS.PowerSummary.ffff00e2
+NUT Feature e3 0 8 0 UPS.BatterySystem.Battery.ffff00e3
+NUT Feature f8 0 16 55 UPS.PowerConverter.Output.ffff00f8
+NUT Feature f9 0 16 45 UPS.PowerConverter.Output.ffff00f9
+NUT Feature fb 0 8 5 UPS.PowerConverter.Output.ffff00fb
+NUT Feature fc 0 8 5 UPS.PowerConverter.Output.ffff00fc
+NUT Feature ff 0 8 0 UPS.Phase.[1].ffff00ff

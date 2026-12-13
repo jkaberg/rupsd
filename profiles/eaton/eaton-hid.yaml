@@ -1,0 +1,38 @@
+# Eaton and MGE HID units on 0463:ffff (3S, Ellipse ECO, 5SC, 9E, 9PX
+# and their kin). generic-pdc reads their values and status right; this
+# adds the transfer points, which the firmware keeps under the output
+# converter, and stops the reads of a vendor bulk channel.
+# Mapping only: no commands, no vendor usages, no status flag changed.
+schema: 1
+profile_version: 1
+id: eaton-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x0463
+      pid: [0xffff]
+hid:
+  # Reports 0xfe and 0xff carry a vendor bulk channel (one vendor usage
+  # repeated as a byte array), not values, on every layout seen that
+  # declares them. On models not seen (9SX, 5P, 5PX, Evolution, Pulsar)
+  # this is assumed, not verified. Layouts without them are unaffected.
+  skip_reports: [0xfe, 0xff]
+# generic-pdc's Input path first, so no layout loses a value it reads.
+# Bounds are inclusive; 480 V leaves room for 380 and 415 V mains, and a
+# read outside them is no value.
+variables:
+  input.transfer.low:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.LowVoltageTransfer
+      - UPS.PowerConverter.Output.LowVoltageTransfer
+  input.transfer.high:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.HighVoltageTransfer
+      - UPS.PowerConverter.Output.HighVoltageTransfer

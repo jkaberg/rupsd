@@ -1,0 +1,37 @@
+# Vertiv GXT5 (10af:1000). Everything sits under UPS.PowerSummary,
+# including the status bits (the Liebert family maps them).
+# - Battery voltage on report 0x09 arrives in whole volts but declares
+#   unit exponent 5, so 41 V reads as 0.41; the patch sets 7 (the volt
+#   unit carries 10^7).
+# - PowerSummary.ConfigVoltage (reports 0x01 and 0x0b) follows the mains,
+#   238 to 240 V from one read to the next, not the battery. Whether it is
+#   the input or the output is not told apart, so it maps to nothing. The
+#   battery nominal is not in the descriptor.
+# - RunTimeToEmpty declares no unit and counts minutes: 36 at full charge
+#   and 9 % load.
+# - Temperature reads 0xffff (no sensor value), outside its declared
+#   range and the family bound, so it is no value.
+schema: 1
+profile_version: 1
+id: vertiv-gxt5
+extends: liebert-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x10af
+      pid: [0x1000]
+hid:
+  descriptor_patches:
+    - path: UPS.PowerSummary.Voltage
+      report: 0x09
+      set:
+        unit_exponent: 7
+variables:
+  battery.voltage.nominal:
+    remove: true
+  battery.runtime:
+    from:
+      - UPS.PowerSummary.RunTimeToEmpty
+    transform:
+      - scale: 60

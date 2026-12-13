@@ -1,0 +1,127 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: tag matches the workspace version
+        run: |
+          version=$(sed -n '/^\[workspace.package\]/,/^\[/s/^version = "\(.*\)"/\1/p' Cargo.toml)
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "tag $GITHUB_REF_NAME does not match Cargo.toml version $version" >&2
+            exit 1
+          fi
+
+  build:
+    needs: verify
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        target:
+          - x86_64-unknown-linux-gnu
+          - x86_64-unknown-linux-musl
+          - aarch64-unknown-linux-gnu
+          - aarch64-unknown-linux-musl
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@1.94.1
+        with:
+          targets: ${{ matrix.target }}
+      - uses: taiki-e/install-action@cross
+      - run: cross build --release --target ${{ matrix.target }}
+      - name: package
+        run: |
+          name=rupsd-${GITHUB_REF_NAME}-${{ matrix.target }}
+          mkdir -p "$name" out
+          cp target/${{ matrix.target }}/release/rupsd README.md LICENSE-MIT LICENSE-APACHE "$name/"
+          cp -r packaging "$name/"
+          tar -czf "out/$name.tar.gz" "$name"
+          cp target/${{ matrix.target }}/release/rupsd out/rupsd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rupsd-${{ matrix.target }}
+          path: out/
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: rupsd-*
+          merge-multiple: false
+      - name: checksums
+        run: |
+          mkdir dist
+          mv artifacts/*/*.tar.gz dist/
+          (cd dist && sha256sum *.tar.gz > SHA256SUMS)
+      - uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: ${{ github.ref_name }}
+          generate_release_notes: true
+          prerelease: ${{ contains(github.ref_name, '-') }}
+          files: dist/*
+
+  image:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: rupsd-x86_64-unknown-linux-musl
+          path: musl/amd64
+      - uses: actions/download-artifact@v4
+        with:
+          name: rupsd-aarch64-unknown-linux-musl
+          path: musl/arm64
+      - name: assemble dist/
+        run: |
+          mkdir -p dist/amd64 dist/arm64 dist/state
+          install -m 0755 musl/amd64/rupsd dist/amd64/rupsd
+          install -m 0755 musl/arm64/rupsd dist/arm64/rupsd
+          cp /etc/ssl/certs/ca-certificates.crt dist/ca-certificates.crt
+      - uses: docker/setup-buildx-action@v3
+      - name: the image holds exactly the expected tree
+        run: |
+          for arch in amd64 arm64; do
+            docker buildx build --platform linux/$arch -f packaging/docker/Dockerfile \
+              --output type=tar,dest=image-$arch.tar .
+            tar --numeric-owner -tvf image-$arch.tar > files-$arch.txt
+            sh scripts/ci/check-image.sh < files-$arch.txt
+          done
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: build and push
+        run: |
+          image=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/rupsd
+          version=${GITHUB_REF_NAME#v}
+          tags="-t $image:$version"
+          case "$version" in
+            *-*) ;;
+            *) tags="$tags -t $image:latest" ;;
+          esac
+          docker buildx build --platform linux/amd64,linux/arm64 \
+            -f packaging/docker/Dockerfile $tags --push .

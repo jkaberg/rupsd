@@ -1,0 +1,152 @@
+# Family for the Liebert and Vertiv HID units on 10af. Never matched;
+# the models extend it by PID. Their layouts differ, but each keeps some
+# values or the status bits where generic-pdc does not look:
+# - the older rack units put the status bits straight under
+#   UPS.PowerSummary, with no PresentStatus collection;
+# - the 0002 layout keeps battery, input, load and nameplate values under
+#   UPS.BatterySystem.Battery, an unindexed UPS.PowerConverter.Input,
+#   UPS.OutletSystem.Outlet and a single UPS.Flow;
+# - the 0001 layout reports its load under UPS.Output.
+# Every list keeps generic-pdc's paths first, so a layout that reads today
+# keeps its values and flags. Mapping only: no commands.
+schema: 1
+profile_version: 1
+id: liebert-hid
+abstract: true
+driver: hid
+# Bounds are inclusive and on the scaled value; a read outside them is no
+# value. 480 V leaves room for 380 and 415 V mains.
+variables:
+  input.voltage:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.Voltage
+      - "UPS.PowerConverter.Input.[1].Voltage"
+      - UPS.PowerConverter.Input.Voltage
+  input.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.ConfigVoltage
+      - "UPS.Flow.[1].ConfigVoltage"
+      - UPS.PowerSummary.Input.ConfigVoltage
+    refresh: once
+  # 0 Hz reads when the input is lost.
+  input.frequency:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Input.Frequency
+      - "UPS.PowerConverter.Input.[1].Frequency"
+      - UPS.PowerConverter.Input.Frequency
+  output.voltage:
+    valid:
+      min: 0
+      max: 480
+  # The one UPS.Flow collection holds the output nameplate.
+  output.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Output.ConfigVoltage
+      - "UPS.Flow.[4].ConfigVoltage"
+      - UPS.Flow.ConfigVoltage
+    refresh: once
+  output.frequency:
+    valid:
+      min: 0
+      max: 100
+  output.frequency.nominal:
+    valid:
+      min: 0
+      max: 100
+    from:
+      - UPS.Output.ConfigFrequency
+      - "UPS.Flow.[4].ConfigFrequency"
+      - UPS.Flow.ConfigFrequency
+    refresh: once
+  # Rack units carry long battery strings.
+  battery.voltage:
+    valid:
+      min: 0
+      max: 600
+    from:
+      - UPS.PowerSummary.Voltage
+      - UPS.Battery.Voltage
+      - UPS.BatterySystem.Battery.Voltage
+  battery.voltage.nominal:
+    valid:
+      min: 0
+      max: 600
+    from:
+      - UPS.PowerSummary.ConfigVoltage
+      - UPS.Battery.ConfigVoltage
+      - UPS.BatterySystem.Battery.ConfigVoltage
+    refresh: once
+  ups.load:
+    valid:
+      min: 0
+      max: 200
+    from:
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+      - UPS.Output.PercentLoad
+      - UPS.OutletSystem.Outlet.PercentLoad
+  # Apparent power, VA.
+  ups.power.nominal:
+    valid:
+      min: 0
+      max: 100000
+    from:
+      - "UPS.Flow.[4].ConfigApparentPower"
+      - UPS.Flow.ConfigApparentPower
+    refresh: once
+# The standard status usages, read where the older layouts put them:
+# directly under UPS.PowerSummary, after the PresentStatus paths.
+status:
+  on_line:
+    from:
+      - UPS.PowerSummary.PresentStatus.ACPresent
+      - UPS.PresentStatus.ACPresent
+      - UPS.PowerSummary.ACPresent
+  on_battery:
+    from:
+      - path: UPS.PowerSummary.PresentStatus.ACPresent
+        transform:
+          - invert
+      - path: UPS.PresentStatus.ACPresent
+        transform:
+          - invert
+      - path: UPS.PowerSummary.ACPresent
+        transform:
+          - invert
+  charging:
+    from:
+      - UPS.PowerSummary.PresentStatus.Charging
+      - UPS.PresentStatus.Charging
+      - UPS.PowerSummary.Charging
+  discharging:
+    from:
+      - UPS.PowerSummary.PresentStatus.Discharging
+      - UPS.PresentStatus.Discharging
+      - UPS.PowerSummary.Discharging
+  low_battery:
+    from:
+      - UPS.PowerSummary.PresentStatus.BelowRemainingCapacityLimit
+      - UPS.PresentStatus.BelowRemainingCapacityLimit
+      - UPS.PowerSummary.BelowRemainingCapacityLimit
+  replace_battery:
+    from:
+      - UPS.PowerSummary.PresentStatus.NeedReplacement
+      - UPS.PresentStatus.NeedReplacement
+      - UPS.PowerSummary.NeedReplacement
+  overload:
+    from:
+      - UPS.PowerSummary.PresentStatus.Overload
+      - UPS.PresentStatus.Overload
+      - UPS.PowerSummary.Overload

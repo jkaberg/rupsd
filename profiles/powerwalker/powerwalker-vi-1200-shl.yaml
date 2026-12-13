@@ -1,0 +1,20 @@
+# The PowerWalker VI 1200 SHL. Its USB identity and descriptor are shared
+# with other models (ppc-offline-ups matches them), so this profile has no
+# match block: pin it with devices.<name>.profile.
+schema: 1
+profile_version: 1
+id: powerwalker-vi-1200-shl
+extends: ppc-offline-ups
+driver: hid
+identity:
+  model_name: "PowerWalker VI 1200 SHL"
+variables:
+  # The device reports 5 VA; the nameplate says 1200.
+  ups.power.nominal:
+    from:
+      - "UPS.Flow.[4].ConfigApparentPower"
+    refresh: once
+    value: 1200
+  # Nameplate watts; the device has no such field.
+  ups.realpower.nominal:
+    value: 720

@@ -1,0 +1,49 @@
+# Tripp Lite 09ae:3028 (SMART1500PSGLCD and kin). The firmware sends
+# volts, hertz and amps in tenths but declares unit exponent 1 on each,
+# so 1196 (119.6 V) reads as 0.0012 V and 600 (60.0 Hz) as 6000 Hz. The
+# patches set the exponent the tenths need: 6 on volts (the volt unit
+# carries 10^7), -1 on hertz and amps.
+schema: 1
+profile_version: 1
+id: tripplite-3028
+extends: tripplite-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x09ae
+      pid: [0x3028]
+hid:
+  descriptor_patches:
+    - path: UPS.PowerSummary.Input.Voltage
+      report: 0x31
+      set:
+        unit_exponent: 6
+    # Declared like the others; the unit was not seen to send it.
+    - path: UPS.PowerConverter.Input.Voltage
+      report: 0x18
+      set:
+        unit_exponent: 6
+    - path: UPS.PowerConverter.Output.Voltage
+      report: 0x1b
+      set:
+        unit_exponent: 6
+    # A 24 V pack sends 273 (27.3 V).
+    - path: UPS.BatterySystem.Battery.Voltage
+      report: 0x20
+      set:
+        unit_exponent: 6
+    - path: UPS.PowerConverter.Input.Frequency
+      report: 0x19
+      set:
+        unit_exponent: -1
+    - path: UPS.PowerConverter.Output.Frequency
+      report: 0x1c
+      set:
+        unit_exponent: -1
+    # Declared the same way. Only 0 A was seen (no load), so the tenths
+    # scale is unverified.
+    - path: UPS.PowerConverter.Output.Current
+      report: 0x46
+      set:
+        unit_exponent: -1

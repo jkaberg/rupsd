@@ -1,0 +1,219 @@
+# Generated from the embedded profiles by crates/driver-hid/tests/packaging.rs.
+# Regenerate with RUPSD_BLESS=1; do not edit by hand. Install as
+# /etc/udev/rules.d/70-rupsd.rules.
+#
+# USB: node owned by group rupsd, mode 0660; autosuspend off only where a
+# profile says so (hid.host.autosuspend).
+# eaton-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0463", ATTR{idProduct}=="ffff", GROUP="rupsd", MODE="0660"
+# innova-tbe-2000, ippon-smart-power-pro-ii-1200, salicru-sps-1000-home-plus
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0483", ATTR{idProduct}=="a430", GROUP="rupsd", MODE="0660"
+# ibm-1000va-tower
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="04b3", ATTR{idProduct}=="0001", GROUP="rupsd", MODE="0660"
+# wallecube-w150
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="04d8", ATTR{idProduct}=="d005", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0375", GROUP="rupsd", MODE="0660"
+# belkin-f6c550
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0551", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0750", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0751", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0900", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0910", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0912", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0980", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="0f51", GROUP="rupsd", MODE="0660"
+# belkin-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="050d", ATTR{idProduct}=="1100", GROUP="rupsd", MODE="0660"
+# apc-hid, apc-rs-1200s
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="051d", ATTR{idProduct}=="0002", GROUP="rupsd", MODE="0660"
+# delta-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="05dd", ATTR{idProduct}=="041b", GROUP="rupsd", MODE="0660"
+# minuteman-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="05dd", ATTR{idProduct}=="a011", GROUP="rupsd", MODE="0660"
+# ppc-offline-ups
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="06da", ATTR{idProduct}=="ffff", GROUP="rupsd", MODE="0660", TEST=="power/control", ATTR{power/control}="on"
+# goldenmate-bms
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="075d", ATTR{idProduct}=="0300", GROUP="rupsd", MODE="0660"
+# cyberpower-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0764", ATTR{idProduct}=="0501", GROUP="rupsd", MODE="0660"
+# cyberpower-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0764", ATTR{idProduct}=="0601", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1003", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1004", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1005", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1006", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1007", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1008", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1009", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="100a", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="100b", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="100c", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="100d", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="100e", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="100f", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1010", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="1330", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2005", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2006", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2007", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2008", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2009", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="200a", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="200b", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="200c", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="200d", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="200e", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="200f", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2010", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2011", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2012", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2013", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="2014", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3008", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3009", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="300a", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="300b", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="300c", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="300d", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="300e", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="300f", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3010", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3011", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3012", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3013", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3014", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3015", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3017", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3018", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3019", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="301a", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="301b", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="301c", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="301d", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="301e", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="301f", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3020", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3021", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3022", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3023", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3025", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3026", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3027", GROUP="rupsd", MODE="0660"
+# tripplite-3028
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="3028", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4001", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4002", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4003", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4004", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4005", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4006", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4007", GROUP="rupsd", MODE="0660"
+# tripplite-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09ae", ATTR{idProduct}=="4008", GROUP="rupsd", MODE="0660"
+# kstar-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="09d6", ATTR{idProduct}=="0001", GROUP="rupsd", MODE="0660"
+# powercom-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0d9f", ATTR{idProduct}=="0004", GROUP="rupsd", MODE="0660"
+# liebert-gxt
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="10af", ATTR{idProduct}=="0000", GROUP="rupsd", MODE="0660"
+# liebert-psa
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="10af", ATTR{idProduct}=="0001", GROUP="rupsd", MODE="0660"
+# liebert-psi5
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="10af", ATTR{idProduct}=="0002", GROUP="rupsd", MODE="0660"
+# liebert-gxt
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="10af", ATTR{idProduct}=="0008", GROUP="rupsd", MODE="0660"
+# vertiv-gxt5
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="10af", ATTR{idProduct}=="1000", GROUP="rupsd", MODE="0660"
+# legrand-keor-sp
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="1cb0", ATTR{idProduct}=="0032", GROUP="rupsd", MODE="0660"
+# ugreen-us2000
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2b89", ATTR{idProduct}=="ffff", GROUP="rupsd", MODE="0660"
+# ever-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2e51", ATTR{idProduct}=="0000", GROUP="rupsd", MODE="0660"
+# ever-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2e51", ATTR{idProduct}=="ffff", GROUP="rupsd", MODE="0660"
+# salicru-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2e66", ATTR{idProduct}=="0300", GROUP="rupsd", MODE="0660"
+# salicru-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2e66", ATTR{idProduct}=="0302", GROUP="rupsd", MODE="0660"
+# ecoflow-hid
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="3746", ATTR{idProduct}=="ffff", GROUP="rupsd", MODE="0660"
+#
+# RTC: let group rupsd write the wake alarm (actions.poweroff.wake_after).
+ACTION=="add|change", SUBSYSTEM=="rtc", KERNEL=="rtc0", RUN+="/bin/chgrp rupsd /sys%p/wakealarm", RUN+="/bin/chmod 0664 /sys%p/wakealarm"

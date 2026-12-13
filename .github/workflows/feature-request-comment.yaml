@@ -1,0 +1,32 @@
+name: Comment on feature requests
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  feature-request-comment:
+    if: contains(github.event.issue.labels.*.name, 'enhancement')
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Post community note
+        uses: actions/github-script@v9
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.payload.issue.number,
+              body: [
+                'Thanks for the feature request! 👋',
+                '',
+                'Just a friendly reminder: rupsd is a **voluntary, open-source project** maintained in my spare time, free of charge.',
+                'I do my best to improve things, but my time is limited and feature requests can take a while to get to.',
+                '',
+                'If this feature matters to you, **please consider opening a pull request**. Contributions are the fastest way to get new features merged.',
+                '',
+                'Either way, the request is appreciated and will be reviewed when time allows. 🙏',
+              ].join('\n'),
+            });

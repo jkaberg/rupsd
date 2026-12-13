@@ -1,0 +1,13 @@
+# Innova TBE 2000: a Cyber Energy board on 0483:a430.
+schema: 1
+profile_version: 1
+id: innova-tbe-2000
+extends: cyber-energy-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x0483
+      pid: [0xa430]
+    strings:
+      product: Innova TBE 2000

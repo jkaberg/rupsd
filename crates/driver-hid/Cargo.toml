@@ -1,0 +1,30 @@
+[package]
+name = "rupsd-driver-hid"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+nusb.workspace = true
+futures-core.workspace = true
+tracing.workspace = true
+rupsd-model.workspace = true
+rupsd-types.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+serde_json.workspace = true
+rupsd-model.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true

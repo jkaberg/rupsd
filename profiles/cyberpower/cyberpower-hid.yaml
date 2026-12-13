@@ -1,0 +1,168 @@
+# CyberPower units on 0764:0501 (CP, EC, ST, VP series) and 0764:0601
+# (OR and PR rack / PFC series, and PowerWalker VI rack units built on
+# it): the same firmware family. It keeps load, power and the
+# boost/overload bits under UPS.Output.
+# Every list keeps generic-pdc's paths, so a layout without the CyberPower
+# path loses nothing.
+schema: 1
+profile_version: 1
+id: cyberpower-hid
+driver: hid
+match:
+  hid:
+    usb:
+      vid: 0x0764
+      pid: [0x0501, 0x0601]
+# Ranges the firmware declares wrongly. A patch that matches no field of a
+# layout, or does not fit its size, changes nothing there.
+hid:
+  descriptor_patches:
+    # Declares the high-transfer range (136..142, 260..270) and sends the
+    # real voltage. On the CP 1500C the field is 8 bit and already 0..255.
+    - path: UPS.Output.Voltage
+      report: 0x12
+      set:
+        logical_min: 0
+        logical_max: 65535
+    # EC850LCD: -1..450 while it sends 510 W; signed 16 bit, so 32767.
+    - path: UPS.Output.ConfigActivePower
+      report: 0x18
+      set:
+        logical_max: 32767
+    # CP 1500C: one-value ranges (90..90, 140..140) on 8-bit fields. Other
+    # layouts put 16-bit fields here, up to 270 V, so the high point only
+    # lowers its minimum; 255 would cut off 230 V units.
+    - path: UPS.Input.LowVoltageTransfer
+      report: 0x10
+      set:
+        logical_min: 0
+        logical_max: 255
+    - path: UPS.Input.HighVoltageTransfer
+      report: 0x10
+      set:
+        logical_min: 0
+    # PR3000ELCDSL: 16-bit battery voltages declared 0..255 while a 48 V
+    # pack sends 480 (0.1 V). Physical range is not declared, so the scale
+    # stays. 8-bit layouts reject this and keep 0..255.
+    - path: UPS.PowerSummary.ConfigVoltage
+      report: 0x09
+      set:
+        logical_min: 0
+        logical_max: 65535
+    - path: UPS.PowerSummary.Voltage
+      report: 0x0a
+      set:
+        logical_min: 0
+        logical_max: 65535
+    # PR3000ELCDSL: 0..70 on the 8-bit nominal (sends 230); VI 500 R1U:
+    # 0..0 on a 16-bit one. 255 fits both and every 230 V nominal.
+    - path: UPS.Input.ConfigVoltage
+      report: 0x0e
+      set:
+        logical_min: 0
+        logical_max: 255
+    # PR3000ELCDSL: 0..70 on a 16-bit field that sends 225 V. The VI rack
+    # units send 0.1 V here, so 255 would cut them off.
+    - path: UPS.Input.Voltage
+      report: 0x0f
+      set:
+        logical_min: 0
+        logical_max: 65535
+# Widened fields also admit garbage the declared range used to drop (a
+# crossed reply reads as 58468). Each variable read through one carries a
+# bound on the scaled value, so one bound fits units that send 1 V and
+# 0.1 V; a read outside it is no value. Bounds are inclusive: 0 V reads,
+# and 480 V leaves room for 380 and 415 V mains.
+variables:
+  input.voltage:
+    valid:
+      min: 0
+      max: 480
+  input.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+  output.voltage:
+    valid:
+      min: 0
+      max: 480
+  output.voltage.nominal:
+    valid:
+      min: 0
+      max: 480
+  # Rack units carry long battery strings.
+  battery.voltage:
+    valid:
+      min: 0
+      max: 600
+  battery.voltage.nominal:
+    valid:
+      min: 0
+      max: 600
+  ups.load:
+    from:
+      - UPS.Output.PercentLoad
+      - UPS.PowerSummary.PercentLoad
+      - UPS.PowerConverter.PercentLoad
+  ups.realpower:
+    from:
+      - UPS.Output.ActivePower
+      - UPS.PowerConverter.Output.ActivePower
+  ups.realpower.nominal:
+    valid:
+      min: 0
+      max: 100000
+    from:
+      - UPS.Output.ConfigActivePower
+      - UPS.PowerConverter.ConfigActivePower
+      - "UPS.Flow.[4].ConfigActivePower"
+    refresh: once
+  ups.power.nominal:
+    valid:
+      min: 0
+      max: 100000
+    from:
+      - UPS.Output.ConfigApparentPower
+      - "UPS.Flow.[4].ConfigApparentPower"
+    refresh: once
+  # Some layouts (CP1500AVRLCDa) declare the transfer points under Output;
+  # Input first.
+  input.transfer.low:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.LowVoltageTransfer
+      - UPS.Output.LowVoltageTransfer
+  input.transfer.high:
+    valid:
+      min: 0
+      max: 480
+    from:
+      - UPS.Input.HighVoltageTransfer
+      - UPS.Output.HighVoltageTransfer
+  # Output.Test uses the HID Test codes, as Battery.Test does: generic-pdc's
+  # enum applies (only `from` is replaced).
+  ups.test.result:
+    from:
+      - UPS.Output.Test
+      - UPS.BatterySystem.Battery.Test
+      - UPS.Battery.Test
+# on_line, on_battery, low_battery and shutdown_imminent stay generic-pdc's.
+# These three were unknown on generic-pdc; now overload hooks, the MQTT
+# problem sensor and NUT `OVER` follow UPS.Output.Overload. None of them
+# triggers a shutdown.
+status:
+  overload:
+    from:
+      - UPS.Output.Overload
+      - UPS.PowerSummary.PresentStatus.Overload
+      - UPS.PresentStatus.Overload
+  boost:
+    from:
+      - UPS.Output.Boost
+      - "UPS.PowerConverter.Input.[1].PresentStatus.Boost"
+  buck:
+    from:
+      - UPS.Output.Buck
+      - "UPS.PowerConverter.Input.[1].PresentStatus.Buck"
