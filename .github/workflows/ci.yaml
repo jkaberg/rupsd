@@ -68,7 +68,7 @@ jobs:
           chmod +x dist/amd64/rupsd dist/arm64/rupsd
           mkdir -p dist/state
           cp /etc/ssl/certs/ca-certificates.crt dist/ca-certificates.crt
-      - uses: docker/setup-buildx-action@v3
+      - uses: docker/setup-buildx-action@v4
       - name: build the multi-arch image (no push)
         run: |
           docker buildx build --platform linux/amd64,linux/arm64 \
