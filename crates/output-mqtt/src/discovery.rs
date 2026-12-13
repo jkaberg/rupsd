@@ -393,6 +393,26 @@ fn text<'a>(view: &'a DeviceView, name: &str) -> Option<&'a str> {
     }
 }
 
+/// Whether two views of one UPS give the same discovery config: the
+/// variable names and units, the unknown status flags, the profile and
+/// the identity strings. Values change every poll; these almost never.
+pub fn same_config_inputs(a: &DeviceView, b: &DeviceView) -> bool {
+    let (Some(x), Some(y)) = (&a.snapshot, &b.snapshot) else {
+        return a.snapshot.is_none() && b.snapshot.is_none();
+    };
+    a.name == b.name
+        && a.profile == b.profile
+        && x.status.unknown == y.status.unknown
+        && x.values.len() == y.values.len()
+        && x.values
+            .iter()
+            .zip(&y.values)
+            .all(|((ka, va), (kb, vb))| ka == kb && va.unit == vb.unit)
+        && ["ups.model", "ups.mfr", "ups.serial", "ups.firmware"]
+            .iter()
+            .all(|n| text(a, n) == text(b, n))
+}
+
 /// Discovery config of one UPS. `None` until it has a snapshot: only the
 /// variables the device actually has get entities. `known` are variables seen
 /// earlier: they keep their entity when one read lacks them.

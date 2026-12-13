@@ -100,6 +100,9 @@ impl Content {
 struct Slot {
     latest: Option<Content>,
     published: Option<Content>,
+    /// `latest` equals `published`: kept up to date on every write, so the
+    /// wake and due checks never compare whole payloads.
+    fresh: bool,
     last_at: Option<BootTime>,
     /// The client refused the last publish; it is owed until sent.
     refused: bool,
@@ -111,7 +114,7 @@ impl Slot {
             return false;
         };
         let since = |at: BootTime, d: Duration| at.checked_add(d).is_none_or(|due| now >= due);
-        if self.published.as_ref() != Some(latest) {
+        if !self.fresh {
             return match (latest, self.last_at) {
                 (Content::Plain(_), _) | (_, None) => true,
                 (_, Some(at)) => since(at, cfg.debounce),
@@ -126,7 +129,7 @@ impl Slot {
     fn wake(&self, cfg: &PlanConfig) -> Option<BootTime> {
         let latest = self.latest.as_ref()?;
         let at = self.last_at?;
-        match (latest, self.published.as_ref() == Some(latest)) {
+        match (latest, self.fresh) {
             (Content::Json(_) | Content::Meta { .. }, false) => at.checked_add(cfg.debounce),
             (Content::Json(_) | Content::Meta { .. }, true) => at.checked_add(cfg.heartbeat),
             _ => None,
@@ -147,6 +150,7 @@ impl Slot {
             Content::Plain(s) => (*s).to_owned(),
         };
         self.published = Some(latest);
+        self.fresh = true;
         self.last_at = Some(now);
         self.refused = false;
         Some(Publish {
@@ -489,6 +493,7 @@ impl Plan {
         }
         for s in self.slots.values_mut() {
             s.published = None;
+            s.fresh = false;
             s.last_at = None;
         }
         let mut out = vec![Publish {
@@ -512,6 +517,7 @@ impl Plan {
     pub fn on_dropped(&mut self, m: &Publish) -> bool {
         if let Some(s) = self.slots.get_mut(&m.topic) {
             s.published = None;
+            s.fresh = false;
             s.last_at = None;
             s.refused = true;
             return true;
@@ -576,7 +582,14 @@ impl Plan {
                     Content::Plain(if up { "online" } else { "offline" }),
                 );
                 if let Some(d) = &mut self.disc {
-                    d.dirty.insert(v.name.to_string());
+                    // Most views only carry new values: the config is
+                    // rebuilt only when what it is made of moved.
+                    if d.views
+                        .get(&*v.name)
+                        .is_none_or(|old| !discovery::same_config_inputs(old, &v))
+                    {
+                        d.dirty.insert(v.name.to_string());
+                    }
                     if !d.announced.contains(&*v.name) {
                         d.holding.entry(v.name.to_string()).or_insert(now);
                     }
@@ -635,7 +648,9 @@ impl Plan {
     }
 
     fn set(&mut self, topic: String, c: Content) {
-        self.slots.entry(topic).or_default().latest = Some(c);
+        let s = self.slots.entry(topic).or_default();
+        s.fresh = s.published.as_ref() == Some(&c);
+        s.latest = Some(c);
     }
 
     /// Release debounced changes and heartbeats that are due.
